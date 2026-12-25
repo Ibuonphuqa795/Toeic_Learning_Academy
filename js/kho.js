@@ -10,6 +10,8 @@ export const daHoc=(b,i)=>(tu(b,i)?.b||0)>0;
 // lần đầu học xong: đúng ngay thì vào hộp 2, có sai thì hộp 1
 export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(o.b,sai?1:2);o.h=homNay()+CACH[o.b];if(sai)o.x=(o.x||0)+1;D.tu[k]=o;nhip();luu()}
 export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung)o.b=Math.min(6,o.b+1);else{o.b=1;o.x=(o.x||0)+1}o.h=homNay()+CACH[o.b];D.tu[k]=o;nhip();luu()}
+// gặp từ lạ trong bài đọc, đưa thẳng vào lịch ôn từ ngày mai
+export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o.h=homNay()+1;D.tu[k]=o;nhip();luu()}
 export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}
 export const denHan=()=>{const n=homNay();return Object.entries(D.tu).filter(([,o])=>o.b>0&&o.h<=n).sort((a,b)=>a[1].b-b[1].b||a[1].h-b[1].h).map(([k])=>k.split('.').map(Number))};
 export const nhip=(n=1)=>{const h=homNay();D.ngay[h]=(D.ngay[h]||0)+n};
@@ -31,7 +33,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
   for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s)};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
-  for(const[k,v]of Object.entries(vat(o.cau)))if(/^p\d-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
+  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));

@@ -8,6 +8,7 @@
 - [Từ vựng](#từ-vựng)
 - [Nghe và Đọc](#nghe-và-đọc)
 - [Cẩm nang](#cẩm-nang)
+- [Cụm đồng nghĩa](#cụm-đồng-nghĩa)
 - [Chép chính tả](#chép-chính-tả)
 - [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
@@ -45,12 +46,14 @@ Trên iPhone và iPad cầm dọc, mở trang này từ vé ở Ga tàu.
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 4 chủ đề, 60 từ.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 8 chủ đề, 120 từ: 4 chủ đề từ chính và 4 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
+
+Có 840 từ trong 56 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -80,13 +83,14 @@ Số câu lẻ, chưa tính ba đề 200 câu:
 | Part 2, hỏi đáp | 24 | |
 | Part 3, đoạn hội thoại | 18 | 6 đoạn, mỗi đoạn 3 câu |
 | Part 4, bài nói ngắn | 18 | 6 bài, mỗi bài 3 câu |
-| Part 5, hoàn thành câu | 200 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
+| Part 5, hoàn thành câu | 300 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
 | Part 7, đọc hiểu | 46 | 13 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
 - Câu của ba đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
+- **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
 - Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
 - Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
@@ -94,6 +98,10 @@ Số câu lẻ, chưa tính ba đề 200 câu:
 ## Cẩm nang
 
 Mở từ trang **Đọc**. Có 17 điểm ngữ pháp Part 5 và mẹo cho từng phần. Mỗi điểm gồm quy tắc, dấu hiệu nhận ra, bẫy, ví dụ, và nút luyện đúng nhóm câu đó.
+
+## Cụm đồng nghĩa
+
+Mở từ trang **Đọc**. Đáp án Part 7 thường nói lại ý trong bài bằng từ khác, ví dụ *free of charge* thành *at no cost*. Có 120 cặp như vậy, mỗi lượt 10 câu: đọc câu, chọn cách nói cùng nghĩa với cụm được tô. Cụm sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
 
 ## Chép chính tả
 

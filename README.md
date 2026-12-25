@@ -21,12 +21,14 @@ Free, no sign-up, works offline.
 
 | Full tests | Practice questions | Vocabulary | Grammar guide |
 | :---: | :---: | :---: | :---: |
-| **3 × 200 questions** | **346** | **420 words** | **17 topics** |
+| **3 × 200 questions** | **446** | **840 words** | **17 topics** |
 
 - **Full tests** run like the real exam: audio plays by itself, then a 75-minute Reading section. The estimated score appears as soon as you submit.
 - **Every question is explained**: why the answer is right, and why each other option is wrong.
 - **Daily plan** built from your test date, target score and study time.
 - **Spaced repetition** brings back words and missed questions just before you forget them.
+- **Tap to look up**: after grading, tap an underlined word in any passage or script to see its meaning and add it to your reviews.
+- **Part 7 paraphrases**: 120 pairs of phrases the test likes to swap.
 - **Dictation** shows exactly which words you missed.
 - **Your own tests**: load PDF and audio files once. The app reads the answer key, plays the audio and scores you. Files stay on your device.
 

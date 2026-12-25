@@ -1,0 +1,112 @@
+# 50|Vận hành và chất lượng|Operations and quality
+quota|n|ˈkwoʊtə|ˈkwəʊtə|KUÂU-tờ|chỉ tiêu|The team met its sales quota in May.|Nhóm đạt chỉ tiêu doanh số tháng Năm.|meet a quota (đạt chỉ tiêu)
+workload|n|ˈwɜːrkloʊd|ˈwɜːkləʊd|UỚK-lâut|khối lượng công việc|We need more people to handle the workload.|Chúng tôi cần thêm người để lo hết việc.|a heavy workload (nhiều việc)
+output|n|ˈaʊtpʊt|ˈaʊtpʊt|AO-put|sản lượng|Factory output rose by ten percent.|Sản lượng nhà máy tăng mười phần trăm.|Trái nghĩa: input (đầu vào, ý kiến đóng góp)
+streamline|v|ˈstriːmlaɪn|ˈstriːmlaɪn|XTRIM-lain|tinh gọn, đơn giản hóa|The software will streamline our ordering process.|Phần mềm sẽ tinh gọn quy trình đặt hàng.|Đồng nghĩa Part 7: simplify, make more efficient
+minimize|v|ˈmɪnɪmaɪz|ˈmɪnɪmaɪz|MI-ni-maiz|giảm đến mức thấp nhất|We work at night to minimize noise during business hours.|Chúng tôi làm đêm để giảm ồn trong giờ làm việc.|Trái nghĩa: maximize; minimum (tối thiểu)
+shortage|n|ˈʃɔːrtɪdʒ|ˈʃɔːtɪdʒ|SHO-tịj|sự thiếu hụt|A shortage of parts delayed production.|Thiếu linh kiện làm chậm sản xuất.|a shortage of. Trái nghĩa: surplus (dư thừa)
+surplus|n, adj|ˈsɜːrplʌs|ˈsɜːpləs|XƠ-plợx|phần dư thừa|The surplus stock will be sold at half price.|Hàng dư sẽ được bán nửa giá.|budget surplus (dư ngân sách)
+halt|n, v|hɔːlt|hɔːlt|holt|sự dừng lại, dừng|Production came to a halt after the power failure.|Sản xuất dừng lại sau khi mất điện.|come to a halt (dừng hẳn)
+productivity|n|ˌprɑːdʌkˈtɪvəti|ˌprɒdʌkˈtɪvəti|pro-đắk-TI-vờ-ti|năng suất|Flexible hours increased productivity.|Giờ làm linh hoạt giúp tăng năng suất.|productive (năng suất cao); boost productivity (tăng năng suất)
+flaw|n|flɔː|flɔː|phlo|khiếm khuyết|Inspectors found a flaw in the design.|Người kiểm tra tìm thấy lỗi trong thiết kế.|flawless (hoàn hảo). Đồng nghĩa: defect, fault
+pallet|n|ˈpælət|ˈpælət|PE-lợt|tấm kê hàng|Each pallet holds forty boxes.|Mỗi tấm kê chứa bốn mươi thùng.|Boxes are stacked on a pallet: câu Part 1 trong ảnh nhà kho
+backlog|n|ˈbæklɔːɡ|ˈbæklɒɡ|BEK-log|lượng việc tồn đọng|Extra staff helped clear the backlog of orders.|Nhân viên thêm giúp xử lý hết đơn hàng tồn đọng.|a backlog of (tồn đọng cái gì)
+turnaround|n|ˈtɜːrnəraʊnd|ˈtɜːnəraʊnd|TƠN-ờ-raon(đ)|thời gian hoàn thành, sự xoay chuyển|We guarantee a two-day turnaround on repairs.|Chúng tôi cam kết sửa xong trong hai ngày.|turnaround time (thời gian xử lý)
+outsource|v|ˈaʊtsɔːrs|ˈaʊtsɔːs|AO-xox|thuê ngoài|Many firms outsource their customer support.|Nhiều công ty thuê ngoài khâu hỗ trợ khách hàng.|outsourcing (việc thuê ngoài)
+phase|n, v|feɪz|feɪz|phêiz|giai đoạn|The first phase of the project ends in July.|Giai đoạn đầu của dự án kết thúc tháng Bảy.|phase out (bỏ dần); phase in (đưa vào dần). Dễ nhầm: face
+# 51|Trạng từ Part 5, nhóm hai|More key adverbs
+promptly|adv|ˈprɑːmptli|ˈprɒmptli|PROMP-tli|nhanh chóng, đúng giờ|The meeting will begin promptly at nine.|Cuộc họp bắt đầu đúng chín giờ.|promptly at + giờ (đúng giờ); respond promptly
+carefully|adv|ˈkerfəli|ˈkeəfəli|KE-phờ-li|cẩn thận|Read the instructions carefully before you begin.|Đọc kỹ hướng dẫn trước khi bắt đầu.|careful (tính từ); with care
+rarely|adv|ˈrerli|ˈreəli|RE-li|hiếm khi|The store is rarely open on holidays.|Cửa hàng hiếm khi mở vào ngày lễ.|Nghĩa phủ định sẵn, không dùng thêm not. Đồng nghĩa: seldom
+nearly|adv|ˈnɪrli|ˈnɪəli|NIA-li|gần như, gần|Nearly half of the seats are taken.|Gần một nửa số ghế đã có người.|nearly + con số. Dễ nhầm: near (gần, về vị trí)
+shortly|adv|ˈʃɔːrtli|ˈʃɔːtli|SHO-tli|ngay, chẳng bao lâu|The doctor will see you shortly.|Bác sĩ sẽ gặp bạn ngay.|shortly after, shortly before (ngay sau, ngay trước)
+particularly|adv|pərˈtɪkjələrli|pəˈtɪkjələli|pờ-TI-kiu-lờ-li|đặc biệt là|This model is particularly popular with students.|Mẫu này đặc biệt được sinh viên ưa chuộng.|Đồng nghĩa: especially
+closely|adv|ˈkloʊsli|ˈkləʊsli|KLÂUX-li|chặt chẽ, kỹ|We work closely with local farmers.|Chúng tôi hợp tác chặt chẽ với nông dân trong vùng.|work closely with; closely monitored (theo dõi sát). close (gần) khác nghĩa
+properly|adv|ˈprɑːpərli|ˈprɒpəli|PRO-pờ-li|đúng cách|Make sure the door is properly closed.|Hãy chắc là cửa đã đóng đúng cách.|proper (tính từ). Trái nghĩa: improperly
+simultaneously|adv|ˌsaɪmlˈteɪniəsli|ˌsɪmlˈteɪniəsli|xai-mồl-TÊI-ni-ợx-li|cùng một lúc|The film opened simultaneously in twenty countries.|Bộ phim ra mắt cùng lúc ở hai mươi nước.|Đồng nghĩa: at the same time
+consistently|adv|kənˈsɪstəntli|kənˈsɪstəntli|kần-XIX-tần-tli|đều đặn, trước sau như một|The hotel consistently receives good reviews.|Khách sạn đều đặn nhận đánh giá tốt.|consistent (tính từ); be consistent with (phù hợp với)
+considerably|adv|kənˈsɪdərəbli|kənˈsɪdərəbli|kần-XI-đờ-rờ-bli|đáng kể|The new route is considerably faster.|Tuyến mới nhanh hơn đáng kể.|considerably + so sánh hơn. Cùng nhóm: much, far, significantly
+initially|adv|ɪˈnɪʃəli|ɪˈnɪʃəli|i-NI-shờ-li|ban đầu|The plan was initially rejected.|Ban đầu kế hoạch bị bác.|initial (đầu tiên). Đồng nghĩa: at first, originally
+efficiently|adv|ɪˈfɪʃntli|ɪˈfɪʃntli|i-FI-shần-tli|hiệu quả, ít tốn công|The new system runs more efficiently.|Hệ thống mới chạy hiệu quả hơn.|efficient (tính từ); efficiency (danh từ)
+solely|adv|ˈsoʊlli|ˈsəʊlli|XÂUL-li|chỉ, duy nhất|This room is used solely for storage.|Phòng này chỉ dùng để chứa đồ.|sole (duy nhất). Đồng nghĩa: only, exclusively
+unexpectedly|adv|ˌʌnɪkˈspektɪdli|ˌʌnɪkˈspektɪdli|ăn-ik-XPEK-tịt-li|bất ngờ|The keynote speaker canceled unexpectedly.|Diễn giả chính bất ngờ hủy.|unexpected (tính từ). Trái nghĩa: as expected
+# 52|Tính từ Part 5, nhóm hai|More key adjectives
+eager|adj|ˈiːɡər|ˈiːɡə|I-gờ|háo hức|Our new staff are eager to learn.|Nhân viên mới của chúng tôi háo hức học hỏi.|be eager to + V. Trạng từ: eagerly
+reluctant|adj|rɪˈlʌktənt|rɪˈlʌktənt|ri-LẮK-tần(t)|miễn cưỡng|Some customers are reluctant to share their data.|Một số khách ngại chia sẻ dữ liệu.|be reluctant to + V. Trái nghĩa: willing
+aware|adj|əˈwer|əˈweə|ờ-UE|biết, nhận thức|Please be aware of the new opening hours.|Xin lưu ý giờ mở cửa mới.|be aware of, be aware that; awareness (nhận thức)
+suitable|adj|ˈsuːtəbl|ˈsuːtəbl|XU-tờ-bồl|phù hợp|The room is suitable for small meetings.|Phòng phù hợp cho cuộc họp nhỏ.|suitable for. Đồng nghĩa: appropriate
+sufficient|adj|səˈfɪʃnt|səˈfɪʃnt|xờ-FI-shần(t)|đủ|We have sufficient funds for the repairs.|Chúng tôi có đủ tiền để sửa.|Đồng nghĩa: enough, adequate. Trái nghĩa: insufficient
+rapid|adj|ˈræpɪd|ˈræpɪd|RE-pịt|nhanh chóng|The town has seen rapid growth.|Thị trấn phát triển rất nhanh.|rapidly (trạng từ). rapid growth, rapid change
+previous|adj|ˈpriːviəs|ˈpriːviəs|PRI-vi-ợx|trước đó|Previous experience is helpful but not required.|Có kinh nghiệm trước đó thì tốt, không bắt buộc.|previously (trạng từ). Đồng nghĩa: prior
+current|adj, n|ˈkɜːrənt|ˈkʌrənt|KƠ-rần(t)|hiện tại|Our current office is too small.|Văn phòng hiện tại của chúng tôi quá nhỏ.|currently (trạng từ). Danh từ: dòng nước, dòng điện
+upcoming|adj|ˈʌpkʌmɪŋ|ˈʌpkʌmɪŋ|ẮP-kă-ming|sắp tới|See our website for upcoming events.|Xem trang web để biết sự kiện sắp tới.|Chỉ đứng trước danh từ
+extensive|adj|ɪkˈstensɪv|ɪkˈstensɪv|ik-XTEN-xiv|rộng, sâu rộng|She has extensive experience in banking.|Cô ấy có kinh nghiệm sâu rộng trong ngân hàng.|extensively (trạng từ). Dễ nhầm: expensive (đắt)
+specific|adj|spəˈsɪfɪk|spəˈsɪfɪk|xpờ-XI-phik|cụ thể|Please give us a specific date.|Vui lòng cho chúng tôi một ngày cụ thể.|specifically (cụ thể là); specify (nêu rõ)
+minor|adj|ˈmaɪnər|ˈmaɪnə|MAI-nờ|nhỏ, không nghiêm trọng|There are a few minor errors in the text.|Có vài lỗi nhỏ trong bài.|Trái nghĩa: major. Dễ nhầm âm: miner (thợ mỏ)
+major|adj|ˈmeɪdʒər|ˈmeɪdʒə|MÊI-giờ|lớn, quan trọng|A major road will be closed for repairs.|Một con đường lớn sẽ đóng để sửa.|majority (đa số): the majority of
+impressive|adj|ɪmˈpresɪv|ɪmˈpresɪv|im-PRE-xiv|ấn tượng|The view from the tower is impressive.|Khung cảnh từ tháp thật ấn tượng.|impressive tả sự vật, impressed tả cảm giác của người
+competitive|adj|kəmˈpetətɪv|kəmˈpetətɪv|kầm-PE-tờ-tiv|cạnh tranh|We offer a competitive salary.|Chúng tôi trả mức lương cạnh tranh.|competitive prices (giá cạnh tranh); compete (cạnh tranh)
+# 53|Động từ Part 5, nhóm hai|More key verbs
+allow|v|əˈlaʊ|əˈlaʊ|ờ-LAO|cho phép|The pass will allow you to enter all museums.|Thẻ này cho phép bạn vào mọi bảo tàng.|allow someone to + V; be allowed to
+require|v|rɪˈkwaɪər|rɪˈkwaɪə|ri-KUAI-ờ|yêu cầu, cần|These plants require very little water.|Những cây này cần rất ít nước.|be required to + V; requirement (yêu cầu)
+expect|v|ɪkˈspekt|ɪkˈspekt|ik-XPEK(T)|mong đợi, dự kiến|We expect the train to arrive on time.|Chúng tôi dự kiến tàu tới đúng giờ.|be expected to + V; expectation (sự mong đợi)
+consider|v|kənˈsɪdər|kənˈsɪdə|kần-XI-đờ|cân nhắc|You should consider taking a later flight.|Bạn nên cân nhắc đi chuyến bay muộn hơn.|consider + V-ing (không dùng to V); consideration
+recommend|v|ˌrekəˈmend|ˌrekəˈmend|re-kờ-MEN(Đ)|giới thiệu, khuyên|I recommend booking a table in advance.|Tôi khuyên bạn đặt bàn trước.|recommend + V-ing, recommend that + S + V nguyên mẫu
+provide|v|prəˈvaɪd|prəˈvaɪd|prờ-VAIT|cung cấp|The hotel will provide towels and soap.|Khách sạn sẽ cung cấp khăn và xà phòng.|provide someone with something; provide something to, for someone
+receive|v|rɪˈsiːv|rɪˈsiːv|ri-XIV|nhận|You will receive an e-mail within an hour.|Bạn sẽ nhận email trong vòng một giờ.|receipt (biên lai); recipient (người nhận)
+remain|v|rɪˈmeɪn|rɪˈmeɪn|ri-MÊIN|vẫn, ở lại|Please remain seated until the bus stops.|Vui lòng ngồi yên cho tới khi xe dừng.|remain + tính từ; the remaining items (những món còn lại)
+improve|v|ɪmˈpruːv|ɪmˈpruːv|im-PRUV|cải thiện|The new lights improve safety at night.|Đèn mới giúp an toàn hơn vào ban đêm.|improvement (sự cải thiện): improvement in
+avoid|v|əˈvɔɪd|əˈvɔɪd|ờ-VOIT|tránh|Leave early to avoid heavy traffic.|Đi sớm để tránh kẹt xe.|avoid + V-ing: avoid using this elevator
+decide|v|dɪˈsaɪd|dɪˈsaɪd|đi-XAIT|quyết định|The board will decide on the new logo today.|Hội đồng sẽ quyết định logo mới hôm nay.|decide to + V, decide on + danh từ; decision (quyết định)
+introduce|v|ˌɪntrəˈduːs|ˌɪntrəˈdjuːs|in-trờ-ĐUX|giới thiệu, đưa ra|We will introduce a new menu in spring.|Chúng tôi sẽ ra thực đơn mới vào mùa xuân.|introduce A to B; introductory offer (ưu đãi ra mắt)
+request|v, n|rɪˈkwest|rɪˈkwest|ri-KUEX(T)|yêu cầu, đề nghị|Guests may request extra pillows at the front desk.|Khách có thể xin thêm gối ở quầy lễ tân.|request something (không có for khi là động từ); a request for; upon request (khi có yêu cầu)
+specialize|v|ˈspeʃəlaɪz|ˈspeʃəlaɪz|XPE-shờ-laiz|chuyên về|We specialize in handmade furniture.|Chúng tôi chuyên về nội thất thủ công.|specialize in (phải có in); specialist (chuyên gia)
+affect|v|əˈfekt|əˈfekt|ờ-FEK(T)|ảnh hưởng đến|The strike will affect all bus routes.|Cuộc đình công sẽ ảnh hưởng mọi tuyến xe buýt.|affect là động từ, effect là danh từ: have an effect on
+# 54|Cụm động từ hay gặp|Phrasal verbs
+fill out|v|ˌfɪl ˈaʊt|ˌfɪl ˈaʊt|phiu-AO(T)|điền (mẫu đơn)|Please fill out this form in black ink.|Vui lòng điền mẫu đơn này bằng mực đen.|Đồng nghĩa Part 7: complete a form
+sign up|v|ˌsaɪn ˈʌp|ˌsaɪn ˈʌp|xain-ẮP|đăng ký|You can sign up for the class online.|Bạn có thể đăng ký lớp trên mạng.|sign up for. Đồng nghĩa: register, enroll
+set up|v|ˌset ˈʌp|ˌset ˈʌp|xet-ẮP|dựng, sắp đặt, thiết lập|We need to set up fifty chairs before noon.|Chúng tôi cần kê năm mươi ghế trước trưa.|set up a meeting (sắp xếp cuộc họp); setup (danh từ)
+pick up|v|ˌpɪk ˈʌp|ˌpɪk ˈʌp|pik-ẮP|đón, đến lấy|I'll pick up the cake on my way to work.|Tôi sẽ ghé lấy bánh trên đường đi làm.|pick someone up at the airport (đón ai ở sân bay)
+drop off|v|ˌdrɑːp ˈɔːf|ˌdrɒp ˈɒf|đrop-OF|đưa đến, thả xuống|Can you drop off this package at the post office?|Bạn mang gói này tới bưu điện giúp được không?|Trái nghĩa: pick up
+turn down|v|ˌtɜːrn ˈdaʊn|ˌtɜːn ˈdaʊn|tơn-ĐAON|từ chối, vặn nhỏ|She decided to turn down the job offer.|Cô ấy quyết định từ chối lời mời làm việc.|Đồng nghĩa: reject, decline. turn down the volume (vặn nhỏ)
+run out of|v|ˌrʌn ˈaʊt əv|ˌrʌn ˈaʊt əv|răn-AO-tờv|hết, cạn|We may run out of paper by Friday.|Có thể thứ Sáu là chúng tôi hết giấy.|We've run out of ink = We have no ink left
+look into|v|ˌlʊk ˈɪntuː|ˌlʊk ˈɪntuː|luk-IN-tu|xem xét, tìm hiểu|The manager promised to look into the problem.|Quản lý hứa sẽ xem xét vấn đề.|Đồng nghĩa: investigate. Đáp án Part 2 hay gặp: I'll look into it
+put off|v|ˌpʊt ˈɔːf|ˌpʊt ˈɒf|put-OF|hoãn lại|Don't put off your checkup any longer.|Đừng hoãn buổi khám thêm nữa.|Đồng nghĩa: postpone, delay. put off + V-ing
+carry out|v|ˌkæri ˈaʊt|ˌkæri ˈaʊt|ke-ri-AO(T)|thực hiện|Engineers will carry out a safety test tomorrow.|Kỹ sư sẽ thực hiện kiểm tra an toàn ngày mai.|Đồng nghĩa: conduct, perform
+hand in|v|ˌhænd ˈɪn|ˌhænd ˈɪn|hen-ĐIN|nộp|Hand in your report by five o'clock.|Nộp báo cáo trước năm giờ.|Đồng nghĩa: submit, turn in. hand out là phát ra
+take over|v|ˌteɪk ˈoʊvər|ˌteɪk ˈəʊvə|têi-KÂU-vờ|tiếp quản|Ms. Ito will take over as director in May.|Cô Ito sẽ tiếp quản chức giám đốc vào tháng Năm.|takeover (danh từ: sự thâu tóm)
+bring up|v|ˌbrɪŋ ˈʌp|ˌbrɪŋ ˈʌp|bring-ẮP|nêu ra|I will bring up the issue at the meeting.|Tôi sẽ nêu vấn đề đó ở cuộc họp.|Đồng nghĩa: mention, raise
+figure out|v|ˌfɪɡjər ˈaʊt|ˌfɪɡər ˈaʊt|phi-giờ-RAO(T)|tìm ra, hiểu ra|We need to figure out why sales are down.|Chúng ta cần tìm ra vì sao doanh số giảm.|Đồng nghĩa: determine, understand
+get rid of|v|ˌɡet ˈrɪd əv|ˌɡet ˈrɪd əv|ghet-RÍT-ờv|bỏ đi, vứt bỏ|It's time to get rid of the old printer.|Đến lúc bỏ cái máy in cũ rồi.|Đồng nghĩa: throw away, discard, dispose of
+# 55|Cụm giới từ và cụm cố định|Fixed expressions
+in advance|adv|ˌɪn ədˈvæns|ˌɪn ədˈvɑːns|in-ợt-VENX|trước|Tickets must be purchased in advance.|Vé phải mua trước.|two weeks in advance. Đồng nghĩa: beforehand, ahead of time
+on behalf of|prep|ˌɑːn bɪˈhæf əv|ˌɒn bɪˈhɑːf əv|on-bi-HEF-ờv|thay mặt|I am writing on behalf of the entire team.|Tôi viết thư này thay mặt cả nhóm.|on behalf of + người, tổ chức
+in charge of|prep|ˌɪn ˈtʃɑːrdʒ əv|ˌɪn ˈtʃɑːdʒ əv|in-CHAJ-ờv|phụ trách|Who is in charge of the catering?|Ai phụ trách phần tiệc?|Đồng nghĩa: responsible for
+in stock|adj|ˌɪn ˈstɑːk|ˌɪn ˈstɒk|in-XTOK|còn hàng|That size is not in stock right now.|Cỡ đó hiện không còn hàng.|Trái nghĩa: out of stock (hết hàng)
+in person|adv|ˌɪn ˈpɜːrsn|ˌɪn ˈpɜːsn|in-PƠ-xần|trực tiếp, đích thân|Applications must be submitted in person.|Đơn phải nộp trực tiếp.|Trái nghĩa: online, by mail, by phone
+on time|adv|ˌɑːn ˈtaɪm|ˌɒn ˈtaɪm|on-TAIM|đúng giờ|The package arrived on time.|Gói hàng tới đúng giờ.|on time (đúng giờ), in time (kịp lúc)
+at least|adv|ət ˈliːst|ət ˈliːst|ợt-LIX(T)|ít nhất|Arrive at least thirty minutes early.|Hãy đến sớm ít nhất ba mươi phút.|Trái nghĩa: at most. Cùng nghĩa: a minimum of
+free of charge|adv|ˌfriː əv ˈtʃɑːrdʒ|ˌfriː əv ˈtʃɑːdʒ|phri-ờv-CHAJ|miễn phí|Children under six ride free of charge.|Trẻ dưới sáu tuổi đi miễn phí.|Đồng nghĩa Part 7: at no cost, complimentary
+due to|prep|ˈduː tuː|ˈdjuː tuː|ĐIU-tu|do, vì|The flight was canceled due to fog.|Chuyến bay bị hủy do sương mù.|due to + cụm danh từ. Đồng nghĩa: because of, owing to
+as well as|conj|əz ˈwel əz|əz ˈwel əz|ờz-UEO-ờz|cũng như|The room has a desk as well as a sofa.|Phòng có bàn và cả ghế sofa.|Nối hai thành phần ngang hàng, không theo sau bởi mệnh đề
+as long as|conj|əz ˈlɔːŋ əz|əz ˈlɒŋ əz|ờz-LONG-ờz|miễn là|You may borrow it as long as you return it today.|Bạn mượn được miễn là trả trong hôm nay.|Đồng nghĩa: provided that
+in case|conj|ˌɪn ˈkeɪs|ˌɪn ˈkeɪs|in-KÊIX|phòng khi|Take an umbrella in case it rains.|Mang dù phòng khi trời mưa.|in case + mệnh đề; in case of + danh từ
+such as|prep|ˈsʌtʃ əz|ˈsʌtʃ əz|XẮCH-ờz|chẳng hạn như|We sell office goods such as paper and pens.|Chúng tôi bán đồ văn phòng như giấy và bút.|Đồng nghĩa: including, like
+rather than|conj|ˈræðər ðæn|ˈrɑːðə ðæn|RE-đờ-đen|thay vì, hơn là|Many people walk rather than drive to work.|Nhiều người đi bộ thay vì lái xe đi làm.|Hai vế cùng dạng: walk rather than drive
+as soon as|conj|əz ˈsuːn əz|əz ˈsuːn əz|ờz-XUN-ờz|ngay khi|Call me as soon as you land.|Gọi tôi ngay khi bạn hạ cánh.|Sau as soon as dùng hiện tại đơn, không dùng will
+# 56|Danh từ trừu tượng hay gặp|Key abstract nouns
+opportunity|n|ˌɑːpərˈtuːnəti|ˌɒpəˈtjuːnəti|o-pờ-TU-nờ-ti|cơ hội|This is a great opportunity to meet new clients.|Đây là cơ hội tốt để gặp khách hàng mới.|an opportunity to + V; job opportunities (cơ hội việc làm)
+purpose|n|ˈpɜːrpəs|ˈpɜːpəs|PƠ-pợx|mục đích|What is the purpose of the memo?|Mục đích của thông báo là gì?|Câu hỏi Part 7 kinh điển: What is the purpose of the e-mail?
+advantage|n|ədˈvæntɪdʒ|ədˈvɑːntɪdʒ|ợt-VEN-tịj|lợi thế, ưu điểm|Location is the shop's biggest advantage.|Vị trí là lợi thế lớn nhất của cửa hàng.|take advantage of (tận dụng): take advantage of the sale
+alternative|n, adj|ɔːlˈtɜːrnətɪv|ɔːlˈtɜːnətɪv|ol-TƠ-nờ-tiv|lựa chọn khác, thay thế|The train is a good alternative to flying.|Đi tàu là lựa chọn tốt thay cho máy bay.|an alternative to; alternative route (đường khác)
+priority|n|praɪˈɔːrəti|praɪˈɒrəti|prai-O-rờ-ti|ưu tiên|Safety is our top priority.|An toàn là ưu tiên hàng đầu của chúng tôi.|top priority; priority boarding (ưu tiên lên máy bay)
+responsibility|n|rɪˌspɑːnsəˈbɪləti|rɪˌspɒnsəˈbɪləti|ri-xpon-xờ-BI-lờ-ti|trách nhiệm|Training new staff is her main responsibility.|Đào tạo nhân viên mới là trách nhiệm chính của cô ấy.|be responsible for; job responsibilities (nhiệm vụ công việc)
+improvement|n|ɪmˈpruːvmənt|ɪmˈpruːvmənt|im-PRUV-mần(t)|sự cải thiện|We have seen an improvement in delivery times.|Thời gian giao hàng đã được cải thiện.|improvement in, improvement on
+option|n|ˈɑːpʃn|ˈɒpʃn|OP-shần|lựa chọn|Express shipping is the fastest option.|Giao nhanh là lựa chọn nhanh nhất.|optional (không bắt buộc). Trái nghĩa: mandatory
+success|n|səkˈses|səkˈses|xợk-XEX|sự thành công|The opening night was a great success.|Đêm khai trương rất thành công.|succeed (động từ); successful (tính từ); successfully
+permission|n|pərˈmɪʃn|pəˈmɪʃn|pờ-MI-shần|sự cho phép|You need permission to take photos here.|Bạn cần được phép mới chụp ảnh ở đây.|permission to + V; permit là giấy phép (đếm được)
+decision|n|dɪˈsɪʒn|dɪˈsɪʒn|đi-XI-giần|quyết định|We will make a final decision next week.|Tuần sau chúng tôi sẽ quyết định cuối cùng.|make a decision (không dùng do)
+variety|n|vəˈraɪəti|vəˈraɪəti|vờ-RAI-ờ-ti|sự đa dạng|The café serves a variety of teas.|Quán phục vụ nhiều loại trà.|a variety of, a wide variety of + danh từ số nhiều; various (tính từ)
+increase|n, v|ˈɪnkriːs|ˈɪŋkriːs|IN-krix|sự tăng, tăng|There was a small increase in rent this year.|Năm nay tiền thuê tăng nhẹ.|increase in + thứ tăng, increase of + mức tăng. Động từ nhấn âm hai
+approach|n, v|əˈproʊtʃ|əˈprəʊtʃ|ờ-PRÂUCH|cách tiếp cận, tới gần|We need a new approach to training.|Chúng ta cần cách đào tạo mới.|approach to + danh từ. Động từ không có to: approach the desk (tới gần bàn)
+detail|n|ˈdiːteɪl|ˈdiːteɪl|ĐI-têil|chi tiết|Every detail of the trip has been planned.|Mọi chi tiết của chuyến đi đã được lên kế hoạch.|for more details (để biết thêm); in detail (chi tiết)

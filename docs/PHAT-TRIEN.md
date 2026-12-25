@@ -44,10 +44,16 @@ node tools/tep.mjs
 | `may-tinh/` | Vỏ Electron cho Mac và Windows |
 | `docs/` | Tài liệu, không nằm trong ứng dụng |
 
-Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Rồi gộp lại:
+Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Cụm đồng nghĩa ở `tools/dong-nghia.txt` (cũng thêm vào cuối phần danh sách). Rồi gộp lại:
 
 ```bash
 node tools/gop.mjs
+```
+
+Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau, mỗi chủ đề 15 từ, mỗi dòng 9 ô. Lệnh sau kiểm tra rồi ghép vào `data/tu.json`, giữ nguyên 28 chủ đề đầu; cứ 4 chủ đề mới vào một ga:
+
+```
+python3 tools/tu-moi.py
 ```
 
 Đề 200 câu ở `tools/de/de-<n>-nghe.txt` và `de-<n>-doc.txt`. Lệnh sau kiểm tra số câu, định dạng rồi ghi `data/de-<n>.json`; thêm `viec <tệp.json>` để xuất việc tạo giọng đọc còn thiếu cho `tools/doc.py`:

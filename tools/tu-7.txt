@@ -1,0 +1,112 @@
+# 43|Kinh tế và thị trường|Economy and markets
+economy|n|ɪˈkɑːnəmi|ɪˈkɒnəmi|i-KO-nờ-mi|nền kinh tế|Tourism is important to the local economy.|Du lịch quan trọng với kinh tế địa phương.|economic (thuộc kinh tế); economical (tiết kiệm). Bẫy từ loại quen
+demand|n, v|dɪˈmænd|dɪˈmɑːnd|đi-MEN(Đ)|nhu cầu, đòi hỏi|Demand for electric cars is growing.|Nhu cầu xe điện đang tăng.|demand for (nhu cầu về); supply and demand (cung và cầu); in high demand
+domestic|adj|dəˈmestɪk|dəˈmestɪk|đờ-MEX-tik|trong nước, nội địa|Domestic flights leave from Terminal 2.|Các chuyến bay nội địa khởi hành ở nhà ga số 2.|Trái nghĩa: international, foreign
+export|n, v|ˈekspɔːrt|ˈekspɔːt|EK-xpot|xuất khẩu, hàng xuất khẩu|Coffee is the country's largest export.|Cà phê là mặt hàng xuất khẩu lớn nhất nước.|Danh từ nhấn âm đầu, động từ nhấn âm sau. Trái nghĩa: import
+wholesale|adj, n|ˈhoʊlseɪl|ˈhəʊlseɪl|HÂUL-xêil|bán buôn, bán sỉ|The store buys flowers at wholesale prices.|Cửa hàng mua hoa với giá bán sỉ.|Trái nghĩa: retail (bán lẻ); wholesaler (nhà bán buôn)
+fluctuate|v|ˈflʌktʃueɪt|ˈflʌktʃueɪt|PHLẮK-chu-êit|dao động, lên xuống|Hotel rates fluctuate with the season.|Giá phòng khách sạn lên xuống theo mùa.|fluctuation (sự dao động). Trái nghĩa: remain stable
+rise|v, n|raɪz|raɪz|raiz|tăng lên|Prices are expected to rise next year.|Giá dự kiến tăng vào năm sau.|rise không có tân ngữ: prices rise. raise có tân ngữ: raise prices
+steady|adj|ˈstedi|ˈstedi|XTE-đi|đều đặn, ổn định|The company has shown steady growth.|Công ty tăng trưởng đều đặn.|steadily (trạng từ): sales increased steadily
+sharp|adj|ʃɑːrp|ʃɑːp|shap|đột ngột, mạnh|There was a sharp drop in ticket sales.|Lượng vé bán ra giảm mạnh.|sharply (trạng từ). Còn nghĩa: sắc, đúng giờ (at nine sharp)
+stable|adj|ˈsteɪbl|ˈsteɪbl|XTÊI-bồl|ổn định|Fuel prices remained stable all summer.|Giá nhiên liệu ổn định suốt mùa hè.|stability (sự ổn định). remain + tính từ
+trade|n, v|treɪd|treɪd|trêit|thương mại, trao đổi|The two countries signed a trade agreement.|Hai nước ký hiệp định thương mại.|trade show (hội chợ thương mại); trade in (đổi cũ lấy mới)
+prosper|v|ˈprɑːspər|ˈprɒspə|PROX-pờ|phát đạt|Small shops prosper when tourists return.|Cửa hàng nhỏ phát đạt khi khách du lịch trở lại.|prosperous (thịnh vượng); prosperity (sự thịnh vượng)
+downturn|n|ˈdaʊntɜːrn|ˈdaʊntɜːn|ĐAON-tơn|sự suy thoái, giảm sút|The firm survived the economic downturn.|Công ty đã vượt qua đợt suy thoái kinh tế.|Trái nghĩa: upturn (sự khởi sắc)
+monopoly|n|məˈnɑːpəli|məˈnɒpəli|mờ-NO-pờ-li|sự độc quyền|No single company has a monopoly on the market.|Không công ty nào độc quyền thị trường này.|have a monopoly on (độc quyền về)
+subsidy|n|ˈsʌbsədi|ˈsʌbsədi|XẮB-xờ-đi|tiền trợ cấp|Farmers receive a subsidy from the government.|Nông dân nhận trợ cấp từ chính phủ.|subsidize (trợ cấp). Dễ nhầm: subsidiary (công ty con)
+# 44|Tài chính cá nhân và đầu tư|Money and investing
+savings|n|ˈseɪvɪŋz|ˈseɪvɪŋz|XÊI-vingz|tiền tiết kiệm|She opened a savings account for her son.|Cô ấy mở tài khoản tiết kiệm cho con trai.|savings account luôn có s; save (tiết kiệm)
+installment|n|ɪnˈstɔːlmənt|ɪnˈstɔːlmənt|in-XTOL-mần(t)|kỳ trả góp|The last installment is due in June.|Kỳ trả góp cuối đến hạn vào tháng Sáu.|pay in installments (trả góp)
+asset|n|ˈæset|ˈæset|E-xet|tài sản, điểm mạnh|His language skills are a great asset to the team.|Khả năng ngoại ngữ của anh là thế mạnh cho nhóm.|be an asset to (là vốn quý của)
+dividend|n|ˈdɪvɪdend|ˈdɪvɪdend|ĐI-vi-đen(đ)|cổ tức|Shareholders receive a dividend twice a year.|Cổ đông nhận cổ tức hai lần mỗi năm.|pay a dividend. Hay đi cùng shareholder
+balance sheet|n|ˈbæləns ʃiːt|ˈbæləns ʃiːt|BE-lầnx-shit|bảng cân đối kế toán|The balance sheet shows a small loss.|Bảng cân đối kế toán cho thấy lỗ nhẹ.|financial statement (báo cáo tài chính)
+afford|v|əˈfɔːrd|əˈfɔːd|ờ-FO(Đ)|đủ tiền mua|Many families cannot afford a new car.|Nhiều gia đình không đủ tiền mua xe mới.|afford to + V; affordable (giá vừa phải)
+wealth|n|welθ|welθ|ueo-th|của cải, sự phong phú|The website offers a wealth of information.|Trang web có rất nhiều thông tin.|a wealth of (rất nhiều); wealthy (giàu)
+deduct|v|dɪˈdʌkt|dɪˈdʌkt|đi-ĐẮK(T)|khấu trừ|The bank will deduct the fee from your account.|Ngân hàng sẽ trừ phí vào tài khoản của bạn.|deduct A from B; deduction (khoản khấu trừ)
+lend|v|lend|lend|len(đ)|cho vay, cho mượn|The bank agreed to lend us the money.|Ngân hàng đồng ý cho chúng tôi vay tiền.|lend cho mượn, borrow đi mượn. lend, lent, lent
+sum|n|sʌm|sʌm|xăm|số tiền, tổng|A large sum was donated to the hospital.|Một khoản tiền lớn được tặng cho bệnh viện.|a sum of money. Đọc giống some
+bankrupt|adj|ˈbæŋkrʌpt|ˈbæŋkrʌpt|BENG-krắp(t)|phá sản|The airline went bankrupt last winter.|Hãng bay đã phá sản mùa đông năm ngoái.|go bankrupt; bankruptcy (sự phá sản)
+cash|n, v|kæʃ|kæʃ|kesh|tiền mặt|We accept cash and credit cards.|Chúng tôi nhận tiền mặt và thẻ tín dụng.|cash a check (đổi séc ra tiền mặt); in cash (bằng tiền mặt)
+fee|n|fiː|fiː|phi|phí|There is a small fee for late returns.|Trả trễ sẽ mất một khoản phí nhỏ.|entrance fee, registration fee, late fee; free of charge (miễn phí)
+value|n, v|ˈvæljuː|ˈvæljuː|VE-liu|giá trị, coi trọng|The value of the house has doubled.|Giá trị ngôi nhà đã tăng gấp đôi.|valuable (có giá trị); valued customer (khách hàng thân thiết)
+exceed|v|ɪkˈsiːd|ɪkˈsiːd|ik-XIT|vượt quá|Expenses must not exceed two hundred dollars.|Chi phí không được vượt quá hai trăm đô.|exceed expectations (vượt mong đợi); excess (phần dư)
+# 45|Bảo hiểm và an toàn|Insurance and safety
+hazard|n|ˈhæzərd|ˈhæzəd|HE-zợt|mối nguy hiểm|Wet floors are a safety hazard.|Sàn ướt là mối nguy về an toàn.|hazardous materials (vật liệu nguy hiểm)
+injury|n|ˈɪndʒəri|ˈɪndʒəri|IN-giờ-ri|chấn thương|Report any injury to your supervisor.|Báo mọi chấn thương cho người giám sát.|injure (làm bị thương); injured (bị thương)
+evacuate|v|ɪˈvækjueɪt|ɪˈvækjueɪt|i-VE-kiu-êit|sơ tán|Please evacuate the building when the alarm sounds.|Hãy rời tòa nhà khi chuông báo vang lên.|evacuation route (lối thoát hiểm)
+alarm|n|əˈlɑːrm|əˈlɑːm|ờ-LAM|chuông báo động|The fire alarm will be tested at ten.|Chuông báo cháy sẽ được thử lúc mười giờ.|set an alarm (đặt báo thức); false alarm (báo động giả)
+extinguisher|n|ɪkˈstɪŋɡwɪʃər|ɪkˈstɪŋɡwɪʃə|ik-XTING-guy-shờ|bình chữa cháy|There is a fire extinguisher on every floor.|Mỗi tầng có một bình chữa cháy.|extinguish a fire (dập lửa)
+protective|adj|prəˈtektɪv|prəˈtektɪv|prờ-TEK-tiv|bảo hộ, bảo vệ|Visitors must wear protective glasses.|Khách phải đeo kính bảo hộ.|protective gear, protective clothing hay có ở Part 1 và 4
+policyholder|n|ˈpɑːləsihoʊldər|ˈpɒləsihəʊldə|PO-lờ-xi-hâul-đờ|người mua bảo hiểm|Every policyholder will receive a new card.|Mỗi người mua bảo hiểm sẽ nhận thẻ mới.|insurance policy (hợp đồng bảo hiểm)
+cover|v|ˈkʌvər|ˈkʌvə|KẮ-vờ|chi trả, bao gồm, che phủ|Does the plan cover dental care?|Gói này có chi trả chăm sóc răng không?|Nhiều nghĩa: cover costs (trả chi phí); cover a shift (làm thay ca)
+damage|n, v|ˈdæmɪdʒ|ˈdæmɪdʒ|ĐE-mịj|hư hại, làm hỏng|The storm caused serious damage to the roof.|Cơn bão làm hỏng nặng mái nhà.|Không đếm được khi nghĩa hư hại; damage to something
+accident|n|ˈæksɪdənt|ˈæksɪdənt|EK-xi-đần(t)|tai nạn, sự tình cờ|Traffic is slow because of an accident.|Đường đi chậm vì có tai nạn.|by accident (tình cờ); accidentally (vô tình)
+prevent|v|prɪˈvent|prɪˈvent|pri-VEN(T)|ngăn ngừa|Regular checks prevent costly repairs.|Kiểm tra định kỳ giúp tránh sửa chữa tốn kém.|prevent A from + V-ing; prevention (sự phòng ngừa)
+risk|n, v|rɪsk|rɪsk|rixk|rủi ro|Every investment carries some risk.|Khoản đầu tư nào cũng có rủi ro.|at risk (có nguy cơ); risky (rủi ro)
+caution|n, v|ˈkɔːʃn|ˈkɔːʃn|KO-shần|sự cẩn trọng, cảnh báo|Handle the glass with caution.|Hãy cẩn thận khi cầm kính.|with caution; cautious (cẩn thận); cautiously
+theft|n|θeft|θeft|thep(t)|vụ trộm|The insurance covers fire and theft.|Bảo hiểm chi trả cho hỏa hoạn và trộm cắp.|thief (kẻ trộm); steal (ăn trộm)
+restricted|adj|rɪˈstrɪktɪd|rɪˈstrɪktɪd|ri-XTRIK-tịt|bị hạn chế|This is a restricted area for staff only.|Đây là khu vực hạn chế, chỉ dành cho nhân viên.|be restricted to; restriction (sự hạn chế)
+# 46|Pháp luật và chính quyền|Law and government
+lawyer|n|ˈlɔɪər|ˈlɔɪə|LOI-ờ|luật sư|Our lawyer reviewed the lease.|Luật sư của chúng tôi đã xem hợp đồng thuê.|Đồng nghĩa: attorney; law firm (công ty luật)
+council|n|ˈkaʊnsl|ˈkaʊnsl|KAON-xồl|hội đồng|The city council approved the new park.|Hội đồng thành phố đã duyệt công viên mới.|council member. Dễ nhầm: counsel (tư vấn)
+mayor|n|ˈmeɪər|meə|MÊI-ờ|thị trưởng|The mayor will cut the ribbon at noon.|Thị trưởng sẽ cắt băng lúc mười hai giờ trưa.|Dễ nhầm âm: major (chính, lớn)
+citizen|n|ˈsɪtɪzn|ˈsɪtɪzn|XI-ti-zần|công dân|Every citizen can vote on the plan.|Mọi công dân có thể bỏ phiếu về kế hoạch.|senior citizen (người cao tuổi)
+resident|n|ˈrezɪdənt|ˈrezɪdənt|RE-zi-đần(t)|cư dân|Each resident will receive two parking passes.|Mỗi cư dân sẽ nhận hai thẻ đỗ xe.|reside (cư trú); residence (nơi ở); residential (thuộc khu dân cư)
+vote|v, n|voʊt|vəʊt|vâut|bỏ phiếu|Members will vote on the budget tonight.|Các thành viên sẽ bỏ phiếu về ngân sách tối nay.|vote on, vote for, vote against
+legal|adj|ˈliːɡl|ˈliːɡl|LI-gồl|thuộc pháp luật, hợp pháp|You may need legal advice before signing.|Bạn có thể cần tư vấn pháp lý trước khi ký.|legally (về mặt pháp luật). Trái nghĩa: illegal
+fine|n, v|faɪn|faɪn|phain|tiền phạt|Drivers who park here will pay a fine.|Tài xế đỗ xe ở đây sẽ bị phạt.|pay a fine; be fined. Còn nghĩa tính từ: tốt, ổn
+ban|v, n|bæn|bæn|ben|cấm|The city voted to ban plastic bags.|Thành phố bỏ phiếu cấm túi nhựa.|a ban on (lệnh cấm với); ban, banned
+enforce|v|ɪnˈfɔːrs|ɪnˈfɔːs|in-FOX|thi hành|Police will enforce the new speed limit.|Cảnh sát sẽ thi hành giới hạn tốc độ mới.|enforcement (sự thi hành); enforce a rule
+official|adj, n|əˈfɪʃl|əˈfɪʃl|ờ-FI-shồl|chính thức, quan chức|The official opening is on March 3.|Lễ khai trương chính thức là ngày 3 tháng 3.|city official (cán bộ thành phố); officially (trạng từ)
+public|adj, n|ˈpʌblɪk|ˈpʌblɪk|PẮB-lik|công cộng, công chúng|The gardens are open to the public.|Khu vườn mở cửa cho công chúng.|open to the public; public transportation (giao thông công cộng)
+petition|n|pəˈtɪʃn|pəˈtɪʃn|pờ-TI-shần|đơn kiến nghị|Over a thousand people signed the petition.|Hơn một nghìn người ký đơn kiến nghị.|sign a petition; petition for something
+entitle|v|ɪnˈtaɪtl|ɪnˈtaɪtl|in-TAI-tồl|cho quyền được|The pass will entitle you to free entry.|Thẻ này cho bạn quyền vào cửa miễn phí.|be entitled to + danh từ (có quyền được hưởng)
+dispute|n, v|dɪˈspjuːt|dɪˈspjuːt|đi-XPIUT|tranh chấp|The two companies settled their dispute.|Hai công ty đã giải quyết tranh chấp.|settle, resolve a dispute (giải quyết tranh chấp)
+# 47|Cộng đồng và sự kiện|Community events
+festival|n|ˈfestɪvl|ˈfestɪvl|FEX-ti-vồl|lễ hội|The food festival attracts visitors from all over the country.|Lễ hội ẩm thực thu hút khách khắp cả nước.|be held annually (tổ chức hằng năm)
+charity|n|ˈtʃærəti|ˈtʃærəti|CHE-rờ-ti|từ thiện, tổ chức từ thiện|All profits will go to charity.|Mọi lợi nhuận sẽ dành cho từ thiện.|charity event; charitable (thuộc từ thiện)
+fundraiser|n|ˈfʌndreɪzər|ˈfʌndreɪzə|PHĂN-rêi-zờ|sự kiện gây quỹ|The school is holding a fundraiser this Saturday.|Trường tổ chức gây quỹ thứ Bảy này.|raise funds, raise money (gây quỹ)
+parade|n|pəˈreɪd|pəˈreɪd|pờ-RÊIT|cuộc diễu hành|Main Street will be closed for the parade.|Đường Main sẽ đóng để diễu hành.|Hay có trong thông báo đóng đường
+ceremony|n|ˈserəmoʊni|ˈserəməni|XE-rờ-mâu-ni|buổi lễ|The awards ceremony begins at seven.|Lễ trao giải bắt đầu lúc bảy giờ.|opening ceremony (lễ khai mạc); ribbon-cutting ceremony (lễ cắt băng)
+fair|n, adj|fer|feə|phe|hội chợ, công bằng|Dozens of employers will attend the job fair.|Hàng chục nhà tuyển dụng sẽ dự hội chợ việc làm.|job fair, trade fair. Đọc giống fare (giá vé)
+neighborhood|n|ˈneɪbərhʊd|ˈneɪbəhʊd|NÊI-bờ-hut|khu phố|This is a quiet neighborhood with good schools.|Đây là khu phố yên tĩnh có trường tốt.|neighbor (hàng xóm); neighboring (lân cận)
+sponsor|n, v|ˈspɑːnsər|ˈspɒnsə|XPON-xờ|nhà tài trợ, tài trợ|A local bank is the main sponsor of the race.|Một ngân hàng trong vùng là nhà tài trợ chính của giải chạy.|sponsorship (sự tài trợ)
+raffle|n|ˈræfl|ˈræfl|RE-phồl|xổ số may mắn|Buy a raffle ticket and win a new bicycle.|Mua vé rút thăm để có cơ hội trúng xe đạp mới.|raffle ticket (vé rút thăm); drawing (rút thăm)
+commemorate|v|kəˈmeməreɪt|kəˈmeməreɪt|kờ-ME-mờ-rêit|kỷ niệm, tưởng nhớ|The statue was built to commemorate the founder.|Bức tượng được dựng để tưởng nhớ người sáng lập.|celebrate là ăn mừng, commemorate là tưởng nhớ
+gather|v|ˈɡæðər|ˈɡæðə|GHE-đờ|tụ tập, thu thập|People gather in the square on New Year's Eve.|Mọi người tụ tập ở quảng trường đêm giao thừa.|gathering (buổi họp mặt); gather information (thu thập thông tin)
+performer|n|pərˈfɔːrmər|pəˈfɔːmə|pờ-FO-mờ|người biểu diễn|Each performer will be on stage for ten minutes.|Mỗi người biểu diễn có mười phút trên sân khấu.|perform (biểu diễn, thực hiện); performance (buổi diễn, hiệu suất)
+attendee|n|əˌtenˈdiː|əˌtenˈdiː|ờ-ten-ĐI|người tham dự|Every attendee will receive a free tote bag.|Mỗi người tham dự nhận một túi vải miễn phí.|Đuôi -ee nhấn cuối: attendee, trainee, employee
+rain or shine|adv|ˌreɪn ər ˈʃaɪn|ˌreɪn ɔː ˈʃaɪn|rêin-o-SHAIN|dù mưa hay nắng|The market takes place every Sunday, rain or shine.|Chợ họp mỗi Chủ Nhật, dù mưa hay nắng.|Cụm hay gặp trong quảng cáo sự kiện
+turnout|n|ˈtɜːrnaʊt|ˈtɜːnaʊt|TƠN-ao(t)|số người đến dự|The turnout was better than we expected.|Số người đến dự đông hơn chúng tôi mong đợi.|a large turnout (đông người dự)
+# 48|Thể thao và thư giãn|Sports and leisure
+membership|n|ˈmembərʃɪp|ˈmembəʃɪp|MEM-bờ-ship|tư cách hội viên|Your membership includes free classes.|Thẻ hội viên của bạn gồm các lớp miễn phí.|membership fee; renew a membership (gia hạn thẻ)
+fitness|n|ˈfɪtnəs|ˈfɪtnəs|PHÍT-nợx|thể lực|The hotel has a fitness center on the second floor.|Khách sạn có phòng tập ở tầng hai.|fitness center = gym. fit (khỏe, vừa)
+athlete|n|ˈæθliːt|ˈæθliːt|ÉTH-lit|vận động viên|The athlete signed shirts for her fans.|Vận động viên ký áo cho người hâm mộ.|athletic (thuộc thể thao)
+stadium|n|ˈsteɪdiəm|ˈsteɪdiəm|XTÊI-đi-ầm|sân vận động|The new stadium seats forty thousand people.|Sân vận động mới có bốn mươi nghìn chỗ.|seat ở đây là động từ: có đủ chỗ cho
+tournament|n|ˈtʊrnəmənt|ˈtʊənəmənt|TUA-nờ-mần(t)|giải đấu|Our company is entering the golf tournament.|Công ty chúng tôi tham gia giải gôn.|enter a tournament, win a tournament
+spectator|n|ˈspekteɪtər|spekˈteɪtə|XPEK-têi-tờ|khán giả (thể thao)|Each spectator must show a ticket.|Mỗi khán giả phải trình vé.|audience là cả nhóm khán giả xem diễn; spectator là từng người xem thi đấu
+hike|n, v|haɪk|haɪk|haik|chuyến đi bộ đường dài|We went on a hike in the hills.|Chúng tôi đi bộ đường dài trên đồi.|hiking trail (đường mòn). Còn nghĩa: tăng mạnh, price hike
+trail|n|treɪl|treɪl|trêil|đường mòn|The trail is closed after heavy rain.|Đường mòn đóng cửa sau mưa lớn.|Dễ nhầm: trial (dùng thử, phiên tòa)
+leisure|n|ˈliːʒər|ˈleʒə|LI-giờ|thời gian rảnh, giải trí|The resort offers many leisure activities.|Khu nghỉ có nhiều hoạt động giải trí.|at your leisure (lúc nào rảnh)
+hobby|n|ˈhɑːbi|ˈhɒbi|HO-bi|sở thích|Photography began as a hobby for him.|Chụp ảnh ban đầu là sở thích của anh ấy.|Đồng nghĩa: pastime
+relax|v|rɪˈlæks|rɪˈlæks|ri-LEKX|thư giãn|You can relax by the pool all afternoon.|Bạn có thể thư giãn bên hồ bơi cả buổi chiều.|relaxing (làm thư giãn); relaxed (thấy thư thái)
+recreation|n|ˌrekriˈeɪʃn|ˌrekriˈeɪʃn|re-kri-ÊI-shần|sự giải trí, vui chơi|The city plans to build a new recreation center.|Thành phố định xây trung tâm vui chơi mới.|recreational activities (hoạt động vui chơi)
+locker|n|ˈlɑːkər|ˈlɒkə|LO-kờ|tủ khóa cá nhân|Put your bag in a locker before you swim.|Cất túi vào tủ khóa trước khi bơi.|locker room (phòng thay đồ)
+rental|n, adj|ˈrentl|ˈrentl|REN-tồl|việc thuê, đồ thuê|Bicycle rental costs ten dollars an hour.|Thuê xe đạp mất mười đô một giờ.|rental car (xe thuê); rent (thuê, tiền thuê)
+waive|v|weɪv|weɪv|uêiv|miễn (phí, điều kiện)|The gym will waive the registration fee this month.|Tháng này phòng tập miễn phí đăng ký.|waive a fee. Đọc giống wave (vẫy tay)
+# 49|Bệnh viện và chăm sóc|Medical care
+surgery|n|ˈsɜːrdʒəri|ˈsɜːdʒəri|XƠ-giờ-ri|ca phẫu thuật|He is resting at home after surgery.|Ông đang nghỉ ở nhà sau ca phẫu thuật.|surgeon (bác sĩ phẫu thuật)
+nurse|n|nɜːrs|nɜːs|nơx|y tá|The nurse will call your name soon.|Y tá sẽ sớm gọi tên bạn.|nursing (ngành điều dưỡng)
+dentist|n|ˈdentɪst|ˈdentɪst|ĐEN-tixt|nha sĩ|I have to see the dentist at four.|Tôi phải gặp nha sĩ lúc bốn giờ.|dental (thuộc răng); dental checkup
+checkup|n|ˈtʃekʌp|ˈtʃekʌp|CHÉK-ắp|khám tổng quát|It's time for your yearly checkup.|Đã đến lúc bạn khám sức khỏe hằng năm.|regular checkup; check up on (kiểm tra xem sao)
+illness|n|ˈɪlnəs|ˈɪlnəs|IL-nợx|bệnh tật|She missed work because of illness.|Cô ấy nghỉ làm vì bệnh.|Đồng nghĩa: sickness; ill (ốm)
+contagious|adj|kənˈteɪdʒəs|kənˈteɪdʒəs|kần-TÊI-giợx|dễ lây|Stay home if your illness is contagious.|Hãy ở nhà nếu bệnh của bạn dễ lây.|Đồng nghĩa: infectious
+vaccine|n|vækˈsiːn|ˈvæksiːn|vek-XIN|vắc xin|The vaccine is free for people over sixty.|Vắc xin miễn phí cho người trên sáu mươi tuổi.|vaccinate (tiêm vắc xin); get vaccinated
+dose|n|doʊs|dəʊs|đâux|liều thuốc|Take one dose every six hours.|Uống một liều mỗi sáu giờ.|dosage (liều lượng). Dễ nhầm: doze (ngủ gật)
+allergic|adj|əˈlɜːrdʒɪk|əˈlɜːdʒɪk|ờ-LƠ-gik|dị ứng|Are you allergic to any medicine?|Bạn có dị ứng thuốc nào không?|be allergic to; allergy (chứng dị ứng)
+relieve|v|rɪˈliːv|rɪˈliːv|ri-LIV|làm giảm (đau, căng thẳng)|This cream helps relieve back pain.|Kem này giúp giảm đau lưng.|relief (sự giảm nhẹ, nhẹ nhõm); be relieved
+remedy|n, v|ˈremədi|ˈremədi|RE-mờ-đi|phương thuốc, cách khắc phục|Honey is a common remedy for a sore throat.|Mật ong là phương thuốc phổ biến trị đau họng.|remedy a problem (khắc phục vấn đề)
+wellness|n|ˈwelnəs|ˈwelnəs|UEO-nợx|sức khỏe toàn diện|The company started an employee wellness program.|Công ty mở chương trình chăm sóc sức khỏe nhân viên.|Hay gặp trong thông báo nội bộ công ty
+ambulance|n|ˈæmbjələns|ˈæmbjələns|EM-biu-lầnx|xe cứu thương|Someone called an ambulance right away.|Có người đã gọi xe cứu thương ngay.|by ambulance (bằng xe cứu thương)
+consultation|n|ˌkɑːnslˈteɪʃn|ˌkɒnslˈteɪʃn|kon-xồl-TÊI-shần|buổi tư vấn|The first consultation is free of charge.|Buổi tư vấn đầu tiên miễn phí.|consult a doctor (hỏi ý kiến bác sĩ)
+side effect|n|ˈsaɪd ɪfekt|ˈsaɪd ɪfekt|XAIT-i-phek(t)|tác dụng phụ|Sleepiness is a common side effect.|Buồn ngủ là tác dụng phụ thường gặp.|effect là danh từ, affect là động từ

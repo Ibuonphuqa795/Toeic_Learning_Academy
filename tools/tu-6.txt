@@ -1,0 +1,112 @@
+# 36|Điện thoại và lời nhắn|Phone calls and messages
+extension|n|ɪkˈstenʃn|ɪkˈstenʃn|ik-XTEN-shần|số máy lẻ, sự gia hạn|Please call me back at extension 204.|Hãy gọi lại cho tôi ở số máy lẻ 204.|ask for an extension (xin gia hạn); extend (kéo dài)
+voicemail|n|ˈvɔɪsmeɪl|ˈvɔɪsmeɪl|VOI-x-mêil|hộp thư thoại|I left a message on her voicemail.|Tôi để lại lời nhắn trong hộp thư thoại của cô ấy.|leave a message; check your voicemail
+hang up|v|ˌhæŋ ˈʌp|ˌhæŋ ˈʌp|heng-ẮP|cúp máy, treo lên|Please don't hang up while I check the schedule.|Xin đừng cúp máy trong lúc tôi xem lịch.|Trái nghĩa: hold, stay on the line (giữ máy)
+hesitate|v|ˈhezɪteɪt|ˈhezɪteɪt|HE-zi-têit|ngần ngại|Please do not hesitate to contact us.|Xin đừng ngần ngại liên hệ với chúng tôi.|do not hesitate to + V: câu kết thư kinh điển
+urgent|adj|ˈɜːrdʒənt|ˈɜːdʒənt|Ơ-giần(t)|khẩn cấp|Mark the e-mail as urgent.|Hãy đánh dấu email này là khẩn.|urgently (trạng từ); urgency (sự khẩn cấp)
+dial|v|ˈdaɪəl|ˈdaɪəl|ĐAI-ồl|quay số|To speak to an agent, dial zero.|Để gặp nhân viên, bấm số không.|press hay thay cho dial trong tin nhắn tự động
+reschedule|v|ˌriːˈskedʒuːl|ˌriːˈʃedjuːl|ri-XKE-giul|dời lịch|I need to reschedule my visit for next week.|Tôi cần dời lịch hẹn sang tuần sau.|reschedule A for B (dời A sang B). Đồng nghĩa: move, push back
+respond|v|rɪˈspɑːnd|rɪˈspɒnd|ri-XPON(Đ)|trả lời, phản hồi|We respond to every message within a day.|Chúng tôi trả lời mọi tin nhắn trong vòng một ngày.|respond to (phải có to); response (câu trả lời)
+reach out|v|ˌriːtʃ ˈaʊt|ˌriːtʃ ˈaʊt|rich-AO-T|chủ động liên hệ|Feel free to reach out if you have questions.|Cứ liên hệ nếu bạn có câu hỏi.|reach out to someone. Trang trọng hơn: contact
+follow up|v|ˌfɑːloʊ ˈʌp|ˌfɒləʊ ˈʌp|pho-lâu-ẮP|theo dõi, liên hệ tiếp|I will follow up with the client on Monday.|Thứ Hai tôi sẽ liên hệ lại với khách hàng.|follow up on a request; danh từ, tính từ: follow-up
+interrupt|v|ˌɪntəˈrʌpt|ˌɪntəˈrʌpt|in-tờ-RẮP(T)|ngắt lời, làm gián đoạn|Sorry to interrupt, but you have a visitor.|Xin lỗi đã ngắt lời, nhưng bạn có khách.|interruption (sự gián đoạn): service interruption
+clarify|v|ˈklærəfaɪ|ˈklærɪfaɪ|KLE-rờ-phai|làm rõ|Could you clarify the second point?|Bạn làm rõ điểm thứ hai được không?|clarification (sự làm rõ). Đồng nghĩa: make clear
+conversation|n|ˌkɑːnvərˈseɪʃn|ˌkɒnvəˈseɪʃn|kon-vờ-XÊI-shần|cuộc trò chuyện|Our phone conversation lasted ten minutes.|Cuộc nói chuyện qua điện thoại kéo dài mười phút.|have a conversation with someone
+callback|n|ˈkɔːlbæk|ˈkɔːlbæk|KOL-bek|cuộc gọi lại|You may request a callback on our website.|Bạn có thể yêu cầu gọi lại trên trang web.|call back (động từ, viết rời)
+directory|n|dəˈrektəri|daɪˈrektəri|đi-REK-tờ-ri|danh bạ, bảng chỉ dẫn|His number is in the staff directory.|Số của anh ấy có trong danh bạ nhân viên.|building directory (bảng chỉ dẫn tòa nhà)
+# 37|Thư từ và email|Correspondence
+enclose|v|ɪnˈkloʊz|ɪnˈkləʊz|in-KLÂUZ|gửi kèm trong thư|Please enclose a copy of your receipt.|Vui lòng gửi kèm một bản sao biên lai.|enclosed is (kèm theo đây là). attach dùng cho email, enclose cho thư giấy
+recipient|n|rɪˈsɪpiənt|rɪˈsɪpiənt|ri-XI-pi-ần(t)|người nhận|The recipient must sign for the package.|Người nhận phải ký nhận gói hàng.|Trái nghĩa: sender (người gửi)
+regarding|prep|rɪˈɡɑːrdɪŋ|rɪˈɡɑːdɪŋ|ri-GA-đing|về việc|I am writing regarding your recent order.|Tôi viết thư về đơn hàng gần đây của bạn.|Đồng nghĩa: concerning, about, in regard to
+sincerely|adv|sɪnˈsɪrli|sɪnˈsɪəli|xin-XIA-li|chân thành|We sincerely regret the error.|Chúng tôi chân thành xin lỗi về sai sót.|Sincerely, dùng để kết thư
+appreciate|v|əˈpriːʃieɪt|əˈpriːʃieɪt|ờ-PRI-shi-êit|trân trọng, biết ơn|We appreciate your patience.|Chúng tôi trân trọng sự kiên nhẫn của bạn.|appreciate + danh từ hoặc V-ing; appreciation (sự cảm kích)
+forward|v, adv|ˈfɔːrwərd|ˈfɔːwəd|FO-uợt|chuyển tiếp, về phía trước|Could you forward the message to the whole team?|Bạn chuyển tiếp tin này cho cả nhóm nhé?|look forward to + V-ing (mong chờ)
+notify|v|ˈnoʊtɪfaɪ|ˈnəʊtɪfaɪ|NÂU-ti-phai|thông báo|We will notify you when the item arrives.|Chúng tôi sẽ báo khi hàng về.|notify someone of something; notification (thông báo)
+postage|n|ˈpoʊstɪdʒ|ˈpəʊstɪdʒ|PÂU-xtịj|bưu phí|The price includes postage and packing.|Giá đã gồm bưu phí và đóng gói.|Không đếm được. postal (thuộc bưu điện)
+envelope|n|ˈenvəloʊp|ˈenvələʊp|EN-vờ-lâup|phong bì|Return the form in the envelope provided.|Gửi lại mẫu đơn bằng phong bì có sẵn.|a stamped envelope (phong bì dán tem)
+acknowledge|v|əkˈnɑːlɪdʒ|əkˈnɒlɪdʒ|ợk-NO-lịj|xác nhận đã nhận, thừa nhận|This letter is to acknowledge receipt of your application.|Thư này xác nhận đã nhận đơn của bạn.|acknowledge receipt of (xác nhận đã nhận)
+concern|n, v|kənˈsɜːrn|kənˈsɜːn|kần-XƠN|mối quan tâm, lo ngại|Please contact us with any concern.|Hãy liên hệ nếu có điều gì lo ngại.|be concerned about (lo về); To whom it may concern (kính gửi người phụ trách)
+convey|v|kənˈveɪ|kənˈveɪ|kần-VÊI|truyền đạt|Please convey our thanks to your team.|Xin chuyển lời cảm ơn của chúng tôi tới nhóm bạn.|convey a message. conveyor belt (băng chuyền)
+correspondence|n|ˌkɔːrəˈspɑːndəns|ˌkɒrəˈspɒndəns|ko-rờ-XPON-đầnx|thư từ|Keep a copy of all correspondence.|Hãy giữ bản sao mọi thư từ.|Không đếm được. correspond with (trao đổi thư từ với)
+reply|v, n|rɪˈplaɪ|rɪˈplaɪ|ri-PLAI|trả lời|Kindly reply by the end of the day.|Vui lòng trả lời trước cuối ngày.|reply to an e-mail (phải có to). Đồng nghĩa: respond to
+invitation|n|ˌɪnvɪˈteɪʃn|ˌɪnvɪˈteɪʃn|in-vi-TÊI-shần|lời mời, thiệp mời|Over three hundred people accepted the invitation.|Hơn ba trăm người đã nhận lời mời.|accept, decline an invitation (nhận, từ chối lời mời)
+# 38|Máy tính và Internet|Computers and the Internet
+password|n|ˈpæswɜːrd|ˈpɑːswɜːd|PEX-uợt|mật khẩu|Change your password every three months.|Hãy đổi mật khẩu ba tháng một lần.|reset a password (đặt lại mật khẩu)
+browse|v|braʊz|braʊz|brao-z|lướt xem|Customers can browse our products online.|Khách có thể xem sản phẩm trên mạng.|browser (trình duyệt). Part 1: browsing in a shop (xem hàng)
+download|v, n|ˌdaʊnˈloʊd|ˌdaʊnˈləʊd|đao-LÂUT|tải xuống|You can download the form from our website.|Bạn có thể tải mẫu đơn từ trang web.|Trái nghĩa: upload (tải lên)
+backup|n|ˈbækʌp|ˈbækʌp|BEK-ắp|bản sao lưu, dự phòng|Make a backup of the files every night.|Hãy sao lưu tệp mỗi đêm.|back up (động từ, viết rời); backup plan (kế hoạch dự phòng)
+retrieve|v|rɪˈtriːv|rɪˈtriːv|ri-TRIV|lấy lại, truy xuất|The technician was able to retrieve the lost files.|Kỹ thuật viên đã lấy lại được các tệp bị mất.|retrieve data; retrieval (việc lấy lại)
+screen|n, v|skriːn|skriːn|xkrin|màn hình, sàng lọc|The image on the screen is not clear.|Hình trên màn hình không rõ.|Động từ: screen applicants (sàng lọc ứng viên)
+crash|v, n|kræʃ|kræʃ|kresh|sập, hỏng đột ngột|The system may crash if too many users log in.|Hệ thống có thể sập nếu quá nhiều người đăng nhập.|crash còn là vụ va chạm: car crash
+online|adj, adv|ˌɑːnˈlaɪn|ˌɒnˈlaɪn|on-LAIN|trực tuyến|Registration is only available online.|Chỉ có thể đăng ký trực tuyến.|online store; order online. Trái nghĩa: in person (trực tiếp)
+wireless|adj|ˈwaɪərləs|ˈwaɪələs|OAI-ờ-lợx|không dây|Wireless Internet is free for all guests.|Internet không dây miễn phí cho mọi khách.|wire (dây) + less (không)
+privacy|n|ˈpraɪvəsi|ˈprɪvəsi|PRAI-vờ-xi|sự riêng tư|Read our privacy policy before signing up.|Đọc chính sách bảo mật trước khi đăng ký.|privacy policy (chính sách quyền riêng tư)
+function|n, v|ˈfʌŋkʃn|ˈfʌŋkʃn|PHẮNK-shần|chức năng, hoạt động|The search function helps you find old messages.|Chức năng tìm kiếm giúp bạn tìm tin nhắn cũ.|functional (dùng được, tiện dụng). Còn nghĩa: buổi lễ, a company function
+user-friendly|adj|ˌjuːzər ˈfrendli|ˌjuːzə ˈfrendli|iu-zờ-PHREN-li|dễ dùng|The new menu is simple and user-friendly.|Thực đơn mới đơn giản và dễ dùng.|friendly là tính từ dù có đuôi ly
+automatic|adj|ˌɔːtəˈmætɪk|ˌɔːtəˈmætɪk|o-tờ-ME-tik|tự động|Automatic payments save you time.|Thanh toán tự động giúp bạn đỡ tốn giờ.|automatically (trạng từ); automate (tự động hóa)
+website|n|ˈwebsaɪt|ˈwebsaɪt|UÉB-xait|trang web|The schedule is posted on our website.|Lịch được đăng trên trang web của chúng tôi.|on the website, không dùng in
+connect|v|kəˈnekt|kəˈnekt|kờ-NEK(T)|kết nối|I can't connect my laptop to the projector.|Tôi không nối được laptop với máy chiếu.|connect A to B; connection (kết nối)
+# 39|Báo chí và truyền thông|News and media
+broadcast|n, v|ˈbrɔːdkæst|ˈbrɔːdkɑːst|BRO-đ-kaxt|chương trình phát sóng, phát sóng|The game will be shown in a live broadcast.|Trận đấu sẽ được phát trực tiếp.|broadcast, broadcast, broadcast; live broadcast
+journalist|n|ˈdʒɜːrnəlɪst|ˈdʒɜːnəlɪst|GIƠ-nờ-lixt|nhà báo|A journalist interviewed the museum director.|Một nhà báo phỏng vấn giám đốc bảo tàng.|journalism (nghề báo); reporter (phóng viên)
+headline|n|ˈhedlaɪn|ˈhedlaɪn|HÉT-lain|tiêu đề báo|The headline caught my attention.|Tiêu đề đó làm tôi chú ý.|make headlines (lên trang nhất)
+editor|n|ˈedɪtər|ˈedɪtə|E-đi-tờ|biên tập viên|Send your article to the editor by noon.|Gửi bài cho biên tập viên trước mười hai giờ trưa.|edit (biên tập); edition (ấn bản); editorial (xã luận)
+issue|n, v|ˈɪʃuː|ˈɪʃuː|I-shiu|số báo, vấn đề, phát hành|Our photo appears in the May issue of the magazine.|Ảnh của chúng tôi có trong số tháng Năm của tạp chí.|Ba nghĩa hay hỏi: số báo; vấn đề; issue a refund (cấp hoàn tiền)
+host|n, v|hoʊst|həʊst|hâuxt|người dẫn chương trình, đăng cai|Our host today is Maria Lopez.|Người dẫn chương trình hôm nay là Maria Lopez.|host an event (tổ chức sự kiện)
+station|n|ˈsteɪʃn|ˈsteɪʃn|XTÊI-shần|đài, nhà ga|You are listening to the city's favorite radio station.|Bạn đang nghe đài được yêu thích nhất thành phố.|radio station; train station; gas station
+press|n, v|pres|pres|prex|báo chí, nhấn|The mayor will speak to the press at noon.|Thị trưởng sẽ gặp báo chí lúc mười hai giờ trưa.|press release (thông cáo báo chí); press conference (họp báo)
+announce|v|əˈnaʊns|əˈnaʊns|ờ-NAO-NX|công bố|We are pleased to announce the opening of our new store.|Chúng tôi vui mừng thông báo khai trương cửa hàng mới.|announcement (thông báo). We are pleased to announce là câu mở bài quen
+coverage|n|ˈkʌvərɪdʒ|ˈkʌvərɪdʒ|KẮ-vờ-rịj|việc đưa tin, phạm vi bảo hiểm|The event received wide media coverage.|Sự kiện được báo chí đưa tin rộng rãi.|insurance coverage (phạm vi bảo hiểm)
+source|n|sɔːrs|sɔːs|xox|nguồn|The report did not name its source.|Bản tin không nêu nguồn.|a source of income (nguồn thu nhập)
+interviewer|n|ˈɪntərvjuːər|ˈɪntəvjuːə|IN-tờ-viu-ờ|người phỏng vấn|The interviewer asked about her childhood.|Người phỏng vấn hỏi về tuổi thơ của bà.|interviewee là người được phỏng vấn
+episode|n|ˈepɪsoʊd|ˈepɪsəʊd|E-pi-xâut|tập, số phát|In today's episode, we talk about saving money.|Trong số hôm nay, chúng ta nói về tiết kiệm tiền.|Hay mở đầu bài nói Part 4 dạng podcast
+critic|n|ˈkrɪtɪk|ˈkrɪtɪk|KRI-tik|nhà phê bình|One critic called the play a masterpiece.|Một nhà phê bình gọi vở kịch là kiệt tác.|critical (quan trọng, hay chê); criticize (phê bình)
+commercial|n, adj|kəˈmɜːrʃl|kəˈmɜːʃl|kờ-MƠ-shồl|quảng cáo, thuộc thương mại|We will be back after this commercial.|Chúng tôi sẽ trở lại sau quảng cáo này.|commercial break (nghỉ quảng cáo); commercial property (bất động sản thương mại)
+# 40|Nghề nghiệp|Occupations
+accountant|n|əˈkaʊntənt|əˈkaʊntənt|ờ-KAO-tần(t)|kế toán viên|The accountant found an error in the report.|Kế toán viên tìm thấy lỗi trong báo cáo.|accounting (ngành kế toán); account (tài khoản)
+receptionist|n|rɪˈsepʃənɪst|rɪˈsepʃənɪst|ri-XEP-shần-nixt|lễ tân|The receptionist will give you a visitor badge.|Lễ tân sẽ đưa bạn thẻ khách.|reception desk (quầy lễ tân)
+electrician|n|ɪˌlekˈtrɪʃn|ɪˌlekˈtrɪʃn|i-lek-TRI-shần|thợ điện|Call an electrician to fix the wiring.|Hãy gọi thợ điện sửa đường dây.|electric, electrical (thuộc điện); electricity (điện)
+mechanic|n|məˈkænɪk|məˈkænɪk|mờ-KE-nik|thợ máy|The mechanic replaced the front tires.|Thợ máy đã thay hai lốp trước.|mechanical (thuộc cơ khí)
+engineer|n|ˌendʒɪˈnɪr|ˌendʒɪˈnɪə|en-gi-NIA|kỹ sư|The engineer checked the bridge for damage.|Kỹ sư kiểm tra cây cầu xem có hư hại không.|Trọng âm ở cuối; engineering (ngành kỹ thuật)
+assistant|n|əˈsɪstənt|əˈsɪstənt|ờ-XI-xtần(t)|trợ lý|My assistant will send you the details.|Trợ lý của tôi sẽ gửi chi tiết cho bạn.|assist (giúp); assistance (sự giúp đỡ)
+consultant|n|kənˈsʌltənt|kənˈsʌltənt|kần-XÂU-tần(t)|chuyên viên tư vấn|We hired a consultant to improve our website.|Chúng tôi thuê chuyên viên tư vấn để cải thiện trang web.|consult (tư vấn, tham khảo)
+pharmacist|n|ˈfɑːrməsɪst|ˈfɑːməsɪst|FA-mờ-xixt|dược sĩ|Ask the pharmacist about side effects.|Hãy hỏi dược sĩ về tác dụng phụ.|pharmacy (nhà thuốc)
+librarian|n|laɪˈbreriən|laɪˈbreəriən|lai-BRE-ri-ần|thủ thư|The librarian can help you find old newspapers.|Thủ thư có thể giúp bạn tìm báo cũ.|library (thư viện)
+real estate agent|n|ˈriːəl əsteɪt ˌeɪdʒənt|ˈrɪəl ɪsteɪt ˌeɪdʒənt|RIA-lờ-xtêit-ÊI-giần(t)|nhân viên môi giới nhà đất|A real estate agent showed them three apartments.|Nhân viên môi giới dẫn họ xem ba căn hộ.|real estate (bất động sản); property manager (người quản lý nhà)
+travel agent|n|ˈtrævl ˌeɪdʒənt|ˈtrævl ˌeɪdʒənt|TRE-vồl-ÊI-giần(t)|nhân viên du lịch|Our travel agent booked the flights.|Nhân viên du lịch đã đặt vé máy bay cho chúng tôi.|travel agency (công ty du lịch)
+photographer|n|fəˈtɑːɡrəfər|fəˈtɒɡrəfə|phờ-TO-grờ-phờ|nhiếp ảnh gia|A photographer will take pictures at the ceremony.|Một nhiếp ảnh gia sẽ chụp ảnh buổi lễ.|Trọng âm đổi: PHOtograph, phoTOgrapher, photoGRAphic
+security guard|n|sɪˈkjʊrəti ɡɑːrd|sɪˈkjʊərəti ɡɑːd|xi-KIU-rờ-ti-gat|bảo vệ|The security guard checks every visitor's ID.|Bảo vệ kiểm tra giấy tờ của từng khách.|security desk (bàn bảo vệ)
+caterer|n|ˈkeɪtərər|ˈkeɪtərə|KÊI-tờ-rờ|người phục vụ tiệc|The caterer needs to know the number of guests.|Bên phục vụ tiệc cần biết số khách.|cater (phục vụ tiệc); catering service
+architectural|adj|ˌɑːrkɪˈtektʃərəl|ˌɑːkɪˈtektʃərəl|a-ki-TEK-chờ-rồl|thuộc kiến trúc|She works for an architectural firm downtown.|Cô ấy làm ở công ty kiến trúc trong trung tâm.|architect (kiến trúc sư); architecture (kiến trúc)
+# 41|Đào tạo và học tập|Education and training
+workshop|n|ˈwɜːrkʃɑːp|ˈwɜːkʃɒp|UỚK-shop|buổi học thực hành|The workshop covers basic design skills.|Buổi học dạy kỹ năng thiết kế cơ bản.|attend, lead a workshop. Còn nghĩa: xưởng
+seminar|n|ˈsemɪnɑːr|ˈsemɪnɑː|XE-mi-na|hội thảo|Over fifty people signed up for the seminar.|Hơn năm mươi người đăng ký hội thảo.|Nhỏ hơn conference
+instructor|n|ɪnˈstrʌktər|ɪnˈstrʌktə|in-XTRẮK-tờ|người hướng dẫn|The instructor will hand out the materials.|Người hướng dẫn sẽ phát tài liệu.|instruct (hướng dẫn); instructions (lời hướng dẫn)
+enroll|v|ɪnˈroʊl|ɪnˈrəʊl|in-RÂUL|ghi danh|You can enroll in the course until Friday.|Bạn có thể ghi danh khóa học tới thứ Sáu.|enroll in (phải có in); enrollment (việc ghi danh)
+certificate|n|sərˈtɪfɪkət|səˈtɪfɪkət|xờ-TI-phi-kợt|chứng chỉ, giấy chứng nhận|You will receive a certificate at the end of the course.|Bạn nhận chứng chỉ khi kết thúc khóa học.|gift certificate (phiếu quà tặng); certified (được chứng nhận)
+tuition|n|tuˈɪʃn|tjuˈɪʃn|tu-I-shần|học phí|The company pays half of the tuition.|Công ty trả một nửa học phí.|tuition fee; tuition reimbursement (hoàn học phí)
+degree|n|dɪˈɡriː|dɪˈɡriː|đi-GRI|bằng cấp, độ|Applicants must have a degree in biology.|Ứng viên phải có bằng về sinh học.|a degree in + ngành. Còn nghĩa: độ (nhiệt), mức độ
+intern|n|ˈɪntɜːrn|ˈɪntɜːn|IN-tơn|thực tập sinh|Each intern works with a senior designer.|Mỗi thực tập sinh làm cùng một nhà thiết kế nhiều kinh nghiệm.|internship (kỳ thực tập)
+lecture|n, v|ˈlektʃər|ˈlektʃə|LEK-chờ|bài giảng|The lecture on local history is free.|Bài giảng về lịch sử địa phương miễn phí.|give a lecture. Người giảng: lecturer
+orientation|n|ˌɔːriənˈteɪʃn|ˌɔːriənˈteɪʃn|o-ri-ần-TÊI-shần|buổi định hướng|New employees attend an orientation on their first day.|Nhân viên mới dự buổi định hướng trong ngày đầu.|orientation session hay có ở Part 4
+mentor|n, v|ˈmentɔːr|ˈmentɔː|MEN-to|người hướng dẫn, dìu dắt|My mentor taught me how to deal with clients.|Người hướng dẫn dạy tôi cách làm việc với khách.|mentoring program (chương trình kèm cặp)
+knowledge|n|ˈnɑːlɪdʒ|ˈnɒlɪdʒ|NO-lịj|kiến thức|The job requires a basic knowledge of French.|Công việc cần kiến thức tiếng Pháp cơ bản.|Không đếm được nhưng nói được a knowledge of; knowledgeable (hiểu biết)
+beginner|n|bɪˈɡɪnər|bɪˈɡɪnə|bi-GHI-nờ|người mới bắt đầu|The class is suitable for any beginner.|Lớp phù hợp với mọi người mới bắt đầu.|beginner, intermediate, advanced (cơ bản, trung cấp, nâng cao)
+advanced|adj|ədˈvænst|ədˈvɑːnst|ợt-VENXT|nâng cao, tiên tiến|The advanced course begins in September.|Khóa nâng cao bắt đầu vào tháng Chín.|advance (sự tiến bộ, trước): in advance (trước)
+session|n|ˈseʃn|ˈseʃn|XE-shần|buổi, phiên|The afternoon session starts at two.|Buổi chiều bắt đầu lúc hai giờ.|training session, question-and-answer session
+# 42|Lãnh đạo và làm việc nhóm|Leadership and teamwork
+leadership|n|ˈliːdərʃɪp|ˈliːdəʃɪp|LI-đờ-ship|khả năng lãnh đạo|She was praised for her strong leadership.|Cô được khen vì khả năng lãnh đạo tốt.|under the leadership of (dưới sự lãnh đạo của)
+encourage|v|ɪnˈkɜːrɪdʒ|ɪnˈkʌrɪdʒ|in-KƠ-rịj|khuyến khích|We encourage all staff to share ideas.|Chúng tôi khuyến khích mọi nhân viên chia sẻ ý tưởng.|encourage someone to + V; encouragement (sự khuyến khích)
+cooperate|v|koʊˈɑːpəreɪt|kəʊˈɒpəreɪt|kâu-O-pờ-rêit|hợp tác|The two offices cooperate on large projects.|Hai văn phòng hợp tác trong các dự án lớn.|cooperation (sự hợp tác); cooperative (có tinh thần hợp tác)
+collaborate|v|kəˈlæbəreɪt|kəˈlæbəreɪt|kờ-LE-bờ-rêit|cộng tác|Artists collaborate with local schools every year.|Nghệ sĩ cộng tác với trường học trong vùng mỗi năm.|collaborate with someone on something; collaboration
+dedicated|adj|ˈdedɪkeɪtɪd|ˈdedɪkeɪtɪd|ĐE-đi-kêi-tịt|tận tâm, chuyên dụng|We have a small but dedicated team.|Chúng tôi có đội ngũ nhỏ nhưng tận tâm.|be dedicated to + danh từ, V-ing; dedication (sự tận tâm)
+motivate|v|ˈmoʊtɪveɪt|ˈməʊtɪveɪt|MÂU-ti-vêit|tạo động lực|Good managers know how to motivate their staff.|Quản lý giỏi biết tạo động lực cho nhân viên.|motivated (có động lực); motivation (động lực)
+initiative|n|ɪˈnɪʃətɪv|ɪˈnɪʃətɪv|i-NI-shờ-tiv|sáng kiến, tính chủ động|The recycling initiative was a great success.|Sáng kiến tái chế rất thành công.|take the initiative (chủ động làm trước)
+capable|adj|ˈkeɪpəbl|ˈkeɪpəbl|KÊI-pờ-bồl|có khả năng|He is capable of leading a large department.|Anh ấy đủ khả năng dẫn dắt một phòng lớn.|capable of + V-ing; able to + V. Bẫy Part 5 quen
+expertise|n|ˌekspɜːrˈtiːz|ˌekspɜːˈtiːz|ek-xpơ-TIZ|chuyên môn|Her expertise in marketing helped us grow.|Chuyên môn tiếp thị của cô giúp chúng tôi phát triển.|Không đếm được. expert (chuyên gia)
+contribute|v|kənˈtrɪbjuːt|kənˈtrɪbjuːt|kần-TRI-biut|đóng góp|Everyone can contribute to the discussion.|Ai cũng có thể đóng góp vào cuộc thảo luận.|contribute to + danh từ; contribution (sự đóng góp)
+recognize|v|ˈrekəɡnaɪz|ˈrekəɡnaɪz|RE-kợg-naiz|công nhận, nhận ra|The award is given to recognize excellent service.|Giải thưởng trao để ghi nhận dịch vụ xuất sắc.|in recognition of (để ghi nhận)
+deserve|v|dɪˈzɜːrv|dɪˈzɜːv|đi-ZƠV|xứng đáng|You deserve a long vacation.|Bạn xứng đáng có một kỳ nghỉ dài.|well-deserved (xứng đáng): a well-deserved award
+praise|v, n|preɪz|preɪz|prêiz|khen ngợi|Customers often praise our friendly staff.|Khách thường khen nhân viên thân thiện của chúng tôi.|praise someone for something
+suggestion|n|səɡˈdʒestʃən|səˈdʒestʃən|xợg-GIEX-chần|gợi ý|Thank you for your helpful suggestion.|Cảm ơn gợi ý hữu ích của bạn.|suggest + V-ing, hoặc suggest that + chủ ngữ + V nguyên mẫu
+productive|adj|prəˈdʌktɪv|prəˈdʌktɪv|prờ-ĐẮK-tiv|hiệu quả, năng suất|We had a very productive meeting.|Chúng tôi có cuộc họp rất hiệu quả.|productivity (năng suất); product (sản phẩm)

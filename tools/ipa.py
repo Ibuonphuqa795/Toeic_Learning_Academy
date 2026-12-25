@@ -71,7 +71,7 @@ def uk2(p):
         o+=p[i];i+=1
     return clean(o).replace('aiə','aɪə').replace('ɔiə','ɔɪə')
 topics=[];miss=[]
-for f in sorted(glob.glob('tools/tu-*.txt')):
+for f in sorted(glob.glob('tools/tu-[1-4].txt')):
     for l in open(f,encoding='utf8'):
         l=l.rstrip('\n')
         if not l:continue

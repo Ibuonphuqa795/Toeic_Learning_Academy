@@ -1,0 +1,112 @@
+# 29|Thời tiết và thiên nhiên|Weather and nature
+forecast|n, v|ˈfɔːrkæst|ˈfɔːkɑːst|FO-kaxt|dự báo|The forecast calls for heavy rain this weekend.|Dự báo nói cuối tuần này mưa to.|weather forecast (dự báo thời tiết); sales forecast (dự báo doanh số)
+temperature|n|ˈtemprətʃər|ˈtemprətʃə|TEM-prờ-chờ|nhiệt độ|Store the medicine at room temperature.|Bảo quản thuốc ở nhiệt độ phòng.|room temperature (nhiệt độ phòng); high, low temperature
+humid|adj|ˈhjuːmɪd|ˈhjuːmɪd|HIU-mịt|ẩm, oi|The greenhouse must stay warm and humid.|Nhà kính phải luôn ấm và ẩm.|Danh từ: humidity (độ ẩm)
+severe|adj|sɪˈvɪr|sɪˈvɪə|xi-VIA|khắc nghiệt, nghiêm trọng|All flights were canceled because of severe weather.|Mọi chuyến bay bị hủy vì thời tiết khắc nghiệt.|severe weather là cụm rất hay gặp trong thông báo sân bay
+storm|n|stɔːrm|stɔːm|xtom|cơn bão, giông|The storm knocked down several trees near the station.|Cơn bão làm đổ vài cây gần nhà ga.|snowstorm (bão tuyết); thunderstorm (giông sấm)
+flood|n, v|flʌd|flʌd|flắt|lũ lụt, làm ngập|A broken pipe caused a flood in the basement.|Ống nước vỡ làm ngập tầng hầm.|Đọc vần như blood, không đọc như food
+breeze|n|briːz|briːz|briz|gió nhẹ|Guests enjoyed the cool breeze on the terrace.|Khách tận hưởng làn gió mát trên sân thượng.|a sea breeze (gió biển). Trái nghĩa: strong wind
+freezing|adj|ˈfriːzɪŋ|ˈfriːzɪŋ|FRI-zing|lạnh cóng, đóng băng|Drivers should be careful in freezing temperatures.|Tài xế nên cẩn thận khi nhiệt độ xuống dưới mức đóng băng.|freeze, froze, frozen; frozen food (đồ đông lạnh)
+drought|n|draʊt|draʊt|đrao-t|hạn hán|Crop prices rose after a long drought.|Giá nông sản tăng sau đợt hạn hán dài.|gh câm, vần với out. Dễ nhầm: draft (bản nháp)
+climate|n|ˈklaɪmət|ˈklaɪmət|KLAI-mợt|khí hậu|Olives grow well in a dry climate.|Ô liu mọc tốt ở vùng khí hậu khô.|weather là thời tiết từng ngày, climate là khí hậu lâu dài
+landscape|n|ˈlændskeɪp|ˈlændskeɪp|LEN-xkêip|phong cảnh, cảnh quan|The hotel is known for its mountain landscape.|Khách sạn nổi tiếng nhờ cảnh núi non.|landscaping (việc làm vườn cảnh) hay gặp trong Part 7
+wildlife|n|ˈwaɪldlaɪf|ˈwaɪldlaɪf|OAI-đ-laif|động vật hoang dã|Visitors must not feed the wildlife in the park.|Khách không được cho động vật hoang dã trong công viên ăn.|Không đếm được, không thêm s
+shade|n|ʃeɪd|ʃeɪd|sêiđ|bóng râm, sắc độ màu|Some people are resting in the shade of a tree.|Vài người đang nghỉ dưới bóng cây.|in the shade (trong bóng râm), hay có ở Part 1. Còn nghĩa sắc độ: a lighter shade of blue
+shelter|n|ˈʃeltər|ˈʃeltə|SEO-tờ|chỗ trú, mái che|People waited for the bus under a shelter.|Mọi người chờ xe buýt dưới mái che.|bus shelter (nhà chờ xe buýt); take shelter (trú tạm)
+outdoor|adj|ˈaʊtdɔːr|ˈaʊtdɔː|AO-đo|ngoài trời|The outdoor concert was moved inside because of rain.|Buổi hòa nhạc ngoài trời phải chuyển vào trong vì mưa.|outdoor đứng trước danh từ; outdoors là trạng từ: eat outdoors
+# 30|Thực phẩm và đi chợ|Food and groceries
+grocery|n|ˈɡroʊsəri|ˈɡrəʊsəri|GRÂU-xờ-ri|hàng tạp hóa, đồ ăn|She stopped at the grocery store on her way home.|Cô ấy ghé cửa hàng tạp hóa trên đường về.|grocery store; buy groceries (mua đồ ăn)
+dairy|n, adj|ˈderi|ˈdeəri|ĐE-ri|sữa và chế phẩm từ sữa|Milk and cheese are in the dairy section.|Sữa và phô mai ở quầy đồ sữa.|dairy products. Dễ nhầm: daily (hằng ngày), diary (nhật ký)
+produce|n, v|ˈproʊduːs|ˈprɒdjuːs|PRÂU-đux|rau quả tươi|The market sells fresh produce from local farms.|Chợ bán rau quả tươi từ nông trại trong vùng.|Danh từ nhấn âm đầu. Động từ produce (sản xuất) nhấn âm hai
+frozen|adj|ˈfroʊzn|ˈfrəʊzn|FRÂU-zần|đông lạnh|Frozen vegetables are on sale this week.|Rau đông lạnh đang giảm giá tuần này.|frozen food (đồ đông lạnh)
+organic|adj|ɔːrˈɡænɪk|ɔːˈɡænɪk|o-GE-nik|hữu cơ|The café uses only organic coffee beans.|Quán chỉ dùng hạt cà phê hữu cơ.|organic produce (rau quả hữu cơ)
+bakery|n|ˈbeɪkəri|ˈbeɪkəri|BÊI-kờ-ri|tiệm bánh|The bakery opens at six every morning.|Tiệm bánh mở cửa lúc sáu giờ mỗi sáng.|bake (nướng); baker (thợ làm bánh); baked goods (các loại bánh nướng)
+flavor|n|ˈfleɪvər|ˈfleɪvə|FLÊI-vờ|hương vị|Lemon is our most popular ice cream flavor.|Chanh là vị kem được chuộng nhất của chúng tôi.|Anh Anh viết flavour. flavorful (đậm vị)
+spicy|adj|ˈspaɪsi|ˈspaɪsi|XPAI-xi|cay, nhiều gia vị|This soup is too spicy for children.|Món súp này quá cay với trẻ em.|spice (gia vị). mild là trái nghĩa: ít cay
+snack|n|snæk|snæk|xnek|đồ ăn nhẹ|A light snack will be served during the break.|Một món ăn nhẹ sẽ được phục vụ giờ giải lao.|snack bar (quầy đồ ăn nhẹ). Part 7 hay thay bằng light refreshments
+stir|v|stɜːr|stɜː|xtơ|khuấy|He is going to stir the sauce with a wooden spoon.|Anh ấy sắp khuấy nước xốt bằng thìa gỗ.|stirring a pot là câu tả ảnh hay gặp ở Part 1
+pour|v|pɔːr|pɔː|po|rót, đổ|Please pour the hot water slowly over the tea.|Hãy rót nước nóng từ từ lên trà.|pour coffee into a cup. pouring rain (mưa như trút)
+slice|n, v|slaɪs|slaɪs|xlaix|lát, thái lát|Would you like another slice of cake?|Bạn dùng thêm một lát bánh nữa nhé?|a slice of bread. Part 1: slicing bread
+leftover|adj, n|ˈleftoʊvər|ˈleftəʊvə|LEP-tâu-vờ|đồ thừa, còn lại|The leftover food was packed in boxes.|Thức ăn còn lại được gói vào hộp.|leftovers (đồ ăn thừa) luôn có s khi là danh từ
+nutritious|adj|nuˈtrɪʃəs|njuˈtrɪʃəs|nu-TRI-shợx|bổ dưỡng|The school offers a nutritious lunch every day.|Trường có bữa trưa bổ dưỡng mỗi ngày.|nutrition (dinh dưỡng); nutritionist (chuyên gia dinh dưỡng)
+refreshments|n|rɪˈfreʃmənts|rɪˈfreʃmənts|ri-FRE-s-mầnts|đồ ăn uống nhẹ|Refreshments will be available in the lobby.|Đồ ăn uống nhẹ có ở sảnh.|Luôn dùng số nhiều. Hay nằm trong thông báo sự kiện
+# 31|Quần áo và thời trang|Clothing
+garment|n|ˈɡɑːrmənt|ˈɡɑːmənt|GA-mần(t)|món quần áo|Each garment is checked by hand before shipping.|Mỗi món quần áo được kiểm bằng tay trước khi gửi.|garment factory (xưởng may). Trang trọng hơn clothes
+outfit|n|ˈaʊtfɪt|ˈaʊtfɪt|AO-phịt|bộ trang phục|She bought a new outfit for the interview.|Cô ấy mua một bộ đồ mới để đi phỏng vấn.|Chỉ cả bộ; garment chỉ từng món
+uniform|n, adj|ˈjuːnɪfɔːrm|ˈjuːnɪfɔːm|IU-ni-phom|đồng phục, đồng đều|All kitchen staff must wear a uniform.|Mọi nhân viên bếp phải mặc đồng phục.|Tính từ: uniform quality (chất lượng đồng đều)
+sleeve|n|sliːv|sliːv|xliv|tay áo|There is a small tear in the left sleeve.|Tay áo bên trái có vết rách nhỏ.|rolling up his sleeves (đang xắn tay áo) hay có ở Part 1; short-sleeved (tay ngắn)
+fasten|v|ˈfæsn|ˈfɑːsn|FE-xần|cài, thắt|Please fasten your seat belt.|Vui lòng thắt dây an toàn.|t câm. Trái nghĩa: unfasten
+laundry|n|ˈlɔːndri|ˈlɔːndri|LON-đri|đồ giặt, việc giặt|The hotel offers same-day laundry service.|Khách sạn có dịch vụ giặt trong ngày.|do the laundry (giặt đồ); laundromat (tiệm giặt tự động)
+stain|n, v|steɪn|steɪn|xtêin|vết bẩn|This spray removes any coffee stain quickly.|Bình xịt này tẩy vết cà phê rất nhanh.|stainless steel (thép không gỉ)
+casual|adj|ˈkæʒuəl|ˈkæʒuəl|KE-giu-ồl|thoải mái, thường ngày|Employees may wear casual clothes on Fridays.|Nhân viên được mặc đồ thoải mái vào thứ Sáu.|business casual (lịch sự mà thoải mái). Trái nghĩa: formal
+formal|adj|ˈfɔːrml|ˈfɔːml|FO-mồl|trang trọng, chính thức|Formal dress is required at the dinner.|Bữa tối yêu cầu trang phục trang trọng.|formal request (yêu cầu chính thức); formally (trạng từ)
+leather|n|ˈleðər|ˈleðə|LE-đờ|da thuộc|The shop repairs shoes and leather bags.|Tiệm sửa giày và túi da.|genuine leather (da thật)
+cotton|n|ˈkɑːtn|ˈkɒtn|KÓT-tần|vải bông|These shirts are made of pure cotton.|Những áo này làm từ vải bông nguyên chất.|made of + chất liệu
+jewelry|n|ˈdʒuːəlri|ˈdʒuːəlri|GIU-ồl-ri|đồ trang sức|The jewelry is displayed in a glass case.|Đồ trang sức được bày trong tủ kính.|Không đếm được: a piece of jewelry. Anh Anh viết jewellery
+fashionable|adj|ˈfæʃnəbl|ˈfæʃnəbl|FE-shần-nờ-bồl|hợp mốt|The street is full of fashionable boutiques.|Con phố đầy cửa hàng thời trang hợp mốt.|fashion (thời trang); trái nghĩa: outdated
+tailor|n, v|ˈteɪlər|ˈteɪlə|TÊI-lờ|thợ may, điều chỉnh cho hợp|The tailor shortened the jacket by two centimeters.|Thợ may cắt ngắn áo khoác hai phân.|Động từ: tailor the course to your needs (thiết kế theo nhu cầu)
+accessory|n|əkˈsesəri|əkˈsesəri|ợk-XE-xờ-ri|phụ kiện|A free phone accessory comes with every order.|Mỗi đơn hàng được tặng một phụ kiện điện thoại.|Số nhiều accessories. Phụ kiện thời trang hoặc máy móc
+# 32|Đồ dùng trong nhà|Around the house
+appliance|n|əˈplaɪəns|əˈplaɪəns|ờ-PLAI-ầnx|thiết bị gia dụng|Every kitchen appliance comes with a two-year guarantee.|Mỗi thiết bị nhà bếp được bảo hành hai năm.|Dễ nhầm: application (đơn), applicant (người nộp đơn)
+faucet|n|ˈfɔːsɪt|ˈfɔːsɪt|FO-xịt|vòi nước|The kitchen faucet has been leaking since Monday.|Vòi nước bếp rỉ từ hôm thứ Hai.|Anh Anh gọi là tap
+drawer|n|drɔːr|drɔː|đro|ngăn kéo|The spare keys are in the top drawer.|Chìa khóa dự phòng ở ngăn kéo trên cùng.|Đọc một âm tiết. A drawer has been left open: câu Part 1 quen thuộc
+shelf|n|ʃelf|ʃelf|seo-ph|cái kệ|The books on the top shelf are for display only.|Sách ở kệ trên cùng chỉ để trưng bày.|Số nhiều shelves; bookshelf (kệ sách)
+carpet|n|ˈkɑːrpɪt|ˈkɑːpɪt|KA-pịt|thảm|The old carpet will be removed on Friday.|Tấm thảm cũ sẽ được gỡ vào thứ Sáu.|rug là thảm nhỏ, carpet thường trải kín sàn
+curtain|n|ˈkɜːrtn|ˈkɜːtn|KƠ-tần|rèm cửa|He closed the curtain to block the sunlight.|Anh ấy kéo rèm để chắn nắng.|draw the curtains (kéo rèm). blinds là mành sáo
+ceiling|n|ˈsiːlɪŋ|ˈsiːlɪŋ|XI-ling|trần nhà|Lights are hanging from the ceiling.|Đèn treo từ trần nhà.|hanging from the ceiling hay có ở Part 1
+broom|n|bruːm|bruːm|brum|cây chổi|A broom is leaning against the wall.|Cây chổi đang dựa vào tường.|sweep the floor with a broom (quét nhà bằng chổi)
+lawn|n|lɔːn|lɔːn|lon|bãi cỏ|A worker is mowing the lawn.|Một công nhân đang cắt cỏ.|mow the lawn (cắt cỏ); lawn mower (máy cắt cỏ)
+fence|n|fens|fens|phenx|hàng rào|A wooden fence surrounds the garden.|Hàng rào gỗ bao quanh khu vườn.|A bicycle is leaning against a fence
+lightbulb|n|ˈlaɪtbʌlb|ˈlaɪtbʌlb|LAI-bâub|bóng đèn|Could you change the lightbulb in the hallway?|Bạn thay bóng đèn ở hành lang được không?|replace a lightbulb. fixture là bộ đèn gắn cố định
+leak|v, n|liːk|liːk|lik|rò rỉ|The pipe under the sink began to leak.|Ống dưới bồn rửa bắt đầu rò rỉ.|a water leak (chỗ rò nước). Dễ nhầm: lick (liếm)
+plumber|n|ˈplʌmər|ˈplʌmə|PLĂM-mờ|thợ sửa ống nước|The plumber will come between nine and noon.|Thợ ống nước sẽ tới từ chín giờ tới trưa.|b câm. plumbing (hệ thống ống nước)
+tidy|adj, v|ˈtaɪdi|ˈtaɪdi|TAI-đi|gọn gàng, dọn gọn|Please keep the break room tidy.|Hãy giữ phòng nghỉ gọn gàng.|tidy up (dọn dẹp). Đồng nghĩa: neat
+household|n, adj|ˈhaʊshoʊld|ˈhaʊshəʊld|HAO-x-hâul|hộ gia đình, dùng trong nhà|The average household uses less water in winter.|Hộ gia đình trung bình dùng ít nước hơn vào mùa đông.|household goods (đồ gia dụng); household name (thương hiệu ai cũng biết)
+# 33|Động từ tả ảnh Part 1|Photo actions
+lean|v|liːn|liːn|lin|dựa, nghiêng|Some ladders lean against the brick wall.|Vài chiếc thang dựa vào tường gạch.|lean against (dựa vào); lean over (cúi người qua)
+reach|v|riːtʃ|riːtʃ|rich|với tay, đạt tới|She can't reach the box on the top shelf.|Cô ấy không với tới chiếc hộp ở kệ trên cùng.|reaching for an item (với lấy). reach an agreement (đạt thỏa thuận)
+stack|v, n|stæk|stæk|xtek|xếp chồng, chồng|Please stack the chairs in the corner.|Hãy xếp chồng ghế vào góc.|a stack of papers; are stacked on the floor. Đồng nghĩa: pile
+kneel|v|niːl|niːl|nil|quỳ gối|The gardener had to kneel beside the flower bed.|Người làm vườn phải quỳ bên luống hoa.|k câm. kneel, knelt; is kneeling down hay có ở Part 1
+sweep|v|swiːp|swiːp|xuip|quét|They sweep the sidewalk every morning.|Họ quét vỉa hè mỗi sáng.|sweep, swept, swept. Dễ nhầm âm: sleep
+wipe|v|waɪp|waɪp|oaip|lau|Remember to wipe the tables after lunch.|Nhớ lau bàn sau bữa trưa.|wipe off, wipe down a counter
+unload|v|ˌʌnˈloʊd|ˌʌnˈləʊd|ăn-LÂUT|dỡ hàng|Two men are helping us unload the truck.|Hai người đàn ông đang giúp chúng tôi dỡ hàng khỏi xe tải.|Trái nghĩa: load. unloading boxes from a truck hay có ở Part 1
+hang|v|hæŋ|hæŋ|heng|treo|Let's hang the picture above the desk.|Mình treo bức tranh phía trên bàn đi.|hang, hung, hung. Pictures are hanging on the wall
+adjust|v|əˈdʒʌst|əˈdʒʌst|ờ-GIẮX(T)|điều chỉnh|You can adjust the height of the chair.|Bạn có thể chỉnh độ cao của ghế.|adjustment (sự điều chỉnh); adjust to (thích nghi với)
+point|v, n|pɔɪnt|pɔɪnt|poin(t)|chỉ tay, điểm|Please point to the item you would like.|Hãy chỉ vào món bạn muốn.|pointing at a map (đang chỉ vào bản đồ) hay có ở Part 1; point out (chỉ ra)
+stroll|v, n|stroʊl|strəʊl|xtrâul|đi dạo|Couples like to stroll along the river at sunset.|Các cặp đôi thích đi dạo ven sông lúc hoàng hôn.|stroll along, take a stroll. Part 1 hay thay cho walk
+exit|v, n|ˈeksɪt|ˈeksɪt|EK-xịt|đi ra, lối ra|Passengers must exit through the rear doors.|Hành khách phải ra bằng cửa sau.|exiting a vehicle (đang ra khỏi xe): câu Part 1. emergency exit (lối thoát hiểm)
+gesture|v, n|ˈdʒestʃər|ˈdʒestʃə|GIÉX-chờ|ra hiệu, cử chỉ|The guide used a gesture to call the group over.|Hướng dẫn viên ra hiệu gọi cả đoàn lại.|is gesturing toward the screen hay có ở Part 1
+greet|v|ɡriːt|ɡriːt|grit|chào đón|Staff members greet every guest at the door.|Nhân viên chào từng khách ở cửa.|greeting (lời chào). Part 1: greeting each other
+face|v, n|feɪs|feɪs|phêix|quay mặt về, đối diện|All of the seats face the stage.|Mọi ghế đều quay về sân khấu.|They are facing each other (đối diện nhau). face a problem (đối mặt vấn đề)
+# 34|Đồ vật và nơi chốn trong ảnh|Photo objects and places
+ladder|n|ˈlædər|ˈlædə|LE-đờ|cái thang|He climbed the ladder to change a lamp.|Anh ấy trèo thang để thay đèn.|climbing a ladder, standing on a ladder: câu Part 1 rất quen
+cart|n|kɑːrt|kɑːt|kat|xe đẩy|A woman is pushing a shopping cart.|Một phụ nữ đang đẩy xe mua hàng.|Anh Anh: trolley. Dễ nhầm: card (thẻ)
+wheelbarrow|n|ˈwiːlbæroʊ|ˈwiːlbærəʊ|UIL-be-râu|xe cút kít|The wheelbarrow is filled with sand.|Chiếc xe cút kít chất đầy cát.|be filled with (chứa đầy). Hay có ở ảnh công trường
+railing|n|ˈreɪlɪŋ|ˈreɪlɪŋ|RÊI-ling|lan can|Some people are leaning on the railing.|Vài người đang tựa vào lan can.|handrail (tay vịn cầu thang)
+staircase|n|ˈsterkeɪs|ˈsteəkeɪs|XTE-kêix|cầu thang|The staircase leads to the second floor.|Cầu thang dẫn lên tầng hai.|lead to (dẫn tới). Đồng nghĩa: stairs, stairway
+pier|n|pɪr|pɪə|pia|cầu tàu|Several boats are tied to the pier.|Vài chiếc thuyền buộc vào cầu tàu.|Đồng nghĩa: dock. Đọc giống peer (người ngang hàng)
+fountain|n|ˈfaʊntn|ˈfaʊntɪn|FAO-tần|đài phun nước|Children are playing near the fountain.|Trẻ em đang chơi gần đài phun nước.|water fountain (vòi nước uống)
+sidewalk|n|ˈsaɪdwɔːk|ˈsaɪdwɔːk|XAIĐ-uốk|vỉa hè|Café tables have been set up on the sidewalk.|Bàn cà phê được kê trên vỉa hè.|Anh Anh: pavement
+potted|adj|ˈpɑːtɪd|ˈpɒtɪd|PO-tịt|trồng trong chậu|Potted plants line both sides of the entrance.|Cây trồng chậu xếp dọc hai bên lối vào.|potted plants là đáp án Part 1 rất hay gặp
+rack|n|ræk|ræk|rek|giá, kệ treo|Coats are hanging on a rack by the door.|Áo khoác treo trên giá cạnh cửa.|bicycle rack (chỗ để xe đạp); clothing rack
+countertop|n|ˈkaʊntərtɑːp|ˈkaʊntətɒp|KAO-tờ-top|mặt quầy, mặt bếp|Fruit has been placed on the countertop.|Trái cây được đặt trên mặt bếp.|counter là quầy; countertop là mặt trên của quầy
+awning|n|ˈɔːnɪŋ|ˈɔːnɪŋ|O-ning|mái hiên bạt|A striped awning covers the shop entrance.|Mái bạt sọc che lối vào cửa hàng.|Từ khó nhưng hay có ở ảnh mặt tiền cửa hàng
+podium|n|ˈpoʊdiəm|ˈpəʊdiəm|PÂU-đi-ầm|bục phát biểu|The speaker is standing behind a podium.|Diễn giả đang đứng sau bục phát biểu.|Đồng nghĩa: lectern
+bench|n|bentʃ|bentʃ|bench|ghế dài|Two men are seated on a park bench.|Hai người đàn ông ngồi trên ghế dài công viên.|be seated on (đang ngồi trên)
+utensil|n|juːˈtensl|juːˈtensl|iu-TEN-xồl|dụng cụ bếp, dao nĩa|Each utensil should be washed by hand.|Mỗi dụng cụ bếp nên được rửa bằng tay.|cooking utensils; eating utensils (dao, nĩa, thìa)
+# 35|Đường phố và công trường|Streets and construction sites
+crane|n|kreɪn|kreɪn|krêin|cần cẩu|A crane is lifting steel beams.|Cần cẩu đang nâng dầm thép.|crane còn nghĩa là con sếu
+pave|v|peɪv|peɪv|pêiv|lát, trải mặt đường|The city will pave the road next month.|Thành phố sẽ trải nhựa con đường tháng sau.|pavement (mặt đường); a paved path
+barrier|n|ˈbæriər|ˈbæriə|BE-ri-ờ|rào chắn, rào cản|A barrier has been set up around the hole.|Rào chắn được dựng quanh cái hố.|language barrier (rào cản ngôn ngữ)
+helmet|n|ˈhelmɪt|ˈhelmɪt|HEO-mịt|mũ bảo hiểm|Workers must wear a helmet at all times.|Công nhân phải luôn đội mũ bảo hiểm.|safety helmet, hard hat (mũ công trường)
+demolish|v|dɪˈmɑːlɪʃ|dɪˈmɒlɪʃ|đi-MO-lịs|phá dỡ|The city plans to demolish the old stadium.|Thành phố định phá dỡ sân vận động cũ.|Đồng nghĩa: tear down. Danh từ: demolition
+excavate|v|ˈekskəveɪt|ˈekskəveɪt|EK-xkờ-vêit|đào, khai quật|The team will excavate the site in spring.|Đội sẽ đào khu đất vào mùa xuân.|excavation (việc đào)
+scaffolding|n|ˈskæfəldɪŋ|ˈskæfəldɪŋ|XKE-phồl-đing|giàn giáo|Scaffolding covers the front of the building.|Giàn giáo che mặt trước tòa nhà.|Không đếm được. Hay có ở ảnh công trường
+brick|n|brɪk|brɪk|brik|gạch|The path is made of red brick.|Lối đi làm bằng gạch đỏ.|a brick wall (bức tường gạch)
+concrete|n, adj|ˈkɑːnkriːt|ˈkɒŋkriːt|KON-krit|bê tông, cụ thể|The concrete needs two days to dry.|Bê tông cần hai ngày để khô.|Tính từ: concrete evidence (bằng chứng cụ thể)
+curb|n|kɜːrb|kɜːb|kơb|lề đường|A taxi is parked at the curb.|Một chiếc taxi đỗ sát lề đường.|Động từ curb: kiềm chế, curb spending (hạn chế chi tiêu)
+crosswalk|n|ˈkrɔːswɔːk|ˈkrɒswɔːk|KROX-uốk|vạch qua đường|Pedestrians are waiting at the crosswalk.|Người đi bộ đang chờ ở vạch qua đường.|cross the street (băng qua đường)
+bridge|n|brɪdʒ|brɪdʒ|brij|cây cầu|The bridge will close for repairs on Sunday.|Cây cầu sẽ đóng để sửa vào Chủ Nhật.|A bridge spans the river (cầu bắc qua sông): câu Part 1
+tow|v|toʊ|təʊ|tâu|kéo xe|The city will tow cars parked in this lane.|Thành phố sẽ kéo xe đỗ ở làn này.|tow truck (xe kéo). Đọc giống toe (ngón chân)
+lane|n|leɪn|leɪn|lêin|làn đường|The left lane is closed until further notice.|Làn trái đóng cho đến khi có thông báo mới.|bike lane (làn xe đạp). until further notice là cụm hay gặp
+excavator|n|ˈekskəveɪtər|ˈekskəveɪtə|EK-xkờ-vêi-tờ|máy xúc|An excavator is digging near the road.|Một chiếc máy xúc đang đào gần đường.|heavy machinery là từ chung thay cho máy xúc, cần cẩu

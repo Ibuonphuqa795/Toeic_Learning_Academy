@@ -1,5 +1,13 @@
 **Mới trong bản này**
 
+- **840 từ vựng, gấp đôi trước**: thêm 28 chủ đề mở rộng như thời tiết, bếp núc, tả ảnh Part 1, pháp luật, y tế, nhà máy. Tiến độ cũ giữ nguyên.
+- **Chạm từ để tra**: chấm bài xong, chạm từ có gạch chấm trong bài đọc hay lời thoại để xem nghĩa và đưa vào lịch ôn.
+- **Cụm đồng nghĩa**: 120 cặp hay đổi cách nói ở Part 7, câu sai được hỏi lại.
+- **Thêm 100 câu Part 5** có giải thích, đủ 300 câu lẻ.
+- **Sửa lỗi**: phòng thi trên iPhone và iPad hiện đủ nút A B C D, học được khi mất mạng, nạp đề Drive ổn định hơn.
+
+**Từ bản 1.3.1**
+
 - **Tự cập nhật nội dung**: có mạng thì ứng dụng tự tải câu hỏi, nhạc và giao diện mới, dùng từ lần mở sau. Cài bản này xong, các lần sau không phải tải lại bộ cài.
 
 **Từ bản 1.3.0**
@@ -10,7 +18,7 @@
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
 - **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
-Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 420 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
+Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 840 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 

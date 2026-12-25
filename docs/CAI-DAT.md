@@ -100,7 +100,7 @@ Muốn giữ tiến độ trước khi gỡ, hãy [chép mã tiến độ](SU-DU
 | **Cảnh 3D chạy chậm, máy nóng** | Bấm nút loa, ở mục **Hình ảnh** chọn **Nhẹ máy** |
 | **Chỉ thấy ảnh tĩnh, không chuyển động** | Card đồ họa không chạy nổi cảnh 3D nên ứng dụng chuyển sang ảnh. Mọi bài học vẫn dùng bình thường |
 | **iPhone, iPad không có tiếng** | Tắt chế độ im lặng, tăng âm lượng, rồi mở lại ứng dụng |
-| **Từ ở ga Hội An đọc giọng lạ hoặc không đọc** | 60 từ này dùng giọng của máy. Vào cài đặt giọng nói của máy và tải thêm giọng tiếng Anh |
+| **Một số từ đọc giọng lạ hoặc không đọc** | 4 chủ đề chính ở ga Hội An, các từ mở rộng và câu trong Cụm đồng nghĩa dùng giọng của máy. Vào cài đặt giọng nói của máy và tải thêm giọng tiếng Anh |
 | **Mất tiến độ** | Kiểm tra xem có đang mở đúng nơi đã học không: ứng dụng, Safari và Chrome lưu riêng. Xóa dữ liệu trình duyệt cũng xóa tiến độ |
 | **Mac không có nút Vẫn mở** | Bấm đúp mở ứng dụng lại một lần, rồi quay lại Quyền riêng tư & Bảo mật |
 | **Mac Intel báo ứng dụng không hỗ trợ** | Bạn đã tải nhầm bản ChipM. Tải lại bản **Mac-Intel** |
