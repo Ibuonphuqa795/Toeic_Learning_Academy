@@ -38,7 +38,7 @@ vehicle|n|VÍ-ơ-kồ|xe cộ, phương tiện|Do not leave your vehicle in fron
 commute|v, n|kờ-MIÚT|đi làm hằng ngày|I commute by train every day.|Tôi đi làm bằng tàu mỗi ngày.|commuter (người đi làm xa)
 parking|n|PÁ-king|chỗ đỗ xe, việc đỗ xe|Free parking is available behind the building.|Có chỗ đỗ xe miễn phí phía sau tòa nhà.|parking lot / garage (bãi đỗ xe)
 pedestrian|n|pờ-ĐÉS-tri-ần|người đi bộ|The new pedestrian bridge opens tomorrow.|Cầu đi bộ mới mở cửa vào ngày mai.|crosswalk (vạch qua đường), sidewalk (vỉa hè)
-intersection|n|IN-tờ-sek-shần|giao lộ, ngã tư|Turn left at the next intersection.|Rẽ trái ở giao lộ kế tiếp.|intersect (giao nhau)
+intersection|n|in-tờ-XEK-shần|giao lộ, ngã tư|Turn left at the next intersection.|Rẽ trái ở giao lộ kế tiếp.|intersect (giao nhau)
 transit|n|TRÉN-zịt|sự vận chuyển, quá cảnh|The package was damaged in transit.|Gói hàng bị hỏng trong lúc vận chuyển.|public transit (giao thông công cộng); in transit (đang vận chuyển)
 congestion|n|kần-JÉS-chần|sự tắc nghẽn|The new road will reduce traffic congestion.|Con đường mới sẽ giảm tắc nghẽn giao thông.|= traffic jam; congested (adj)
 fuel|n|PHIÚ-ồ|nhiên liệu|Small cars use less fuel.|Xe nhỏ tốn ít nhiên liệu hơn.|fuel-efficient (tiết kiệm nhiên liệu)

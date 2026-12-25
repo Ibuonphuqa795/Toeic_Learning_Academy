@@ -160,7 +160,7 @@ taste|n, v|teɪst|teɪst|têixt|vị; nếm|This sauce has a sweet taste.|Nướ
 seasoning|n|ˈsiːznɪŋ|ˈsiːznɪŋ|XI-zờ-ning|gia vị|Add more seasoning if you like.|Thêm gia vị nếu bạn thích.|season cũng là động từ: nêm
 # 95|Nội thất|Furniture
 furniture|n|ˈfɜːrnɪtʃər|ˈfɜːnɪtʃə|PHƠ-ni-chờ|đồ nội thất|The furniture will be delivered tomorrow.|Đồ nội thất sẽ được giao ngày mai.|không đếm được: a piece of furniture
-sofa|n|ˈsoʊfə|ˈsəʊfə|XÂU-phờ|ghế sofa|There are two cushions on the sofa.|Có hai cái gối trên ghế sofa.|gần nghĩa: couch
+sofa|n|ˈsoʊfə|ˈsəʊfə|XÂU-phờ|ghế dài có đệm|There are two cushions on the sofa.|Có hai cái gối trên ghế sofa.|gần nghĩa: couch
 armchair|n|ˈɑːrmtʃer|ˈɑːmtʃeə|AM-che|ghế bành|He is reading in an armchair.|Ông đang đọc sách trên ghế bành.|arm (tay) + chair (ghế)
 desk|n|desk|desk|đexk|bàn làm việc|Her desk is by the window.|Bàn làm việc của cô ở cạnh cửa sổ.|front desk (quầy lễ tân)
 lamp|n|læmp|læmp|lemp|đèn|Please turn off the lamp.|Xin tắt đèn.|desk lamp (đèn bàn)

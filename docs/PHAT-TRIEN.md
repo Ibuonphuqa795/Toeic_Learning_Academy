@@ -29,6 +29,7 @@ node tools/tep.mjs
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/luyen-yeu.js` | Đo kỹ năng yếu và ghép lượt luyện 10 phút |
+| `js/loc-tu.js` | Lọc nhanh từ đã biết. Từ ở hộp nhớ 3 trở lên coi là đã biết, bài học bỏ qua; `l` trong sổ là từ đã hỏi mà chưa biết |
 | `js/nghe-tu.js` | Nghe từ rảnh tay: đọc từ, nghĩa, câu ví dụ nối tiếp |
 | `js/phong-thi.js` | Phòng thi 200 câu soạn sẵn; danh sách đề là `SODE` trong `js/app.js` |
 | `js/de-drive.js` | Đề PDF và audio do người dùng nạp, lưu trong IndexedDB, đọc đáp án bằng OCR |

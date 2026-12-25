@@ -106,7 +106,7 @@ newspaper|n|ˈnuːzpeɪpər|ˈnjuːzpeɪpə|NIU-pêi-pờ|tờ báo|A man is rea
 newsletter|n|ˈnuːzletər|ˈnjuːzletə|NIU-le-tờ|bản tin định kỳ|Sign up for our free newsletter.|Hãy đăng ký nhận bản tin miễn phí.|company newsletter
 reporter|n|rɪˈpɔːrtər|rɪˈpɔːtə|ri-PO-tờ|phóng viên|A reporter called to ask about the merger.|Một phóng viên gọi hỏi về vụ sáp nhập.|gần nghĩa: journalist
 illustration|n|ˌɪləˈstreɪʃn|ˌɪləˈstreɪʃn|i-lờ-XTRÊI-shần|hình minh họa|Each recipe has a color illustration.|Mỗi công thức có hình minh họa màu.|illustrator (họa sĩ minh họa)
-bestseller|n|ˌbestˈselər|ˌbestˈselə|bext-XE-lờ|sách, hàng bán chạy|Her first novel became a bestseller.|Tiểu thuyết đầu tay của cô bán rất chạy.|best-selling (bán chạy)
+bestseller|n|ˌbestˈselər|ˌbestˈselə|bext-XE-lờ|sách, hàng bán chạy|This cookbook has been a bestseller since May.|Cuốn sách nấu ăn này bán chạy từ tháng Năm.|best-selling (bán chạy)
 fiction|n|ˈfɪkʃn|ˈfɪkʃn|PHIC-shần|truyện hư cấu|The fiction section is on the second floor.|Khu truyện hư cấu ở tầng hai.|trái nghĩa: nonfiction
 proofread|v|ˈpruːfriːd|ˈpruːfriːd|PRUP-rit|đọc soát lỗi|Please proofread the brochure before it is printed.|Vui lòng soát lỗi tờ giới thiệu trước khi in.|proofreader (người soát lỗi)
 royalty|n|ˈrɔɪəlti|ˈrɔɪəlti|ROI-ồl-ti|tiền bản quyền|The author earns a royalty on every copy sold.|Tác giả được tiền bản quyền trên mỗi bản bán ra.|số nhiều: royalties
@@ -116,7 +116,7 @@ driver's license|n|ˈdraɪvərz laɪsns|ˈdraɪvəz laɪsns|ĐRAI-vờz lai-xầ
 engine|n|ˈendʒɪn|ˈendʒɪn|EN-jin|động cơ|The mechanic checked the engine twice.|Thợ máy kiểm tra động cơ hai lần.|search engine (công cụ tìm kiếm)
 steering wheel|n|ˈstɪrɪŋ wiːl|ˈstɪərɪŋ wiːl|XTIA-ring wil|vô lăng|Keep both hands on the steering wheel.|Giữ cả hai tay trên vô lăng.|steer (lái)
 windshield|n|ˈwɪndʃiːld|ˈwɪndʃiːld|WIN-shil(đ)|kính chắn gió|A stone cracked the windshield.|Viên đá làm nứt kính chắn gió.|Anh: windscreen
-seat belt|n|ˈsiːt belt|ˈsiːt belt|XIT bel(t)|dây an toàn|Please fasten your seat belt.|Vui lòng thắt dây an toàn.|đi với fasten, wear
+seat belt|n|ˈsiːt belt|ˈsiːt belt|XIT bel(t)|dây an toàn|Everyone in the car must wear a seat belt.|Ai ngồi trong xe cũng phải thắt dây an toàn.|đi với fasten, wear
 trunk|n|trʌŋk|trʌŋk|trăng(k)|cốp xe; thân cây|He is putting a suitcase in the trunk.|Anh đang bỏ va li vào cốp xe.|Anh: boot
 flat tire|n|ˌflæt ˈtaɪər|ˌflæt ˈtaɪə|phlet TAI-ờ|bánh xe xẹp|I'm late because I had a flat tire.|Tôi tới trễ vì xe bị xẹp bánh.|have a flat tire
 headlight|n|ˈhedlaɪt|ˈhedlaɪt|HET-lait|đèn pha|One headlight on the van needs to be replaced.|Một đèn pha của xe van cần thay.|số nhiều: headlights

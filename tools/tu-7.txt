@@ -26,7 +26,7 @@ deduct|v|dɪˈdʌkt|dɪˈdʌkt|đi-ĐẮK(T)|khấu trừ|The bank will deduct t
 lend|v|lend|lend|len(đ)|cho vay, cho mượn|The bank agreed to lend us the money.|Ngân hàng đồng ý cho chúng tôi vay tiền.|lend cho mượn, borrow đi mượn. lend, lent, lent
 sum|n|sʌm|sʌm|xăm|số tiền, tổng|A large sum was donated to the hospital.|Một khoản tiền lớn được tặng cho bệnh viện.|a sum of money. Đọc giống some
 bankrupt|adj|ˈbæŋkrʌpt|ˈbæŋkrʌpt|BENG-krắp(t)|phá sản|The airline went bankrupt last winter.|Hãng bay đã phá sản mùa đông năm ngoái.|go bankrupt; bankruptcy (sự phá sản)
-cash|n, v|kæʃ|kæʃ|kesh|tiền mặt|We accept cash and credit cards.|Chúng tôi nhận tiền mặt và thẻ tín dụng.|cash a check (đổi séc ra tiền mặt); in cash (bằng tiền mặt)
+cash|n, v|kæʃ|kæʃ|kesh|tiền mặt|You get a discount if you pay in cash.|Trả tiền mặt thì được giảm giá.|cash a check (đổi séc ra tiền mặt); in cash (bằng tiền mặt)
 fee|n|fiː|fiː|phi|phí|There is a small fee for late returns.|Trả trễ sẽ mất một khoản phí nhỏ.|entrance fee, registration fee, late fee; free of charge (miễn phí)
 value|n, v|ˈvæljuː|ˈvæljuː|VE-liu|giá trị, coi trọng|The value of the house has doubled.|Giá trị ngôi nhà đã tăng gấp đôi.|valuable (có giá trị); valued customer (khách hàng thân thiết)
 exceed|v|ɪkˈsiːd|ɪkˈsiːd|ik-XIT|vượt quá|Expenses must not exceed two hundred dollars.|Chi phí không được vượt quá hai trăm đô.|exceed expectations (vượt mong đợi); excess (phần dư)

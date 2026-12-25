@@ -24,11 +24,13 @@ const CACH=[0,1,2,4,8,16,32];// số ngày chờ của mỗi hộp nhớ
 export const tu=(b,i)=>D.tu[b+'.'+i];
 export const daHoc=(b,i)=>(tu(b,i)?.b||0)>0;
 // lần đầu học xong: đúng ngay thì vào hộp 2, có sai thì hộp 1
-export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(o.b,sai?1:2);o.h=homNay()+CACH[o.b];if(sai)o.x=(o.x||0)+1;D.tu[k]=o;nhip();luu()}
+export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(o.b,sai?1:2);o.h=homNay()+CACH[o.b];if(sai)o.x=(o.x||0)+1;delete o.l;D.tu[k]=o;nhip();luu()}
+// lọc nhanh: đã biết thì vào hộp 3, hẹn rải từ 4 đến 10 ngày để không dồn về một ngày; chưa biết thì ghi l để lần lọc sau hỏi từ khác trước
+export function loc(b,i,biet){const k=b+'.'+i,o=D.tu[k]||{b:0};if(biet){o.b=Math.max(o.b,3);o.h=homNay()+CACH[3]+Math.floor(Math.random()*7);delete o.l}else o.l=1;D.tu[k]=o;nhip();luu()}
 export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung)o.b=Math.min(6,o.b+1);else{o.b=1;o.x=(o.x||0)+1}o.h=homNay()+CACH[o.b];D.tu[k]=o;nhip();luu()}
 // gặp từ lạ trong bài đọc, đưa thẳng vào lịch ôn từ ngày mai
-export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o.h=homNay()+1;D.tu[k]=o;nhip();luu()}
-export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}
+export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o.h=homNay()+1;delete o.l;D.tu[k]=o;nhip();luu()}
+export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b&&!o.l)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}
 export const denHan=()=>{const n=homNay();return Object.entries(D.tu).filter(([,o])=>o.b>0&&o.h<=n).sort((a,b)=>a[1].b-b[1].b||a[1].h-b[1].h).map(([k])=>k.split('.').map(Number))};
 export const nhip=(n=1)=>{const h=homNay();D.ngay[h]=(D.ngay[h]||0)+n};
 export const chuoi=()=>{let h=homNay(),n=0;if(!D.ngay[h])h--;while(D.ngay[h]){n++;h--}return n};
@@ -47,7 +49,7 @@ const ong=async(u,x)=>new Uint8Array(await new Response(new Blob([u]).stream().p
 export async function maSaoLuu(){const u=new TextEncoder().encode(JSON.stringify(D));try{return'CT1.'+b64(await ong(u,new CompressionStream('deflate-raw')))}catch(e){return'CT0.'+b64(u)}}
 export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!='CT1.'&&l!='CT0.')throw Error('Mã phải bắt đầu bằng CT1 hoặc CT0');let u=un(m.slice(4));if(l=='CT1.')u=await ong(u,new DecompressionStream('deflate-raw'));const o=JSON.parse(new TextDecoder().decode(u));
   const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
-  for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s)};
+  for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s),...(N(v.l)?{l:1}:{})};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
   for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
