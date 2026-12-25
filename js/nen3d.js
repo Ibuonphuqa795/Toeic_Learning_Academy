@@ -82,7 +82,7 @@ export const layLa=k=>k.la??=new La();
 const CAU=new T.IcosahedronGeometry(1,1),CAU0=new T.IcosahedronGeometry(1,0);
 // Một bồng lá tròn quanh (x,y,z); tc là tâm cả tán để ánh sáng ăn khớp giữa các bồng
 export function bong_(k,x,y,z,r,o){const R=o.R,l=layLa(k),t1=o.t1,t2=o.t2,tc=o.tc||V(x,y,z),n=o.sl||20,det=o.det??.8;
-  if(o.loi!==false)k.them(o.tho?CAU0:CAU,t1.map(c=>c*.42),M(x,y,z,0,R()*6,0,r*.7,r*.7*det,r*.7));
+  if(o.loi!==false)k.them(o.tho?CAU0:CAU,t1.map(c=>c*.42),M(x,y,z,0,R()*6,0,r*(o.nh||.7),r*(o.nh||.7)*det,r*(o.nh||.7)));
   for(let i=0;i<n;i++){const fy=1-(i+.5)/n*1.72,fr=sqrt(max(0,1-fy*fy)),a=i*2.39996+R()*.7,dx=cos(a)*fr,dz=sin(a)*fr,q=r*(.74+R()*.3),px=x+dx*q,py=y+fy*q*det,pz=z+dz*q;
     const N=V(dx*.8+(px-tc.x)/(o.rt||r)*.5,fy*.8+.32+(py-tc.y)/(o.rt||r)*.3,dz*.8+(pz-tc.z)/(o.rt||r)*.5).normalize(),s=clamp((fy*.5+.5)*.72+(R()-.35)*.42);
     let c=tron2(t1,t2,s);let oo=o.o??(R()<.5?O.LA:O.LA2);if(o.hoa&&R()<o.tyHoa*(fy>-.2?1:.25)){oo=o.oHoa??O.HOA;c=tron2(mau(o.hoa),mau(o.hoa2||o.hoa),R())}
@@ -96,8 +96,9 @@ export function cay(k,x,y,z,h,r,o={}){const R=o.R||ngau(floor(x*31+z*17)),t1=mau
 export function phuong(k,x,y,z,h,r,o={}){const R=o.R||ngau(floor(x*13+z*29)),t1=mau('#3a5a2a'),t2=mau('#8db04c'),g=V(x,y-.4,z),b=V(x+(R()-.5)*h*.2,y+h*.45,z+(R()-.5)*h*.2),tc=V(b.x,y+h*.6,b.z),n=o.n||9;k.thanh(g,b,r*.07+.08,loang('#6a5546',.2,2),8,r*.055+.04);
   for(let i=0;i<n;i++){const a=i/n*6.28+R()*.5,d=i%3==0?r*.32:r*(.66+R()*.22),p=V(b.x+cos(a)*d,y+h*(i%3==0?.95:.8)+R()*h*.07,b.z+sin(a)*d),m=V(mix(b.x,p.x,.5),mix(b.y,p.y,.72),mix(b.z,p.z,.5));k.thanh(b,m,r*.035+.03,'#6a5546',5,r*.025);k.thanh(m,p,r*.025,'#6a5546',4,r*.012);bong_(k,p.x,p.y,p.z,r*(.36+R()*.1),{R,t1,t2,tc,rt:r,det:.52,sl:o.sl||22,co:.86,hoa:o.hoa||'#ff3d1f',hoa2:o.hoa2||'#ff8a3a',tyHoa:o.ty??.72})}return k}
 // Thông: thân cao, tầng lá kim dẹt
-export function thong(k,x,y,z,h,o={}){const R=o.R||ngau(floor(x*7+z*41)),t1=mau(o.la||'#1f4a38'),t2=mau(o.la2||'#7da05a'),lx=(R()-.5)*h*.1,lz=(R()-.5)*h*.1,at=t=>V(x+lx*t*t,y+h*t,z+lz*t*t),n=o.n||7;k.thanh(at(-.05),at(.5),h*.021+.05,loang('#7a5642',.25,2),7,h*.016+.03);k.thanh(at(.5),at(1),h*.016+.03,'#7a5642',5,.03);
-  for(let i=0;i<n;i++){const t=.44+i/n*.56,a=i*2.4+R(),r=h*(.2-.12*(i/n))*(.85+R()*.4),d=r*.75*(i==n-1?0:1),c=at(t),p=V(c.x+cos(a)*d,c.y+h*.025,c.z+sin(a)*d);if(d)k.thanh(c,p,h*.006+.02,'#6b4a38',4,.02);bong_(k,p.x,p.y,p.z,r,{R,t1,t2,tc:at(.75),rt:h*.3,det:.42,sl:o.sl||16,co:.95,o:O.THONG,lay:.04})}return k}
+export function thong(k,x,y,z,h,o={}){const R=o.R||ngau(floor(x*7+z*41)),t1=mau(o.la||'#1f4a38'),t2=mau(o.la2||'#7da05a'),lx=(R()-.5)*h*.1,lz=(R()-.5)*h*.1,at=t=>V(x+lx*t*t,y+h*t,z+lz*t*t),n=o.n||12;k.thanh(at(-.05),at(.5),h*.019+.05,loang('#8a5f48',.25,2),7,h*.014+.03);k.thanh(at(.5),at(1),h*.014+.03,'#8a5f48',5,.03);
+  // từng cành vươn ngang, chùm lá kim xòe dẹt, giữa các chùm có khoảng trời
+  for(let i=0;i<n;i++){const q=i/(n-1),t=.44+q*.55,a=i*2.4+R()*.8,r=h*(.125-.055*q)*(.85+R()*.4),d=h*(.2-.16*q)*(.7+R()*.5)*(i==n-1?0:1),c=at(t-.05),p=V(c.x+cos(a)*d,c.y+h*(.05+.03*R()),c.z+sin(a)*d);if(d)k.thanh(c,p,h*.006+.02,'#6b4a38',4,.02);bong_(k,p.x,p.y,p.z,r,{R,t1,t2,tc:at(.75),rt:h*.3,det:.4,loi:false,sl:o.sl||16,co:.92,o:O.THONG,lay:.05})}return k}
 // Dừa hoặc cau: thân cong, tàu lá rủ
 export function dua(k,x,y,z,h,o={}){const R=o.R||ngau(floor(x*19+z*23)),l=layLa(k),t1=mau(o.la||'#2f5d34'),t2=mau(o.la2||'#a9c45a'),ng=o.ng??(R()-.5)*h*.35,ngz=(R()-.5)*h*.12,at=t=>V(x+ng*t*t,y+h*t,z+ngz*t*t),r=o.r||h*.36,n=o.n||17;
   for(let i=0;i<7;i++)k.thanh(at(i/7-(i?0:.04)),at((i+1)/7),(.2-.012*i)*(o.to||1),i%2?'#8a7560':'#7a6652',7,(.188-.012*i)*(o.to||1));const T0=at(1);

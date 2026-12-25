@@ -1,6 +1,6 @@
 // Bộ nhớ ngoại tuyến. Trang, mã và dữ liệu: ưu tiên bản mới trên mạng, mất mạng thì dùng bản đã lưu.
 // Âm thanh, ảnh, phông: ưu tiên bản đã lưu. Hai mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-5c2aa4c20a',KHO='kho-81b716863a';
+const LOI='loi-1416ba22e6',KHO='kho-81b716863a';
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil((async()=>{const c=await caches.open(LOI),t=await(await fetch('data/tep.json',{cache:'no-cache'})).json();await Promise.all(t.loi.map(async f=>{const o=nang('/'+f)?await caches.open(KHO):c;if(o!=c&&await o.match(f))return;const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f);await o.put(f,r)}))})())});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(/^(loi|kho)-/.test(k)&&k!=LOI&&k!=KHO)await caches.delete(k);await clients.claim()})()));
