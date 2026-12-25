@@ -40,20 +40,24 @@
 
 Trên iPhone và iPad cầm dọc, mở trang này từ vé ở Ga tàu.
 
+### Luyện đúng chỗ yếu
+
+Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Part 7, riêng Part 5 chia theo loại ngữ pháp) từ các câu đã làm, rồi ghép một lượt khoảng 10 phút từ ba kỹ năng yếu nhất, luôn có cả nghe và đọc. Người mới thì làm **lượt dò** trước để ứng dụng biết chỗ yếu. Bấm **Xem từng kỹ năng** để thấy tỉ lệ đúng của mỗi phần.
+
 ## Ga tàu
 
 <img src="anh/trang-ga.webp" alt="Màn hình ga với vé học, bảy ga và thanh điều hướng" width="760">
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 8 chủ đề, 120 từ: 4 chủ đề từ chính và 4 chủ đề từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 12 chủ đề, 180 từ: 4 chủ đề từ chính và 8 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 840 từ trong 56 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 1.260 từ và cụm từ trong 84 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 

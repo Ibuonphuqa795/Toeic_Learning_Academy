@@ -1,0 +1,224 @@
+# 71|Nhà cửa, nhóm hai|More on buildings
+foundation|n|faʊnˈdeɪʃn|faʊnˈdeɪʃn|phaon-ĐÊI-shần|nền móng; quỹ, tổ chức|Workers poured concrete for the foundation.|Công nhân đổ bê tông làm móng.|a charitable foundation (quỹ từ thiện)
+plumbing|n|ˈplʌmɪŋ|ˈplʌmɪŋ|PLĂ-ming|hệ thống ống nước|The plumbing in this building is very old.|Hệ thống ống nước ở tòa nhà này rất cũ.|b không đọc
+insulation|n|ˌɪnsəˈleɪʃn|ˌɪnsjuˈleɪʃn|in-xờ-LÊI-shần|lớp cách nhiệt|Good insulation lowers heating costs.|Cách nhiệt tốt giúp giảm tiền sưởi.|insulate (cách nhiệt)
+roof|n|ruːf|ruːf|ruph|mái nhà|Workers are repairing the roof.|Công nhân đang sửa mái nhà.|on the roof (trên mái)
+tile|n|taɪl|taɪl|tail|gạch lát, ngói|One tile on the kitchen floor is cracked.|Một viên gạch ở sàn bếp bị nứt.|tiled floor (sàn lát gạch)
+hallway|n|ˈhɔːlweɪ|ˈhɔːlweɪ|HOL-uêi|hành lang|Please do not leave boxes in the hallway.|Xin đừng để thùng ở hành lang.|down the hallway (dọc hành lang)
+basement|n|ˈbeɪsmənt|ˈbeɪsmənt|BÊIX-mần(t)|tầng hầm|Old files are kept in the basement.|Hồ sơ cũ để dưới tầng hầm.|in the basement
+vacant|adj|ˈveɪkənt|ˈveɪkənt|VÊI-kần(t)|bỏ trống|The office next door has been vacant for a year.|Văn phòng bên cạnh bỏ trống một năm rồi.|vacancy (chỗ trống). Trái nghĩa: occupied
+premises|n|ˈpremɪsɪz|ˈpremɪsɪz|PRE-mi-xịz|khuôn viên, cơ sở|Smoking is not allowed on the premises.|Không được hút thuốc trong khuôn viên.|on the premises, luôn ở số nhiều
+realtor|n|ˈriːəltər|ˈriːəltə|RI-ồl-tờ|người môi giới nhà đất|Our realtor showed us four houses.|Người môi giới dẫn chúng tôi xem bốn căn nhà.|Đồng nghĩa: real estate agent
+square foot|n|ˌskwer ˈfʊt|ˌskweə ˈfʊt|xkue PHUT|bộ vuông (0,09 mét vuông)|The rent is two dollars per square foot.|Tiền thuê hai đô một bộ vuông.|Số nhiều: square feet
+renovation|n|ˌrenəˈveɪʃn|ˌrenəˈveɪʃn|re-nờ-VÊI-shần|việc cải tạo|The lobby is closed for renovation.|Sảnh đóng cửa để cải tạo.|under renovation (đang cải tạo)
+entrance|n|ˈentrəns|ˈentrəns|EN-trần(x)|lối vào|Please use the side entrance today.|Hôm nay xin đi lối vào bên hông.|main entrance (cửa chính). Trái nghĩa: exit
+interior|n, adj|ɪnˈtɪriər|ɪnˈtɪəriə|in-TIA-ri-ờ|bên trong|The interior of the café was painted green.|Bên trong quán được sơn xanh.|interior designer (nhà thiết kế nội thất). Trái nghĩa: exterior
+downtown|adv, adj, n|ˌdaʊnˈtaʊn|ˌdaʊnˈtaʊn|đaon-TAON|khu trung tâm|They moved to a bigger office downtown.|Họ dời tới văn phòng lớn hơn ở trung tâm.|go downtown, không dùng to
+# 72|Cây trồng và thiên nhiên|Plants and nature
+harvest|n, v|ˈhɑːrvɪst|ˈhɑːvɪst|HAA-vist|thu hoạch|The apple harvest begins in September.|Mùa thu hoạch táo bắt đầu tháng Chín.|harvest crops (thu hoạch mùa màng)
+crop|n|krɑːp|krɒp|krop|cây trồng, vụ mùa|Rice is the main crop in this area.|Lúa là cây trồng chính vùng này.|grow crops (trồng trọt)
+soil|n|sɔɪl|sɔɪl|xoil|đất trồng|The soil here is good for vegetables.|Đất ở đây hợp trồng rau.|rich soil (đất màu mỡ)
+seed|n|siːd|siːd|xiđ|hạt giống|Plant each seed two centimeters deep.|Gieo mỗi hạt sâu hai xăng-ti-mét.|seeds are sold in packets (hạt bán theo gói)
+greenhouse|n|ˈɡriːnhaʊs|ˈɡriːnhaʊs|GRIN-haox|nhà kính|He is watering plants in a greenhouse.|Anh ấy đang tưới cây trong nhà kính.|Ảnh Part 1 hay có
+orchard|n|ˈɔːrtʃərd|ˈɔːtʃəd|OO-chợđ|vườn cây ăn trái|The orchard produces pears and plums.|Vườn cho lê và mận.|an apple orchard (vườn táo)
+habitat|n|ˈhæbɪtæt|ˈhæbɪtæt|HE-bi-tet|môi trường sống|The wetland is a habitat for rare birds.|Vùng đất ngập nước là nơi sống của chim hiếm.|natural habitat (môi trường sống tự nhiên)
+species|n|ˈspiːʃiːz|ˈspiːʃiːz|XPI-shiz|loài|This species of fish lives only in cold water.|Loài cá này chỉ sống ở nước lạnh.|Số ít và số nhiều viết giống nhau
+endangered|adj|ɪnˈdeɪndʒərd|ɪnˈdeɪndʒəd|in-ĐÊIN-jợđ|có nguy cơ tuyệt chủng|The park protects several endangered animals.|Công viên bảo vệ vài loài vật có nguy cơ tuyệt chủng.|endangered species
+renewable|adj|rɪˈnuːəbl|rɪˈnjuːəbl|ri-NIU-ờ-bồl|tái tạo được; gia hạn được|The town runs on renewable energy.|Thị trấn dùng năng lượng tái tạo.|renewable energy (năng lượng tái tạo)
+irrigation|n|ˌɪrɪˈɡeɪʃn|ˌɪrɪˈɡeɪʃn|i-ri-GÊI-shần|việc tưới tiêu|A new irrigation system saves water.|Hệ thống tưới mới giúp tiết kiệm nước.|irrigate (tưới tiêu)
+litter|n, v|ˈlɪtər|ˈlɪtə|LI-tờ|rác vứt bừa|Volunteers picked up litter on the beach.|Tình nguyện viên nhặt rác trên bãi biển.|Do not litter (không xả rác)
+botanical|adj|bəˈtænɪkl|bəˈtænɪkl|bờ-TE-ni-kồl|thuộc thực vật|The botanical garden opens at nine.|Vườn bách thảo mở cửa lúc chín giờ.|botanical garden (vườn bách thảo)
+trim|v|trɪm|trɪm|trim|cắt tỉa|A gardener is using scissors to trim a bush.|Người làm vườn đang dùng kéo tỉa bụi cây.|trim a budget (cắt bớt ngân sách)
+bloom|v, n|bluːm|bluːm|blum|nở hoa|The cherry trees bloom in April.|Cây anh đào nở hoa vào tháng Tư.|in full bloom (nở rộ)
+# 73|Sức khỏe, nhóm hai|More on health
+headache|n|ˈhedeɪk|ˈhedeɪk|HE-đêik|đau đầu|I have a headache, so I'm going home early.|Tôi đau đầu nên về sớm.|ch đọc là k
+fever|n|ˈfiːvər|ˈfiːvə|PHI-vờ|sốt|Stay home if you have a fever.|Hãy ở nhà nếu bạn bị sốt.|a high fever (sốt cao)
+cough|n, v|kɔːf|kɒf|koph|ho|This medicine should help your cough.|Thuốc này sẽ giúp bạn bớt ho.|gh đọc là ph
+bandage|n|ˈbændɪdʒ|ˈbændɪdʒ|BEN-địj|băng vết thương|Change the bandage every day.|Thay băng mỗi ngày.|put on a bandage
+pill|n|pɪl|pɪl|pil|viên thuốc|Take one pill with food each morning.|Mỗi sáng uống một viên cùng bữa ăn.|Đồng nghĩa: tablet
+therapy|n|ˈθerəpi|ˈθerəpi|THE-rờ-pi|liệu pháp|Physical therapy helped his knee.|Vật lý trị liệu giúp đầu gối anh ấy đỡ hơn.|physical therapy (vật lý trị liệu)
+vision|n|ˈvɪʒn|ˈvɪʒn|VI-zhần|thị lực; tầm nhìn|The clinic offers free vision tests.|Phòng khám kiểm tra mắt miễn phí.|a vision for the future (tầm nhìn tương lai)
+eyeglasses|n|ˈaɪɡlæsɪz|ˈaɪɡlɑːsɪz|AI-gle-xịz|kính mắt|She is trying on eyeglasses.|Cô ấy đang đeo thử kính.|a pair of eyeglasses (một cặp kính)
+hygiene|n|ˈhaɪdʒiːn|ˈhaɪdʒiːn|HAI-jin|vệ sinh|Restaurants must follow strict hygiene rules.|Nhà hàng phải theo quy định vệ sinh nghiêm ngặt.|personal hygiene (vệ sinh cá nhân)
+diet|n|ˈdaɪət|ˈdaɪət|ĐAI-ợt|chế độ ăn|A balanced diet includes fruit and vegetables.|Chế độ ăn cân bằng gồm trái cây và rau.|a balanced diet
+sanitize|v|ˈsænɪtaɪz|ˈsænɪtaɪz|XE-ni-taiz|khử khuẩn|Please sanitize your hands before entering.|Xin khử khuẩn tay trước khi vào.|hand sanitizer (nước rửa tay khô)
+operation|n|ˌɑːpəˈreɪʃn|ˌɒpəˈreɪʃn|o-pờ-RÊI-shần|ca mổ; sự vận hành|The operation took two hours.|Ca mổ kéo dài hai tiếng.|in operation (đang hoạt động)
+exercise|n, v|ˈeksərsaɪz|ˈeksəsaɪz|EK-xờ-xaiz|tập thể dục|Regular exercise improves your mood.|Tập thể dục đều giúp tâm trạng tốt hơn.|get exercise (vận động)
+waiting room|n|ˈweɪtɪŋ ruːm|ˈweɪtɪŋ ruːm|UÊI-ting rum|phòng chờ|Several patients are sitting in the waiting room.|Vài bệnh nhân đang ngồi ở phòng chờ.|Ảnh và hội thoại phòng khám hay có
+medical record|n|ˈmedɪkl ˈrekərd|ˈmedɪkl ˈrekɔːd|ME-đi-kồl RE-kợđ|hồ sơ bệnh án|We need your permission to share your medical record.|Chúng tôi cần bạn cho phép mới chia sẻ hồ sơ bệnh án.|keep records (lưu hồ sơ)
+# 74|Sân khấu và sách|Stage and books
+theater|n|ˈθiːətər|ˈθɪətə|THI-ờ-tờ|nhà hát, rạp|The theater has eight hundred seats.|Nhà hát có tám trăm ghế.|movie theater (rạp phim). Tiếng Anh Anh viết: theatre
+orchestra|n|ˈɔːrkɪstrə|ˈɔːkɪstrə|OO-kịx-trờ|dàn nhạc|The orchestra will play outdoors tonight.|Tối nay dàn nhạc biểu diễn ngoài trời.|ch đọc là k
+playwright|n|ˈpleɪraɪt|ˈpleɪraɪt|PLÊI-rait|nhà viết kịch|The playwright answered questions after the show.|Nhà viết kịch trả lời câu hỏi sau buổi diễn.|Nghề hay hỏi ở Part 4
+rehearsal|n|rɪˈhɜːrsl|rɪˈhɜːsl|ri-HƠ-xồl|buổi diễn tập|The final rehearsal starts at six.|Buổi tập cuối bắt đầu lúc sáu giờ.|rehearse (diễn tập)
+intermission|n|ˌɪntərˈmɪʃn|ˌɪntəˈmɪʃn|in-tờ-MI-shần|giờ nghỉ giữa buổi diễn|Drinks are sold during the intermission.|Đồ uống bán vào giờ nghỉ giữa buổi.|Tiếng Anh Anh: interval
+premiere|n|prɪˈmɪr|ˈpremieə|pri-MIA|buổi ra mắt|The film's premiere was held in Rome.|Buổi ra mắt phim diễn ra ở Rome.|attend a premiere
+box office|n|ˈbɑːks ɔːfɪs|ˈbɒks ɒfɪs|BOX o-phix|quầy bán vé|Tickets can be picked up at the box office.|Vé có thể lấy ở quầy vé.|at the box office
+sculpture|n|ˈskʌlptʃər|ˈskʌlptʃə|XKĂLP-chờ|tác phẩm điêu khắc|A large sculpture stands in the lobby.|Một tác phẩm điêu khắc lớn đặt ở sảnh.|sculptor (nhà điêu khắc)
+portrait|n|ˈpɔːrtrət|ˈpɔːtreɪt|POO-trợt|tranh, ảnh chân dung|A portrait of the founder hangs in the hall.|Chân dung người sáng lập treo ở sảnh.|portrait photographer (người chụp chân dung)
+novel|n, adj|ˈnɑːvl|ˈnɒvl|NO-vồl|tiểu thuyết; mới lạ|Her first novel became a bestseller.|Cuốn tiểu thuyết đầu tay của cô bán rất chạy.|a novel idea (ý tưởng mới lạ)
+biography|n|baɪˈɑːɡrəfi|baɪˈɒɡrəfi|bai-O-grờ-phi|tiểu sử|He is writing a biography of a famous scientist.|Ông ấy đang viết tiểu sử một nhà khoa học nổi tiếng.|autobiography (tự truyện)
+documentary|n|ˌdɑːkjuˈmentri|ˌdɒkjuˈmentri|đo-kiu-MEN-tri|phim tài liệu|The documentary shows how bridges are built.|Phim tài liệu cho thấy cầu được xây ra sao.|a documentary about
+musician|n|mjuˈzɪʃn|mjuˈzɪʃn|miu-ZI-shần|nhạc công, nhạc sĩ|A musician is playing the violin.|Một nhạc công đang chơi vĩ cầm.|Ảnh Part 1: performing outdoors (biểu diễn ngoài trời)
+studio|n|ˈstuːdioʊ|ˈstjuːdiəʊ|XTIU-đi-âu|phòng thu, xưởng vẽ|The interview was recorded in our studio.|Cuộc phỏng vấn được thu ở phòng thu của chúng tôi.|recording studio (phòng thu âm)
+entertainment|n|ˌentərˈteɪnmənt|ˌentəˈteɪnmənt|en-tờ-TÊIN-mần(t)|giải trí|Live entertainment begins at eight.|Chương trình giải trí trực tiếp bắt đầu lúc tám giờ.|entertain guests (tiếp đãi khách)
+# 75|Công nghệ, nhóm hai|More on technology
+laptop|n|ˈlæptɑːp|ˈlæptɒp|LEP-top|máy tính xách tay|Please bring your own laptop to the class.|Xin mang máy tính xách tay của bạn tới lớp.|He is working on a laptop: câu Part 1
+charger|n|ˈtʃɑːrdʒər|ˈtʃɑːdʒə|CHAA-jờ|cục sạc|I left my phone charger at the hotel.|Tôi để quên cục sạc ở khách sạn.|charge a phone (sạc điện thoại)
+battery|n|ˈbætəri|ˈbætəri|BE-tờ-ri|pin|The battery lasts for twelve hours.|Pin dùng được mười hai tiếng.|battery life (thời lượng pin)
+projector|n|prəˈdʒektər|prəˈdʒektə|prờ-JEK-tờ|máy chiếu|The projector in Room 2 is not working.|Máy chiếu ở phòng 2 không chạy.|Dễ nhầm trong Part 2: project
+keyboard|n|ˈkiːbɔːrd|ˈkiːbɔːd|KI-boođ|bàn phím|Her hands are resting on the keyboard.|Hai tay cô đặt trên bàn phím.|type on a keyboard (gõ bàn phím)
+plug|v, n|plʌɡ|plʌɡ|plăg|cắm điện; phích cắm|Make sure you plug in the printer first.|Nhớ cắm điện máy in trước.|plug in (cắm vào); unplug (rút ra)
+monitor|v, n|ˈmɑːnɪtər|ˈmɒnɪtə|MO-ni-tờ|theo dõi; màn hình|Two people monitor the system at night.|Ban đêm có hai người theo dõi hệ thống.|monitor progress (theo dõi tiến độ)
+attachment|n|əˈtætʃmənt|əˈtætʃmənt|ờ-TECH-mần(t)|tệp đính kèm|The price list is in the attachment.|Bảng giá nằm trong tệp đính kèm.|open an attachment; attached is (đính kèm là)
+hardware|n|ˈhɑːrdwer|ˈhɑːdweə|HAAĐ-ue|phần cứng; đồ ngũ kim|The problem is with the hardware, not the software.|Lỗi ở phần cứng, không phải phần mềm.|hardware store (tiệm đồ sửa nhà)
+troubleshoot|v|ˈtrʌblʃuːt|ˈtrʌblʃuːt|TRẮ-bồl-shut|tìm và sửa lỗi|A technician can troubleshoot the problem by phone.|Kỹ thuật viên có thể dò lỗi qua điện thoại.|troubleshooting guide (hướng dẫn sửa lỗi)
+glitch|n|ɡlɪtʃ|ɡlɪtʃ|glịch|trục trặc nhỏ|A glitch caused some orders to be sent twice.|Một trục trặc làm vài đơn bị gửi hai lần.|technical glitch (trục trặc kỹ thuật)
+cable|n|ˈkeɪbl|ˈkeɪbl|KÊI-bồl|dây cáp|The cable is too short to reach the wall.|Dây cáp ngắn quá, không tới tường.|cable television (truyền hình cáp)
+headphones|n|ˈhedfoʊnz|ˈhedfəʊnz|HED-phâunz|tai nghe|A woman is wearing headphones.|Người phụ nữ đang đeo tai nghe.|Luôn ở số nhiều
+digital|adj|ˈdɪdʒɪtl|ˈdɪdʒɪtl|ĐI-ji-tồl|kỹ thuật số|A digital copy will be sent by e-mail.|Bản điện tử sẽ được gửi qua email.|Trái nghĩa: paper copy, hard copy (bản giấy)
+artificial|adj|ˌɑːrtɪˈfɪʃl|ˌɑːtɪˈfɪʃl|aa-ti-PHI-shồl|nhân tạo|The drink contains no artificial colors.|Đồ uống không có màu nhân tạo.|artificial intelligence (trí tuệ nhân tạo). Trái nghĩa: natural
+# 76|Số liệu và nghiên cứu|Data and research
+findings|n|ˈfaɪndɪŋz|ˈfaɪndɪŋz|PHAIN-đingz|kết quả nghiên cứu|The findings were published in a science journal.|Kết quả nghiên cứu được đăng trên tạp chí khoa học.|Thường ở số nhiều. Đồng nghĩa: results
+statistics|n|stəˈtɪstɪks|stəˈtɪstɪks|xtờ-TIS-tikx|số liệu thống kê|Recent statistics show a rise in tourism.|Số liệu gần đây cho thấy du lịch tăng.|according to statistics (theo thống kê)
+conduct|v|kənˈdʌkt|kənˈdʌkt|cần-ĐẮKT|tiến hành|We will conduct a survey next month.|Tháng sau chúng tôi sẽ khảo sát.|conduct a survey, an interview, research
+participant|n|pɑːrˈtɪsɪpənt|pɑːˈtɪsɪpənt|par-TI-xi-pần(t)|người tham gia|Each participant will receive a small gift.|Mỗi người tham gia nhận một món quà nhỏ.|participate in (tham gia)
+percentage|n|pərˈsentɪdʒ|pəˈsentɪdʒ|pờ-XEN-tịj|tỷ lệ phần trăm|A large percentage of customers pay by card.|Phần lớn khách trả bằng thẻ.|percent đi sau con số; percentage đi sau tính từ
+trial|n|ˈtraɪəl|ˈtraɪəl|TRAI-ồl|cuộc thử nghiệm, dùng thử|Sign up for a free thirty-day trial.|Đăng ký dùng thử miễn phí ba mươi ngày.|free trial (dùng thử miễn phí)
+grant|n, v|ɡrænt|ɡrɑːnt|gren(t)|tiền tài trợ; cấp, cho phép|The school won a grant to build a garden.|Trường được tài trợ để làm vườn.|grant permission (cho phép)
+verify|v|ˈverɪfaɪ|ˈverɪfaɪ|VE-ri-phai|xác minh|Please verify your address before we ship the order.|Xin xác minh địa chỉ trước khi chúng tôi gửi hàng.|Đồng nghĩa: confirm, check
+theory|n|ˈθiːəri|ˈθɪəri|THI-ờ-ri|lý thuyết|The experiment supported her theory.|Thí nghiệm ủng hộ lý thuyết của cô.|in theory (trên lý thuyết)
+data|n|ˈdeɪtə|ˈdeɪtə|ĐÊI-tờ|dữ liệu|The data will be collected over two years.|Dữ liệu được thu thập trong hai năm.|collect data (thu thập dữ liệu)
+journal|n|ˈdʒɜːrnl|ˈdʒɜːnl|JƠ-nồl|tạp chí chuyên ngành; nhật ký|The article appeared in a medical journal.|Bài báo đăng trên tạp chí y khoa.|academic journal (tạp chí học thuật)
+breakthrough|n|ˈbreɪkθruː|ˈbreɪkθruː|BRÊIK-thru|bước đột phá|Scientists announced a breakthrough in battery design.|Các nhà khoa học công bố đột phá về thiết kế pin.|a breakthrough in (đột phá về)
+average|n, adj|ˈævərɪdʒ|ˈævərɪdʒ|E-vờ-rịj|trung bình|Deliveries take three days on average.|Giao hàng trung bình mất ba ngày.|on average (tính trung bình)
+chart|n|tʃɑːrt|tʃɑːt|chaat|biểu đồ|She is pointing at a chart.|Cô ấy đang chỉ vào biểu đồ.|flip chart (bảng giấy lật)
+proof|n|pruːf|pruːf|pruph|bằng chứng|Bring proof of purchase if you want a refund.|Mang chứng từ mua hàng nếu muốn hoàn tiền.|proof of purchase (biên lai); proof of identity
+# 77|Trạng từ Part 5, nhóm ba|Even more adverbs
+largely|adv|ˈlɑːrdʒli|ˈlɑːdʒli|LAAJ-li|phần lớn|The delay was largely due to bad weather.|Việc trễ phần lớn do thời tiết xấu.|largely because of. Đồng nghĩa: mostly
+originally|adv|əˈrɪdʒənəli|əˈrɪdʒənəli|ờ-RI-jờ-nờ-li|ban đầu|The building was originally a school.|Tòa nhà ban đầu là trường học.|originally planned for (ban đầu định vào)
+formerly|adv|ˈfɔːrmərli|ˈfɔːməli|PHOO-mờ-li|trước đây|Ms. Shaw was formerly a teacher.|Cô Shaw trước đây là giáo viên.|former (cũ, trước đây). Dễ nhầm: formally
+seldom|adv|ˈseldəm|ˈseldəm|XEL-đầm|hiếm khi|The machine seldom breaks down.|Máy hiếm khi hỏng.|Nghĩa phủ định, không thêm not
+steadily|adv|ˈstedɪli|ˈstedɪli|XTE-đi-li|đều đặn|Sales have grown steadily since June.|Doanh số tăng đều từ tháng Sáu.|Hay đi với grow, rise, increase
+sharply|adv|ˈʃɑːrpli|ˈʃɑːpli|SHAAP-li|mạnh, đột ngột|Prices fell sharply in the spring.|Giá giảm mạnh vào mùa xuân.|Trái nghĩa: slightly, gradually
+slightly|adv|ˈslaɪtli|ˈslaɪtli|XLAIT-li|hơi, một chút|The new model is slightly heavier.|Mẫu mới hơi nặng hơn một chút.|slightly + so sánh hơn
+reasonably|adv|ˈriːznəbli|ˈriːznəbli|RI-zần-nờ-bli|hợp lý, vừa phải|The rooms are clean and reasonably priced.|Phòng sạch và giá hợp lý.|reasonably priced (giá phải chăng)
+extremely|adv|ɪkˈstriːmli|ɪkˈstriːmli|ik-XTRIM-li|cực kỳ|The oven is extremely hot.|Lò cực kỳ nóng.|Đứng trước tính từ, trạng từ
+fully|adv|ˈfʊli|ˈfʊli|PHU-li|hoàn toàn|All tours are fully booked this week.|Tuần này mọi tour đều kín chỗ.|fully booked (kín chỗ); fully equipped (đủ thiết bị)
+separately|adv|ˈseprətli|ˈseprətli|XE-prợt-li|riêng rẽ|Batteries are sold separately.|Pin bán riêng.|sold separately (bán riêng)
+individually|adv|ˌɪndɪˈvɪdʒuəli|ˌɪndɪˈvɪdʒuəli|in-đi-VI-ju-ờ-li|từng cái một, từng người|Each cookie is individually wrapped.|Từng chiếc bánh được gói riêng.|individually wrapped (gói riêng)
+regularly|adv|ˈreɡjələrli|ˈreɡjələli|RE-giu-lờ-li|thường xuyên|Filters should be changed regularly.|Bộ lọc nên được thay thường xuyên.|on a regular basis (đều đặn)
+occasionally|adv|əˈkeɪʒnəli|əˈkeɪʒnəli|ờ-KÊI-zhần-nờ-li|thỉnh thoảng|The manager occasionally works from home.|Quản lý thỉnh thoảng làm ở nhà.|Đồng nghĩa: from time to time
+alike|adv, adj|əˈlaɪk|əˈlaɪk|ờ-LAIK|như nhau, đều|The film is loved by children and adults alike.|Phim được cả trẻ em lẫn người lớn yêu thích.|A and B alike (cả A lẫn B)
+# 78|Tính từ Part 5, nhóm hai|More key adjectives
+beneficial|adj|ˌbenɪˈfɪʃl|ˌbenɪˈfɪʃl|be-ni-PHI-shồl|có lợi|The change was beneficial to both companies.|Thay đổi có lợi cho cả hai công ty.|beneficial to (có lợi cho)
+valuable|adj|ˈvæljuəbl|ˈvæljuəbl|VE-liu-bồl|quý giá|Her advice was extremely valuable.|Lời khuyên của cô cực kỳ quý giá.|valuables (đồ quý giá, danh từ số nhiều)
+comprehensive|adj|ˌkɑːmprɪˈhensɪv|ˌkɒmprɪˈhensɪv|kom-pri-HEN-xiv|toàn diện, đầy đủ|The Web site offers a comprehensive list of hotels.|Trang web có danh sách khách sạn đầy đủ.|comprehensive insurance (bảo hiểm toàn diện)
+adequate|adj|ˈædɪkwət|ˈædɪkwət|E-đi-kuợt|đủ, thỏa đáng|Make sure there is adequate light in the room.|Hãy bảo đảm phòng đủ sáng.|Đồng nghĩa: sufficient, enough
+vital|adj|ˈvaɪtl|ˈvaɪtl|VAI-tồl|sống còn, rất quan trọng|Good communication is vital to the project.|Trao đổi tốt là điều sống còn của dự án.|vital to. Đồng nghĩa: essential, crucial
+mutual|adj|ˈmjuːtʃuəl|ˈmjuːtʃuəl|MIU-chu-ồl|chung, lẫn nhau|The contract ended by mutual agreement.|Hợp đồng kết thúc theo thỏa thuận hai bên.|mutual agreement (thỏa thuận chung)
+outstanding|adj|aʊtˈstændɪŋ|aʊtˈstændɪŋ|aot-XTEN-đing|xuất sắc; chưa thanh toán|He received an award for outstanding service.|Anh nhận giải nhờ phục vụ xuất sắc.|outstanding balance (số tiền còn nợ)
+remarkable|adj|rɪˈmɑːrkəbl|rɪˈmɑːkəbl|ri-MAA-kờ-bồl|đáng chú ý|The team made remarkable progress.|Cả nhóm tiến bộ đáng kể.|remarkably (trạng từ)
+ideal|adj|aɪˈdiːəl|aɪˈdiːəl|ai-ĐI-ồl|lý tưởng|The hall is ideal for small weddings.|Sảnh này lý tưởng cho đám cưới nhỏ.|ideal for (lý tưởng cho)
+familiar|adj|fəˈmɪliər|fəˈmɪliə|phờ-MI-li-ờ|quen thuộc|Are you familiar with this software?|Bạn có quen dùng phần mềm này không?|familiar with (quen với việc gì)
+enthusiastic|adj|ɪnˌθuːziˈæstɪk|ɪnˌθjuːziˈæstɪk|in-thu-zi-ES-tik|nhiệt tình|The new guide is young and enthusiastic.|Hướng dẫn viên mới trẻ và nhiệt tình.|enthusiastic about (hào hứng về)
+skilled|adj|skɪld|skɪld|xkilđ|lành nghề|The company needs skilled workers.|Công ty cần thợ lành nghề.|skilled in, skilled at (giỏi về)
+diverse|adj|daɪˈvɜːrs|daɪˈvɜːs|đai-VỚX|đa dạng|The city has a diverse population.|Thành phố có dân cư đa dạng.|a diverse range of (nhiều loại)
+rewarding|adj|rɪˈwɔːrdɪŋ|rɪˈwɔːdɪŋ|ri-UOO-đing|bổ ích, đáng công|Teaching is a rewarding job.|Dạy học là nghề đáng công sức.|a rewarding career (sự nghiệp ý nghĩa)
+lengthy|adj|ˈleŋθi|ˈleŋθi|LENG-thi|dài, lâu|After a lengthy discussion, they signed the deal.|Sau cuộc bàn bạc dài, họ ký thỏa thuận.|Danh từ: length (chiều dài)
+# 79|Động từ Part 5, nhóm hai|More key verbs
+maintain|v|meɪnˈteɪn|meɪnˈteɪn|mêin-TÊIN|duy trì, bảo dưỡng|It is expensive to maintain an old building.|Bảo dưỡng tòa nhà cũ rất tốn kém.|maintain quality (giữ chất lượng)
+obtain|v|əbˈteɪn|əbˈteɪn|ợb-TÊIN|có được, xin được|You must obtain a permit before you build.|Bạn phải xin giấy phép trước khi xây.|obtain permission. Đồng nghĩa: get
+achieve|v|əˈtʃiːv|əˈtʃiːv|ờ-CHIV|đạt được|We hope to achieve our goal by June.|Chúng tôi mong đạt mục tiêu trước tháng Sáu.|achieve a goal; achievement (thành tựu)
+adapt|v|əˈdæpt|əˈdæpt|ờ-ĐEPT|thích nghi, điều chỉnh|New employees adapt quickly to our system.|Nhân viên mới thích nghi nhanh với hệ thống.|adapt to. Dễ nhầm: adopt (áp dụng)
+enhance|v|ɪnˈhæns|ɪnˈhɑːns|in-HEN(X)|nâng cao|Better lighting will enhance the display.|Ánh sáng tốt hơn sẽ làm gian trưng bày đẹp lên.|Đồng nghĩa: improve
+eliminate|v|ɪˈlɪmɪneɪt|ɪˈlɪmɪneɪt|i-LI-mi-nêit|loại bỏ|The new process will eliminate extra paperwork.|Quy trình mới sẽ bỏ bớt giấy tờ thừa.|Đồng nghĩa: remove, get rid of
+facilitate|v|fəˈsɪlɪteɪt|fəˈsɪlɪteɪt|phờ-XI-li-têit|tạo điều kiện, giúp dễ hơn|The app will facilitate communication between offices.|Ứng dụng giúp các văn phòng trao đổi dễ hơn.|facilitator (người điều phối)
+demonstrate|v|ˈdemənstreɪt|ˈdemənstreɪt|ĐE-mần-xtrêit|trình bày cách làm, chứng tỏ|Mr. Lee will demonstrate how to use the oven.|Ông Lee sẽ hướng dẫn cách dùng lò.|demonstration (buổi trình diễn)
+inspire|v|ɪnˈspaɪər|ɪnˈspaɪə|in-XPAI-ờ|truyền cảm hứng|Her story will inspire young artists.|Câu chuyện của cô sẽ truyền cảm hứng cho họa sĩ trẻ.|be inspired by (lấy cảm hứng từ)
+investigate|v|ɪnˈvestɪɡeɪt|ɪnˈvestɪɡeɪt|in-VES-ti-gêit|điều tra, tìm hiểu|We will investigate the cause of the error.|Chúng tôi sẽ tìm nguyên nhân lỗi.|Đồng nghĩa: look into
+pursue|v|pərˈsuː|pəˈsjuː|pờ-XU|theo đuổi|He left to pursue a career in music.|Anh nghỉ để theo đuổi sự nghiệp âm nhạc.|pursue a career (theo đuổi nghề)
+restore|v|rɪˈstɔːr|rɪˈstɔː|ri-XTO|khôi phục|Power was cut, but crews will restore it tonight.|Điện bị cắt, nhưng tối nay đội thợ sẽ khôi phục.|restore a painting (phục chế tranh)
+revise|v|rɪˈvaɪz|rɪˈvaɪz|ri-VAIZ|sửa lại|Please revise the report and send it again.|Hãy sửa báo cáo rồi gửi lại.|a revised schedule (lịch đã sửa)
+supervise|v|ˈsuːpərvaɪz|ˈsuːpəvaɪz|XU-pờ-vaiz|giám sát|Ms. Ortiz will supervise the interns.|Cô Ortiz sẽ giám sát thực tập sinh.|supervision (sự giám sát). Đồng nghĩa: oversee
+undergo|v|ˌʌndərˈɡoʊ|ˌʌndəˈɡəʊ|ăn-đờ-GÂU|trải qua|The bridge will undergo repairs this summer.|Mùa hè này cây cầu sẽ được sửa chữa.|undergo training, undergo changes; quá khứ: underwent
+# 80|Cụm động từ, nhóm hai|More phrasal verbs
+call off|v|ˌkɔːl ˈɔːf|ˌkɔːl ˈɒf|kol OF|hủy bỏ|They had to call off the picnic.|Họ phải hủy buổi dã ngoại.|Đồng nghĩa: cancel
+set aside|v|ˌset əˈsaɪd|ˌset əˈsaɪd|xet ờ-XAIĐ|để dành|Set aside an hour for the inspection.|Hãy để dành một tiếng cho buổi kiểm tra.|Đồng nghĩa: reserve
+cut back on|v|ˌkʌt ˈbæk ɑːn|ˌkʌt ˈbæk ɒn|kăt BEK on|cắt giảm|We need to cut back on travel expenses.|Mình cần cắt giảm chi phí đi lại.|Đồng nghĩa: reduce
+come up with|v|ˌkʌm ˈʌp wɪð|ˌkʌm ˈʌp wɪð|kăm ẮP uyth|nghĩ ra|Who can come up with a better title?|Ai nghĩ ra tiêu đề hay hơn không?|come up with an idea, a solution
+deal with|v|ˈdiːl wɪð|ˈdiːl wɪð|ĐIL uyth|xử lý, giải quyết|The front desk will deal with your request.|Quầy lễ tân sẽ xử lý yêu cầu của bạn.|Đồng nghĩa: handle
+fall behind|v|ˌfɔːl bɪˈhaɪnd|ˌfɔːl bɪˈhaɪnd|phol bi-HAINĐ|bị chậm, tụt lại|If we fall behind, we will need more staff.|Nếu bị chậm, mình sẽ cần thêm người.|fall behind schedule (chậm tiến độ)
+go over|v|ˌɡoʊ ˈoʊvər|ˌɡəʊ ˈəʊvə|gâu ÂU-vờ|xem kỹ lại|Let's go over the numbers before the meeting.|Mình xem lại số liệu trước buổi họp nhé.|Đồng nghĩa: review
+keep up with|v|ˌkiːp ˈʌp wɪð|ˌkiːp ˈʌp wɪð|kip ẮP uyth|theo kịp|The factory cannot keep up with demand.|Nhà máy không theo kịp nhu cầu.|keep up with the news (theo dõi tin tức)
+lay off|v|ˌleɪ ˈɔːf|ˌleɪ ˈɒf|lêi OF|cho nghỉ việc|The company does not plan to lay off anyone.|Công ty không định cho ai nghỉ việc.|layoff (đợt cắt giảm). Khác fire: không do lỗi nhân viên
+look forward to|v|ˌlʊk ˈfɔːrwərd tə|ˌlʊk ˈfɔːwəd tə|luk PHOO-uợđ tờ|mong chờ|We look forward to working with you.|Chúng tôi mong được làm việc với bạn.|look forward to + V-ing hoặc danh từ
+make up for|v|ˌmeɪk ˈʌp fər|ˌmeɪk ˈʌp fə|mêik ẮP phờ|bù lại|They gave us a coupon to make up for the mistake.|Họ tặng phiếu giảm giá để bù cho lỗi.|Đồng nghĩa: compensate for
+point out|v|ˌpɔɪnt ˈaʊt|ˌpɔɪnt ˈaʊt|point AOT|chỉ ra|I would like to point out one small error.|Tôi muốn chỉ ra một lỗi nhỏ.|point out that + mệnh đề
+break down|v|ˌbreɪk ˈdaʊn|ˌbreɪk ˈdaʊn|brêik ĐAON|hỏng máy; chia nhỏ|Old buses often break down in winter.|Xe buýt cũ hay hỏng vào mùa đông.|breakdown (sự hỏng; bảng phân tích)
+turn in|v|ˌtɜːrn ˈɪn|ˌtɜːn ˈɪn|tơn IN|nộp|Please turn in your time sheet today.|Xin nộp bảng chấm công hôm nay.|Đồng nghĩa: submit, hand in
+wrap up|v|ˌræp ˈʌp|ˌræp ˈʌp|rep ẮP|kết thúc|Let's wrap up the meeting by four.|Mình kết thúc họp trước bốn giờ nhé.|Đồng nghĩa: finish, conclude
+# 81|Cụm giới từ, nhóm hai|More phrases
+on schedule|adv|ɑːn ˈskedʒuːl|ɒn ˈʃedjuːl|on XKE-jul|đúng tiến độ|Construction is on schedule.|Việc xây dựng đúng tiến độ.|ahead of schedule (sớm); behind schedule (trễ)
+ahead of schedule|adv|əˌhed əv ˈskedʒuːl|əˌhed əv ˈʃedjuːl|ờ-HEĐ ợv xke-jul|sớm hơn dự định|The bridge opened ahead of schedule.|Cây cầu thông xe sớm hơn dự định.|Hay thay cho: earlier than planned
+under construction|adv|ˌʌndər kənˈstrʌkʃn|ˌʌndə kənˈstrʌkʃn|ăn-đờ cần-XTRẮK-shần|đang xây dựng|The new wing is under construction.|Khu nhà mới đang xây dựng.|Part 1: a building is under construction
+out of order|adv|ˌaʊt əv ˈɔːrdər|ˌaʊt əv ˈɔːdə|aot ợv OO-đờ|bị hỏng|The elevator is out of order.|Thang máy bị hỏng.|Dùng cho máy móc công cộng
+at no cost|adv|ət ˌnoʊ ˈkɔːst|ət ˌnəʊ ˈkɒst|ợt nâu KOST|không tốn tiền|We will repair the phone at no cost.|Chúng tôi sẽ sửa điện thoại miễn phí.|Đồng nghĩa: free of charge
+by mistake|adv|baɪ mɪˈsteɪk|baɪ mɪˈsteɪk|bai mi-XTÊIK|do nhầm lẫn|I took your umbrella by mistake.|Tôi cầm nhầm dù của bạn.|Trái nghĩa: on purpose (cố ý)
+in response to|prep|ɪn rɪˈspɑːns tə|ɪn rɪˈspɒns tə|in ri-XPONX tờ|để đáp lại|I am writing in response to your advertisement.|Tôi viết để đáp lại quảng cáo của quý công ty.|Câu mở đầu thư xin việc hay gặp
+on display|adv|ɑːn dɪˈspleɪ|ɒn dɪˈspleɪ|on đi-XPLÊI|đang trưng bày|Several paintings are on display.|Vài bức tranh đang được trưng bày.|Part 1: items are on display
+for sale|adv|fər ˈseɪl|fə ˈseɪl|phờ XÊIL|được rao bán|The house next door is for sale.|Căn nhà bên cạnh đang rao bán.|Khác on sale (đang giảm giá)
+on duty|adv|ɑːn ˈduːti|ɒn ˈdjuːti|on ĐIU-ti|đang trong ca trực|Two nurses are on duty tonight.|Tối nay có hai y tá trực.|Trái nghĩa: off duty (hết ca)
+in honor of|prep|ɪn ˈɑːnər əv|ɪn ˈɒnər əv|in O-nờ ợv|để vinh danh|A dinner was held in honor of the retiring director.|Bữa tối được tổ chức để vinh danh giám đốc sắp nghỉ hưu.|h không đọc
+in addition to|prep|ɪn əˈdɪʃn tə|ɪn əˈdɪʃn tə|in ờ-ĐI-shần tờ|ngoài ra còn, thêm vào|In addition to English, she speaks Korean.|Ngoài tiếng Anh, cô ấy nói tiếng Hàn.|in addition to + danh từ, V-ing. Khác in addition (đứng một mình)
+with regard to|prep|wɪð rɪˈɡɑːrd tə|wɪð rɪˈɡɑːd tə|uyth ri-GAAĐ tờ|về việc|I have a question with regard to my bill.|Tôi có thắc mắc về hóa đơn của mình.|Đồng nghĩa: regarding, concerning, about
+under warranty|adv|ˌʌndər ˈwɔːrənti|ˌʌndə ˈwɒrənti|ăn-đờ UO-rần-ti|còn bảo hành|The washing machine is still under warranty.|Máy giặt vẫn còn bảo hành.|be covered by a warranty (được bảo hành)
+at your convenience|adv|ət jər kənˈviːniəns|ət jə kənˈviːniəns|ợt iờ cần-VI-ni-ần(x)|khi nào tiện cho bạn|Please call me back at your convenience.|Khi nào tiện, xin gọi lại cho tôi.|at your earliest convenience (sớm nhất có thể)
+# 82|Động từ đi với danh từ|Verb and noun pairs
+place an order|v|ˌpleɪs ən ˈɔːrdər|ˌpleɪs ən ˈɔːdə|plêix ần OO-đờ|đặt hàng|You can place an order by phone or online.|Bạn có thể đặt hàng qua điện thoại hoặc trên mạng.|Không nói make an order
+meet a deadline|v|ˌmiːt ə ˈdedlaɪn|ˌmiːt ə ˈdedlaɪn|mit ờ ĐED-lain|kịp thời hạn|We worked late to meet a deadline.|Chúng tôi làm muộn để kịp thời hạn.|Trái nghĩa: miss a deadline (trễ hạn)
+take effect|v|ˌteɪk ɪˈfekt|ˌteɪk ɪˈfekt|têik i-PHEKT|bắt đầu có hiệu lực|The new rules take effect on Monday.|Quy định mới có hiệu lực từ thứ Hai.|Đồng nghĩa: go into effect
+take place|v|ˌteɪk ˈpleɪs|ˌteɪk ˈpleɪs|têik PLÊIX|diễn ra|The ceremony will take place outdoors.|Buổi lễ diễn ra ngoài trời.|Không dùng bị động. Đồng nghĩa: be held
+make sure|v|ˌmeɪk ˈʃʊr|ˌmeɪk ˈʃʊə|mêik SHUA|bảo đảm|Please make sure the lights are off.|Hãy bảo đảm đèn đã tắt.|make sure that + mệnh đề; make sure to + V
+make an effort|v|ˌmeɪk ən ˈefərt|ˌmeɪk ən ˈefət|mêik ần E-phợt|cố gắng|We make an effort to answer every e-mail.|Chúng tôi cố gắng trả lời mọi email.|in an effort to (nhằm cố gắng)
+take into account|v|ˌteɪk ˌɪntu əˈkaʊnt|ˌteɪk ˌɪntu əˈkaʊnt|têik in-tu ờ-KAON(T)|tính tới, cân nhắc|You should take into account the cost of travel.|Bạn nên tính cả chi phí đi lại.|Đồng nghĩa: consider
+give a presentation|v|ˌɡɪv ə ˌpriːzenˈteɪʃn|ˌɡɪv ə ˌpreznˈteɪʃn|giv ờ pre-zần-TÊI-shần|thuyết trình|Ms. Park will give a presentation on safety.|Cô Park sẽ thuyết trình về an toàn.|Cũng nói: make a presentation
+pay attention to|v|ˌpeɪ əˈtenʃn tə|ˌpeɪ əˈtenʃn tə|pêi ờ-TEN-shần tờ|chú ý tới|Pay attention to the signs along the trail.|Chú ý các biển báo dọc đường mòn.|draw attention to (làm mọi người chú ý)
+play a role|v|ˌpleɪ ə ˈroʊl|ˌpleɪ ə ˈrəʊl|plêi ờ RÂUL|đóng vai trò|Volunteers play a role in every event.|Tình nguyện viên có vai trò trong mọi sự kiện.|play an important role in (đóng vai trò quan trọng)
+run a business|v|ˌrʌn ə ˈbɪznəs|ˌrʌn ə ˈbɪznəs|răn ờ BIZ-nợx|điều hành việc kinh doanh|It is not easy to run a business alone.|Một mình điều hành việc kinh doanh không dễ.|run nghĩa điều hành: run a shop, run a workshop
+raise funds|v|ˌreɪz ˈfʌndz|ˌreɪz ˈfʌndz|rêiz PHĂN(Đ)Z|gây quỹ|The concert will raise funds for the school.|Buổi hòa nhạc sẽ gây quỹ cho trường.|fundraising (việc gây quỹ)
+reach an agreement|v|ˌriːtʃ ən əˈɡriːmənt|ˌriːtʃ ən əˈɡriːmənt|rich ần ờ-GRI-mần(t)|đạt thỏa thuận|The two sides hope to reach an agreement soon.|Hai bên mong sớm đạt thỏa thuận.|come to an agreement cũng được
+take advantage of|v|ˌteɪk ədˈvæntɪdʒ əv|ˌteɪk ədˈvɑːntɪdʒ əv|têik ợđ-VEN-tịj ợv|tận dụng|Take advantage of our summer sale.|Hãy tận dụng đợt giảm giá mùa hè.|Câu quảng cáo Part 4 hay gặp
+keep in mind|v|ˌkiːp ɪn ˈmaɪnd|ˌkiːp ɪn ˈmaɪnd|kip in MAINĐ|ghi nhớ, lưu ý|Keep in mind that the store closes early today.|Nhớ là hôm nay cửa hàng đóng sớm.|keep in mind that + mệnh đề
+# 83|Danh từ Part 5, nhóm hai|More key nouns
+completion|n|kəmˈpliːʃn|kəmˈpliːʃn|cầm-PLI-shần|sự hoàn thành|You will be paid upon completion of the work.|Bạn được trả tiền khi hoàn thành công việc.|upon completion of (khi hoàn thành)
+expansion|n|ɪkˈspænʃn|ɪkˈspænʃn|ik-XPEN-shần|sự mở rộng|The expansion will create fifty jobs.|Việc mở rộng sẽ tạo năm mươi việc làm.|expand (động từ); expansive (rộng lớn)
+availability|n|əˌveɪləˈbɪləti|əˌveɪləˈbɪləti|ờ-vêi-lờ-BI-lờ-ti|sự có sẵn, lịch rảnh|Please tell us your availability for next week.|Xin cho biết tuần sau bạn rảnh lúc nào.|subject to availability (tùy còn hàng, còn chỗ)
+reliability|n|rɪˌlaɪəˈbɪləti|rɪˌlaɪəˈbɪləti|ri-lai-ờ-BI-lờ-ti|độ tin cậy|The car is known for its reliability.|Chiếc xe nổi tiếng bền và đáng tin.|reliable (tính từ); rely on (dựa vào)
+efficiency|n|ɪˈfɪʃnsi|ɪˈfɪʃnsi|i-PHI-shần-xi|hiệu suất|The new lights improve energy efficiency.|Đèn mới giúp tiết kiệm năng lượng hơn.|energy efficiency (hiệu quả năng lượng)
+preference|n|ˈprefrəns|ˈprefrəns|PRE-phrần(x)|sự ưa thích|Let us know your seating preference.|Cho chúng tôi biết bạn thích ngồi chỗ nào.|a preference for (thích cái gì hơn)
+assessment|n|əˈsesmənt|əˈsesmənt|ờ-XEX-mần(t)|sự đánh giá|The assessment of the damage took a week.|Việc đánh giá thiệt hại mất một tuần.|assess (đánh giá). Đồng nghĩa: evaluation
+comparison|n|kəmˈpærɪsn|kəmˈpærɪsn|cầm-PE-ri-xần|sự so sánh|The chart shows a comparison of three phones.|Bảng cho thấy so sánh ba mẫu điện thoại.|in comparison with (so với)
+negotiation|n|nɪˌɡoʊʃiˈeɪʃn|nɪˌɡəʊʃiˈeɪʃn|ni-gâu-shi-ÊI-shần|cuộc thương lượng|After a long negotiation, the price was lowered.|Sau cuộc thương lượng dài, giá được giảm.|negotiate (động từ); negotiator (người đàm phán)
+occupation|n|ˌɑːkjuˈpeɪʃn|ˌɒkjuˈpeɪʃn|o-kiu-PÊI-shần|nghề nghiệp|Please write your occupation on the form.|Xin ghi nghề nghiệp vào đơn.|Đồng nghĩa: job, profession
+participation|n|pɑːrˌtɪsɪˈpeɪʃn|pɑːˌtɪsɪˈpeɪʃn|par-ti-xi-PÊI-shần|sự tham gia|Thank you for your participation in the survey.|Cảm ơn bạn đã tham gia khảo sát.|participation in (tham gia vào)
+recognition|n|ˌrekəɡˈnɪʃn|ˌrekəɡˈnɪʃn|re-kợg-NI-shần|sự công nhận|She was given an award in recognition of her work.|Cô được trao giải để ghi nhận công việc của mình.|in recognition of (để ghi nhận)
+satisfaction|n|ˌsætɪsˈfækʃn|ˌsætɪsˈfækʃn|xe-tis-PHEK-shần|sự hài lòng|Customer satisfaction is our first goal.|Khách hài lòng là mục tiêu đầu tiên của chúng tôi.|customer satisfaction (sự hài lòng của khách)
+ability|n|əˈbɪləti|əˈbɪləti|ờ-BI-lờ-ti|khả năng|The job requires the ability to work in a team.|Công việc cần khả năng làm việc nhóm.|ability to + V. Đồng nghĩa: capability
+enthusiasm|n|ɪnˈθuːziæzəm|ɪnˈθjuːziæzəm|in-THU-zi-e-zầm|sự nhiệt tình|The audience clapped with enthusiasm.|Khán giả vỗ tay nhiệt tình.|enthusiasm for (nhiệt tình với)
+# 84|Tả ảnh Part 1, nhóm hai|More photo descriptions
+queue|n, v|kjuː|kjuː|kiu|hàng người chờ|People are standing in a queue.|Mọi người đang đứng xếp hàng.|Tiếng Anh Mỹ hay nói: line
+cyclist|n|ˈsaɪklɪst|ˈsaɪklɪst|XAIK-list|người đi xe đạp|A cyclist is riding along the river.|Một người đạp xe dọc bờ sông.|Part 1 dùng cyclist thay cho a man on a bike
+lamppost|n|ˈlæmppoʊst|ˈlæmppəʊst|LEMP-pâust|cột đèn|A bicycle is chained to a lamppost.|Chiếc xe đạp bị khóa vào cột đèn.|Cũng nói: streetlight (đèn đường)
+basket|n|ˈbæskɪt|ˈbɑːskɪt|BES-kịt|cái giỏ|The basket is filled with apples.|Giỏ đầy táo.|be filled with (đầy cái gì)
+umbrella|n|ʌmˈbrelə|ʌmˈbrelə|ăm-BRE-lờ|cây dù|Tables are shaded by an umbrella.|Bàn được che bằng dù.|patio umbrella (dù che ngoài sân)
+cushion|n|ˈkʊʃn|ˈkʊʃn|KU-shần|gối tựa, nệm ngồi|A cushion has been placed on each chair.|Mỗi ghế được đặt một chiếc nệm.|Hay có trong ảnh phòng khách
+doorway|n|ˈdɔːrweɪ|ˈdɔːweɪ|ĐO-uêi|khung cửa, lối cửa|A man is standing in the doorway.|Người đàn ông đang đứng ở cửa.|in the doorway (ngay ở cửa)
+overlook|v|ˌoʊvərˈlʊk|ˌəʊvəˈlʊk|âu-vờ-LUK|nhìn xuống; bỏ sót|The balconies overlook a garden.|Các ban công nhìn xuống khu vườn.|overlook a mistake (bỏ sót lỗi)
+prop|v|prɑːp|prɒp|prop|dựng tựa, chống|Please prop the door open while we move the boxes.|Hãy chống cửa mở trong lúc chuyển thùng.|be propped against a wall (được dựng tựa vào tường)
+line up|v|ˌlaɪn ˈʌp|ˌlaɪn ˈʌp|lain ẮP|xếp thành hàng|Customers line up before the store opens.|Khách xếp hàng trước khi cửa hàng mở.|be lined up (được xếp thành hàng)
+water|v, n|ˈwɔːtər|ˈwɔːtə|UOO-tờ|tưới nước|She is bending down to water the plants.|Cô ấy đang cúi xuống tưới cây.|Động từ: watering the plants
+rake|v, n|reɪk|reɪk|rêik|cào; cái cào|Two workers rake leaves in the park.|Hai công nhân cào lá trong công viên.|raking leaves (đang cào lá)
+mow|v|moʊ|məʊ|mâu|cắt cỏ|Someone comes to mow the lawn every Friday.|Thứ Sáu nào cũng có người tới cắt cỏ.|mowing the lawn (đang cắt cỏ)
+fold|v|foʊld|fəʊld|phâulđ|gấp lại|A clerk is about to fold some shirts.|Nhân viên sắp gấp vài cái áo.|with arms folded (khoanh tay)
+reflect|v|rɪˈflekt|rɪˈflekt|ri-PHLEKT|phản chiếu; thể hiện|The buildings reflect in the calm water.|Các tòa nhà in bóng xuống mặt nước lặng.|be reflected in the water (in bóng dưới nước)

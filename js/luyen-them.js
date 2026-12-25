@@ -3,7 +3,7 @@ export function luyenThem(c){const{$,$$,e,ic,K,bang,bao,tron,day,w,loaT,giong,nu
 /* ---------- tra từ ---------- */
 let re=null,dang=null,yDau=0;
 // từ có nghĩa trong kho khác hẳn nghĩa thường gặp trong bài (thirty minutes, I'm fine, due to) thì không gạch, kẻo tra ra nghĩa sai
-const BO=new Set(['minutes','forward','fine','resume','due','face','sharp','produce']);
+const BO=new Set(['minutes','forward','fine','resume','due','face','sharp','produce','water']);
 const bangTu=new Map();
 // các dạng hay gặp của một từ: số nhiều, -s, -ed, -ing
 const bienThe=(t,pos)=>{const r=[],v=/\bv\b/.test(pos),n=/\bn\b/.test(pos);if(!v&&!n)return r;const y=/[^aeiou]y$/.test(t),es=/(s|x|z|ch|sh)$/.test(t);r.push(y?t.slice(0,-1)+'ies':t+(es?'es':'s'));
@@ -12,7 +12,7 @@ function lapBang(){const TU=c.TU();const cum=[];for(const t of TU)t.w.forEach((x
   for(const t of TU)t.w.forEach((x,i)=>{const s=x[0].toLowerCase();if(!/ /.test(s)&&!BO.has(s))for(const d of bienThe(s,x[1]))if(!bangTu.has(d))bangTu.set(d,[t.id,i])});
   re=new RegExp("<[^>]+>|&[#\\w]+;|"+cum.sort((a,b)=>b.length-a.length).map(s=>'\\b'+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b').join('|')+"|[A-Za-z][A-Za-z-]*",'gi')}
 // nhận HTML đã thoát ký tự, gạch chân những từ có trong kho từ vựng; mỗi từ chỉ gạch một lần trong một đoạn
-const gach=h=>{if(!re)lapBang();const co=new Set();return h.replace(re,s=>{const v=s[0]=='<'||s[0]=='&'?null:bangTu.get(s.toLowerCase());if(!v||co.has(v+''))return s;co.add(v+'');return`<button class="tra" data-a="tra" data-b="${v[0]}" data-i="${v[1]}">${s}</button>`})};
+const gach=h=>{if(!re)lapBang();const co=new Set();return h.replace(re,(s,vt)=>{const v=s[0]=='<'||s[0]=='&'||/^[A-Z][a-z]+$/.test(s)&&!/(^|[.!?:>“"‘]\s*)$/.test(h.slice(Math.max(0,vt-3),vt))/* chữ hoa giữa câu là tên riêng */?null:bangTu.get(s.toLowerCase());if(!v||co.has(v+''))return s;co.add(v+'');return`<button class="tra" data-a="tra" data-b="${v[0]}" data-i="${v[1]}">${s}</button>`})};
 const dong=()=>{$('#tratu')?.remove();dang?.classList.remove('c');dang=null};
 function tra(n){const b=+n.dataset.b,i=+n.dataset.i,x=w(b,i),lai=dang==n;dong();if(lai)return;dang=n;yDau=n.getBoundingClientRect().top;n.classList.add('c');const o=K.tu(b,i),h=o?.b?o.h-K.homNay():0,d=document.createElement('div');d.id='tratu';d.setAttribute('role','dialog');d.setAttribute('aria-label','Nghĩa của '+x.en);
   d.innerHTML=`<div class="tudau"><div><b class="tt" lang="en">${e(x.en)}</b> <span class="ipa">/${e(giong()?x.uk:x.us)}/</span><p>${e(x.vi)} <span class="loai">(${loaiVi(x.pos)})</span></p></div>${loaT(b,i,giong(),'Nghe '+x.en)}${nutSao(b,i)}<button class="tron" data-a="dongtra" aria-label="Đóng">${ic('sair')}</button></div>

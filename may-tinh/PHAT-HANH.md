@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **1.260 từ và cụm từ**: thêm 28 chủ đề như sân bay, tài chính, hợp đồng, cụm động từ, động từ đi với danh từ, trạng từ Part 5. Tiến độ cũ giữ nguyên.
+- **Luyện đúng chỗ yếu**: ứng dụng đo 13 kỹ năng, tự ghép một lượt khoảng 10 phút từ phần yếu nhất.
+- **Sửa lỗi**: nghe xong câu 100 không còn nhảy ngược về câu 71.
+
+**Từ bản 1.5.0**
+
 - **Đề thi 4, thêm 200 câu mới**: đủ Part 1 đến Part 7, có dịch và lý do cho từng đáp án, làm được ngay trong ứng dụng.
 - **Bài nghe bằng giọng của máy**: đề mới được đọc bằng giọng Anh, Mỹ có sẵn trên máy, vẫn dừng, tua, nghe lại từng câu như thường.
 
@@ -23,7 +29,7 @@
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
 - **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
-Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 840 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
+Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 1.260 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 
