@@ -1,0 +1,244 @@
+# Bài lẻ Part 3 và 4, tự soạn, không thuộc đề nào. Mở ra luyện được ngay, không phải đợi thi.
+# Viết dày các loại câu còn ít: hàm ý câu nói, nhìn bảng, ai nói ở đâu, ý chính.
+@3 Cửa sổ văn phòng bị vỡ | W:us M:uk
+W: Hello, this is Joan from Pine Street Dental Clinic. A tree branch broke the big window in our waiting room this morning.|Chào anh, tôi là Joan ở phòng khám nha khoa Pine Street. Sáng nay một cành cây làm vỡ cửa sổ lớn trong phòng chờ của chúng tôi.
+M: Sorry to hear that. I can come and measure it tomorrow, and the new glass would be ready by the end of the week.|Tiếc quá. Ngày mai tôi tới đo được, và cuối tuần sẽ có kính mới.
+W: Tomorrow? They say it's going to rain tonight.|Ngày mai à? Nghe nói tối nay trời mưa.
+M: Oh, I see. Well, I can't get the glass any faster, but I could stop by around five and put a wooden board over it.|À, tôi hiểu. Kính thì không lấy nhanh hơn được, nhưng khoảng năm giờ tôi ghé che tạm bằng tấm gỗ được.
+W: That would be a big help. We close at five thirty, so I'll wait for you at the front desk.|Vậy thì đỡ quá. Năm rưỡi chúng tôi đóng cửa, nên tôi sẽ đợi anh ở quầy lễ tân.
+? Where does the woman work?|At a dental office|At a glass factory|At a garden center|At a weather station|This is Joan from Pine Street Dental Clinic.
+? What does the woman mean when she says, "They say it's going to rain tonight"?|She needs help sooner|She wants to cancel the job|She forgot her umbrella|She plans to close early|Anh hẹn ngày mai, cô nhắc tối nay mưa, tức là không đợi tới mai được.
+? What will the man most likely do at five o'clock?|Cover a window|Cut down a tree|Deliver some glass|Repair the front desk|I could stop by around five and put a wooden board over it.
+@3 Nhờ làm thêm cuối tuần | M:us W:uk
+M: Lena, the hotel just called. They have a wedding for two hundred people on the twentieth, and they want us to do all the flowers.|Lena, khách sạn vừa gọi. Ngày hai mươi họ có đám cưới hai trăm khách và muốn mình lo toàn bộ hoa.
+W: That's our biggest order this year!|Đơn lớn nhất năm nay của mình đó!
+M: I know. I'll need everybody here on Saturday morning. Could you start at six?|Tôi biết. Sáng thứ Bảy tôi cần mọi người có mặt. Cô bắt đầu lúc sáu giờ được không?
+W: The twentieth? My brother is graduating that day.|Ngày hai mươi hả? Hôm đó em trai tôi ra trường.
+M: Ah, right, you told me. Don't worry about it. I'll ask Theo if his cousin is still looking for part-time work.|À đúng rồi, cô có nói. Không sao đâu. Tôi sẽ hỏi Theo xem em họ anh ấy còn tìm việc bán thời gian không.
+W: Good idea. And I can stay late on Friday to get the vases ready.|Hay đó. Còn tôi có thể ở lại trễ tối thứ Sáu để chuẩn bị bình hoa.
+? What kind of business do the speakers most likely work for?|A flower shop|A hotel|A photo studio|A bakery|Khách sạn đặt họ làm toàn bộ hoa cho đám cưới.
+? What does the woman imply when she says, "My brother is graduating that day"?|She cannot work on Saturday|She would like to order some flowers|She is proud of her brother|She will arrive a little late|Anh hỏi sáu giờ sáng tới được không, cô trả lời bằng lý do bận.
+? What does the woman offer to do on Friday?|Prepare some containers|Call the hotel again to confirm|Train a new worker|Drive to a wedding|I can stay late on Friday to get the vases ready.
+@3 Chọn màu sơn tường | W:us M:us
+W: We've finished the walls in both bedrooms, Mr. Hale. Before we start on the kitchen, I wanted to check the color with you.|Chúng tôi sơn xong tường hai phòng ngủ rồi, ông Hale. Trước khi làm nhà bếp, tôi muốn hỏi lại màu với ông.
+M: Good, because I've been thinking about it. The gray looked great in the store, but the kitchen doesn't get much sun.|May quá, tôi cũng đang nghĩ. Màu xám nhìn ở tiệm thì đẹp, nhưng nhà bếp ít nắng.
+W: It might feel a little dark, yes. Something warmer would open up the room. A lot of people like the soft yellow.|Vâng, có thể hơi tối. Màu ấm hơn sẽ làm phòng thoáng ra. Nhiều người thích màu vàng nhạt.
+M: My wife would never forgive me. She grew up in a yellow house. What about this one, the light orange?|Vợ tôi sẽ không tha cho tôi đâu. Bà ấy lớn lên trong căn nhà màu vàng. Màu này thì sao, màu cam nhạt?
+W: That's a lovely choice. I don't have any with me, so I'll pick up two cans this afternoon.|Chọn đẹp đó. Tôi không đem theo sẵn, nên chiều nay tôi đi lấy hai lon.
++ Interior Paint
++ Name|Color
++ Morning Fog|Gray
++ Butter Cream|Soft yellow
++ Peach Garden|Light orange
++ Snow Path|White
+? Who most likely is the woman?|A painter|A store clerk|A gardener|A real estate agent|Cô vừa sơn xong tường hai phòng ngủ.
+? What does the man say about the kitchen?|It is not very bright|It is too small|It was painted last year|It has new cabinets|The kitchen doesn't get much sun.
+? Look at the graphic. Which paint will the woman pick up?|Peach Garden|Morning Fog|Butter Cream|Snow Path|Ông chọn màu cam nhạt (Light orange), tên là Peach Garden.
+@3 Góp ý bài thuyết trình | W:uk M:us
+W: Thanks for listening to my presentation, Carl. Be honest. How was it?|Cảm ơn anh đã nghe tôi trình bày, Carl. Nói thật nhé. Thấy sao?
+M: You clearly know the subject, and the photos are excellent. But I have a question. How long do they give you tomorrow?|Rõ ràng cô nắm chắc đề tài, và ảnh rất đẹp. Nhưng tôi hỏi chút. Ngày mai họ cho cô bao lâu?
+W: Fifteen minutes. Why?|Mười lăm phút. Sao vậy?
+M: Well, I finished a whole cup of coffee and an apple.|À, tôi uống hết ly cà phê và ăn xong một trái táo rồi.
+W: Oh no. I thought I was speaking fast! Maybe I should drop the part about last year's figures.|Trời. Tôi tưởng mình nói nhanh lắm! Chắc tôi nên bỏ phần số liệu năm ngoái.
+M: I would. Anyone who wants the numbers can read them later. Put them on a sheet and hand it out at the door.|Tôi cũng nghĩ vậy. Ai cần số liệu thì đọc sau. Cô in ra một tờ rồi phát ở cửa.
+? What is the woman preparing for?|A talk she will give the next day|A job interview|A photography class|A meeting with one of her doctors|Carl hỏi ngày mai họ cho cô bao lâu.
+? What does the man imply when he says, "I finished a whole cup of coffee and an apple"?|The presentation is too long|He did not have time for breakfast|The room was comfortable|He was not interested in the topic|Cô chỉ có mười lăm phút, mà anh ăn uống xong bài vẫn chưa hết.
+? What does the man suggest the woman do?|Give out printed information|Use fewer photos|Speak more loudly|Ask for a few extra minutes|Put them on a sheet and hand it out at the door.
+@3 Gửi chó ở khách sạn thú cưng | M:uk W:us
+M: Good afternoon. I'll be traveling for work next week, and I need a place for my dog, Biscuit.|Chào chị. Tuần tới tôi đi công tác và cần chỗ gửi con chó của tôi, tên Biscuit.
+W: We'd love to have him. How big is he?|Chúng tôi rất vui được đón bé. Bé lớn cỡ nào?
+M: He's only six kilos, but he's not good at being alone. He cries when I go to the mailbox.|Có sáu ký thôi, nhưng nó không quen ở một mình. Tôi ra thùng thư là nó khóc.
+W: Then I wouldn't put him in a single room. We have a playroom where up to five small dogs sleep together, and someone stays with them all night.|Vậy thì không nên cho ở phòng đơn. Chúng tôi có phòng chơi cho tối đa năm bé nhỏ ngủ chung, và có người ở cùng suốt đêm.
+M: That sounds perfect. I'll take it for four nights, starting on Monday.|Nghe hợp quá. Tôi lấy bốn đêm, từ thứ Hai.
+W: Great. Just remember to bring his health card. We can't accept any dog without one.|Tốt quá. Anh nhớ mang sổ sức khỏe của bé. Không có sổ thì chúng tôi không nhận.
++ Happy Tails Pet Hotel
++ Room|Price per Night
++ Single|$25
++ Garden single|$32
++ Shared playroom|$28
++ Family suite|$45
+? Why does the man need the service?|He is going on a business trip|He is moving to a new home|His dog is sick|His neighbor complained about noise|I'll be traveling for work next week.
+? Look at the graphic. How much will the man pay per night?|$28|$25|$32|$45|Anh chọn phòng chơi ngủ chung (Shared playroom): 28 đô.
+? What does the woman remind the man to bring?|A health record|A dog bed|Some pet food|A photo of Biscuit|Just remember to bring his health card.
+@3 Ba người chọn nhạc cho quảng cáo | W:us M:us W2:uk
+W: OK, both of you have heard the three songs for the new car commercial. What do you think?|Rồi, hai người đã nghe ba bài cho quảng cáo xe mới. Thấy sao?
+M: The second one stayed in my head all night. I was still singing it in the shower.|Bài thứ hai cứ quanh quẩn trong đầu tôi suốt đêm. Sáng tắm tôi còn hát.
+W2: I like it too, but the band wants a lot of money for it. We've already spent most of the budget on the desert scenes.|Tôi cũng thích, nhưng ban nhạc đòi giá cao lắm. Mình đã tiêu gần hết tiền cho cảnh quay sa mạc.
+W: How much is a lot?|Cao là bao nhiêu?
+W2: More than the car costs.|Cao hơn giá chiếc xe.
+M: Ouch. What if we asked a young musician to write something similar?|Ối. Hay mình nhờ một nhạc sĩ trẻ viết bài na ná vậy?
+W: That could work. Hannah, didn't your sister study music? Could you ask her if she knows anyone?|Được đó. Hannah, em gái cô học nhạc phải không? Cô hỏi em ấy có quen ai không nhé?
+? What are the speakers discussing?|Music for an advertisement|A trip to the desert|The price of a new car|A concert that they attended|Chọn nhạc cho quảng cáo xe mới.
+? What does the man mean when he says, "I was still singing it in the shower"?|A song is easy to remember|He would like to join a band|He practiced for a show|A song is too loud|Bài hát cứ ở mãi trong đầu, tức là dễ nhớ.
+? What is Hannah asked to do?|Speak with a family member|Write a new song|Reduce the budget|Film another scene in the desert|Could you ask her: nhờ Hannah hỏi em gái.
+@3 Mua máy lọc nước | W:uk M:uk
+W: Excuse me. I'm looking for a water filter for our break room. There are about thirty of us.|Anh ơi, tôi tìm máy lọc nước cho phòng nghỉ ở chỗ làm. Tụi tôi có chừng ba mươi người.
+M: Then you can forget about the small ones. They're made for families. How much space do you have?|Vậy thì khỏi xem loại nhỏ. Loại đó cho gia đình. Chỗ đặt rộng cỡ nào chị?
+W: Not much. It has to fit on the counter next to the microwave, so nothing that stands on the floor.|Không nhiều. Phải để vừa trên quầy cạnh lò vi sóng, nên không lấy loại đứng dưới sàn.
+M: That leaves the P40. It cleans forty liters an hour, and you only change the filter twice a year.|Vậy còn chiếc P40. Mỗi giờ lọc bốn mươi lít, và một năm chỉ thay lõi hai lần.
+W: Sounds good. Is it hard to put in? Our last one took a whole day.|Nghe ổn. Lắp có khó không? Cái trước mất nguyên ngày.
+M: My ten-year-old could do it. But if you prefer, we can send someone for a small fee.|Con tôi mười tuổi cũng làm được. Nhưng nếu chị muốn, chúng tôi cho người tới, tính phí nhỏ.
++ ClearDrop Filters
++ Model|Type
++ P10|Family, counter
++ P20|Family, under the sink
++ P40|Office, counter
++ P90|Office, floor
+? Where will the product most likely be used?|In a workplace|In a family home|In a restaurant kitchen|In a school cafeteria|Phòng nghỉ ở chỗ làm, khoảng ba mươi người.
+? Look at the graphic. Why does the woman not want the P90?|It stands on the floor|It is for families|It goes under a sink|It needs a new filter every week|P90 là loại đặt dưới sàn, còn cô cần loại để trên quầy.
+? What does the man mean when he says, "My ten-year-old could do it"?|The product is easy to install|His child works at the store|The filter is safe for children|He has used the product at home|Cô hỏi lắp có khó không, ý anh là rất dễ.
+@3 Thẻ đỗ xe hết hạn | M:us W:us
+M: Hi, I found this yellow paper on my car this morning. It says that my parking permit is no longer good.|Chào chị, sáng nay tôi thấy tờ giấy vàng này trên xe. Trong đó ghi thẻ đỗ xe của tôi hết hiệu lực.
+W: Let me look. Yes, it ended on the thirty-first. Did you get our letter about renewing it?|Để tôi xem. Vâng, thẻ hết hạn ngày ba mươi mốt. Anh có nhận thư nhắc gia hạn không?
+M: No, but we moved to a different building in the spring.|Không, nhưng mùa xuân vừa rồi tụi tôi dọn sang tòa nhà khác.
+W: That explains it. The letter probably went to your old address. You won't have to pay the fine, then.|Vậy là hiểu rồi. Chắc thư gửi tới địa chỉ cũ. Vậy anh khỏi phải nộp phạt.
+M: That's a relief. Can I renew the permit here?|Nhẹ cả người. Tôi gia hạn ở đây được không?
+W: You can, but look at the line. On our Web site, it takes two minutes.|Được, nhưng anh nhìn hàng người kìa. Làm trên trang web chỉ mất hai phút.
+? Why is the man visiting the office?|He received a warning|He lost his car keys|He wants to rent a space|He has a new car|Anh thấy tờ giấy báo thẻ đỗ xe hết hiệu lực.
+? Why did the man not get a letter?|He changed his address|He was away on vacation|His mailbox was broken|He gave his permit to a friend|Mùa xuân anh dọn nhà nên thư gửi tới địa chỉ cũ.
+? What does the woman imply when she says, "look at the line"?|Doing it online would be faster|The man should wait outside|The office needs more workers|The man has come to the wrong office|Cô nói ngay sau đó là làm trên mạng chỉ mất hai phút.
+@3 Quay lại đoạn thu âm sách nói | W:us M:uk
+W: Nice reading, Philip. The whole chapter sounded wonderful. You really bring the old captain to life.|Đọc hay lắm, Philip. Cả chương nghe tuyệt. Anh làm nhân vật thuyền trưởng già sống dậy luôn.
+M: Thanks. My throat is a little tired, though. Are we done for today?|Cảm ơn cô. Mà cổ tôi hơi mệt rồi. Hôm nay xong chưa?
+W: Almost. Did you hear the motorbike on page forty?|Gần xong. Anh có nghe tiếng xe máy ở trang bốn mươi không?
+M: Ah. I was hoping you hadn't noticed. Just that page, then?|À. Tôi cứ mong cô không để ý. Chỉ trang đó thôi hả?
+W: Just that page. Have some warm water first. There's no hurry, because the studio is ours until six.|Đúng trang đó. Anh uống chút nước ấm đi. Không gấp đâu, phòng thu là của mình tới sáu giờ.
+M: Perfect. I'll go and get some, and then we'll do it one more time.|Tốt quá. Tôi đi lấy nước rồi mình làm lại lần nữa.
+? What are the speakers working on?|A recording of a book|A film about ships|A radio news program|A motorbike advertisement|Anh đọc từng chương sách trong phòng thu.
+? Why does the woman say, "Did you hear the motorbike on page forty"?|To explain why some work must be repeated|To recommend a story|To complain about the traffic outside|To ask for the man's opinion of a chapter|Trang đó dính tiếng xe máy nên phải đọc lại.
+? What will the man do next?|Get something to drink|Leave the studio|Read a new chapter|Close the studio window|I'll go and get some: đi lấy nước ấm.
+@3 Đổi bàn cho nhóm khách đông | M:us W:uk
+M: Maya, the Fisher party just called. They reserved for four, but now there'll be eight of them.|Maya, nhóm khách Fisher vừa gọi. Họ đặt bốn người mà giờ thành tám.
+W: Eight? At seven o'clock on a Friday? Let me see. The table by the window seats eight, but it's taken until nine.|Tám? Bảy giờ tối thứ Sáu? Để tôi xem. Bàn cạnh cửa sổ ngồi được tám nhưng có khách tới chín giờ.
+M: What about the one near the kitchen? I know it's noisy.|Còn bàn gần bếp thì sao? Tôi biết là ồn.
+W: That's only for six. But the big one on the terrace is free, and it's a warm evening.|Bàn đó chỉ ngồi được sáu. Nhưng bàn lớn ngoài sân thượng còn trống, mà tối nay trời ấm.
+M: Good thinking. I'll call them back and make sure they don't mind eating outside.|Hay đó. Tôi gọi lại hỏi xem họ có ngại ngồi ngoài không.
+W: And ask if there are any children. We only have two high chairs left.|Hỏi luôn có trẻ em không. Mình chỉ còn hai ghế cao cho bé.
++ Tables for Tonight
++ Table|Place
++ 3|Window
++ 7|Kitchen side
++ 9|Entrance
++ 12|Terrace
+? What has changed about the reservation?|The number of guests|The time|The name of the guest|The menu|They reserved for four, but now there'll be eight.
+? Look at the graphic. Which table will the group most likely use?|Table 12|Table 3|Table 7|Table 9|Cô chọn bàn lớn ngoài sân thượng (Terrace), tức bàn 12.
+? What will the man most likely do next?|Make a phone call|Move some chairs|Speak to the cook|Clean the terrace|I'll call them back.
+@3 Ba người dọn kho đồ sân khấu | M:uk W:us M2:us
+M: I can hardly open the door to the costume room. When did we last throw anything out?|Cửa phòng phục trang mở gần không nổi. Lần cuối mình bỏ bớt đồ là khi nào?
+W: Never, I think. Some of these dresses are from our very first play.|Hình như chưa bao giờ. Vài cái đầm ở đây là từ vở đầu tiên của mình.
+M2: The high school on Dale Road is starting a drama club. They'd be thrilled to get some of this.|Trường cấp ba trên đường Dale sắp lập câu lạc bộ kịch. Họ mà được mấy thứ này thì mừng lắm.
+M: Great idea, Victor. But let's keep the winter coats. We'll need them for the show in December.|Ý hay đó, Victor. Nhưng giữ lại áo khoác mùa đông. Vở tháng Mười hai mình cần.
+W: And the hats? There must be a hundred.|Còn mũ? Phải cả trăm cái.
+M: How many heads do we have?|Mình có mấy cái đầu?
+W: Fair point. I'll pick out the ten best and put the rest in boxes.|Cũng đúng. Tôi chọn mười cái đẹp nhất, còn lại cho vào thùng.
+? Where do the speakers most likely work?|At a theater|At a high school|At a clothing store|At a museum|Họ nói về phòng phục trang và các vở kịch.
+? What does Victor suggest?|Giving some items to a school|Selling costumes online|Buying new winter coats|Moving everything to a larger room|Trường cấp ba sắp lập câu lạc bộ kịch, họ sẽ mừng nếu được đồ.
+? What does the man imply when he says, "How many heads do we have"?|They do not need so many hats|They should count the actors|More people should help|Some hats are too small|Có cả trăm cái mũ, ý anh là quá nhiều so với số người.
+@3 Tàu chở hàng tới sớm | W:uk M:us
+W: Gustav, I just looked at the port's Web site. The ship with our coffee beans is arriving two days early.|Gustav, tôi vừa xem trang web của cảng. Tàu chở hạt cà phê của mình tới sớm hai ngày.
+M: Early? That never happens. When exactly?|Sớm hả? Chuyện lạ. Chính xác là khi nào?
+W: Wednesday morning. It's good news, except that our storage room is still full of tea.|Sáng thứ Tư. Tin vui, có điều kho của mình còn đầy trà.
+M: And the trucks for the tea don't come until Friday. Can the port keep the coffee for us?|Mà xe chở trà thứ Sáu mới tới. Cảng giữ cà phê giùm mình được không?
+W: For three days, and then they charge two hundred dollars a day.|Được ba ngày, sau đó họ tính hai trăm đô một ngày.
+M: Three days is all we need. I'll let the port know that we'll pick it up on Friday afternoon.|Ba ngày là đủ. Tôi sẽ báo cảng là chiều thứ Sáu mình tới lấy.
+? What are the speakers mainly discussing?|An early delivery|A lost ship|A new kind of tea|A broken truck|Tàu chở cà phê tới sớm hai ngày.
+? What problem does the woman mention?|There is no space for some goods|The ship was damaged|A payment is late|Some of the coffee beans are missing|Kho còn đầy trà nên chưa có chỗ cho cà phê.
+? Why does the man say, "Three days is all we need"?|He thinks that no fee will be charged|He wants the trucks to come earlier|He plans to take a short vacation|He believes that the ship will be late|Cảng giữ miễn phí ba ngày, thứ Sáu lấy là vừa kịp, khỏi trả tiền.
+@4 Họp nhóm bán hàng cuối tháng | talk | M:us
+M: Good morning, everyone. Before you look at the sales report, I want to say one thing. The number at the bottom of page two is not a typing mistake.|Chào mọi người. Trước khi mọi người xem báo cáo doanh số, tôi muốn nói một điều. Con số cuối trang hai không phải gõ nhầm.
+M: We sold more bicycles in June than in the whole winter. The new electric model did especially well, and our customers keep telling us that they like the free test rides.|Tháng Sáu mình bán được nhiều xe đạp hơn cả mùa đông. Mẫu xe điện mới bán rất chạy, và khách cứ nói họ thích được chạy thử miễn phí.
+M: There is a problem, though. The factory can't build them fast enough, so new orders will take six weeks. Please be honest with people about that. Nobody likes a surprise.|Nhưng có một vấn đề. Nhà máy làm không kịp, nên đơn mới phải mất sáu tuần. Xin nói thật với khách. Chẳng ai thích bị bất ngờ.
+M: To thank you, I've ordered lunch from Luigi's for the whole shop. It arrives at noon, so come hungry.|Để cảm ơn, tôi đặt bữa trưa ở Luigi's cho cả tiệm. Mười hai giờ đồ ăn tới, nhớ để bụng đói.
+? What does the speaker imply when he says, "The number at the bottom of page two is not a typing mistake"?|A result is surprisingly good|A report must be corrected|Some pages of the report are missing|A price has gone up|Con số lớn tới mức tưởng gõ nhầm: tháng Sáu bán hơn cả mùa đông.
+? What are listeners asked to do?|Tell customers about a long wait|Offer free test rides more often|Visit the factory|Order fewer bicycles|Nói thật với khách là đơn mới mất sáu tuần.
+? What will happen at noon?|A meal will be delivered|A new model will be shown|The shop will close|A meeting will begin|I've ordered lunch. It arrives at noon.
+@4 Tin nhắn từ thợ sơn nhà | telephone message | W:uk
+W: Hi, Mr. Aydin. It's Rosie from Bright Coat Painters. I'm calling about the outside of your house.|Chào ông Aydin. Tôi là Rosie ở công ty sơn Bright Coat. Tôi gọi về phần mặt ngoài nhà ông.
+W: We were going to start tomorrow, but have you seen the forecast? This paint needs two dry days.|Ngày mai chúng tôi định bắt đầu, nhưng ông xem dự báo thời tiết chưa? Loại sơn này cần hai ngày khô ráo.
+W: Thursday and Friday look much better. The same three painters would come, and the price stays the same, of course.|Thứ Năm và thứ Sáu coi bộ tốt hơn nhiều. Vẫn ba thợ đó tới, và dĩ nhiên giá không đổi.
+W: One more thing. Could you move the flowerpots away from the front wall? We don't want to step on your roses. Please call me back before six to let me know if the new days are all right.|Còn chuyện này nữa. Ông dời giúp mấy chậu hoa ra khỏi tường trước được không? Chúng tôi không muốn giẫm lên hoa hồng của ông. Xin gọi lại trước sáu giờ cho tôi biết ngày mới có tiện không.
+? Why is the speaker calling?|To change a schedule|To discuss a higher price|To choose a color|To sell some plants|Dời việc sơn sang thứ Năm và thứ Sáu.
+? What does the speaker imply when she says, "This paint needs two dry days"?|Bad weather is expected|The paint is of low quality|The work has already started|She would like to use another paint|Cô vừa hỏi ông xem dự báo chưa: mai trời xấu nên không sơn được.
+? What is the listener asked to move?|Some plants|A car|Some garden chairs|A ladder|Could you move the flowerpots?
+@4 Thông báo ở khu trượt tuyết | announcement | M:uk
+M: Good morning, skiers, and welcome to Silver Peak. We had twenty centimeters of new snow last night, so it's going to be a beautiful day.|Chào buổi sáng quý khách trượt tuyết, chào mừng tới Silver Peak. Đêm qua có thêm hai mươi xăng-ti-mét tuyết mới, nên hôm nay sẽ rất đẹp.
+M: Because of strong wind at the top of the mountain, our most difficult slope will stay closed this morning. We'll check the wind again at noon.|Vì gió mạnh trên đỉnh núi, đường trượt khó nhất của chúng tôi sáng nay chưa mở. Trưa chúng tôi sẽ kiểm tra gió lần nữa.
+M: If this is your first time on skis, please begin with a lesson. One starts every hour beside the ticket office, and it's included in the price of your ticket.|Nếu đây là lần đầu quý khách trượt tuyết, xin bắt đầu bằng một buổi học. Mỗi giờ có một buổi cạnh phòng vé, đã gồm trong giá vé.
+M: And don't forget your sunscreen. Snow is a mirror. We'll see you on the mountain!|Và đừng quên kem chống nắng. Tuyết là tấm gương đó. Hẹn gặp quý khách trên núi!
++ Silver Peak Slopes
++ Slope|Level
++ Rabbit Run|Beginner
++ Blue River|Easy
++ Long Pine|Difficult
++ Eagle Drop|Most difficult
+? Look at the graphic. Which slope is closed this morning?|Eagle Drop|Rabbit Run|Blue River|Long Pine|Đường khó nhất (Most difficult) là Eagle Drop.
+? What is included in the price of a ticket?|A class|A hot meal|The use of skis|A bus ride|Buổi học cho người mới đã gồm trong giá vé.
+? Why does the speaker say, "Snow is a mirror"?|To explain why skin needs protection|To describe the view|To warn about ice on the roads|To suggest wearing clothes in bright colors|Vừa nhắc kem chống nắng: tuyết hắt nắng nên dễ cháy da.
+@4 Podcast về nói trước đám đông | podcast | W:us
+W: Welcome back to Speak Up, the show for people who would rather do anything than stand on a stage.|Chào mừng trở lại với Speak Up, chương trình cho những người thà làm bất cứ gì còn hơn đứng trên sân khấu.
+W: Let me tell you about my first speech. I was twenty-two. I forgot my own name.|Để tôi kể về bài nói đầu tiên của tôi. Lúc đó tôi hai mươi hai tuổi. Tôi quên luôn tên mình.
+W: Today I speak to a thousand people at a time, and I still get nervous. The secret is not to fight it. Walk for ten minutes before you begin, and learn your first two sentences by heart. After that, your mouth knows what to do.|Giờ mỗi lần tôi nói trước cả ngàn người, mà vẫn hồi hộp. Bí quyết là đừng chống lại nó. Đi bộ mười phút trước khi bắt đầu, và học thuộc hai câu đầu. Sau đó miệng tự biết phải làm gì.
+W: In a moment, we'll hear from Omar Reyes, a bus driver who won a national speaking prize last month. But first, a word from the company that makes this show possible.|Lát nữa chúng ta sẽ nghe Omar Reyes, một tài xế xe buýt vừa đoạt giải hùng biện toàn quốc tháng trước. Nhưng trước hết là đôi lời từ công ty tài trợ chương trình.
+? What is the podcast about?|Talking in front of an audience|Becoming a bus driver|Starting a company|Improving one's memory at any age|Chương trình cho người sợ đứng trên sân khấu.
+? Why does the speaker say, "I forgot my own name"?|To show how nervous she was|To introduce herself|To apologize to a guest|To explain a medical problem|Kể lại lần đầu run tới mức quên cả tên.
+? What will listeners probably hear next?|An advertisement|An interview|A song|A news report|A word from the company = quảng cáo của nhà tài trợ, rồi mới tới khách mời.
+@4 Bản tin về lễ hội thả diều | news report | M:us
+M: This is Greg Palmer with your Channel Six weekend news. The sky over Seaton Beach will be full of color this weekend as the kite festival returns for its thirtieth year.|Tôi là Greg Palmer với bản tin cuối tuần kênh Sáu. Bầu trời bãi biển Seaton cuối tuần này sẽ rực rỡ khi lễ hội thả diều trở lại lần thứ ba mươi.
+M: Teams are coming from fourteen countries. One group from Japan has brought a kite that is as long as three buses.|Các đội tới từ mười bốn nước. Một nhóm từ Nhật mang theo con diều dài bằng ba chiếc xe buýt.
+M: Now, a change to the program. There won't be much wind on Saturday afternoon, so the race has been moved to Sunday morning. The children's workshop will take its place.|Chương trình có thay đổi. Chiều thứ Bảy gió yếu, nên cuộc đua dời sang sáng Chủ nhật. Lớp làm diều cho trẻ em sẽ thế vào giờ đó.
+M: The beach road will be closed to cars on both days. But the train stops five minutes from the sand, and it's free if you show a festival ticket.|Cả hai ngày đường ven biển cấm xe hơi. Nhưng tàu dừng cách bãi cát năm phút, và ai có vé lễ hội thì đi miễn phí.
++ Seaton Kite Festival
++ Time|Event
++ Saturday morning|Opening show
++ Saturday afternoon|Kite race
++ Sunday morning|Children's workshop
++ Sunday afternoon|Prize giving
+? What is mentioned about the Japanese team?|It has a very large kite|It won last year's race|It arrived late|It has thirty members|Con diều dài bằng ba chiếc xe buýt.
+? Look at the graphic. When will the children's workshop most likely take place?|On Saturday afternoon|On Saturday morning|On Sunday morning|On Sunday afternoon|Cuộc đua dời đi, lớp trẻ em thế vào chiều thứ Bảy.
+? What does the speaker suggest about the train?|It is a good way to get to the festival|It will be too crowded|It does not run on Sundays|It leaves from the beach every five minutes|Đường cấm xe hơi, còn tàu dừng gần bãi cát và miễn phí.
+@4 Hướng dẫn viên ở đồi chè | talk | W:uk
+W: Good morning, and welcome to Highfield Tea Garden. My name is Asha. My family has grown tea on this hill for four generations.|Chào buổi sáng, chào mừng tới vườn chè Highfield. Tôi là Asha. Gia đình tôi trồng chè trên đồi này bốn đời rồi.
+W: These workers are picking only the top two leaves of each plant. It takes about two thousand of them to make one small box. So when people ask me about our prices, I just hand them a basket.|Những người thợ này chỉ hái hai lá trên cùng của mỗi cây. Khoảng hai ngàn lá mới được một hộp nhỏ. Nên khi có người hỏi tôi về giá, tôi chỉ đưa họ cái giỏ.
+W: In fact, you'll each get one now. We'll pick for twenty minutes, and then we'll walk down to the drying house to see what happens to the leaves.|Thật ra bây giờ mỗi người sẽ nhận một cái. Chúng ta hái hai mươi phút, rồi đi bộ xuống nhà sấy xem lá được làm gì tiếp.
+W: Please stay on the path between the plants. The hill is steeper than it looks.|Xin đi trên lối giữa các luống. Đồi dốc hơn nhìn bằng mắt.
+? Who most likely is the speaker?|A member of a tea-growing family|A chef at a well-known restaurant|A travel writer|A basket maker|My family has grown tea on this hill for four generations.
+? What does the speaker imply when she says, "I just hand them a basket"?|The work is harder than people think|Visitors may take some of the leaves home|Baskets are sold at the garden|Her prices will soon go down|Cho họ tự hái thử thì hiểu vì sao chè đắt.
+? What will the listeners do first?|Pick some leaves|Walk to the drying house|Taste some tea|Watch a short film|Nhận giỏ rồi hái hai mươi phút, sau đó mới xuống nhà sấy.
+@4 Phát biểu khi nhận giải nhân viên | speech | M:uk
+M: Thank you. Wow. When Ms. Osei called my name, I looked behind me to see who was standing there.|Cảm ơn. Ôi. Khi cô Osei gọi tên tôi, tôi còn quay lại xem ai đứng sau lưng.
+M: I came to this hospital eleven years ago to fix the lights for two weeks. I never left. I've changed something like nine thousand bulbs since then.|Mười một năm trước tôi tới bệnh viện này sửa đèn hai tuần. Rồi ở luôn. Từ đó tới giờ tôi thay chừng chín ngàn bóng đèn.
+M: But the truth is, this prize belongs to the night team. While most of you are asleep, they keep the heat on and the elevators running. Please stand up, all of you.|Nhưng thật ra giải này là của đội trực đêm. Khi đa số quý vị ngủ, họ giữ cho lò sưởi và thang máy chạy. Xin mời mọi người đứng lên.
+M: I'm told that the prize comes with a weekend at the seaside for two. My wife has already packed. So thank you again, and good night.|Nghe nói giải kèm một kỳ nghỉ cuối tuần ở biển cho hai người. Vợ tôi đã xếp đồ rồi. Xin cảm ơn lần nữa, chúc quý vị ngủ ngon.
+? What does the speaker imply when he says, "I looked behind me to see who was standing there"?|He did not expect to win|He could not hear the name|He was waiting for his wife|He thought that the room was full|Ông tưởng gọi người khác, tức là bất ngờ khi được giải.
+? What most likely is the speaker's job?|Maintenance worker|Nurse on the night team|Hotel manager|Elevator designer|Ông sửa đèn, thay chín ngàn bóng đèn ở bệnh viện.
+? What does the speaker ask some people to do?|Stand up|Turn off the lights|Pack their bags|Leave quietly|Mời đội trực đêm đứng lên.
+@4 Lời ghi sẵn của hãng xe khách | recorded message | W:us
+W: Thank you for calling Northern Star Buses. Our offices are closed at the moment. We open every day at seven A.M.|Cảm ơn quý khách đã gọi hãng xe Northern Star. Văn phòng hiện đóng cửa. Chúng tôi mở cửa bảy giờ sáng mỗi ngày.
+W: If you left something on one of our buses, press one and describe the item after the tone. Please do not go to the station to look for it, because lost items are kept at our main garage.|Nếu quý khách để quên đồ trên xe, bấm phím một và tả món đồ sau tiếng bíp. Xin đừng tới bến xe tìm, vì đồ thất lạc được giữ ở ga-ra chính.
+W: To buy a ticket, visit our Web site. Tickets for the holiday week are now on sale, and last year they were gone in three days.|Để mua vé, xin vào trang web. Vé tuần lễ đang được bán, và năm ngoái ba ngày là hết.
+W: To hear about delays, press two. This information is updated every fifteen minutes.|Để nghe thông tin xe trễ, bấm phím hai. Thông tin cập nhật mười lăm phút một lần.
+? What are listeners told not to do?|Look for lost items at the station|Call the office before seven o'clock|Leave a message|Bring large bags|Đồ thất lạc giữ ở ga-ra chính nên đừng tới bến tìm.
+? What does the speaker imply when she says, "last year they were gone in three days"?|Customers should buy tickets soon|The Web site stopped working for three days|Some buses were stolen|The holiday week was short|Vé năm ngoái ba ngày là hết, nên mua sớm.
+? Why would a listener press two?|To learn about late buses|To buy a ticket|To describe a lost item|To speak to someone at the station|To hear about delays, press two.
+@4 Buổi đầu lớp làm bánh mì | instructions | M:us
+M: Welcome to Bread for Beginners. I'm Paul, and I've been a baker for twenty years. By the end of today, you'll each take home a loaf that you made yourself.|Chào mừng tới lớp Bánh mì cho người mới. Tôi là Paul, làm bánh hai mươi năm rồi. Cuối buổi hôm nay mỗi người sẽ mang về một ổ tự làm.
+M: The steps are on the card in front of you. Bakers have a saying: the bread is the boss. You can't hurry it.|Các bước ghi trên tấm thẻ trước mặt. Thợ làm bánh có câu: ổ bánh là sếp. Không hối được đâu.
+M: I mixed some flour and water for you before you arrived, so the first step is already done. Please wash your hands, and we'll go straight to step two.|Trước khi mọi người tới tôi đã trộn bột với nước, nên bước một xong rồi. Mời rửa tay, rồi mình vào thẳng bước hai.
+M: While the bread rests, I'll show you around the old oven downstairs. It was built in 1890, and we still use it every morning.|Trong lúc bột nghỉ, tôi sẽ dẫn mọi người xem lò nướng cũ ở tầng dưới. Lò xây năm 1890, sáng nào chúng tôi cũng còn dùng.
++ Your First Loaf
++ Step|What to Do
++ 1|Mix
++ 2|Press and fold
++ 3|Rest
++ 4|Bake
+? What does the speaker imply when he says, "the bread is the boss"?|Baking takes patience|The class is difficult|He used to have a strict manager|Everyone must follow his orders|Ngay sau đó ông nói: không hối được đâu.
+? Look at the graphic. What will the listeners do after washing their hands?|Press and fold|Mix|Rest|Bake|Bước một đã làm sẵn, vào thẳng bước hai: Press and fold.
+? What will the speaker show the listeners?|An old oven|A family photo|A recipe book|A new kitchen|I'll show you around the old oven downstairs.
+@4 Thông báo ở triển lãm xe cổ | announcement | W:uk
+W: Good afternoon, ladies and gentlemen. We hope that you're enjoying the Classic Car Show. The voting for the most beautiful car closes in thirty minutes.|Chào quý vị buổi chiều. Mong quý vị vui với triển lãm xe cổ. Còn ba mươi phút nữa là hết giờ bình chọn chiếc xe đẹp nhất.
+W: If you haven't voted yet, drop your green card into the box beside the café. The winner will be announced from the main stage at four.|Ai chưa bình chọn, xin bỏ thẻ xanh vào thùng cạnh quán cà phê. Kết quả sẽ công bố ở sân khấu chính lúc bốn giờ.
+W: We'd also ask you not to lean on the cars. Some of these owners have been polishing since breakfast.|Cũng xin quý vị đừng dựa vào xe. Vài chủ xe đánh bóng từ bữa sáng tới giờ đó.
+W: Finally, a red scarf has been found near the 1938 delivery van. If it's yours, please come to the information tent.|Cuối cùng, có người nhặt được chiếc khăn đỏ gần xe giao hàng đời 1938. Nếu là của quý vị, xin tới lều thông tin.
+? What can listeners do for the next thirty minutes?|Choose their favorite car|Buy a used van|Enter a race|Get a free coffee at the café|Còn ba mươi phút bình chọn chiếc xe đẹp nhất.
+? Why does the speaker say, "Some of these owners have been polishing since breakfast"?|To remind people to be careful with the cars|To thank some workers|To explain a late start|To advertise a product for cleaning old cars|Chủ xe tốn nhiều công, nên đừng dựa vào xe.
+? What has been found?|A piece of clothing|A set of keys|A green card|A phone|A red scarf: khăn quàng.

@@ -38,7 +38,7 @@ alarm|n|əˈlɑːrm|əˈlɑːm|ờ-LAM|chuông báo động|The fire alarm will 
 extinguisher|n|ɪkˈstɪŋɡwɪʃər|ɪkˈstɪŋɡwɪʃə|ik-XTING-guy-shờ|bình chữa cháy|There is a fire extinguisher on every floor.|Mỗi tầng có một bình chữa cháy.|extinguish a fire (dập lửa)
 protective|adj|prəˈtektɪv|prəˈtektɪv|prờ-TEK-tiv|bảo hộ, bảo vệ|Visitors must wear protective glasses.|Khách phải đeo kính bảo hộ.|protective gear, protective clothing hay có ở Part 1 và 4
 policyholder|n|ˈpɑːləsihoʊldər|ˈpɒləsihəʊldə|PO-lờ-xi-hâul-đờ|người mua bảo hiểm|Every policyholder will receive a new card.|Mỗi người mua bảo hiểm sẽ nhận thẻ mới.|insurance policy (hợp đồng bảo hiểm)
-cover|v|ˈkʌvər|ˈkʌvə|KẮ-vờ|chi trả, bao gồm, che phủ|Does the plan cover dental care?|Gói này có chi trả chăm sóc răng không?|Nhiều nghĩa: cover costs (trả chi phí); cover a shift (làm thay ca)
+cover|v|ˈkʌvər|ˈkʌvə|KẮ-vờ|chi trả, bao gồm, che phủ; đưa tin|Does the plan cover dental care?|Gói này có chi trả chăm sóc răng không?|Nhiều nghĩa: cover costs (trả chi phí); cover a shift (làm thay ca)
 damage|n, v|ˈdæmɪdʒ|ˈdæmɪdʒ|ĐE-mịj|hư hại, làm hỏng|The storm caused serious damage to the roof.|Cơn bão làm hỏng nặng mái nhà.|Không đếm được khi nghĩa hư hại; damage to something
 accident|n|ˈæksɪdənt|ˈæksɪdənt|EK-xi-đần(t)|tai nạn, sự tình cờ|Traffic is slow because of an accident.|Đường đi chậm vì có tai nạn.|by accident (tình cờ); accidentally (vô tình)
 prevent|v|prɪˈvent|prɪˈvent|pri-VEN(T)|ngăn ngừa|Regular checks prevent costly repairs.|Kiểm tra định kỳ giúp tránh sửa chữa tốn kém.|prevent A from + V-ing; prevention (sự phòng ngừa)

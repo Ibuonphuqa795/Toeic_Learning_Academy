@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Luyện Part 3, 4 và 7 theo loại câu hỏi**: ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, suy luận, từ gần nghĩa, chèn câu… Mỗi loại có cách làm riêng. Ứng dụng cho biết loại nào đang sai nhiều nhất và đưa ra bài có loại đó. Mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc.
+- **Kết quả đề thi** cho biết thêm loại câu hỏi nào sai nhiều nhất.
+- **Thêm 35 bài lẻ, 119 câu** Part 3, 4 và 7, có dịch và lý do. Luyện được ngay, không cần thi đề trước.
+
+**Từ bản 1.14.0**
+
 - **Đề thi 8**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có tám đề, tổng cộng 1.600 câu.
 - **Họ từ**: từ 83 lên 120 họ, từ 166 lên 240 câu luyện kiểu Part 5, thêm những họ hay gặp như improve, confidential, effective, protective. Tiến độ cũ giữ nguyên.
 - **Chạm từ để tra** hiểu đúng hơn vài cụm và vài nghĩa còn thiếu.

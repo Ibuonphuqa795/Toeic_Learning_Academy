@@ -4,15 +4,15 @@
 // Mã câu: phần + số đề × 1000 + thứ tự, ví dụ p3-2005 là bài thứ 5 của Part 3 trong đề 2.
 import fs from'node:fs';
 const G=new URL('..',import.meta.url).pathname,loi=[],DEM=[0,6,25,39,30,30,16,54];
-const de=[...new Set(fs.readdirSync(G+'tools/de').map(f=>+/^de-(\d+)-/.exec(f)?.[1]).filter(Boolean))].sort((a,b)=>a-b);
+const de=[...new Set(fs.readdirSync(G+'tools/de').map(f=>/^de-(\d+)-/.exec(f)?.[1]).filter(Boolean).map(Number))].sort((a,b)=>a-b);
 const coTep=new Set(Object.keys(JSON.parse(fs.readFileSync(G+'data/moc.json'))));
-const tach=l=>l.split('|').map(x=>x.trim()),viec=[];
+const tach=l=>l.split('|').map(x=>x.trim()),viec=[],LE=[0,8,147,6,6,300,8,13];// tools/de/de-0-*.txt là bài lẻ, đánh số nối sau bài lẻ có sẵn trong data/nghe.json và data/doc.json, ghi ra data/them.json
 // giọng: chữ đầu là vùng, số là người thứ mấy
 const GIONG={W:{us:['af_heart','af_bella','af_sarah'],uk:['bf_emma','bf_isabella']},M:{us:['am_michael','am_fenrir','am_puck'],uk:['bm_george','bm_fable','bm_lewis']}},DAN='am_michael';
 function docTep(n,ten){const p=`${G}tools/de/de-${n}-${ten}.txt`;if(!fs.existsSync(p))return[];const ra=[];let b=null;for(const[i,l0]of fs.readFileSync(p,'utf8').split('\n').entries()){const l=l0.trim();if(!l||l[0]=='#')continue;const o=`de-${n}-${ten}:${i+1}`;if(l[0]=='@'){b={o,p:+l[1],dau:tach(l.slice(2)),d:[]};ra.push(b)}else if(ten=='doc'&&!b)ra.push({o,p:5,d:[[o,l]]});else if(ten=='nghe'||b)b.d.push([o,l])}return ra}
 const bangTu=ds=>{const r=ds.map(([,l])=>tach(l.slice(1)));return r};
 const hoi=(o,l)=>{const a=tach(l.slice(1));if(a.length!=6)loi.push(`${o}: câu hỏi cần 6 phần, có ${a.length}`);return[a[0],a.slice(1,5),a[5]]};
-for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array(8).fill(0),id=p=>`p${p}-${n*1000+D['p'+p].length+1}`;let quay=n;
+for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array(8).fill(0),id=p=>`p${p}-${(n?n*1000:LE[p])+D['p'+p].length+1}`;let quay=n;
   for(const b of[...docTep(n,'nghe'),...docTep(n,'doc')]){const{p,o:cho,dau,d}=b;
     if(p==1||p==2){const m=p==1?/^(\S+)\s+([ABCD])$/.exec(dau[0]):/^([ABC])$/.exec(dau[0]);if(!m){loi.push(cho+': dòng đầu sai');continue}const a='ABCD'.indexOf(m.at(-1)),c=d.map(([o,l])=>{const x=tach(l);if(x.length!=(3)&&!(p==2&&l==d[0][1]&&x.length==2))loi.push(`${o}: cần 3 phần`);return x}),q=p==2?c.shift():null;
       if(c.length!=(p==1?4:3))loi.push(`${cho}: ${c.length} lựa chọn`);const I=id(p);D['p'+p].push(p==1?{id:I,anh:'de/'+m[1],a,o:c}:{id:I,q,a,o:c});dem[p]++;
@@ -36,7 +36,7 @@ for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array
       if(/chat/i.test(bai[0]?.tieu||''))bai[0].chat=1;
       if(p==6){Object.assign(x,bai[0]);const het=bai[0].doan.map(a=>a[0]).join(' ');for(let i=1;i<=4;i++)if(!het.includes(`(${i})`))loi.push(`${cho}: thiếu chỗ trống ${i}`);if(q.length!=4)loi.push(cho+': Part 6 cần 4 câu')}else x.bai=bai;x.q=q;D['p'+p].push(x);dem[p]+=q.length}}
   // soát chung
-  for(let p=1;p<8;p++)if(dem[p]!=DEM[p])console.log(`đề ${n}, Part ${p}: ${dem[p]}/${DEM[p]} câu`);
+  for(let p=1;p<8;p++)if(n&&dem[p]!=DEM[p])console.log(`đề ${n}, Part ${p}: ${dem[p]}/${DEM[p]} câu`);
   const trung=(o,cho)=>{if(new Set(o.map(s=>s.toLowerCase())).size!=o.length)loi.push(cho+': trùng lựa chọn '+o.join(' / '))};
   for(const p of[1,2])for(const x of D['p'+p])trung(x.o.map(y=>y[0]),x.id);for(const p of[3,4,7])for(const x of D['p'+p])for(const q of x.q)trung(q[1],x.id+' '+q[0]);for(const x of D.p5)trung(x.o,x.id);for(const x of D.p6)for(const q of x.q)trung(q[0],x.id);
   for(const x of D.p7)for(const q of x.q){const m=/the word "([^"]+)" in paragraph (\d)/.exec(q[0]);if(m){const k=x.bai.some(b=>b.doan.some(a=>new RegExp('\\b'+m[1]+'\\b','i').test(a[0])));if(!k)loi.push(`${x.id}: không thấy từ "${m[1]}"`)}if(/positions marked/.test(q[0])){const t=JSON.stringify(x.bai);for(const i of[1,2,3,4])if(!t.includes(`- [${i}] -`))loi.push(`${x.id}: thiếu vị trí ${i}`)}const h=/when (?:he|she) (?:writes|says), "([^"]+)"/.exec(q[0]);if(h&&!x.bai.some(b=>b.doan.some(a=>a[0].includes(h[1].replace(/[.,?!]$/,'')))))loi.push(`${x.id}: không thấy câu trích ${h[1]}`)}
@@ -45,7 +45,7 @@ for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array
   {let t=0,c=0;for(const p of[3,4,7])for(const x of D['p'+p])for(const q of x.q){t++;if(q[1][0].length>Math.max(...q[1].slice(1).map(s=>s.length)))c++}if(t&&c/t>.3)loi.push(`đề ${n}: ${c}/${t} câu có đáp án đúng dài nhất, cần dưới 30%`)}
   // Part 1, 2 cũng vậy. Đề 1 đến 3 đã thu tiếng nên giữ nguyên lời
   if(n>3){const L=[...D.p1,...D.p2],lo=L.filter(x=>x.o.every((o,j)=>j==x.a||o[0].length<x.o[x.a][0].length)).length;if(lo>L.length*.45)loi.push(`đề ${n}: ${lo}/${L.length} câu Part 1, 2 có đáp án đúng dài nhất, cần dưới 45%`)}
-  const a=[0,0,0,0];for(const x of[...D.p1,...D.p2])a[x.a]++;fs.writeFileSync(`${G}data/de-${n}.json`,JSON.stringify(D));console.log(`đề ${n}: ${dem.reduce((s,x)=>s+x,0)} câu, đáp án Part 1 và 2 A${a[0]} B${a[1]} C${a[2]} D${a[3]}`)}
+  const a=[0,0,0,0];for(const x of[...D.p1,...D.p2])a[x.a]++;fs.writeFileSync(`${G}data/${n?'de-'+n:'them'}.json`,JSON.stringify(D));console.log(`đề ${n}: ${dem.reduce((s,x)=>s+x,0)} câu, đáp án Part 1 và 2 A${a[0]} B${a[1]} C${a[2]} D${a[3]}`)}
 // lời dẫn đầu mỗi phần, dùng chung cho mọi đề
 const L=(ra,...t)=>viec.push({ra,doan:t.map(x=>({t:x,v:DAN,s:.95,n:.45}))});
 L('dan-1','Listening section.','Part one.','For each question, look at the picture in your test and listen to four short statements about it.','Choose the statement that best describes what you see.','The statements are not printed, and you will hear them only once.');

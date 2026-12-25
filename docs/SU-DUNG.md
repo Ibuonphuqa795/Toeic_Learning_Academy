@@ -90,15 +90,17 @@ Số câu lẻ, chưa tính tám đề 200 câu:
 |---|---|---|
 | Part 1, tả ảnh | 8 | Ảnh lấy từ các cảnh trong ứng dụng |
 | Part 2, hỏi đáp | 147 | Chia theo chín loại câu hỏi |
-| Part 3, đoạn hội thoại | 18 | 6 đoạn, mỗi đoạn 3 câu |
-| Part 4, bài nói ngắn | 18 | 6 bài, mỗi bài 3 câu |
+| Part 3, đoạn hội thoại | 54 | 18 đoạn, mỗi đoạn 3 câu |
+| Part 4, bài nói ngắn | 48 | 16 bài, mỗi bài 3 câu |
 | Part 5, hoàn thành câu | 300 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
-| Part 7, đọc hiểu | 46 | 13 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
+| Part 7, đọc hiểu | 99 | 26 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
 - Bài nghe của đề 4 đến đề 8 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
 - Câu của tám đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - **Part 2 theo loại câu hỏi**: Who, When, Where, What, Why và How, Yes/No, câu chọn A hay B, câu nhờ hoặc rủ, câu kể. Bấm một loại để luyện 10 câu, kèm quy tắc và bẫy hay gặp của loại đó. Trang Nghe cho biết loại nào đang sai nhiều nhất. Bấm **Trộn 10 câu** thì không báo trước là loại nào, giống phòng thi. Phần lớn câu ở đây do giọng của máy đọc.
+- **Part 3, 4 và 7 theo loại câu hỏi**: mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc. Phần Nghe chia tám loại như ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, việc sắp làm. Part 7 chia bảy loại như suy luận, đúng hay không đúng theo bài, từ gần nghĩa, chèn câu. Mỗi loại có cách làm riêng và cho biết đã đúng bao nhiêu câu. Bấm một loại để làm vài bài có loại đó, câu thuộc loại đang luyện được ghi rõ. Trang kết quả đề 200 câu cũng cho biết loại nào sai nhiều nhất.
+- Bài lẻ Part 3 từ số 7 và Part 4 từ số 7 do giọng của máy đọc.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai.
