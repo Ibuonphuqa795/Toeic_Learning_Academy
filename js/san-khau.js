@@ -59,14 +59,15 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   // máy vẫn chậm dù đã hạ độ nét: dựng lại cảnh bằng bản nhẹ và nhớ cho lần sau
   const haBac=()=>{if(nhe||chonHinh==1)return;nhe=true;datMuc();try{localStorage.setItem(NHO_MAY,'1')}catch(e){}for(const k of[...kho.values()])if(k.c!=c)bo(k);else kho.delete(k.i);cuBo=c;hk.haNhe();const i=dang;dang=-1;chon(i)};
   const vong=now=>{requestAnimationFrame(vong);if(document.hidden||!r){cu=now;return}if(!c){lam(12);cu=now;return}
-    const dt=Math.min(.1,(now-cu)/1000||.016),lang=giam.matches;const mt=ban?1:0;if(Math.abs(mt-ro)>.002){ro=lang?mt:ro+(mt-ro)*Math.min(1,dt*4);veLai=true}
+    const that=(now-cu)/1000||.016,dt=Math.min(.1,that),lang=giam.matches;const mt=ban?1:0;if(Math.abs(mt-ro)>.002){ro=lang?mt:ro+(mt-ro)*Math.min(1,dt*4);veLai=true}
     if(lang){lam(8);if(!veLai&&now-kq<1200)return;kq=now;cu=now;veLai=false;dat();ve(0);return}
     // giữ nhịp đều: máy khỏe 60 hình/giây, đang học 30; bản nhẹ 30 và 20 cho mát máy, đỡ ồn quạt
     if(now-cu<(ch<1?(nhe?20:8):ban?(nhe?46:30):nhe&&!nho?30:11)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/1.5);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
     // tự hạ độ nét khi máy yếu; không tính lúc đang nạp cảnh
     if(viec.length){lam(Math.max(ch<1?2:4,dt*220));tong=dem=0;return}
-    tong+=dt;if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&pp>.6){pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<ppMax&&++cham>16){cham=0;pp=Math.min(ppMax,pp*1.12);co()}}};
+    tong+=that;if(tong>8&&dem<24&&nhe&&chonHinh!=1){console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong();return}
+    if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&pp>.6){pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<ppMax&&++cham>16){cham=0;pp=Math.min(ppMax,pp*1.12);co()}}};
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
   co();requestAnimationFrame(vong);
-  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true},get co3d(){return!!r},get nhe(){return nhe&&!nho},get so_(){return{pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true},get co3d(){return!!r},get nhe(){return nhe&&!nho},get so_(){return{viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

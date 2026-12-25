@@ -247,7 +247,7 @@ function duong(){const r=(location.hash.slice(1)||'ga'),P=V;if(P?.loai=='thi'&&!
   {const g={nghe:3,doc:4,thi:6,'phong-thi':6,so:5,'hanh-trinh':5}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
   ({tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh}[r]||(()=>{nav('ga');canh(xem);veGa()}))()}
 const HD={
-  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},cai:()=>{const c=$('#cai'),m=c.hidden;c.hidden=!m;$('#amnut').setAttribute('aria-expanded',m);if(m){veCai();$('button',c)?.focus({preventScroll:true})}},
+  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},cai:()=>{const c=$('#cai'),m=c.hidden;c.hidden=!m;$('#amnut').setAttribute('aria-expanded',m);if(m){veCai();c.focus({preventScroll:true})}},
   batam:()=>{const c=K.kho.d.cd;c.am=c.am===0?1:0;K.luu();amCanh.dat({bat:c.am});veCai()},batdan:()=>{const c=K.kho.d.cd;c.dan=c.dan===0?1:0;K.luu();amCanh.dat({dan:c.dan});veCai()},hinh:n=>{K.kho.d.cd.hinh=+n.dataset.i;K.luu();location.reload()},taihet:taiHet,
   doc:n=>doc(+n.dataset.b,+n.dataset.i,+n.dataset.k,n),doan:async n=>{au.pause();$$('.keu').forEach(x=>x.classList.remove('keu'));n.classList.add('keu');await phat(n.dataset.id,+n.dataset.k,n.dataset.c);n.classList.remove('keu')},
   sao:n=>{const s=K.sao(+n.dataset.b,+n.dataset.i);n.setAttribute('aria-pressed',s);bao(s?'Đã đánh dấu, xem lại trong Sổ từ':'Đã bỏ đánh dấu')},
@@ -288,5 +288,5 @@ document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,se
 
 (async()=>{try{const lay=async f=>{const r=await fetch('data/'+f+'.json');if(!r.ok)throw Error(f);return r.json()};const[a,b,c,d]=await Promise.all(['tu','nghe','doc','moc'].map(lay));TU=a;NG=b;DO=c;Object.assign(MOC,d)}
   catch(x){$('.cho h1').textContent='Tàu chưa vào ga được';$('#cho').textContent='Không tải được dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.';return}
-  {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,dan:c.dan??1})}window.__am=()=>amCanh.tinh;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
+  {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,dan:c.dan??1})}window.__am=()=>amCanh.tinh;window.__sk=()=>sk?.so_;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
   xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);duong()})();

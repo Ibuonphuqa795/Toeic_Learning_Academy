@@ -1,0 +1,20 @@
+name: Soi Mac Intel
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/soi-intel.yml']
+permissions: { contents: read }
+jobs:
+  soi:
+    strategy: { fail-fast: false, matrix: { v: ['26.6.10', '32.3.3', '37.10.3'] } }
+    name: soi-${{ matrix.v }}
+    runs-on: macos-15-intel
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sysctl -n machdep.cpu.brand_string hw.ncpu; system_profiler SPDisplaysDataType | head -20
+          cd may-tinh && node gom.mjs && mkdir -p /tmp/e && cd /tmp/e && curl -sSL -o e.zip https://github.com/electron/electron/releases/download/v${{ matrix.v }}/electron-v${{ matrix.v }}-darwin-x64.zip && unzip -q e.zip
+          SOI=1 /tmp/e/Electron.app/Contents/MacOS/Electron "$GITHUB_WORKSPACE/may-tinh/main.cjs" --chup=/tmp/a.png > /tmp/n.txt 2>&1 & P=$!
+          for i in $(seq 1 130); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill -9 $P 2>/dev/null || true
+          grep "SOI\|NHIP\|KIEMTHU" /tmp/n.txt | cut -c1-900 | head -60; grep -v "SOI\|NHIP\|KIEMTHU" /tmp/n.txt | tail -15 | cut -c1-300
