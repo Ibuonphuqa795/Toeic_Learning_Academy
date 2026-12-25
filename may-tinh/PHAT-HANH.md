@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **2.100 từ và cụm từ**: thêm 28 chủ đề như biểu mẫu, món ăn, thể thao, ngân hàng, kế toán, tiếp thị trên mạng, trường học, hành động trong ảnh Part 1, từ hay gặp ở Part 5. Tiến độ cũ giữ nguyên.
+- **Họ từ**: 83 họ như decide, decision, decisive, decisively, có nghĩa từng dạng và 166 câu luyện kiểu Part 5 kèm lý do. Mở từ trang Đọc.
+
+**Từ bản 1.9.0**
+
 - **Đề thi 6**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có sáu đề, tổng cộng 1.200 câu.
 - **Khó đoán mò hơn**: ở cả sáu đề, đáp án đúng trước đây hay là câu dài nhất. Hơn 160 lựa chọn sai đã được viết lại để phải nghe, đọc thật mới chọn đúng. Đáp án và kết quả cũ không đổi.
 - **Thi riêng Nghe, riêng Đọc**: hai nửa giờ được ghép thành một kết quả có tổng điểm, nửa làm sau không còn xóa nửa làm trước. Mới thi phần Nghe thì câu Đọc của đề đó vẫn được giữ kín.
@@ -45,7 +50,7 @@
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
 - **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
-Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 1.680 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
+Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 2.100 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 

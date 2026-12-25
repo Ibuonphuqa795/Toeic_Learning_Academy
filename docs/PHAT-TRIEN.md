@@ -47,7 +47,7 @@ node tools/tep.mjs
 | `may-tinh/` | Vỏ Electron cho Mac và Windows |
 | `docs/` | Tài liệu, không nằm trong ứng dụng |
 
-Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Cụm đồng nghĩa ở `tools/dong-nghia.txt` (cũng thêm vào cuối phần danh sách). Rồi gộp lại:
+Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Họ từ ở `tools/ho-tu.txt` (họ mới thêm vào **cuối** tệp), rồi chạy `node tools/ho-tu.mjs`. Cụm đồng nghĩa ở `tools/dong-nghia.txt` (cũng thêm vào cuối phần danh sách). Rồi gộp lại:
 
 ```bash
 node tools/gop.mjs
