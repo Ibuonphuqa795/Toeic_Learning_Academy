@@ -12,12 +12,12 @@ climate|n|ˈklaɪmət|ˈklaɪmət|KLAI-mợt|khí hậu|Olives grow well in a dr
 landscape|n|ˈlændskeɪp|ˈlændskeɪp|LEN-xkêip|phong cảnh, cảnh quan|The hotel is known for its mountain landscape.|Khách sạn nổi tiếng nhờ cảnh núi non.|landscaping (việc làm vườn cảnh) hay gặp trong Part 7
 wildlife|n|ˈwaɪldlaɪf|ˈwaɪldlaɪf|OAI-đ-laif|động vật hoang dã|Visitors must not feed the wildlife in the park.|Khách không được cho động vật hoang dã trong công viên ăn.|Không đếm được, không thêm s
 shade|n|ʃeɪd|ʃeɪd|sêiđ|bóng râm, sắc độ màu|Some people are resting in the shade of a tree.|Vài người đang nghỉ dưới bóng cây.|in the shade (trong bóng râm), hay có ở Part 1. Còn nghĩa sắc độ: a lighter shade of blue
-shelter|n|ˈʃeltər|ˈʃeltə|SEO-tờ|chỗ trú, mái che|People waited for the bus under a shelter.|Mọi người chờ xe buýt dưới mái che.|bus shelter (nhà chờ xe buýt); take shelter (trú tạm)
+shelter|n|ˈʃeltər|ˈʃeltə|SEO-tờ|chỗ trú, mái che; trại cứu hộ|People waited for the bus under a shelter.|Mọi người chờ xe buýt dưới mái che.|bus shelter (nhà chờ xe buýt); take shelter (trú tạm)
 outdoor|adj|ˈaʊtdɔːr|ˈaʊtdɔː|AO-đo|ngoài trời|The outdoor concert was moved inside because of rain.|Buổi hòa nhạc ngoài trời phải chuyển vào trong vì mưa.|outdoor đứng trước danh từ; outdoors là trạng từ: eat outdoors
 # 30|Thực phẩm và đi chợ|Food and groceries
 grocery|n|ˈɡroʊsəri|ˈɡrəʊsəri|GRÂU-xờ-ri|hàng tạp hóa, đồ ăn|She stopped at the grocery store on her way home.|Cô ấy ghé cửa hàng tạp hóa trên đường về.|grocery store; buy groceries (mua đồ ăn)
 dairy|n, adj|ˈderi|ˈdeəri|ĐE-ri|sữa và chế phẩm từ sữa|Milk and cheese are in the dairy section.|Sữa và phô mai ở quầy đồ sữa.|dairy products. Dễ nhầm: daily (hằng ngày), diary (nhật ký)
-produce|n, v|ˈproʊduːs|ˈprɒdjuːs|PRÂU-đux|rau quả tươi|The market sells fresh produce from local farms.|Chợ bán rau quả tươi từ nông trại trong vùng.|Danh từ nhấn âm đầu. Động từ produce (sản xuất) nhấn âm hai
+produce|n, v|ˈproʊduːs|ˈprɒdjuːs|PRÂU-đux|rau quả tươi; sản xuất ra|The market sells fresh produce from local farms.|Chợ bán rau quả tươi từ nông trại trong vùng.|Danh từ nhấn âm đầu. Động từ produce (sản xuất) nhấn âm hai
 frozen|adj|ˈfroʊzn|ˈfrəʊzn|FRÂU-zần|đông lạnh, đóng băng|Frozen vegetables are on sale this week.|Rau đông lạnh đang giảm giá tuần này.|frozen food (đồ đông lạnh)
 organic|adj|ɔːrˈɡænɪk|ɔːˈɡænɪk|o-GE-nik|hữu cơ|The café uses only organic coffee beans.|Quán chỉ dùng hạt cà phê hữu cơ.|organic produce (rau quả hữu cơ)
 bakery|n|ˈbeɪkəri|ˈbeɪkəri|BÊI-kờ-ri|tiệm bánh|The bakery opens at six every morning.|Tiệm bánh mở cửa lúc sáu giờ mỗi sáng.|bake (nướng); baker (thợ làm bánh); baked goods (các loại bánh nướng)
@@ -108,5 +108,5 @@ curb|n|kɜːrb|kɜːb|kơb|lề đường|A taxi is parked at the curb.|Một ch
 crosswalk|n|ˈkrɔːswɔːk|ˈkrɒswɔːk|KROX-uốk|vạch qua đường|Pedestrians are waiting at the crosswalk.|Người đi bộ đang chờ ở vạch qua đường.|cross the street (băng qua đường)
 bridge|n|brɪdʒ|brɪdʒ|brij|cây cầu|The bridge will close for repairs on Sunday.|Cây cầu sẽ đóng để sửa vào Chủ Nhật.|A bridge spans the river (cầu bắc qua sông): câu Part 1
 tow|v|toʊ|təʊ|tâu|kéo xe|The city will tow cars parked in this lane.|Thành phố sẽ kéo xe đỗ ở làn này.|tow truck (xe kéo). Đọc giống toe (ngón chân)
-lane|n|leɪn|leɪn|lêin|làn đường|The left lane is closed until further notice.|Làn trái đóng cho đến khi có thông báo mới.|bike lane (làn xe đạp). until further notice là cụm hay gặp
+lane|n|leɪn|leɪn|lêin|làn đường; ngõ nhỏ|The left lane is closed until further notice.|Làn trái đóng cho đến khi có thông báo mới.|bike lane (làn xe đạp). until further notice là cụm hay gặp
 excavator|n|ˈekskəveɪtər|ˈekskəveɪtə|EK-xkờ-vêi-tờ|máy xúc|An excavator is digging near the road.|Một chiếc máy xúc đang đào gần đường.|heavy machinery là từ chung thay cho máy xúc, cần cẩu

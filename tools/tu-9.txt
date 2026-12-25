@@ -37,7 +37,7 @@ unanimous|adj|juˈnænɪməs|juˈnænɪməs|iu-NE-ni-mợx|nhất trí hoàn to�
 consensus|n|kənˈsensəs|kənˈsensəs|cần-XEN-xợx|sự đồng thuận|The team finally reached a consensus.|Cả nhóm cuối cùng cũng đồng thuận.|reach a consensus (đạt đồng thuận)
 brainstorm|v|ˈbreɪnstɔːrm|ˈbreɪnstɔːm|BRÊIN-xtom|cùng nghĩ ý tưởng|Let's brainstorm names for the new product.|Mình cùng nghĩ tên cho sản phẩm mới đi.|a brainstorming session (buổi tìm ý tưởng)
 objective|n, adj|əbˈdʒektɪv|əbˈdʒektɪv|ợb-JEK-tiv|mục tiêu; khách quan|The main objective is to cut costs.|Mục tiêu chính là cắt giảm chi phí.|Đồng nghĩa Part 7: goal, aim
-viewpoint|n|ˈvjuːpɔɪnt|ˈvjuːpɔɪnt|VIU-point|quan điểm|We should consider the customer's viewpoint.|Mình nên xét quan điểm của khách.|Đồng nghĩa: point of view, opinion
+viewpoint|n|ˈvjuːpɔɪnt|ˈvjuːpɔɪnt|VIU-point|quan điểm; điểm ngắm cảnh|We should consider the customer's viewpoint.|Mình nên xét quan điểm của khách.|Đồng nghĩa: point of view, opinion
 compromise|n, v|ˈkɑːmprəmaɪz|ˈkɒmprəmaɪz|KOM-prờ-maiz|sự nhượng bộ, thỏa hiệp|Both sides agreed to a compromise.|Hai bên đồng ý nhượng bộ nhau.|reach a compromise (đi tới thỏa hiệp)
 proposal|n|prəˈpoʊzl|prəˈpəʊzl|prờ-PÂU-zồl|bản đề xuất|The client accepted our proposal.|Khách đã chấp nhận đề xuất của chúng tôi.|submit a proposal (nộp đề xuất); động từ: propose
 keynote|n, adj|ˈkiːnoʊt|ˈkiːnəʊt|KI-nâut|bài phát biểu chính|Dr. Reyes will give the keynote speech.|Tiến sĩ Reyes sẽ đọc bài phát biểu chính.|keynote speaker (diễn giả chính)
@@ -217,7 +217,7 @@ label|n, v|ˈleɪbl|ˈleɪbl|LÊI-bồl|nhãn; dán nhãn|Check the address on t
 handle|v, n|ˈhændl|ˈhændl|HEN-đồl|xử lý, cầm nắm; tay cầm|Please handle the glasses with care.|Xin cầm ly cẩn thận.|handle a complaint (xử lý khiếu nại)
 tariff|n|ˈtærɪf|ˈtærɪf|TE-rif|thuế nhập khẩu|A new tariff raised the price of steel.|Thuế nhập khẩu mới làm tăng giá thép.|import tariff
 perishable|adj|ˈperɪʃəbl|ˈperɪʃəbl|PE-ri-shờ-bồl|dễ hỏng (thực phẩm)|Perishable food must be kept cold.|Thực phẩm dễ hỏng phải giữ lạnh.|perishable goods (hàng dễ hỏng)
-seal|v, n|siːl|siːl|xil|dán kín, niêm phong|Seal the envelope before you mail it.|Dán kín phong bì trước khi gửi.|sealed (đã niêm phong)
+seal|v, n|siːl|siːl|xil|dán kín, niêm phong; hải cẩu|Seal the envelope before you mail it.|Dán kín phong bì trước khi gửi.|sealed (đã niêm phong)
 stockroom|n|ˈstɑːkruːm|ˈstɒkruːm|XTOK-rum|kho hàng trong tiệm|I'll check the stockroom for your size.|Để tôi vào kho tìm cỡ của chị.|Câu nhân viên cửa hàng hay nói trong Part 3
 back order|n|ˈbæk ɔːrdər|ˈbæk ɔːdə|BEK oo-đờ|đơn chờ vì hết hàng|The red chairs are on back order until May.|Ghế đỏ hết hàng, phải chờ tới tháng Năm.|on back order (đang chờ có hàng)
 loading dock|n|ˈloʊdɪŋ dɑːk|ˈləʊdɪŋ dɒk|LÂU-đing đok|bệ bốc dỡ hàng|A truck is parked at the loading dock.|Xe tải đỗ ở bệ bốc hàng.|Ảnh nhà kho Part 1

@@ -52,7 +52,7 @@ deliver|v|đi-LÍ-vờ|giao hàng|We deliver to all parts of the city.|Chúng t�
 warehouse|n|WÉR-haus|nhà kho|The boxes are stored in a warehouse near the port.|Các thùng hàng được cất trong nhà kho gần cảng.|warehouse supervisor (quản lý kho)
 package|n, v|PÉ-kịj|gói hàng; đóng gói|A package arrived for you this morning.|Sáng nay có một gói hàng gửi đến cho bạn.|packaging (bao bì); benefits package (gói phúc lợi)
 fragile|adj|FRÉ-jồ|dễ vỡ|These glasses are fragile, so please handle them with care.|Những chiếc ly này dễ vỡ, hãy cầm cẩn thận.|handle with care (nhẹ tay). Anh-Anh đọc FRÉ-jai-ồ
-carrier|n|KÉ-ri-ờ|hãng vận chuyển|Which carrier did you use to send the documents?|Bạn dùng hãng vận chuyển nào để gửi tài liệu?|carry (v); mail carrier (người đưa thư)
+carrier|n|KÉ-ri-ờ|hãng vận chuyển; người đưa thư|Which carrier did you use to send the documents?|Bạn dùng hãng vận chuyển nào để gửi tài liệu?|carry (v); mail carrier (người đưa thư)
 cargo|n|KÁ-gâu|hàng hóa chở trên tàu, máy bay|Workers are loading cargo onto the ship.|Công nhân đang chất hàng lên tàu.|cargo ship (tàu hàng), hay gặp ở Part 1
 load|v, n|lâu(d)|chất hàng; lượng hàng|It took two hours to load the truck.|Mất hai giờ để chất hàng lên xe tải.|load A onto B; trái nghĩa: unload (dỡ hàng)
 track|v, n|trek|theo dõi; đường ray|You can track your order on our website.|Bạn có thể theo dõi đơn hàng trên trang web của chúng tôi.|tracking number (mã vận đơn); keep track of (theo dõi)

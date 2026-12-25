@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Đề thi 9**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có chín đề, tổng cộng 1.800 câu.
+- **Chạm từ để tra** có thêm nghĩa cho chín từ như produce, primary, shelter, seal, drop.
+
+**Từ bản 1.15.0**
+
 - **Luyện Part 3, 4 và 7 theo loại câu hỏi**: ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, suy luận, từ gần nghĩa, chèn câu… Mỗi loại có cách làm riêng. Ứng dụng cho biết loại nào đang sai nhiều nhất và đưa ra bài có loại đó. Mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc.
 - **Kết quả đề thi** cho biết thêm loại câu hỏi nào sai nhiều nhất.
 - **Thêm 35 bài lẻ, 119 câu** Part 3, 4 và 7, có dịch và lý do. Luyện được ngay, không cần thi đề trước.
