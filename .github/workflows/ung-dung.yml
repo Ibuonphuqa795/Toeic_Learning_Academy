@@ -1,0 +1,83 @@
+# Đóng gói ứng dụng cho macOS (dmg) và Windows (exe), mở thử trên máy thật của GitHub rồi mới cho tải.
+name: Ứng dụng máy tính
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths: ['may-tinh/**', '.github/workflows/ung-dung.yml', 'index.html', 'js/**', 'css/**', 'data/**', 'img/**', 'audio/**', 'am/**', 'font/**', 'icon/**', 'vendor/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ung-dung-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  dong-goi:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { ten: mac-intel, may: macos-15-intel, lenh: intel, tep: ChuyenTauCuaQuynh-Mac-Intel.dmg }
+          - { ten: mac-chipm, may: macos-15, lenh: chipm, tep: ChuyenTauCuaQuynh-Mac-ChipM.dmg }
+          - { ten: windows, may: windows-latest, lenh: win, tep: ChuyenTauCuaQuynh-Windows.exe }
+    name: ${{ matrix.ten }}
+    runs-on: ${{ matrix.may }}
+    timeout-minutes: 30
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, package-manager-cache: false }
+      - name: Đóng gói
+        working-directory: may-tinh
+        shell: bash
+        run: |
+          npm install --no-audit --no-fund
+          npm run ${{ matrix.lenh }}
+          ls -la ra
+      - name: Mở thử từ tệp dmg
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          mkdir -p thu && hdiutil attach -nobrowse -readonly -mountpoint /tmp/dia "may-tinh/ra/${{ matrix.tep }}"
+          ls -la /tmp/dia && cp -R /tmp/dia/*.app /tmp/ && hdiutil detach /tmp/dia
+          A=$(ls -d /tmp/*.app) && codesign --verify --deep --strict --verbose=1 "$A" && file "$A"/Contents/MacOS/* && plutil -extract LSMinimumSystemVersion raw "$A/Contents/Info.plist"
+          B=$(ls "$A"/Contents/MacOS/* | head -1)
+          "$B" --chup="$PWD/thu/${{ matrix.ten }}.png" > thu/nhatky.txt 2>&1 & P=$!
+          for i in $(seq 1 240); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill $P 2>/dev/null || true
+          grep KIEMTHU thu/nhatky.txt || { tail -40 thu/nhatky.txt; exit 1; }
+      - name: Cài và mở thử trên Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force thu | Out-Null
+          Start-Process -Wait -FilePath "may-tinh\ra\${{ matrix.tep }}" -ArgumentList '/S'
+          $e = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter ChuyenTauCuaQuynh.exe | Select-Object -First 1
+          $e.FullName
+          $p = Start-Process -PassThru -FilePath $e.FullName -ArgumentList "--chup=$PWD\thu\${{ matrix.ten }}.png" -RedirectStandardOutput thu\nhatky.txt -RedirectStandardError thu\loi.txt
+          if (-not $p.WaitForExit(240000)) { $p.Kill() }
+          $k = Select-String -Path thu\nhatky.txt,thu\loi.txt -Pattern KIEMTHU
+          if (-not $k) { Get-Content thu\nhatky.txt,thu\loi.txt | Select-Object -Last 40; exit 1 }
+          $k.Line
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'thu-${{ matrix.ten }}', path: thu, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v4
+        with: { name: '${{ matrix.ten }}', path: 'may-tinh/ra/${{ matrix.tep }}', compression-level: 0, if-no-files-found: error }
+  phat-hanh:
+    if: github.ref == 'refs/heads/main'
+    needs: dong-goi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: { path: tai, pattern: '*' }
+      - name: Đưa lên trang tải về
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          V=v$(node -p "require('./may-tinh/package.json').version")
+          mkdir -p ra && find tai -name '*.dmg' -o -name '*.exe' | xargs -I{} mv {} ra/
+          (cd ra && sha256sum * > SHA256.txt && cat SHA256.txt)
+          if gh release view "$V" >/dev/null 2>&1; then gh release upload "$V" ra/* --clobber; else gh release create "$V" ra/* --target "$GITHUB_SHA" --title "Chuyến tàu của Quỳnh $V" --notes-file may-tinh/HUONG-DAN.md; fi
