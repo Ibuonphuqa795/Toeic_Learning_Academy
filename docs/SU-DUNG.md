@@ -51,7 +51,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 24 chủ đề, 360 từ: 4 chủ đề từ chính và 20 chủ đề từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 28 chủ đề, 420 từ: 4 chủ đề từ chính và 24 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
@@ -134,6 +134,8 @@ Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 
 
 Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi được hỏi lại **sau 1, 3 rồi 7 ngày**. Đúng đủ ba lần thì câu rời sổ; sai lại thì đếm lại từ đầu. Mở từ trang **Hôm nay** hoặc **Đọc**.
 
+**Từ trong câu sai:** ứng dụng gom những từ chưa học nằm trong các câu đã sai, từ gặp ở nhiều câu đứng đầu. Bấm loa để nghe, bấm **Đã biết** với từ biết rồi, rồi bấm **Đưa vào lịch ôn** để gặp các từ còn lại từ ngày mai. Mở từ Sổ câu sai hoặc trang kết quả của từng đề.
+
 ## Thi thử
 
 <img src="anh/thi-thu.webp" alt="Trang thi thử" width="760">
@@ -147,6 +149,8 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 | **Part 6 và 7** | 6 bài | 18 phút | Tập đọc nhanh |
 
 **Đề 200 câu:** bấm **Bắt đầu**, câu hỏi hiện ngay trên màn hình và audio tự phát. Hết phần Nghe, khoảng 36 phút, thì tự sang 75 phút Đọc. Lỡ thoát giữa chừng thì lần sau mở lại làm tiếp. Nộp xong có điểm và lời giải của cả 200 câu.
+
+**Nhịp giờ phần Đọc:** khi vào Part 6, Part 7 và nhóm bài đôi, bài ba, ứng dụng báo đang nhanh hay chậm mấy phút so với nhịp nên giữ: Part 5 trong 12 phút, Part 6 trong 9 phút, Part 7 trong 54 phút. Mở **Phiếu** lúc nào cũng xem được. Trang kết quả ghi những bài tốn nhiều giờ nhất.
 
 Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc thi không báo đúng sai. Nộp bài xong có điểm ước tính, tỉ lệ đúng từng phần và danh sách câu sai để xem lại. Đường điểm qua các lần thi nằm ở trang Thi thử và Hành trình.
 

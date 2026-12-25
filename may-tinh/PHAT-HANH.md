@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Từ trong câu sai**: thi xong hoặc mở Sổ câu sai, ứng dụng gom những từ chưa học nằm trong đúng các câu đã sai. Xem nghĩa, nghe đọc, rồi đưa 20 từ quan trọng nhất vào lịch ôn bằng một lần bấm.
+- **Báo nhịp giờ phần Đọc**: vào Part 6, Part 7 và nhóm bài đôi, bài ba thì báo đang nhanh hay chậm mấy phút. Phiếu trả lời cũng ghi nhịp hiện tại. Kết quả thi chỉ ra bài nào tốn nhiều giờ nhất.
+- **Điện thoại xoay ngang** có nhiều chỗ hơn cho nội dung. Điện thoại màn hình nhỏ hết bị lệch ngang ở trang Nghe, Đọc và Thi thử.
+
+**Từ bản 1.17.0**
+
 - **Thêm 420 từ trong 28 chủ đề**, giờ có 2.940 từ. Trong đó có những từ nền tảng gặp nhiều nhất trong đề, thêm chủ đề cơ thể, con vật, tiệm bánh, nơi chốn trong phố, địa hình, thể thao, nhạc cụ, màu sắc, và 60 động từ, tính từ cho Part 5.
 - **Chạm từ để tra** nhận ra từ đã đổi dạng: *bought* ra *buy*, *took off* ra *take off*, *looked after* ra *look after*. Cũng hết nhầm *won't* thành *won*.
 
