@@ -128,7 +128,7 @@ HOLLOWAY (June 14). For twenty years, the brick factory on Mill Road stood empty
 The studio has already hired forty local people, including carpenters and drivers. A television series about a mountain village will begin filming there in August.|Trường quay đã tuyển bốn mươi người địa phương, gồm thợ mộc và tài xế. Một phim truyền hình về làng miền núi sẽ bấm máy ở đó vào tháng Tám.
 ? What is the article mainly about?|A new use for an old building|A popular television actor|The history of brick making|A plan to close a factory|Nhà máy gạch cũ thành trường quay.
 ? According to Ms. Falk, what is an advantage of the building?|It is quiet inside|It is near the station|It was inexpensive|It has many windows|We hardly hear any noise from outside.
-? What is suggested about the chimney?|It is well known to local people|It is still used every day|It will be taken down|It was built two years ago|Everyone in town knows it.
+? What is suggested about the chimney?|It is well known to local people|It is still used every day|It will be taken down|It was built less than two years ago|Everyone in town knows it.
 @7 Trang web | Quy định thuê thuyền kayak
 == Pebble Bay Kayaks: Before You Go
 Rentals are available from May through September, 8 A.M. to 5 P.M. All boats must be back by 5:30 P.M. There is a charge of $15 for every half hour that a boat is late.|Cho thuê từ tháng 5 tới tháng 9, 8 giờ sáng tới 5 giờ chiều. Thuyền phải trả trước 5 giờ 30 chiều. Trễ mỗi nửa tiếng tính thêm 15 đô.
@@ -137,7 +137,7 @@ Children under twelve must share a boat with an adult. First-time paddlers are a
 If the wind is strong, we may close without notice. In that case, you will get your money back.|Nếu gió mạnh, chúng tôi có thể đóng cửa mà không báo trước. Khi đó bạn được hoàn tiền.
 ? What will happen if a boat is returned at 6:30 P.M.?|The customer will pay $30 extra|The customer will pay $15 extra|The customer will lose a deposit|The customer will not be charged|Hạn 5:30, trễ một tiếng là hai lần nửa tiếng: 2 × 15 = 30 đô.
 ? What is NOT included in the price?|A lesson|A life jacket|A paddle|A bag|Giá gồm áo phao, mái chèo, túi chống nước. Không nhắc tới bài học.
-? Who must watch a video?|People who have never paddled before|Children under twelve|Strong swimmers|People who arrive late|First-time paddlers.
+? Who must watch a video?|People who have never paddled before|Children under twelve|Strong swimmers|People who arrive later than ten o'clock|First-time paddlers.
 @7 Thư | Thay đổi giá gói mạng
 == Letter
 : From|Clearline Internet
@@ -148,7 +148,7 @@ Thank you for being a Clearline customer for more than five years. We are writin
 Beginning April 1, the monthly price will go from $30 to $34. This is the first increase since you joined us. At the same time, your connection will become twice as fast. You do not need new equipment.|Từ 1 tháng 4, giá hằng tháng tăng từ 30 lên 34 đô. Đây là lần tăng đầu tiên từ khi ông dùng. Cùng lúc, đường truyền nhanh gấp đôi. Ông không cần thiết bị mới.
 If you prefer to keep your current price, you can move to our Home Light plan, which is slower but costs $28. To do so, call us before March 25.|Nếu muốn trả ít hơn, ông có thể chuyển sang gói Home Light, chậm hơn nhưng giá 28 đô. Khi đó vui lòng gọi trước 25 tháng 3.
 If we do not hear from you, no action is needed, and the new price will appear on your April bill.|Nếu không nghe từ ông thì ông không phải làm gì, giá mới sẽ có trong hóa đơn tháng Tư.
-? What is true about the Home Basic plan?|Its price has not changed in five years|It requires new equipment|It is the slowest plan|It will end in April|This is the first increase since you joined us, mà ông đã dùng hơn năm năm.
+? What is true about the Home Basic plan?|Its price has not changed in five years|It requires customers to buy new equipment|It is the slowest plan|It will end in April|This is the first increase since you joined us, mà ông đã dùng hơn năm năm.
 ? How much will Mr. Abbott pay in April if he does nothing?|$34|$30|$28|$25|Không làm gì thì áp dụng giá mới 34 đô.
 ? Why would Mr. Abbott call before March 25?|To change to another plan|To report a problem|To pay a bill|To return some equipment|Chuyển sang Home Light thì gọi trước 25 tháng 3.
 @7 Thư báo | Chương trình thực tập ở viện bảo tàng
@@ -160,7 +160,7 @@ On August 28, all four will present their projects in the main hall at 3 P.M. St
 ? What is indicated about the internship?|Many people applied for it|It lasts one year|It is only for art students|It is not paid|More than ninety applicants cho bốn chỗ.
 ? What does Mr. Demir suggest about himself?|He has become interested in art|He visited museums as a child|He prefers to work alone|He wants to be a painter|Giờ nghỉ trưa anh đi ngắm tranh.
 ? The word "single" in paragraph 3 is closest in meaning to|just one|not married|simple|separate|A single map = chỉ một tấm bản đồ.
-? What will happen on August 28?|The interns will give presentations|New interns will be chosen|A map will be sold|School groups will visit|All four will present their projects.
+? What will happen on August 28?|The interns will give presentations|New interns will be chosen for the fall|A map will be sold|School groups will visit|All four will present their projects.
 @7 Bài báo | Chuyến tàu đêm trở lại
 == The Night Train Is Back
 Ten years ago, the last night train between Aldermere and Costa Verde stopped running. Cheap flights had taken most of its passengers. - [1] -. This month, the train returned, and tickets for the summer are nearly gone.|Mười năm trước, chuyến tàu đêm cuối cùng giữa Aldermere và Costa Verde ngừng chạy. Vé máy bay rẻ đã lấy đi phần lớn hành khách. - [1] -. Tháng này tàu trở lại, và vé mùa hè gần như bán hết.
@@ -215,7 +215,7 @@ Best regards, Victor Amsel|Thân ái, Victor Amsel
 ? What is being celebrated?|The age of a company|The opening of a hotel|A retirement|A wedding|The 25th anniversary of Delmar Printing.
 ? What meal will Ms. Boyd most likely order for Helena?|Vegetarian|Fish|Chicken|None|Không ăn thịt cá nên là món chay.
 ? What will Mr. Amsel most likely miss?|The beginning of dinner|The live music|A photo exhibition|The end of the party|Bữa tối lúc 7:00, ông tới khoảng 7:45.
-? What does Mr. Amsel suggest about his restaurant?|It was once a customer of Delmar Printing|It is located in Hotel Marlowe|It will provide the food|It opened in 2001|Delmar Printing made the very first menus for my restaurant.
+? What does Mr. Amsel suggest about his restaurant?|It was once a customer of Delmar Printing|It is located on the ground floor of Hotel Marlowe|It will provide the food|It opened in 2001|Delmar Printing made the very first menus for my restaurant.
 ? What does Mr. Amsel offer to do?|Send a photograph|Give a speech|Play some music|Print some menus|I can send it to you this week: it là tấm ảnh.
 @7 Bài đọc ba | Khóa học nấu ăn, email và đánh giá
 == Copper Spoon Cooking School: July Classes
@@ -240,8 +240,8 @@ Thank you, Jonas Weil|Cảm ơn, Jonas Weil
 I have now taken two classes at Copper Spoon, and both were excellent. The teacher explained every step clearly and answered all our questions. The second class felt crowded, though. There were fourteen of us, and we had to wait to use the stoves. Still, I went home with three new recipes and my lost umbrella!|Tôi đã học hai lớp ở Copper Spoon, cả hai đều rất hay. Cô giáo giải thích rõ từng bước và trả lời hết câu hỏi. Tuy nhiên lớp thứ hai hơi đông. Có mười bốn người, phải chờ mới dùng được bếp. Dù vậy tôi mang về ba công thức mới và cả cây dù bị quên!
 ? What do students receive in every class?|An apron to use|A cookbook|A free lunch|A certificate|Ingredients and an apron are provided.
 ? Which class does Mr. Weil want to move to?|Summer Soups|Bread for Beginners|Fresh Pasta|Cakes and Creams|Lớp sau ngày 15 do cô Klein dạy là Summer Soups, ngày 20.
-? Why can't Mr. Weil attend the July 13 class?|He will be on a business trip|He is ill|He has already taken it|He does not like pasta|I have to travel for work.
-? What problem did Mr. Weil have in the second class?|It had more people than the school allows|The teacher spoke too fast|The recipes were too difficult|The room was cold|Giới hạn mười người nhưng có mười bốn người.
+? Why can't Mr. Weil attend the July 13 class?|He will be on a business trip|He is ill|He has already taken the same class|He does not like pasta|I have to travel for work.
+? What problem did Mr. Weil have in the second class?|It had more people than the school allows|The teacher spoke too fast|The recipes were too difficult for a beginner|The room was cold|Giới hạn mười người nhưng có mười bốn người.
 ? What is suggested about the umbrella?|The school found it|It was sold|Mr. Weil bought a new one|It was left on a train|Ông về nhà với my lost umbrella: trường đã giữ giúp.
 @7 Bài đọc ba | Lịch xe buýt, thông báo và tin nhắn
 == Coastline Bus: Route 7 to Sandy Point
@@ -259,10 +259,10 @@ Because of the Sandy Point Marathon, Beach Road will be closed on Sunday, June 9
 : Sent|Saturday, June 8, 8:05 P.M.
 Hi Andre! Tomorrow I'm taking the 10:30 bus to watch my sister finish the race. She thinks she'll need about four hours, and she starts at eight. Do you want to come? We could have a late lunch by the water with her afterward. Just leave your bike at home!|Chào Andre! Mai mình đi chuyến 10 giờ 30 để xem chị mình về đích. Chị nghĩ mất khoảng bốn tiếng, mà tám giờ chị xuất phát. Bạn đi không? Sau đó mình ăn trưa muộn bên bờ biển với chị. Nhớ để xe đạp ở nhà nhé!
 ? How much would two adults and one child pay for one-way tickets?|$20|$12|$16|$24|8 + 8 + 4 = 20 đô.
-? Why will some buses stop at a different place?|A road will be closed for an event|A bridge is being repaired|The beach is closed|A bus stop was moved for good|Beach Road will be closed vì giải marathon.
+? Why will some buses stop at a different place?|A road will be closed for an event|A bridge near the beach is being repaired|The beach is closed|A bus stop was moved for good|Beach Road will be closed vì giải marathon.
 ? What will Camille have to do on June 9?|Walk to the beach|Change buses|Pay extra|Arrive before eight|Chuyến 10:30 là một trong hai chuyến đầu nên dừng ở Hải Đăng, phải đi bộ 15 phút.
 ? When does Camille's sister expect to finish the race?|Around noon|At 10:30 A.M.|At 11:40 A.M.|Around 4:00 P.M.|Xuất phát tám giờ, mất khoảng bốn tiếng: khoảng mười hai giờ trưa.
-? Why does Camille tell Andre to leave his bike at home?|Bicycles are not permitted on the bus|The roads are dangerous|She has a bicycle for him|There is no place to park it|No bicycles will be allowed on any bus that day.
+? Why does Camille tell Andre to leave his bike at home?|Bicycles are not permitted on the bus|The roads are dangerous|She has a bicycle for him|There is no place to park it near the beach|No bicycles will be allowed on any bus that day.
 @7 Bài đọc ba | Đơn đặt bàn ghế, thư giao hàng và email
 == Order Form: Harper Office Furniture
 : Customer|Lindgren Design
@@ -287,7 +287,7 @@ Our furniture came this morning, and your two workers were fast and very friendl
 We are actually happy to keep them if you can offer a lower price. Otherwise, please exchange them when you bring the remaining items next month.|Thật ra chúng tôi sẵn lòng giữ nếu bạn giảm giá. Nếu không, xin đổi khi bạn mang những món còn lại tháng sau.
 Sofia Lindgren|Sofia Lindgren
 ? How much did Lindgren Design most likely pay for assembly?|$150|$25|$300|$525|Chỉ lắp bàn làm việc: 6 bàn × 25 đô = 150 đô.
-? What is stated about the August 22 delivery?|The driver would call before arriving|It would be made in the afternoon|It would cost extra|It would include every item|The driver will call you thirty minutes before arriving.
-? What is wrong with the chairs?|Some are the wrong color|Some are damaged|Some are missing|Some are too small|Two of the chairs are gray, not black.
+? What is stated about the August 22 delivery?|The driver would call before arriving|It would be made at the end of the afternoon|It would cost extra|It would include every item|The driver will call you thirty minutes before arriving.
+? What is wrong with the chairs?|Some are the wrong color|Some are damaged|Some are missing|Some are too small for adults|Two of the chairs are gray, not black.
 ? What will most likely be delivered in September?|Bookcases|Desks|A round table|Lamps|The remaining items là hai kệ sách đang hết hàng.
 ? What does Ms. Lindgren say she would accept?|A discount|A full refund|A free chair|An apology letter|Happy to keep them if you can offer a lower price.

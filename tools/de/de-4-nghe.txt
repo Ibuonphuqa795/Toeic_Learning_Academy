@@ -169,9 +169,9 @@ W: Yes, for our new office on Canal Street. Is there a problem?|Vâng, cho văn 
 M: No, but our technician has an opening tomorrow afternoon. Would you like to have it done earlier?|Không, nhưng chiều mai kỹ thuật viên rảnh. Chị muốn làm sớm hơn không?
 W: That would be wonderful. Our staff moves in on Wednesday, and they can't work without the Internet.|Vậy thì tốt quá. Thứ Tư nhân viên tôi dọn vào, không có mạng thì không làm việc được.
 M: Great. Please make sure someone is there to let him into the building.|Tốt. Chị nhớ để người ở đó mở cửa tòa nhà cho anh ấy nhé.
-? Why is the man calling?|To offer an earlier appointment|To ask for a payment|To apologize for a mistake|To sell a new product|Kỹ thuật viên rảnh ngày mai nên đề nghị lắp sớm hơn.
-? What will happen on Wednesday?|Employees will move into an office|A street will be closed|A technician will be hired|A bill will be sent|Our staff moves in on Wednesday.
-? What does the man ask the woman to do?|Have someone open the building|Move some furniture|Send him an address|Turn off the power|Make sure someone is there to let him in.
+? Why is the man calling?|To offer an earlier appointment|To ask for a payment|To apologize for a mistake on a bill|To sell a new product|Kỹ thuật viên rảnh ngày mai nên đề nghị lắp sớm hơn.
+? What will happen on Wednesday?|Employees will move into an office|A street will be closed|Another technician will be hired by then|A bill will be sent|Our staff moves in on Wednesday.
+? What does the man ask the woman to do?|Have someone open the building|Move some furniture out of the way|Send him an address|Turn off the power|Make sure someone is there to let him in.
 @3 Báo cáo doanh số | W:uk M:us
 W: Marcus, have you finished the sales report for the Tokyo office?|Marcus, anh làm xong báo cáo doanh số cho văn phòng Tokyo chưa?
 M: Almost. I'm still waiting for the numbers from our two newest stores.|Gần xong. Tôi vẫn chờ số liệu của hai cửa hàng mới nhất.
@@ -179,7 +179,7 @@ W: The meeting with Tokyo is at five, and they like to read everything beforehan
 M: I know. If I don't have the numbers by two, I'll call the store managers myself.|Tôi biết. Nếu hai giờ chưa có số, tôi sẽ tự gọi cho các quản lý cửa hàng.
 W: Thanks. And send me a copy too, so I can check the charts.|Cảm ơn. Gửi tôi một bản nữa để tôi kiểm tra biểu đồ.
 ? Why is the report not finished?|Some information is missing|A computer is not working|The man was on vacation|The format has changed|Still waiting for the numbers = thiếu số liệu.
-? What does the man say he may do?|Call some store managers|Travel to Tokyo|Postpone a meeting|Hire an assistant|I'll call the store managers myself.
+? What does the man say he may do?|Call some store managers|Travel to Tokyo|Postpone a meeting by a week|Hire an assistant|I'll call the store managers myself.
 ? What does the woman offer to do?|Check some charts|Print a report|Book a room|Contact the Tokyo office|Send me a copy so I can check the charts.
 @3 Ba người bàn sân thượng nhà hàng | M:us W:uk W2:us
 M: Thanks for meeting on such a busy day. I'd like to talk about using the roof this summer.|Cảm ơn hai chị đã họp trong ngày bận thế này. Tôi muốn bàn chuyện dùng sân thượng mùa hè này.
@@ -269,7 +269,7 @@ M: That would save me a lot of time. Any day except Friday.|Vậy đỡ cho tôi
 W: I'll write to her now. By the way, we'd still like the full book by the end of June.|Tôi viết cho bà ấy ngay. À, chúng tôi vẫn muốn có trọn cuốn trước cuối tháng Sáu.
 ? What is the man's job?|Translator|Chef|Author|Photographer|The first two chapters of the translation.
 ? What does the woman offer to do?|Arrange a call|Correct a chapter|Extend a deadline|Test a recipe|Set up a video call with her = sắp xếp cuộc gọi.
-? What does the woman say about the book?|It should be finished by the end of June|It will be sold in shops on Friday|It has too many chapters|It needs new pictures|We'd still like the full book by the end of June.
+? What does the woman say about the book?|It should be finished by the end of June|It will be sold in shops on Friday|It has too many chapters|It needs new pictures for most of the chapters|We'd still like the full book by the end of June.
 @3 Ba người về chuyến công tác | W:uk M:us M2:uk
 W: Have you two booked your flights to the trade fair in Milan?|Hai anh đặt vé tới hội chợ ở Milan chưa?
 M: I did mine yesterday. The prices go up next week.|Hôm qua tôi đặt rồi. Tuần sau giá tăng.
@@ -278,7 +278,7 @@ W: Good. Also, the hotel near the fair is full, so we'll be staying across the r
 M2: Is it far? We'll have a lot of brochures to carry.|Có xa không? Mình phải mang nhiều tờ giới thiệu lắm.
 M: Why don't we mail them to the fair directly? That's what we did last year.|Sao mình không gửi thẳng tới hội chợ? Năm ngoái mình làm vậy.
 ? What are the speakers preparing for?|A trade fair|A vacation|A job interview|A wedding|The trade fair in Milan.
-? What does the woman say about the hotel?|It is not close to the event|It is very expensive|It has free breakfast|It was recently built|Khách sạn gần hội chợ hết phòng nên ở bên kia sông.
+? What does the woman say about the hotel?|It is not close to the event|It is very expensive|It offers a free breakfast every day|It was recently built|Khách sạn gần hội chợ hết phòng nên ở bên kia sông.
 ? What is suggested about the brochures?|They should be sent by mail|They should be printed again|They should be shorter|They should be given to the hotel|Why don't we mail them to the fair directly?
 @3 Sửa mái nhà kho | M:us W:us
 M: Ms. Porter? I've looked at the roof of your warehouse.|Bà Porter? Tôi đã xem mái nhà kho của bà.
@@ -288,7 +288,7 @@ W: That's good news! I had set aside a lot of money for this.|Tin tốt quá! T�
 M: It'll take about two days, but we need dry weather. I'd suggest covering the boxes under that corner until then.|Mất khoảng hai ngày, nhưng phải khô ráo. Từ giờ tới đó bà nên che mấy cái thùng dưới góc đó lại.
 W: I'll ask my staff to do it right away.|Tôi nhờ nhân viên làm ngay.
 ? What did the man inspect?|A roof|A truck|A water heater|An elevator|I've looked at the roof of your warehouse.
-? Why is the woman pleased?|The repair is smaller than expected|The work is already finished|The man arrived early|The weather will be dry|Chỉ hỏng một góc, không cần mái mới.
+? Why is the woman pleased?|The repair is smaller than expected|The work has already been finished for her|The man arrived early|The weather will be dry|Chỉ hỏng một góc, không cần mái mới.
 ? What does the man recommend?|Covering some boxes|Buying a new building|Opening the windows|Calling another company|I'd suggest covering the boxes under that corner.
 @4 Tin nhắn từ tiệm sửa đàn | telephone message | M:uk
 M: Hello, this is a message for Ms. Laurent. It's Edwin at Finch Piano Repair.|Chào, đây là tin nhắn cho cô Laurent. Tôi là Edwin ở tiệm sửa đàn Finch.
@@ -313,7 +313,7 @@ M: It's made from recycled bottles, and it keeps everything dry in heavy rain.|N
 M: Try it for thirty days. If you don't love it, send it back, and we'll even pay for the shipping.|Hãy dùng thử ba mươi ngày. Không thích thì gửi trả, chúng tôi trả luôn phí gửi.
 M: Order before Sunday at alderbags.example and receive a matching water bottle.|Đặt trước Chủ Nhật tại alderbags.example để nhận bình nước cùng bộ.
 ? Who is the advertisement intended for?|Commuters|Hikers|Students|Drivers|Spend hours traveling to work = người đi làm xa (commuters).
-? What does the speaker say about the product?|It is made of recycled material|It comes in many colors|It has wheels|It was designed by students|Made from recycled bottles.
+? What does the speaker say about the product?|It is made of recycled material|It comes in many colors|It has wheels|It was designed by a group of students|Made from recycled bottles.
 ? What will customers receive if they order before Sunday?|A free gift|Free shoes|A lower price|A longer warranty|Nhận bình nước cùng bộ = quà tặng.
 @4 Họp về đồng phục y tá | excerpt from a meeting | W:uk
 W: Thanks for coming. I know the night team has just finished work, so I'll be brief.|Cảm ơn mọi người đã tới. Tôi biết nhóm trực đêm vừa xong việc nên tôi nói ngắn thôi.
@@ -321,7 +321,7 @@ W: As you know, patients often can't tell who is a nurse and who is a doctor.|Nh
 W: So starting in March, each group will wear a different color. Nurses will be in blue, doctors in green, and office staff in gray.|Nên từ tháng Ba, mỗi nhóm mặc một màu. Y tá màu xanh dương, bác sĩ xanh lá, nhân viên văn phòng màu xám.
 W: You'll get three sets each. Please write down your size on the list outside my office before Friday.|Mỗi người được ba bộ. Vui lòng ghi cỡ vào danh sách ngoài phòng tôi trước thứ Sáu.
 ? Where do the listeners work?|At a hospital|At a clothing shop|At a school|At a factory|Patients, nurses, doctors.
-? Why will the change be made?|To help patients identify staff|To save money|To follow a new law|To improve safety|Patients can't tell who is a nurse and who is a doctor.
+? Why will the change be made?|To help patients identify staff|To save money|To follow a new law about safety|To improve safety|Patients can't tell who is a nurse and who is a doctor.
 ? What are listeners asked to provide?|Their clothing size|Their work schedule|Their e-mail address|Their favorite color|Write down your size on the list.
 @4 Hướng dẫn viên lò gốm | talk | M:us
 M: Welcome to the Redclay Pottery Workshop. My family has been making bowls and plates here for almost ninety years.|Chào mừng tới xưởng gốm Redclay. Gia đình tôi làm tô và đĩa ở đây gần chín mươi năm rồi.
@@ -359,8 +359,8 @@ W: Last week, I asked you to turn off your e-mail for two hours each morning. Mo
 W: Many of you told me you finished your most important work before lunch. One listener said she finally left the office on time!|Nhiều bạn kể là làm xong việc quan trọng nhất trước bữa trưa. Một bạn nói cuối cùng cũng tan sở đúng giờ!
 W: Of course, some jobs don't allow this. If you answer customers all day, two hours is a long time.|Tất nhiên có việc không cho phép vậy. Nếu bạn trả lời khách cả ngày thì hai tiếng là dài lắm.
 W: So today I've invited Karl Jensen, who runs a call center, to share a different method.|Vì vậy hôm nay tôi mời Karl Jensen, người điều hành một tổng đài, chia sẻ cách khác.
-? What did the speaker ask listeners to do last week?|Avoid e-mail for part of the day|Arrive at work earlier|Take longer lunches|Write to customers|Turn off your e-mail for two hours each morning.
-? Why does the speaker say, "two hours is a long time"?|To admit that a method is not for everyone|To complain about a meeting|To suggest a shorter program|To describe a long trip|Câu trước: some jobs don't allow this, nên cách này không hợp với mọi người.
+? What did the speaker ask listeners to do last week?|Avoid e-mail for part of the day|Arrive at work earlier than their managers|Take longer lunches|Write to customers|Turn off your e-mail for two hours each morning.
+? Why does the speaker say, "two hours is a long time"?|To admit that a method is not for everyone|To complain about the length of a weekly meeting|To suggest a shorter program|To describe a long trip|Câu trước: some jobs don't allow this, nên cách này không hợp với mọi người.
 ? Who is Karl Jensen?|A call center manager|A radio host|A computer engineer|An author|Who runs a call center = quản lý tổng đài.
 @4 Lễ khánh thành thư viện | speech | M:uk
 M: Good afternoon. As the head of the library committee, I'm delighted to see so many of you here.|Chào buổi chiều. Là trưởng ban thư viện, tôi rất vui khi thấy đông người thế này.
@@ -368,7 +368,7 @@ M: Five years ago, this was an empty shoe factory. Today it's a library with for
 M: We couldn't have done it without our volunteers, who painted every wall you see.|Không có tình nguyện viên thì không thể làm được; họ đã sơn từng bức tường ở đây.
 M: In a moment, Mayor Alvarez will cut the ribbon. After that, please come inside and sign up for your library card.|Lát nữa thị trưởng Alvarez sẽ cắt băng. Sau đó mời mọi người vào trong đăng ký thẻ thư viện.
 ? What was the building used for in the past?|Making shoes|Storing books|Teaching children|Selling coffee|An empty shoe factory.
-? What did the volunteers do?|They painted the walls|They donated books|They built a café|They raised money|Who painted every wall you see.
+? What did the volunteers do?|They painted the walls|They donated books|They built a café|They raised a lot of money|Who painted every wall you see.
 ? What will happen next?|A ribbon will be cut|A film will be shown|Lunch will be served|A book will be read|In a moment, Mayor Alvarez will cut the ribbon.
 @4 Tin nhắn ghi sẵn của phòng khám | recorded message | W:us
 W: Thank you for calling the Oakdale Animal Clinic. We are now closed.|Cảm ơn đã gọi phòng khám thú y Oakdale. Chúng tôi hiện đã đóng cửa.
@@ -376,5 +376,5 @@ W: Our hours are Monday through Friday, eight to six, and Saturday, nine to one.
 W: If your pet needs help immediately, please call the Central Pet Hospital at 555-0186. They are open all night.|Nếu thú cưng cần giúp ngay, xin gọi bệnh viện thú y Central số 555-0186. Họ mở cả đêm.
 W: To make or change an appointment, visit our Web site. Please remember that from April first, we will no longer accept checks.|Để đặt hoặc đổi lịch, mời vào trang web. Xin nhớ từ mùng một tháng Tư chúng tôi không nhận séc nữa.
 ? Why would listeners call 555-0186?|To get emergency care|To change an appointment|To ask about a price|To speak to a manager|If your pet needs help immediately.
-? What can listeners do on the Web site?|Schedule a visit|Buy pet food|Read reviews|Pay a bill|Make or change an appointment = schedule a visit.
+? What can listeners do on the Web site?|Schedule a visit|Buy food for a pet|Read reviews|Pay a bill|Make or change an appointment = schedule a visit.
 ? What will change on April 1?|The types of payment accepted|The opening hours|The location of the clinic|The phone number|No longer accept checks = đổi cách thanh toán.

@@ -93,7 +93,7 @@ The air-conditioning system on the third floor will be replaced from June 5 to J
 Visitors who need a quiet place to study may use the meeting rooms on the second floor. They do not have to be reserved. Newspapers and magazines will be moved to a table near the main entrance.|Ai cần chỗ yên tĩnh để học có thể dùng các phòng họp ở tầng hai. Không cần đặt trước. Báo và tạp chí sẽ chuyển ra bàn gần cửa chính.
 We apologize for the inconvenience. The reading room will open again on Saturday, June 10.|Xin lỗi vì sự bất tiện. Phòng đọc mở lại vào thứ Bảy, 10 tháng 6.
 ? Why will the reading room be closed?|Equipment is being replaced|Books are being counted|A meeting is being held|The floor is being painted|The air-conditioning system will be replaced.
-? What is indicated about the meeting rooms?|Visitors can use them without a reservation|They are near the main entrance|They will be closed until June 10|Newspapers will be kept there|They do not have to be reserved.
+? What is indicated about the meeting rooms?|Visitors can use them without a reservation|They are near the main entrance|They will be closed to visitors until June 10|Newspapers will be kept there|They do not have to be reserved.
 @7 Trò chuyện nhóm | Chọn quà cho người nghỉ hưu
 == Group chat
 Dora Whitlock (10:02 A.M.): Good morning! Mr. Beck's retirement lunch is in two weeks. Any ideas for a gift?|Dora Whitlock (10:02 A.M.): Chào buổi sáng! Hai tuần nữa là bữa trưa chia tay ông Beck nghỉ hưu. Ai có ý gì về quà không?
@@ -103,7 +103,7 @@ Sam Okoro (10:06 A.M.): OK, scratch that. Maybe a weekend at a lake, then?|Sam O
 Dora Whitlock (10:08 A.M.): I love it. There's a nice lodge on Lake Orrin. If everyone gives fifteen dollars, we can pay for two nights.|Dora Whitlock (10:08 A.M.): Tôi thích ý đó. Có nhà nghỉ đẹp ở hồ Orrin. Mỗi người góp mười lăm đô thì đủ hai đêm.
 Lin Zhao (10:09 A.M.): I'll collect the money. Please bring it to my desk by Friday.|Lin Zhao (10:09 A.M.): Tôi thu tiền cho. Mọi người mang tới bàn tôi trước thứ Sáu nhé.
 ? Why are the writers planning a gift?|A coworker is leaving his job|A coworker is getting married|A coworker won a prize|A coworker had a birthday|Mr. Beck's retirement lunch: ông sắp nghỉ hưu.
-? At 10:06 A.M., what does Mr. Okoro mean when he writes, "scratch that"?|He no longer thinks his idea is good|He wants to fix a fishing rod|He made a spelling mistake|He cannot come to the lunch|Ông Beck có mười một cần câu rồi nên Sam bỏ ý đó.
+? At 10:06 A.M., what does Mr. Okoro mean when he writes, "scratch that"?|He no longer thinks his idea is good|He wants to fix a fishing rod|He made a spelling mistake|He cannot come to the retirement lunch|Ông Beck có mười một cần câu rồi nên Sam bỏ ý đó.
 ? What will Ms. Zhao do?|Collect money|Reserve a room|Speak with Mr. Beck's wife|Order lunch|I'll collect the money.
 @7 Email | Xin đổi loại sơn
 == E-mail
@@ -116,8 +116,8 @@ Yesterday I received six cans of paint from your store. Four of them are correct
 However, I am painting the waiting room of a dental clinic, and the clinic reopens on Monday, April 19. I would need the correct cans by Friday in order to finish on time.|Tuy vậy, tôi đang sơn phòng chờ của một phòng nha, mà thứ Hai 19 tháng 4 phòng nha mở lại. Tôi cần đúng loại sơn trước thứ Sáu để kịp xong.
 I have not opened the two wrong cans. Your driver can pick them up when the new ones are delivered. A photo of the labels is attached.|Tôi chưa mở hai lon sai. Tài xế có thể lấy lại khi giao lon mới. Tôi gửi kèm ảnh chụp nhãn.
 Sincerely, Julian Mercer|Trân trọng, Julian Mercer
-? What is the problem with the order?|Some items are the wrong color|Some cans were empty|It arrived a week late|The price was too high|Hai lon là Sea Green thay vì Sage Green.
-? What is suggested about Mr. Mercer?|He is working at a clinic|He is a dentist|He owns a paint store|He lives near the sea|Anh đang sơn phòng chờ của phòng nha.
+? What is the problem with the order?|Some items are the wrong color|Some cans were empty|It arrived a week later than promised|The price was too high|Hai lon là Sea Green thay vì Sage Green.
+? What is suggested about Mr. Mercer?|He is working at a clinic|He is a dentist|He owns a store that sells paint|He lives near the sea|Anh đang sơn phòng chờ của phòng nha.
 ? What did Mr. Mercer send with the e-mail?|A picture|A receipt|A key|A list of colors|A photo of the labels is attached.
 @7 Bài báo | Bưu điện nhỏ thành tiệm bánh
 == A Sweet New Use for an Old Post Office
@@ -126,7 +126,7 @@ The post office closed three years ago, and the building stood empty until baker
 Customers can still buy stamps, too. Ms. Pike sells them as a service to older residents, who would otherwise have to travel to the next town. "I don't earn anything from the stamps," she laughed, "but nobody leaves without a cookie."|Khách vẫn mua tem được. Bà Pike bán tem để giúp người lớn tuổi, nếu không họ phải sang thị trấn bên. "Tôi không lời đồng nào từ tem," bà cười, "nhưng chẳng ai ra về mà không mua bánh quy."
 ? What is the article mainly about?|A bakery in a former post office|A plan to build a post office|A cooking competition|A history of letter writing|Bưu điện cũ giờ là tiệm bánh.
 ? What are the brass mailboxes used for now?|Storing cookies|Receiving letters|Holding stamps|Keeping money|Which now hold bags of fresh cookies.
-? Why does Ms. Pike sell stamps?|To help older people in the village|To earn more money|To please the mayor|To remember a relative|As a service to older residents.
+? Why does Ms. Pike sell stamps?|To help older people in the village|To earn more money|To please the mayor|To remember a relative who collected them|As a service to older residents.
 @7 Trang web | Dịch vụ cho thuê cây xanh
 == www.leafloan.example
 Would you like a greener office but have no time to care for plants? LeafLoan can help. Choose from more than sixty kinds of plants, and we will deliver them to your workplace in pots that match your furniture.|Bạn muốn văn phòng xanh hơn mà không có thời gian chăm cây? LeafLoan có thể giúp. Chọn trong hơn sáu mươi loại cây, chúng tôi giao tận nơi trong chậu hợp với nội thất.
@@ -134,7 +134,7 @@ Every two weeks, a gardener will visit to water, clean, and trim the plants. If 
 The smallest package has ten plants and costs $80 a month. You may cancel at any time, but please let us know at least thirty days ahead. New customers who sign up in March will receive a free flowering plant for their reception desk.|Gói nhỏ nhất có mười cây, giá 80 đô một tháng. Bạn hủy lúc nào cũng được, nhưng xin báo trước ít nhất ba mươi ngày. Khách mới đăng ký trong tháng Ba được tặng một chậu hoa cho bàn lễ tân.
 ? For whom is the service most likely intended?|Businesses|Farmers|Flower shops|Schoolchildren|Giao cây tới workplace, đặt ở bàn lễ tân nên dành cho công ty.
 ? What is NOT mentioned as part of the service?|Lessons on plant care|Regular watering|Delivery to a workplace|Replacement of sick plants|Có giao cây, tưới cây, thay cây bệnh; không nói tới dạy chăm cây.
-? What must customers do if they want to cancel?|Give notice a month in advance|Pay an extra fee|Return the pots themselves|Visit an office|At least thirty days ahead = báo trước một tháng.
+? What must customers do if they want to cancel?|Give notice a month in advance|Pay an extra fee|Return all of the pots themselves|Visit an office|At least thirty days ahead = báo trước một tháng.
 @7 Thư | Mời làm giám khảo ảnh
 == Letter
 : Date|September 3
@@ -154,7 +154,7 @@ Not everything has gone smoothly. In very cold weather, the batteries run down f
 If the budget is approved in June, the remaining diesel buses will be replaced by the end of next year. - [4] -.|Nếu ngân sách được duyệt vào tháng Sáu, số xe dầu còn lại sẽ được thay trước cuối năm sau. - [4] -.
 ? What is one result of using electric buses?|Lower fuel costs|Higher ticket prices|Longer routes|More passengers|Forty percent less on fuel.
 ? What does Mr. Everly suggest about the electric buses?|They make little noise|They start too early|They are often late|They are uncomfortable|Trước bị xe đánh thức, giờ ngủ yên tới lúc chuông reo.
-? What is the city building?|A place to charge buses|A hospital|A repair shop|A bus station|A second charging station.
+? What is the city building?|A place to charge buses|A hospital near a station|A repair shop|A bus station|A second charging station.
 ? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "On some winter days, buses had to return to the garage before noon."|[3]|[1]|[2]|[4]|Câu này là hậu quả của pin hết nhanh khi trời lạnh, và là vấn đề mà this ở câu sau nhắc tới.
 @7 Thư báo | Đổi cách xin nghỉ phép
 == Memo
@@ -169,7 +169,7 @@ Two short training sessions will be held in Room 6 on December 4 and 5. Attendan
 ? What is the main purpose of the memo?|To announce a new procedure|To introduce a new manager|To change the holiday dates|To invite employees to a party|Từ 1 tháng Giêng xin nghỉ phép theo cách mới.
 ? How early should an employee ask for two weeks of vacation?|A month ahead|A week ahead|Three days ahead|A year ahead|Hai tuần dài hơn hai ngày nên phải báo trước một tháng.
 ? The word "balance" in paragraph 3 is closest in meaning to|amount remaining|physical control|equal weight|final payment|Check your balance ở đây là số ngày phép còn lại.
-? What is indicated about the training sessions?|Employees may choose whether to go|They are only for managers|They will last all day|They take place in January|Attendance is optional.
+? What is indicated about the training sessions?|Employees may choose whether to go|They are only for managers|They will last from morning until evening|They take place in January|Attendance is optional.
 @7 Bài đọc đôi | Tour nhà máy sô cô la và email
 == Marchetti Chocolate Factory Tours
 + Tour|Length|Price|What You Do
@@ -202,10 +202,10 @@ I enjoyed your article about Second Spin, but I would like to correct one detail
 Oscar first went there for the free class. He enjoyed it so much that he returned the next month, and the month after that. Finally, Ms. Dunn offered him a job.|Lần đầu Oscar tới là để học lớp miễn phí. Nó mê tới mức tháng sau quay lại, rồi tháng sau nữa. Cuối cùng bà Dunn mời nó vào làm.
 He used to spend his weekends in front of a screen. Now he comes home and tells us about motors. I am grateful to Ms. Dunn for spotting his talent.|Trước đây cuối tuần nào nó cũng dán mắt vào màn hình. Giờ về nhà nó kể chúng tôi nghe về động cơ. Tôi biết ơn bà Dunn vì đã nhận ra tài của nó.
 Marguerite Hale|Marguerite Hale
-? What is indicated about Second Spin?|Customers may have to wait to use its services|It sells airplane parts|It opened two months ago|It is closed on Saturdays|There is a waiting list of two months.
+? What is indicated about Second Spin?|Customers may have to wait to use its services|It sells airplane parts|It opened for business only about two months ago|It is closed on Saturdays|There is a waiting list of two months.
 ? What did Ms. Dunn do before she opened the shop?|She repaired airplanes|She worked for a newspaper|She taught music|She ran a radio station|A former airplane mechanic.
 ? Why did Ms. Hale write the letter?|To point out a mistake|To complain about a repair|To apply for a job|To advertise a class|I would like to correct one detail.
-? When did Oscar most likely first visit the shop?|On the last Saturday of a month|On a Monday morning|On the day it opened|On his birthday|Anh tới học lớp miễn phí, mà lớp mở vào thứ Bảy cuối mỗi tháng.
+? When did Oscar most likely first visit the shop?|On the last Saturday of a month|On a Monday morning in the early spring|On the day it opened|On his birthday|Anh tới học lớp miễn phí, mà lớp mở vào thứ Bảy cuối mỗi tháng.
 ? In the letter, the word "spotting" in paragraph 3 is closest in meaning to|noticing|marking|cleaning|hiding|Spotting his talent = nhận ra (noticing) tài của cậu.
 @7 Bài đọc ba | Thuê thuyền, email và nhận xét
 == Willow Lake Boat Rental
@@ -281,6 +281,6 @@ If you would rather cancel this workshop, let us know by Thursday, and we will r
 We look forward to seeing you.|Rất mong gặp ông.
 ? How much did Mr. Quill most likely pay for his workshops?|$10|$5|$20|$25|Người Eastgate trả nửa giá: hai buổi, mỗi buổi 5 đô là 10 đô.
 ? What does Mr. Quill plan to do?|Start a business|Write a book|Move to Eastgate|Teach a workshop|I plan to open a shop this fall.
-? What is the purpose of the e-mail?|To announce a change of speaker|To ask for a payment|To cancel an event|To offer a job|Cô Tran bệnh, ông Whitaker dẫn thay.
+? What is the purpose of the e-mail?|To announce a change of speaker|To ask for a payment by Thursday|To cancel an event|To offer a job|Cô Tran bệnh, ông Whitaker dẫn thay.
 ? At what time will Mr. Whitaker lead Ms. Tran's workshop?|2:30 P.M.|9:00 A.M.|10:30 A.M.|1:00 P.M.|Selling Online của cô Tran lúc 2:30, và giờ không đổi.
-? What is indicated about Mr. Whitaker?|He has experience in online sales|He makes furniture|He is a friend of Mr. Quill|He is feeling ill|He ran an online shoe store for many years.
+? What is indicated about Mr. Whitaker?|He has experience in online sales|He makes furniture|He is an old friend of Mr. Quill's family|He is feeling ill|He ran an online shoe store for many years.

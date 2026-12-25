@@ -98,7 +98,7 @@ Amy Cho (1:10 P.M.): I'd rather not. Guests always compare their bags. I can dri
 Tomas Ruiz (1:11 P.M.): Be sure to get the green ones, to match the rest.|Tomas Ruiz (1:11): Nhớ lấy loại màu xanh lá cho giống những cái kia nhé.
 Lena Fischer (1:12 P.M.): Perfect. Keep the receipt, Amy, and I'll pay you back.|Lena Fischer (1:12): Tuyệt. Amy giữ biên lai nhé, tôi trả lại tiền cho.
 ? What problem does Mr. Ruiz mention?|An item has run out|A guest has canceled|Some bags are torn|A store has closed|We've run out of notebooks: hết sổ tay.
-? At 1:10 P.M., what does Ms. Cho mean when she writes, "I'd rather not"?|She does not want the bags to be different|She does not want to drive|She does not like the notebooks|She does not have any pens|Câu sau: khách hay so túi với nhau, nên cô không muốn túi khác nhau.
+? At 1:10 P.M., what does Ms. Cho mean when she writes, "I'd rather not"?|She does not want the bags to be different|She does not want to drive|She does not like the color of the notebooks|She does not have any pens|Câu sau: khách hay so túi với nhau, nên cô không muốn túi khác nhau.
 ? What will Ms. Cho most likely do next?|Go to a store|Pack some pens|Call the guests|Print a receipt|I can drive to the store, rồi Lena đồng ý: cô sẽ đi mua.
 @7 Email | Hoãn buổi chụp ảnh
 == E-mail
@@ -118,7 +118,7 @@ The pictures will appear on our new website, which we expect to launch in Octobe
 PORT ELLEN (April 2) - For nearly fifteen years, a green railway car sat empty behind the Port Ellen bus station. Now, thanks to two sisters, it is one of the busiest places in town.|PORT ELLEN (2 tháng 4) - Gần mười lăm năm, một toa tàu màu xanh nằm trống sau bến xe buýt Port Ellen. Giờ, nhờ hai chị em, nơi đây là một trong những chỗ đông nhất thị trấn.
 Ines and Paula Moreno bought the car from the city for one dollar, on the condition that they repair it. The work took ten months. They kept the original wooden seats and lamps, and turned the driver's cabin into a tiny kitchen.|Ines và Paula Moreno mua toa tàu từ thành phố với giá một đô, với điều kiện phải sửa chữa. Việc này mất mười tháng. Họ giữ ghế gỗ và đèn gốc, biến buồng lái thành căn bếp nhỏ xíu.
 The Platform Café, which opened in January, seats only twenty-four people. On weekends, customers often wait half an hour for a table. "We thought about adding a second car," says Paula, "but then it wouldn't feel special anymore."|Quán Platform mở tháng Giêng, chỉ có hai mươi bốn chỗ. Cuối tuần khách thường đợi nửa tiếng mới có bàn. "Chúng tôi từng nghĩ thêm toa thứ hai," Paula nói, "nhưng như vậy sẽ không còn đặc biệt nữa."
-? What is the article about?|A café in an unusual place|A new train route|A bus station repair|A cooking competition|Quán cà phê trong toa tàu cũ.
+? What is the article about?|A café in an unusual place|A new train route|The repair of a bus station|A cooking competition|Quán cà phê trong toa tàu cũ.
 ? What did the Moreno sisters have to agree to do?|Fix the railway car|Move the car to a station|Pay the city every month|Paint the car green|On the condition that they repair it.
 ? What does Paula Moreno say about the café?|She prefers to keep it small|She wants to sell it|She plans to open it earlier|She will hire a new cook|Không thêm toa thứ hai vì sẽ hết đặc biệt: muốn giữ nhỏ.
 @7 Trang web | Chính sách trả hàng
@@ -189,7 +189,7 @@ Best regards, Mateus Rocha|Thân mến, Mateus Rocha
 ? What is a requirement for all volunteers?|They must be adults|They must live in Clearwater|They must speak two languages|They must work in the evening|Must be at least 18. Hai thứ tiếng chỉ dành cho nhóm Welcome.
 ? What team did Mr. Rocha most likely work on last year?|Setup|Welcome|Tickets|Media|Last year I moved chairs, bảng ghi Setup: move chairs and signs.
 ? What team would be best for Mr. Rocha this year?|Welcome|Setup|Tickets|Media|Nói hai thứ tiếng, không nhấc nặng, tối bận dạy: Welcome.
-? What problem does Mr. Rocha mention?|He is not free on the training day|He has lost his T-shirt|He cannot speak English well|He does not have a camera|Ngày tập huấn 12 tháng 8 anh dự đám cưới.
+? What problem does Mr. Rocha mention?|He is not free on the training day|He has lost his T-shirt|He cannot speak English well|He does not have a camera of his own|Ngày tập huấn 12 tháng 8 anh dự đám cưới.
 @7 Bài đọc đôi | Bài đánh giá và phản hồi
 == Product Review: Zephyr Mini Fan
 : Reviewer|Noor A.
@@ -206,7 +206,7 @@ Kind regards, Elias|Thân ái, Elias
 ? In the review, the phrase "defeats the purpose of" in paragraph 2 is closest in meaning to|makes pointless|completes the goal of|raises the price of|explains the reason for|Mua quạt không dây mà phải cắm điện thì mất hết ý nghĩa: làm cho vô ích.
 ? At what speed has Noor most likely been using the fan?|The highest|The lowest|The middle|The automatic setting|Pin hết sau năm tiếng, trả lời của hãng: năm tiếng là ở mức cao nhất. Ghép hai văn bản.
 ? What does Elias say the company will change?|The text on the box|The size of the fan|The delivery service|The return policy|The box does not make this clear, we are going to change the wording.
-? What does Elias offer to send?|A longer-lasting battery|A new fan|A full refund|A discount code|A larger battery, lasts more than twice as long.
+? What does Elias offer to send?|A longer-lasting battery|A fan of a different color|A full refund|A discount code|A larger battery, lasts more than twice as long.
 @7 Bài đọc ba | Căn bếp chung, lịch và email
 == The Copper Pot: Shared Kitchen for Food Businesses
 Are you starting a food business but not ready to pay for your own kitchen? Rent ours by the hour! We have ovens, refrigerators, and a team that cleans up after you.|Bạn khởi nghiệp ẩm thực nhưng chưa đủ sức thuê bếp riêng? Hãy thuê bếp của chúng tôi theo giờ! Chúng tôi có lò nướng, tủ lạnh và đội dọn dẹp sau khi bạn dùng xong.
@@ -234,7 +234,7 @@ Thank you, Greta Holm|Cảm ơn, Greta Holm
 ? When could Ms. Holm hold her class?|Before 2:00|Only from 8:00 to 11:00|From 2:00 to 5:00|Only on Sunday|Bếp Yellow trống 8 đến 11 và 11 đến 2, đóng sửa từ 2 giờ: bất kỳ giờ nào trước 2 giờ.
 ? Why does Ms. Holm need a kitchen?|Her classroom has water damage|She is starting a restaurant|Her oven is broken|She wants to bake with a friend|My usual classroom has flooded.
 ? What is most likely true about Rosa?|She works for Sweet Rose Cakes|She teaches a cooking class|She prefers the Blue kitchen|She lives in Sweden|Rosa nướng bánh ở bếp Red cuối tuần, lịch ghi Red là Sweet Rose Cakes. Ghép văn bản 2 và 3.
-? What is implied about Rosa?|She rents a kitchen for more than twenty hours a month|She pays $25 an hour|She owns The Copper Pot|She is a new customer|Không bao giờ trả đủ giá, mà giảm giá dành cho người thuê hơn hai mươi giờ một tháng. Ghép văn bản 1 và 3.
+? What is implied about Rosa?|She rents a kitchen for more than twenty hours a month|She pays the full price for each hour that she uses|She owns The Copper Pot|She is a new customer|Không bao giờ trả đủ giá, mà giảm giá dành cho người thuê hơn hai mươi giờ một tháng. Ghép văn bản 1 và 3.
 @7 Bài đọc ba | Tour xe đạp, bản đồ và nhận xét
 == Two Wheels Cycling Tours: Summer Routes
 + Route|Distance|Level|Highlight
@@ -260,7 +260,7 @@ Our guide, Felix, checked every bicycle twice and carried extra water for everyo
 ? Why was Ms. Vance contacted?|Her son is too young for a tour|Her payment was not received|A tour was canceled because of weather|A castle was closed|Con trai mười tuổi, dưới mười hai chỉ đi tuyến dễ, Castle Trail là mức Medium.
 ? In the e-mail, the word "difference" in paragraph 2 is closest in meaning to|remaining amount|change of opinion|special feature|disagreement|Return the difference: trả lại phần tiền chênh lệch.
 ? What tour did the Vance family take?|Lake Circle|Orchard Loop|Castle Trail|Coastal Run|Tuyến dễ và có chỗ bơi: Lake Circle (Swimming stop). Ghép bảng và nhận xét.
-? What does Ms. Vance recommend?|Bringing protection from the sun|Carrying extra water|Asking for a different guide|Starting later in the day|Bring sunscreen, because there is not much shade.
+? What does Ms. Vance recommend?|Bringing protection from the sun|Carrying extra water|Asking for a different guide or route|Starting later in the day|Bring sunscreen, because there is not much shade.
 @7 Bài đọc ba | Hóa đơn sửa máy, email và chính sách
 == Quick Fix Electronics: Repair Policy
 All repairs come with a 90-day guarantee. If the same problem returns within that time, we will fix it again for free.|Mọi sửa chữa được bảo hành 90 ngày. Nếu lỗi cũ tái diễn trong thời gian đó, chúng tôi sửa lại miễn phí.

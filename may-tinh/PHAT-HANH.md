@@ -1,12 +1,18 @@
 **Mới trong bản này**
 
+- **Đề thi 6**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có sáu đề, tổng cộng 1.200 câu.
+- **Khó đoán mò hơn**: ở cả sáu đề, đáp án đúng trước đây hay là câu dài nhất. Hơn 160 lựa chọn sai đã được viết lại để phải nghe, đọc thật mới chọn đúng. Đáp án và kết quả cũ không đổi.
+- **Thi riêng Nghe, riêng Đọc**: hai nửa giờ được ghép thành một kết quả có tổng điểm, nửa làm sau không còn xóa nửa làm trước. Mới thi phần Nghe thì câu Đọc của đề đó vẫn được giữ kín.
+
+**Từ bản 1.8.0**
+
 - **1.680 từ và cụm từ**: thêm 28 chủ đề như hội nghị, tuyển dụng, tính cách, điện thoại và ứng dụng, nấu nướng, môi trường, từ nối, giới từ, tính từ đuôi -ed và -ing. Tiến độ cũ giữ nguyên.
 - **Nghe từ rảnh tay**: máy đọc từ, chừa vài giây để tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn, từ hay sai, từ đánh dấu hoặc một chủ đề.
 - **Sửa lỗi mất tiến độ**: mở ứng dụng ở hai tab cùng lúc, tab đang thi dở không còn ghi đè phần vừa học ở tab kia.
 
 **Từ bản 1.7.0**
 
-- **Đề thi 5**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có năm đề 200 câu.
+- **Đề thi 5**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu.
 
 **Từ bản 1.6.0**
 

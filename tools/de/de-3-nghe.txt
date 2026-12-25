@@ -161,7 +161,7 @@ M: About fifteen, mostly children. And one of them can't eat nuts.|Khoảng mư�
 W: No problem. We have a chocolate cake without any nuts. Would you like her name on it?|Không sao. Chúng tôi có bánh sô cô la không có hạt. Anh có muốn ghi tên bé không?
 M: Yes, please. I'll write it down so the spelling is right.|Có. Để tôi viết ra cho đúng chính tả.
 ? Where most likely are the speakers?|At a bakery|At a toy store|At a school|At a flower shop|order a cake: đặt bánh nên là tiệm bánh.
-? What does the man say about one of the guests?|The guest cannot eat a certain food|The guest will arrive late|The guest is a famous chef|The guest dislikes chocolate|One of them can't eat nuts.
+? What does the man say about one of the guests?|The guest cannot eat a certain food|The guest will arrive later than the others|The guest is a famous chef|The guest dislikes chocolate|One of them can't eat nuts.
 ? What will the man do next?|Write down a name|Pay with cash|Call his daughter|Taste a sample|I'll write it down: viết tên ra giấy.
 @3 Máy chiếu trong phòng họp | W:us M:uk
 W: Oliver, the projector in the meeting room won't turn on, and my presentation is in twenty minutes.|Oliver, máy chiếu trong phòng họp không lên, mà hai mươi phút nữa tôi thuyết trình.
@@ -169,7 +169,7 @@ M: Did you check the cable? It comes loose sometimes.|Chị kiểm tra dây chư
 W: I did. The light doesn't come on at all.|Rồi. Đèn không sáng chút nào.
 M: Then the lamp is probably dead. I can bring the one from the training room.|Vậy chắc bóng đèn hỏng. Tôi mang máy ở phòng đào tạo qua được.
 W: That would be great. I'll print some copies of my slides, just in case.|Vậy thì tốt quá. Tôi sẽ in vài bản bài trình chiếu phòng khi cần.
-? What is the problem?|Some equipment is not working|A room is too small|A report is missing|A visitor is late|The projector won't turn on.
+? What is the problem?|Some equipment is not working|A room is too small|Some pages of a report are missing|A visitor is late|The projector won't turn on.
 ? What does the man offer to do?|Bring another projector|Cancel a presentation|Buy a new cable|Call a repair company|I can bring the one from the training room: the one là máy chiếu.
 ? What does the woman say she will do?|Print some copies|Move to another room|Send an e-mail|Test the lights|I'll print some copies of my slides.
 @3 Thuê người chụp ảnh sản phẩm | W:uk M:us
@@ -178,9 +178,9 @@ M: I agree. My cousin is a photographer. She took pictures for a furniture store
 W: Really? Could you ask her what she charges?|Thật à? Anh hỏi giúp chị ấy lấy giá bao nhiêu nhé?
 M: Sure. She'll want to know how many items we have.|Được. Chị ấy sẽ muốn biết mình có bao nhiêu món.
 W: About forty. I'll send you the complete list this afternoon.|Khoảng bốn mươi. Chiều nay tôi gửi anh danh sách đầy đủ.
-? What are the speakers mainly discussing?|Improving some product photos|Opening a new store|Repairing some furniture|Hiring a Web designer|The photos look really old, rồi bàn chuyện thuê thợ chụp.
+? What are the speakers mainly discussing?|Improving some product photos|Opening a new store in another city|Repairing some furniture|Hiring a Web designer|The photos look really old, rồi bàn chuyện thuê thợ chụp.
 ? What does the woman ask the man to find out?|A price|An address|A delivery date|A size|What she charges: giá bao nhiêu.
-? What will the woman send this afternoon?|A list of products|A contract|Some chairs|A photograph|The complete list của khoảng bốn mươi món.
+? What will the woman send this afternoon?|A list of products|A contract for a job|Some chairs|A photograph|The complete list của khoảng bốn mươi món.
 @3 Lỡ chuyến phà | M:uk W:us
 M: Excuse me, has the ten o'clock ferry to Marsh Island left yet?|Xin lỗi, phà mười giờ đi đảo Marsh chạy chưa?
 W: I'm afraid it just left. The next one is at eleven thirty.|Tiếc quá, nó vừa chạy. Chuyến sau lúc mười một giờ rưỡi.
@@ -189,8 +189,8 @@ W: Forty minutes. But there's a water taxi that takes only fifteen. It costs mor
 M: That's fine. Where do I get on?|Không sao. Tôi lên ở đâu?
 W: At the small pier behind the café.|Ở cầu tàu nhỏ sau quán cà phê.
 ? What is the man's problem?|He missed a ferry|He lost his ticket|He forgot his wallet|He is at the wrong island|It just left: phà vừa rời bến.
-? What is the man planning to do at noon?|Have lunch with a friend|Visit a museum|Attend a meeting|Return home|Meeting a friend there for lunch at noon.
-? What does the woman say about the water taxi?|It is faster but more expensive|It leaves every hour|It is currently full|It must be booked online|Takes only fifteen, costs more.
+? What is the man planning to do at noon?|Have lunch with a friend|Visit a museum|Attend a business meeting|Return home|Meeting a friend there for lunch at noon.
+? What does the woman say about the water taxi?|It is faster but more expensive|It leaves every hour|It is full until later in the afternoon|It must be booked online|Takes only fifteen, costs more.
 @3 Bàn về mẫu áo đồng phục | M:us2 W:us
 M: The samples of the new uniforms came in. What do you think?|Mẫu đồng phục mới về rồi. Chị thấy sao?
 W: I like the color, but this fabric feels heavy. Our staff works outdoors all summer.|Tôi thích màu, nhưng vải này nặng. Nhân viên mình làm ngoài trời cả mùa hè.
@@ -206,7 +206,7 @@ M: This is Peter Lang. I have an eye exam tomorrow at three, but something came 
 W: Would you like to come at a different time tomorrow? We have an opening at eight.|Anh muốn tới giờ khác ngày mai không? Tám giờ còn trống.
 M: That's perfect. I can go to work right after.|Vậy hay quá. Xong tôi đi làm luôn.
 W: Great. Please bring your current glasses with you.|Vâng. Anh nhớ mang kính đang đeo theo nhé.
-? Why is the man calling?|To change an appointment|To order new glasses|To ask about a bill|To apply for a job|Có lịch ba giờ nhưng bận, muốn đổi.
+? Why is the man calling?|To change an appointment|To order new glasses|To ask a question about a bill|To apply for a job|Có lịch ba giờ nhưng bận, muốn đổi.
 ? When will the man most likely visit the office?|Tomorrow morning|Tomorrow afternoon|This evening|Next week|An opening at eight, và that's perfect.
 ? What does the woman remind the man to do?|Bring his glasses|Arrive early|Fill out a form|Call before coming|Please bring your current glasses.
 @3 Ba người chuẩn bị gian hàng hội chợ | M:uk W:us M2:us
@@ -227,7 +227,7 @@ M: I have to pick up my son at four. Could I come back on Saturday?|Bốn giờ 
 W: Certainly. I'll put you down for nine.|Được ạ. Tôi ghi lịch chín giờ cho anh.
 ? What did the mechanic notice?|Some tires are worn|A light is broken|The oil is low|A door does not close|Your front tires are quite worn.
 ? Why does the man not want the work done today?|He has to pick up his son|He thinks it is too expensive|He is selling the car|He wants a second opinion|I have to pick up my son at four.
-? What will the woman do?|Schedule an appointment|Offer a discount|Drive the man home|Order a part|I'll put you down for nine: ghi lịch hẹn.
+? What will the woman do?|Schedule an appointment|Offer a discount|Drive the man home|Order a part from a factory|I'll put you down for nine: ghi lịch hẹn.
 @3 Chọn chỗ cho buổi hòa nhạc | W:uk M:us
 W: Hi, I'd like two tickets for the concert on Saturday night.|Chào anh, tôi muốn mua hai vé hòa nhạc tối thứ Bảy.
 M: Sure. Here's what we have left. Would you like to sit close to the stage?|Vâng. Đây là chỗ còn lại. Chị muốn ngồi gần sân khấu không?
@@ -273,9 +273,9 @@ M: OK, let's do it tonight after we close.|Được, tối nay đóng cửa rồ
 + Display 2|Behind the shoes
 + Display 3|Next to the register
 + Display 4|Near the stairs
-? What is the man concerned about?|Customers do not notice some items|Some shoes are the wrong size|The store is too crowded|The entrance is wet|Nobody sees them behind the shoes.
+? What is the man concerned about?|Customers do not notice some items|Some shoes are the wrong size|The store is too crowded on some evenings|The entrance is wet|Nobody sees them behind the shoes.
 ? Look at the graphic. Where will the hats be moved?|Display 2|Display 1|Display 3|Display 4|Đổi chỗ nón và dù: dù ở sau dãy giày là Display 2.
-? When will the speakers move the items?|After the store closes|Before lunch|Tomorrow morning|During the weekend|Tonight after we close.
+? When will the speakers move the items?|After the store closes|Before lunch|Tomorrow morning at eight|During the weekend|Tonight after we close.
 @3 Phản hồi về bài viết | W:us M:uk
 W: Daniel, I read your article about the river cleanup. It's excellent, but it's six hundred words too long.|Daniel, tôi đọc bài của anh về việc dọn sông rồi. Rất hay nhưng dài hơn sáu trăm chữ.
 M: I was afraid of that. Which part should I cut?|Tôi cũng lo vậy. Tôi nên cắt phần nào?
@@ -283,8 +283,8 @@ W: Maybe the history of the bridge. It's interesting, but it's not really about 
 M: That makes sense. Could we use it as a separate story next month?|Hợp lý. Mình dùng nó làm bài riêng tháng sau được không?
 W: I'd love that. Send me the shorter version by five so I can check it before we print.|Hay lắm. Gửi tôi bản ngắn trước năm giờ để tôi xem lại trước khi in.
 ? What does the woman say about the article?|It is too long|It has many mistakes|It is boring|It was already printed|Six hundred words too long.
-? What does the man suggest?|Using a section as a separate article|Interviewing more people|Adding some photographs|Delaying the magazine|Use it as a separate story next month.
-? What does the woman ask the man to do by five o'clock?|Send a revised article|Visit the river|Call the printer|Attend a meeting|Send me the shorter version by five.
+? What does the man suggest?|Using a section as a separate article|Interviewing more people|Adding some photographs|Delaying the magazine by one more month|Use it as a separate story next month.
+? What does the woman ask the man to do by five o'clock?|Send a revised article|Visit the river|Call the printer|Attend a meeting about an article|Send me the shorter version by five.
 @4 Tin nhắn về chìa khóa phòng gym | telephone message | M:us
 M: Hi, Ms. Ortega, this is Kevin from Lakeside Fitness.|Chào cô Ortega, tôi là Kevin ở phòng tập Lakeside.
 M: One of our cleaners found a set of keys in the women's changing room, and your membership card is attached to it.|Nhân viên dọn dẹp tìm thấy một chùm chìa khóa trong phòng thay đồ nữ, có gắn thẻ hội viên của cô.
@@ -306,8 +306,8 @@ W: Too busy to cook? Let Green Fork bring dinner to you!|Bận quá không nấu
 W: Every Monday, we deliver a box of fresh vegetables, meat, and simple recipes that take less than thirty minutes.|Mỗi thứ Hai, chúng tôi giao một hộp rau tươi, thịt và công thức đơn giản nấu chưa tới ba mươi phút.
 W: Unlike other services, we never ask you to sign a contract. You can stop whenever you like.|Khác các dịch vụ khác, chúng tôi không bắt ký hợp đồng. Bạn dừng lúc nào cũng được.
 W: Order your first box before the end of March, and we'll add a dessert for free. Visit our Web site today.|Đặt hộp đầu tiên trước cuối tháng Ba, chúng tôi tặng món tráng miệng. Vào trang web ngay hôm nay.
-? What does Green Fork deliver?|Ingredients for meals|Kitchen tools|Restaurant menus|Garden plants|Fresh vegetables, meat, and recipes.
-? According to the speaker, what is different about the service?|Customers do not sign a contract|It is available every day|It is the cheapest|It has its own restaurants|Unlike other services, we never ask you to sign a contract.
+? What does Green Fork deliver?|Ingredients for meals|Kitchen tools|Restaurant menus|Plants for the garden|Fresh vegetables, meat, and recipes.
+? According to the speaker, what is different about the service?|Customers do not sign a contract|It is available every day|It is the cheapest|It has its own restaurants in most cities|Unlike other services, we never ask you to sign a contract.
 ? What can customers receive before the end of March?|A free dessert|A cookbook|A discount on delivery|A cooking class|We'll add a dessert for free.
 @4 Họp về phản hồi của khách sạn | excerpt from a meeting | M:uk
 M: Before we finish, let's look at last month's guest comments.|Trước khi kết thúc, mình xem góp ý của khách tháng trước.
@@ -317,7 +317,7 @@ M: So starting next week, two extra people will work at the front desk during th
 M: If you'd like one of these shifts, please write your name on the sheet by the door.|Ai muốn nhận ca này thì ghi tên vào tờ giấy cạnh cửa.
 ? Where do the listeners most likely work?|At a hotel|At a hospital|At a bank|At an airport|Guest, breakfast, check in, front desk.
 ? What problem does the speaker mention?|Guests waited too long|Breakfast was cold|Rooms were noisy|A computer was broken|They waited too long to check in.
-? What should interested listeners do?|Write their name on a sheet|Speak with a guest|Send a text message|Arrive at three o'clock|Write your name on the sheet by the door.
+? What should interested listeners do?|Write their name on a sheet|Speak with a guest|Send a text message|Arrive at exactly three o'clock|Write your name on the sheet by the door.
 @4 Hướng dẫn viên ở vườn bách thảo | talk | W:uk
 W: Welcome to the Hillside Botanical Garden. I'm Fiona, and I'll be showing you around.|Chào mừng tới vườn bách thảo Hillside. Tôi là Fiona, tôi sẽ dẫn mọi người đi xem.
 W: We'll begin in the rose garden and finish at the greenhouse, where you'll see plants from five continents.|Mình bắt đầu ở vườn hồng và kết thúc ở nhà kính, nơi có cây từ năm châu lục.
@@ -333,7 +333,7 @@ M: The first half hour is always free. After that, riders pay one dollar for eve
 M: Mayor Linda Cho says she hopes the program will reduce traffic, and she plans to ride a bicycle to work herself on Monday.|Thị trưởng Linda Cho nói bà hy vọng chương trình giúp giảm kẹt xe, và thứ Hai bà sẽ tự đạp xe đi làm.
 ? What is the report mainly about?|A bicycle program|A road closure|A sports competition|A new bus route|The city's new bicycle-sharing program.
 ? How much would a one-hour ride cost?|One dollar|Two dollars|Three dollars|Nothing|Nửa giờ đầu miễn phí, nửa giờ sau một đô.
-? What does the mayor plan to do on Monday?|Ride a bicycle to work|Give a speech|Open a station|Meet with drivers|Ride a bicycle to work herself on Monday.
+? What does the mayor plan to do on Monday?|Ride a bicycle to work|Give a speech|Open a station|Meet with a group of drivers|Ride a bicycle to work herself on Monday.
 @4 Lịch hội thảo thay đổi | announcement | M:us
 M: Good morning, everyone, and welcome to the Small Business Workshop.|Chào buổi sáng, chào mừng tới hội thảo doanh nghiệp nhỏ.
 M: There's one change to today's schedule. Ms. Weber's train is late, so she and Mr. Osman have agreed to trade times.|Lịch hôm nay có một thay đổi. Tàu của cô Weber tới trễ, nên cô và ông Osman đồng ý đổi giờ cho nhau.
@@ -345,7 +345,7 @@ M: Also, lunch is not included today, but there are several good restaurants acr
 + 10:30|Ms. Adeyemi|Online Sales
 + 1:00|Mr. Osman|Managing Money
 + 2:30|Mr. Lund|Hiring Staff
-? Why was the schedule changed?|A speaker's train is late|A room is not ready|A speaker is sick|A computer is broken|Ms. Weber's train is late.
+? Why was the schedule changed?|A speaker's train is late|A room is not ready|One of the speakers is sick|A computer is broken|Ms. Weber's train is late.
 ? Look at the graphic. Who will speak at 9:00?|Mr. Osman|Ms. Weber|Ms. Adeyemi|Mr. Lund|Cô Weber đổi giờ với ông Osman nên ông nói lúc 9 giờ.
 ? What is in the listeners' folders?|A map|A lunch ticket|A name tag|A pen|You'll find a map in your folder.
 @4 Tin nhắn thoại về căn hộ | telephone message | W:us2
@@ -355,7 +355,7 @@ W: The rent is a bit higher than you wanted, but it includes heating and water.|
 W: Apartments on that street don't stay empty for long. I could show it to you tomorrow after five. Please call me back.|Căn hộ trên đường đó không trống lâu đâu. Tôi có thể dẫn ông xem mai sau năm giờ. Ông gọi lại nhé.
 ? Who most likely is the speaker?|A real estate agent|A plumber|An office manager|An interior designer|Từ Northside Realty và giới thiệu căn hộ.
 ? What does the speaker say about the rent?|It includes some services|It will be lowered|It must be paid weekly|It is the lowest in the area|It includes heating and water.
-? Why does the speaker say, "Apartments on that street don't stay empty for long"?|To encourage the listener to act quickly|To complain about a neighborhood|To explain why the rent is low|To apologize for a mistake|Nhắc rằng để lâu sẽ mất, nên xem sớm.
+? Why does the speaker say, "Apartments on that street don't stay empty for long"?|To encourage the listener to act quickly|To complain about the noise in a neighborhood|To explain why the rent is low|To apologize for a mistake|Nhắc rằng để lâu sẽ mất, nên xem sớm.
 @4 Giới thiệu diễn giả đầu bếp | introduction | W:uk
 W: Thank you all for coming to tonight's event at Harbor Books.|Cảm ơn mọi người tới sự kiện tối nay ở nhà sách Harbor.
 W: Our guest is Marco Bellini. Many of you know him as the owner of three restaurants, but tonight he's here as an author.|Khách mời là Marco Bellini. Nhiều người biết anh là chủ ba nhà hàng, nhưng tối nay anh tới với vai trò tác giả.

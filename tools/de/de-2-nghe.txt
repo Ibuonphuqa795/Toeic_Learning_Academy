@@ -167,17 +167,17 @@ W: Have you tried the new cafeteria menu? They're using vegetables from a local 
 M: Yes, the soup was excellent yesterday. But I noticed that the lunch line is much longer than before.|Rồi, súp hôm qua ngon lắm. Nhưng tôi thấy hàng chờ bữa trưa dài hơn hẳn.
 W: That's because everything is cooked to order. If you go at eleven thirty, there's almost no wait.|Vì mọi món giờ nấu theo yêu cầu. Nếu anh đi lúc mười một rưỡi thì gần như không phải chờ.
 M: I'll do that today. Do you want to come along?|Hôm nay tôi sẽ thử. Chị đi cùng không?
-? What are the speakers talking about?|A company cafeteria|A farm visit|A cooking class|A grocery store|New cafeteria menu, lunch line: căng tin công ty.
-? What does the man say has changed?|The waiting time is longer|The prices are higher|The soup is colder|The hours are shorter|The lunch line is much longer than before: chờ lâu hơn.
+? What are the speakers talking about?|A company cafeteria|A farm visit|A cooking class|A new grocery store|New cafeteria menu, lunch line: căng tin công ty.
+? What does the man say has changed?|The waiting time is longer|The prices are higher|The soup is colder|The opening hours are shorter|The lunch line is much longer than before: chờ lâu hơn.
 ? What will the man probably do today?|Eat earlier than usual|Bring his own lunch|Visit a farm|Work through lunch|Cô khuyên đi lúc mười một rưỡi, anh đáp I'll do that today: ăn sớm.
 @3 Đăng ký thẻ thư viện | W:uk M:us
 W: Good afternoon. I just moved to the area, and I'd like to get a library card.|Chào anh. Tôi mới chuyển tới đây và muốn làm thẻ thư viện.
 M: Welcome! I need to see a photo ID and something that shows your new address, like an electricity bill.|Chào mừng chị! Tôi cần xem giấy tờ có ảnh và thứ gì ghi địa chỉ mới, ví dụ hóa đơn điện.
 W: I have my driver's license, but I haven't received any bills yet. Would a rental contract work?|Tôi có bằng lái, nhưng chưa nhận hóa đơn nào. Hợp đồng thuê nhà được không?
 M: That's perfect. While I make your card, feel free to look at our list of evening events.|Được luôn. Trong lúc tôi làm thẻ, chị cứ xem danh sách sự kiện buổi tối nhé.
-? What does the woman want to do?|Obtain a library card|Return a book|Pay a bill|Rent an apartment|I'd like to get a library card. Hợp đồng thuê nhà chỉ là giấy tờ chứng minh.
+? What does the woman want to do?|Obtain a library card|Return a book|Pay a bill|Rent a larger apartment|I'd like to get a library card. Hợp đồng thuê nhà chỉ là giấy tờ chứng minh.
 ? What will the woman show the man?|A rental contract|An electricity bill|A bank statement|A business card|Cô chưa có hóa đơn nên dùng hợp đồng thuê nhà, anh nói that's perfect.
-? What does the man suggest the woman do while she waits?|Look at a list of events|Fill out a survey|Visit a reading room|Take a photo|Feel free to look at our list of evening events.
+? What does the man suggest the woman do while she waits?|Look at a list of events|Fill out a survey|Visit the reading room upstairs|Take a photo|Feel free to look at our list of evening events.
 @3 Bản vẽ nhà bếp | M:us W:us2
 M: Ms. Carver, here's the plan for your new kitchen. I moved the sink under the window, as you asked.|Chị Carver, đây là bản vẽ bếp mới. Tôi đã dời bồn rửa xuống dưới cửa sổ như chị yêu cầu.
 W: It looks wonderful. But is there enough space for a dishwasher? I didn't mention that last time.|Đẹp quá. Nhưng có đủ chỗ đặt máy rửa chén không? Lần trước tôi quên nói.
@@ -200,9 +200,9 @@ W: I'm sorry to hear that. Have you tried changing the batteries?|Tôi rất ti�
 M: Yes, twice. It didn't help.|Rồi, hai lần. Không được.
 W: In that case, it's covered by the warranty. A technician can come to your home this Friday, free of charge.|Vậy thì được bảo hành. Thứ Sáu này kỹ thuật viên có thể tới nhà anh, miễn phí.
 M: Friday works, but only after four. I'm at the office until then.|Thứ Sáu được, nhưng phải sau bốn giờ. Tới giờ đó tôi còn ở công ty.
-? What is the man's problem?|A product is not working properly|A delivery has not arrived|He lost a receipt|He was charged twice|The display has stopped working.
+? What is the man's problem?|A product is not working properly|A delivery has still not arrived at his home|He lost a receipt|He was charged twice|The display has stopped working.
 ? What does the woman say about the repair?|It will not cost anything|It must be done at the store|It takes several weeks|It requires a new part|Covered by the warranty, free of charge: miễn phí.
-? When does the man prefer to have the technician come?|On Friday after 4 o'clock|On Friday morning|On Saturday|On Thursday evening|Friday works, but only after four.
+? When does the man prefer to have the technician come?|On Friday after 4 o'clock|On Friday morning|On Saturday|On Thursday evening after work|Friday works, but only after four.
 @3 Ba người về bài báo | M:uk W:us M2:us
 M: The travel section goes to print tonight. How is the story on mountain villages coming along?|Tối nay chuyên mục du lịch đi in rồi. Bài về các làng trên núi tới đâu rồi?
 W: The text is finished, but I'm missing a photograph for the first page.|Phần chữ xong rồi, nhưng tôi còn thiếu một bức ảnh cho trang đầu.
@@ -211,7 +211,7 @@ W: That would save me, Raj. A picture of the old bridge would be ideal.|Vậy th
 M: Good. Let me see the page before you send it to the printer.|Tốt. Cho tôi xem trang trước khi gửi nhà in nhé.
 ? Where do the speakers most likely work?|At a newspaper|At a travel agency|At a print shop|At a museum|Travel section, story, goes to print: tòa soạn báo.
 ? What does the woman need?|A photograph|A map|An interview|A plane ticket|I'm missing a photograph for the first page.
-? What does Raj offer to do?|Share some of his pictures|Drive to Lorenza|Edit an article|Call the printer|I can send you some within the hour, some là hình anh chụp.
+? What does Raj offer to do?|Share some of his pictures|Drive to Lorenza|Edit an article for Lorenza|Call the printer|I can send you some within the hour, some là hình anh chụp.
 @3 Đăng bán nhà | W:us M:us
 W: Mr. Bennett, three families came to see your house over the weekend, and one of them made an offer this morning.|Anh Bennett, cuối tuần có ba gia đình tới xem nhà, sáng nay một nhà đã trả giá.
 M: Already? That's fantastic. How much did they offer?|Nhanh vậy à? Tuyệt quá. Họ trả bao nhiêu?
@@ -219,7 +219,7 @@ W: A little less than you're asking, because the roof is old. But they can pay r
 M: I'd like to discuss it with my wife first. Can I give you an answer tomorrow?|Tôi muốn bàn với vợ trước. Mai tôi trả lời chị được không?
 ? What is the conversation mainly about?|The sale of a house|The repair of a roof|A family vacation|An apartment rental|Người tới xem nhà và trả giá: bán nhà.
 ? Why is the offer lower than the asking price?|The roof is old|The house is small|The street is noisy|The buyers need a loan|Because the roof is old. Họ trả ngay được nên không cần vay.
-? What does the man want to do before he decides?|Speak with a family member|Visit another house|Hire a lawyer|Repair the roof|Discuss it with my wife first: bàn với người nhà.
+? What does the man want to do before he decides?|Speak with a family member|Visit another house for sale|Hire a lawyer|Repair the roof|Discuss it with my wife first: bàn với người nhà.
 @3 Kế hoạch dời văn phòng | M:uk W:uk
 M: The moving company just confirmed. They'll be here at seven on Friday evening.|Công ty dọn nhà vừa xác nhận. Bảy giờ tối thứ Sáu họ tới.
 W: Good. That gives everyone the whole afternoon to pack. Did the boxes arrive?|Tốt. Vậy mọi người có cả buổi chiều để đóng gói. Thùng tới chưa?
@@ -242,7 +242,7 @@ W: Yes, please. Can I pay with my phone?|Vâng. Tôi trả bằng điện thoạ
 + Full Day|9:00-4:00|Yes
 ? What does the woman say she has to do tomorrow?|Catch a train|Meet a guide|Return a phone|Go to work|I have a train at two.
 ? Look at the graphic. Which tour will the woman most likely take?|Royal Morning|Garden Walk|Art and History|Full Day|Xong trước một giờ thì còn Garden Walk và Royal Morning; cần hướng dẫn viên nên chọn Royal Morning.
-? What does the woman ask about?|A method of payment|A discount|A meeting place|The weather|Can I pay with my phone: cách thanh toán.
+? What does the woman ask about?|A method of payment|A discount for students|A meeting place|The weather|Can I pay with my phone: cách thanh toán.
 @3 Mua quà tặng đồng nghiệp | M:us W:us
 M: Rita is retiring next Friday. Have we decided on a gift?|Thứ Sáu tới Rita nghỉ hưu. Mình chọn quà chưa?
 W: She loves gardening, so I was thinking of this set of tools. Look, here's the page.|Cô ấy thích làm vườn, nên tôi nghĩ tới bộ dụng cụ này. Anh xem trang này đi.
@@ -262,7 +262,7 @@ M: Alice, the inspectors were happy with the warehouse overall, but they want us
 W: Let me guess. The boxes in front of the emergency exit?|Để tôi đoán. Mấy thùng trước cửa thoát hiểm phải không?
 M: Exactly. That area has to stay clear at all times. Where else could we keep them?|Đúng vậy. Khu đó phải luôn thông thoáng. Mình để chúng ở đâu khác được?
 W: There's room behind the packing tables. I'll have the evening shift move them, and I'll paint yellow lines on the floor as a reminder.|Còn chỗ phía sau bàn đóng gói. Tôi sẽ bảo ca tối dời đi, và tôi sẽ sơn vạch vàng trên sàn để nhắc mọi người.
-? What did the inspectors want to change?|The location of some boxes|The length of a shift|The number of exits|The color of a floor|Boxes in front of the emergency exit phải dời chỗ khác.
+? What did the inspectors want to change?|The location of some boxes|The length of the morning shift|The number of exits|The color of a floor|Boxes in front of the emergency exit phải dời chỗ khác.
 ? Where will the boxes be placed?|Behind some tables|Near an exit|In a truck|On a higher shelf|There's room behind the packing tables.
 ? What does the woman say she will do?|Mark the floor|Work the evening shift|Call the inspectors|Order new tables|I'll paint yellow lines on the floor: vạch dấu sàn.
 @3 Góp ý cho trang web | W:us M:us2 W2:uk
@@ -270,24 +270,24 @@ W: Before our website goes live on Monday, I'd like your honest opinions.|Trư�
 M: The photos are great. But I had trouble finding the phone number. It should be at the top of every page.|Ảnh đẹp lắm. Nhưng tôi khó tìm số điện thoại quá. Nó nên nằm đầu mọi trang.
 W2: And there's a spelling mistake in the welcome message. Customers will notice that right away.|Còn có lỗi chính tả trong lời chào. Khách sẽ thấy ngay.
 W: Thank you both. I'll correct the spelling now and ask our programmer to move the phone number.|Cảm ơn hai bạn. Tôi sửa chính tả ngay và nhờ lập trình viên dời số điện thoại.
-? What will happen on Monday?|A website will become available|A photographer will visit|A customer will call|A programmer will be hired|Our website goes live on Monday: bắt đầu hoạt động.
-? What problem does the man mention?|Some information is hard to find|A page loads slowly|A photo is missing|A price is wrong|I had trouble finding the phone number.
-? What does the first woman say she will do herself?|Fix an error in the text|Move a phone number|Take new pictures|Write to customers|I'll correct the spelling now. Dời số điện thoại là việc của lập trình viên.
+? What will happen on Monday?|A website will become available|A photographer will visit an office|A customer will call|A programmer will be hired|Our website goes live on Monday: bắt đầu hoạt động.
+? What problem does the man mention?|Some information is hard to find|A page loads slowly|A photo is missing from one page|A price is wrong|I had trouble finding the phone number.
+? What does the first woman say she will do herself?|Fix an error in the text|Move a phone number|Take new pictures|Write to some customers again|I'll correct the spelling now. Dời số điện thoại là việc của lập trình viên.
 @4 Thông báo trong siêu thị | announcement | W:us
 W: Attention, shoppers. Our bakery has just taken fresh apple pies out of the oven.|Quý khách chú ý. Quầy bánh vừa lấy bánh táo mới ra lò.
 W: For the next thirty minutes only, buy one pie and get a second one for half price.|Chỉ trong ba mươi phút tới, mua một bánh, bánh thứ hai nửa giá.
 W: While you're there, ask our baker for a free sample of our new cinnamon bread.|Tiện thể, hãy hỏi thợ bánh để nếm thử miễn phí bánh mì quế mới.
 W: And a reminder that the store will close at six today instead of nine, because our staff will be counting the stock.|Xin nhắc hôm nay cửa hàng đóng cửa lúc sáu giờ thay vì chín giờ, vì nhân viên kiểm kê hàng.
 ? What is on sale?|Pies|Bread|Apples|Coffee|Buy one pie and get a second one for half price. Bánh mì quế là hàng cho nếm thử.
-? What can shoppers get for free?|A taste of a new product|A recipe book|A second pie|A shopping bag|A free sample of our new cinnamon bread.
-? Why will the store close early?|Employees will check the inventory|There is a public holiday|An oven will be repaired|A party will be held|Our staff will be counting the stock: kiểm kê, nói lại là check the inventory.
+? What can shoppers get for free?|A taste of a new product|A book of dessert recipes|A second pie|A shopping bag|A free sample of our new cinnamon bread.
+? Why will the store close early?|Employees will check the inventory|There is a public holiday the next day|An oven will be repaired|A party will be held|Our staff will be counting the stock: kiểm kê, nói lại là check the inventory.
 @4 Tin nhắn về phỏng vấn | telephone message | M:us
 M: Hello, Ms. Rossi. This is Kevin Shaw from Bluewater Travel. Thank you for coming to our office on Tuesday.|Chào cô Rossi. Tôi là Kevin Shaw ở Bluewater Travel. Cảm ơn cô đã tới văn phòng hôm thứ Ba.
 M: Everyone on the team enjoyed talking with you, and we'd like to offer you the position of tour coordinator.|Cả nhóm đều thích buổi trò chuyện với cô, và chúng tôi muốn mời cô nhận vị trí điều phối tour.
 M: I've sent the details to your e-mail, including the salary and the start date.|Tôi đã gửi chi tiết qua email, gồm mức lương và ngày bắt đầu.
 M: Please read everything carefully and let me know your decision by Monday. I hope you'll join us.|Xin cô đọc kỹ và cho tôi biết quyết định trước thứ Hai. Hy vọng cô sẽ về với chúng tôi.
 ? Why is the speaker calling?|To make a job offer|To arrange a tour|To schedule an interview|To correct an e-mail|We'd like to offer you the position: mời nhận việc. Phỏng vấn đã xong hôm thứ Ba.
-? What did the speaker send to the listener?|Information about a job|A plane ticket|An office map|A list of tours|The details, including the salary and the start date.
+? What did the speaker send to the listener?|Information about a job|A ticket for a plane or a train|An office map|A list of tours|The details, including the salary and the start date.
 ? What should the listener do by Monday?|Give an answer|Start working|Return a form|Visit an office|Let me know your decision by Monday.
 @4 Chuyến tham quan bảo tàng | talk | M:uk
 M: Good afternoon, and welcome to the Maritime Museum. I'm Oliver, and we'll be together for the next hour.|Chào buổi chiều, chào mừng tới Bảo tàng Hàng hải. Tôi là Oliver, chúng ta sẽ đi cùng nhau một tiếng.
@@ -326,8 +326,8 @@ M: When we started, there were only sixty of us. Look around you today.|Khi mớ
 M: Every dollar you paid to enter goes to the children's hospital, which will use it to buy new beds.|Mọi đồng phí tham gia đều chuyển tới bệnh viện nhi để mua giường mới.
 M: Water is available at every kilometer. And please, stay to the right on the bridge, because the left side is open to bicycles.|Cây số nào cũng có nước. Và xin chạy bên phải trên cầu, vì bên trái dành cho xe đạp.
 ? What does the speaker imply when he says, "Look around you today"?|The event has grown a lot|The view is beautiful|Some runners are missing|The road is dangerous|So với sáu mươi người lúc đầu, nay rất đông: sự kiện đã lớn lên nhiều.
-? How will the money be used?|To buy hospital equipment|To repair a bridge|To pay for prizes|To plant trees|Children's hospital will use it to buy new beds.
-? What are the runners asked to do?|Keep to one side of a bridge|Carry their own water|Start in small groups|Finish before noon|Stay to the right on the bridge.
+? How will the money be used?|To buy hospital equipment|To repair a bridge in the city|To pay for prizes|To plant trees|Children's hospital will use it to buy new beds.
+? What are the runners asked to do?|Keep to one side of a bridge|Carry their own water|Start the race in small groups of ten|Finish before noon|Stay to the right on the bridge.
 @4 Lịch hội thảo đào tạo | excerpt from a meeting | W:uk
 W: Thanks for coming on such short notice. I want to go over the training plan for next week.|Cảm ơn mọi người tới dù báo gấp. Tôi muốn xem lại kế hoạch đào tạo tuần tới.
 W: As you can see on the screen, each day covers a different skill. Unfortunately, our expert on customer complaints is only free on Friday, so I'm going to switch that session with the one on Friday.|Như trên màn hình, mỗi ngày một kỹ năng khác nhau. Tiếc là chuyên gia về xử lý khiếu nại chỉ rảnh thứ Sáu, nên tôi sẽ đổi buổi đó với buổi hôm thứ Sáu.
@@ -348,8 +348,8 @@ M: Our lessons are designed by experienced teachers and can be taken on your pho
 M: What makes us different? Every week, you'll have a live conversation with a real person.|Điều gì làm chúng tôi khác biệt? Mỗi tuần bạn sẽ trò chuyện trực tiếp với người thật.
 M: Try it free for fourteen days. No credit card is needed. Search for Lingua Go today.|Dùng thử miễn phí mười bốn ngày. Không cần thẻ tín dụng. Tìm Lingua Go ngay hôm nay.
 ? What is being advertised?|A language course|A mobile phone|A travel company|A teaching job|Speak another language, lessons: khóa học ngoại ngữ.
-? According to the speaker, what is special about the service?|It includes live conversations|It is the cheapest one|It offers printed books|It was started by students|What makes us different? Every week a live conversation with a real person.
-? What can listeners do without a credit card?|Use the service for two weeks|Order a dictionary|Meet a teacher in person|Buy a new phone|Try it free for fourteen days: mười bốn ngày là hai tuần.
+? According to the speaker, what is special about the service?|It includes live conversations|It is the cheapest one|It offers printed books|It was started by language students|What makes us different? Every week a live conversation with a real person.
+? What can listeners do without a credit card?|Use the service for two weeks|Order a dictionary|Meet a language teacher in person|Buy a new phone|Try it free for fourteen days: mười bốn ngày là hai tuần.
 @4 Dự báo thời tiết | broadcast | W:us2
 W: It's seven thirty, and here's your weather for the rest of the week.|Bây giờ là bảy giờ rưỡi, sau đây là thời tiết những ngày còn lại trong tuần.
 W: Today will be cloudy but dry, so it's a good day to get outside. Tomorrow is another matter. Expect heavy rain from early morning, with strong winds along the coast.|Hôm nay nhiều mây nhưng khô ráo, hợp để ra ngoài. Ngày mai thì khác. Dự báo mưa to từ sáng sớm, ven biển có gió mạnh.
@@ -362,5 +362,5 @@ W: The good news is that the sun will be back in time for Saturday's flower fest
 + Friday|Light rain
 + Saturday|Sunny
 ? Look at the graphic. On what day is the report being given?|Wednesday|Thursday|Friday|Saturday|Hôm nay nhiều mây, mai mưa to: đối chiếu bảng, hôm nay là thứ Tư.
-? What does the speaker say about the ferry?|Its trips have been canceled for one day|It will leave earlier|It is offering cheaper tickets|It is being repaired|Canceled all of tomorrow's trips.
-? What event does the speaker mention?|A flower festival|A boat race|A beach party|A concert|Saturday's flower festival.
+? What does the speaker say about the ferry?|Its trips have been canceled for one day|It will leave earlier|It is offering cheaper tickets for one week|It is being repaired|Canceled all of tomorrow's trips.
+? What event does the speaker mention?|A flower festival|A boat race|A party at the beach|A concert|Saturday's flower festival.

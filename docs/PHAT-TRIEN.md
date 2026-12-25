@@ -65,6 +65,8 @@ python3 tools/tu-moi.py
 node tools/de.mjs
 ```
 
+Từ Part 3 trở đi, đáp án đúng luôn viết đầu tiên. Lệnh báo lỗi nếu quá 30% câu có đáp án đúng dài nhất, vì như vậy đoán được mà không cần đọc. Đề mới thì thêm số vào `SODE` trong `js/app.js`.
+
 Cẩm nang sửa thẳng ở `data/cam-nang.json`.
 
 Xem bậc hình cao nhất trên máy bất kỳ: thêm `?cao=1` vào địa chỉ. Trang thử cảnh cũng nhận `&cao=1`, `&ko=1` (tắt bóng ở kẽ), `&p3=1`.

@@ -194,7 +194,7 @@ M: I'm sorry about that. It seems the last ten were left in our warehouse. We ca
 W: I'm afraid that's too late. We have a wedding reception here tonight.|Tôi e là quá muộn. Tối nay ở đây có tiệc cưới.
 M: I understand. I'll put them in my own truck and bring them over myself. I can be there by three.|Tôi hiểu. Tôi sẽ chất lên xe tải của tôi và tự chở tới. Tôi tới được trước ba giờ.
 ? What is the problem?|Some items are missing|A bill is incorrect|Some chairs are damaged|A truck has broken down|Đặt bốn mươi mà chỉ nhận ba mươi: thiếu hàng. Không ai nói ghế hỏng.
-? What does the woman say will happen tonight?|A wedding event will take place|A new hotel will open|A shipment will arrive|A warehouse will close|We have a wedding reception here tonight.
+? What does the woman say will happen tonight?|A wedding event will take place|A new hotel will welcome its first guests|A shipment will arrive|A warehouse will close|We have a wedding reception here tonight.
 ? What does the man say he will do?|Make a delivery himself|Offer a discount|Send a replacement tomorrow|Check a warehouse|Bring them over myself: tự mang tới. Gửi ngày mai là đề nghị lúc đầu đã bị từ chối.
 @3 Khách quen trong hiệu sách | W:uk M:us
 W: Excuse me, do you have the new novel by Clara Voss? I couldn't find it on the shelves.|Anh ơi, tiệm có tiểu thuyết mới của Clara Voss không? Tôi tìm trên kệ không thấy.
@@ -220,7 +220,7 @@ W: Oh, that's on my way home. Do I need to bring anything?|Ồ, chỗ đó trên
 M: Just your membership card. And you may want to go before six. It gets busy after that.|Chỉ cần thẻ hội viên. Và chị nên đi trước sáu giờ. Sau đó đông lắm.
 ? What does the woman want to do?|Go swimming|Cancel a membership|Apply for a job|Join a class|I'd like to swim after work today.
 ? What does the man say about the Hill Street location?|Members may use its pool|It is closed for cleaning|It offers cheaper memberships|It opened last Friday|Our members can use the pool at our Hill Street location for free. Nơi đang vệ sinh là chi nhánh này.
-? What does the man recommend?|Arriving before a certain time|Bringing a towel|Taking a different road|Calling in advance|You may want to go before six: khuyên tới trước sáu giờ.
+? What does the man recommend?|Arriving before a certain time|Bringing a towel and a bottle of water|Taking a different road|Calling in advance|You may want to go before six: khuyên tới trước sáu giờ.
 @3 Kế hoạch quảng cáo | W:us M:uk
 W: Martin, sales of our green tea dropped again this month. I think our advertisements aren't reaching younger customers.|Martin, doanh số trà xanh tháng này lại giảm. Tôi nghĩ quảng cáo của mình không tới được khách trẻ.
 M: You may be right. Most of our budget still goes to newspapers.|Chị nói có lý. Phần lớn ngân sách vẫn dành cho báo giấy.
@@ -228,7 +228,7 @@ W: What if we worked with someone popular on social media? My cousin runs a food
 M: Now that's an idea. Could you put together some figures? I'd need to show the director how much it would cost.|Ý đó được đấy. Chị tổng hợp vài con số nhé? Tôi cần cho giám đốc thấy chi phí bao nhiêu.
 ? What problem does the woman mention?|Decreasing sales|A late advertisement|Rising tea prices|A shortage of staff|Sales dropped again this month: doanh số giảm.
 ? What does the man mean when he says, "Now that's an idea"?|He likes a suggestion|He has a different plan|He does not understand the woman|He thinks the idea is old|Nói ngay sau đề nghị của cô rồi nhờ chuẩn bị số liệu: anh thích ý đó.
-? What does the man ask the woman to do?|Prepare some cost information|Contact a newspaper|Introduce her cousin|Record a video|Could you put together some figures, how much it would cost: số liệu chi phí.
+? What does the man ask the woman to do?|Prepare some cost information|Contact a newspaper about an event|Introduce her cousin|Record a video|Could you put together some figures, how much it would cost: số liệu chi phí.
 @3 Chọn phòng họp | W:uk M:us2
 W: We need a meeting room for the sales training next Wednesday. How many people are coming now?|Mình cần phòng họp cho buổi đào tạo bán hàng thứ Tư tới. Giờ có bao nhiêu người dự?
 M: Twenty-four. The Chicago team decided to join us in person.|Hai mươi bốn. Nhóm Chicago quyết định tới dự trực tiếp.
@@ -255,7 +255,7 @@ W: Use the loading area behind the building. I'll come down and open the gate fo
 + 12|Bakery
 + 14|Workshop
 + 16|Flower shop
-? Why is the man visiting the workshop?|To install some equipment|To buy a cake|To inspect a truck|To deliver some fuel|I'm on my way to install the new air conditioner.
+? Why is the man visiting the workshop?|To install some equipment|To buy a cake|To inspect a truck|To deliver some fuel for a truck|I'm on my way to install the new air conditioner.
 ? Look at the graphic. Which building is the man going to?|14|10|12|16|Next to the bakery và là workshop: số 14. Số 12 là tiệm bánh, chỉ là mốc chỉ đường.
 ? What will the woman most likely do next?|Open a gate|Move her car|Call a gas station|Turn on a light|I'll come down and open the gate for you.
 @3 Sự cố đặt vé máy bay | W:uk M:uk
@@ -266,7 +266,7 @@ M: A stop is fine, as long as I get home that night.|Dừng cũng được, mi�
 W: You will. I'll send you the corrected itinerary in a few minutes.|Anh sẽ về kịp. Vài phút nữa tôi gửi lịch trình đã sửa.
 ? What is the man calling about?|An error in his travel plans|A change of conference location|A missing passport|A legal document|Ngày về ghi mười lăm trong khi hội nghị xong ngày mười sáu: lịch trình bị sai.
 ? What does the woman say about the flight on the sixteenth?|It is not direct|It is fully booked|It leaves in the morning|It costs less|It has a stop in Paris: có điểm dừng nên không bay thẳng.
-? What does the man say is important?|Returning on the same day|Sitting near a window|Visiting Paris|Avoiding extra fees|As long as I get home that night: miễn về nhà trong tối đó.
+? What does the man say is important?|Returning on the same day|Sitting near a window with a view|Visiting Paris|Avoiding extra fees|As long as I get home that night: miễn về nhà trong tối đó.
 @3 Nhân viên mới ở phòng thí nghiệm | M:us W:uk M2:uk
 M: Welcome to Norwood Labs, Ingrid. This is Paul. He'll be showing you around on your first day.|Chào mừng Ingrid tới phòng thí nghiệm Norwood. Đây là Paul. Anh ấy sẽ dẫn chị đi một vòng trong ngày đầu.
 W: Nice to meet you, Paul. I'm excited to get started.|Rất vui được gặp anh, Paul. Tôi háo hức muốn bắt đầu lắm.
@@ -283,7 +283,7 @@ W: I'm calling about your cleaning on Friday at ten. Unfortunately, Dr. Patel ha
 W: We have openings on Monday and Tuesday mornings next week.|Tuần sau chúng tôi còn trống sáng thứ Hai và sáng thứ Ba.
 W: Please call us back at 555-0142 to let us know which day you prefer. And because of the inconvenience, we'll give you a free electric toothbrush at your visit.|Xin gọi lại số 555-0142 cho biết ông muốn ngày nào. Vì sự bất tiện này, chúng tôi sẽ tặng ông một bàn chải điện khi tới khám.
 ? Why is the speaker calling?|To reschedule an appointment|To confirm a payment|To introduce a new dentist|To invite the listener to a conference|We need to move your appointment: dời lịch hẹn.
-? What is the listener asked to do?|Return a phone call|Fill out a form|Arrive early|Send an e-mail|Please call us back: gọi lại.
+? What is the listener asked to do?|Return a phone call|Fill out a form|Arrive early|Send an e-mail to the office|Please call us back: gọi lại.
 ? What will the listener receive?|A free gift|A discount coupon|A revised bill|A magazine|A free electric toothbrush: quà miễn phí. Đáp án thay vật cụ thể bằng từ chung gift.
 @4 Thông báo ở ga | announcement | M:uk
 M: Attention, passengers waiting for the 3:15 express to Riverton.|Hành khách chờ tàu nhanh 3 giờ 15 đi Riverton xin chú ý.
@@ -316,7 +316,7 @@ W: The packing area is quite noisy, so please wear the ear protection that I'm a
 W: At the end, you'll be able to taste four different teas. If you find one you love, our gift shop is offering ten percent off to all visitors today.|Cuối cùng quý vị sẽ được nếm bốn loại trà. Nếu thích loại nào, hôm nay cửa hàng quà tặng giảm mười phần trăm cho mọi khách tham quan.
 ? Where is the talk most likely taking place?|At a tea factory|At a restaurant|At a flower market|At a museum|Welcome to the Golden Leaf tea factory.
 ? What will the speaker give the listeners?|Ear protection|A map|A name tag|A bag of tea|The ear protection that I'm about to hand out. Hand out nghĩa là phát.
-? What can visitors do at the end of the tour?|Sample some products|Pick some leaves|Meet the owner|Watch a film|You'll be able to taste four different teas: taste được nói lại là sample.
+? What can visitors do at the end of the tour?|Sample some products|Pick some leaves|Meet the owner of the company|Watch a film|You'll be able to taste four different teas: taste được nói lại là sample.
 @4 Bản tin giao thông | broadcast | M:us
 M: This is Leo Grant with your WXR traffic report.|Đây là Leo Grant với bản tin giao thông của đài WXR.
 M: The Harbor Bridge is finally open again after three months of repairs, and drivers are already enjoying two extra lanes.|Cầu Harbor cuối cùng đã thông trở lại sau ba tháng sửa chữa, tài xế đã được đi thêm hai làn mới.
@@ -331,7 +331,7 @@ M: Hi Laura, it's Daniel. I've just looked at the three logo designs you sent fo
 M: The first two are nice, but the one with the little oven? I showed it to the owner, and she couldn't stop smiling.|Hai mẫu đầu đẹp, nhưng mẫu có cái lò nướng nhỏ thì sao nhỉ? Tôi cho chủ tiệm xem, cô ấy cười mãi không thôi.
 M: She only has one request. She'd like the background to be blue instead of gray, to match her shop.|Cô ấy chỉ có một yêu cầu. Cô muốn nền màu xanh dương thay vì xám, cho hợp với tiệm.
 M: The sign maker needs the file by Wednesday, so could you send me the new version tomorrow? Thanks a lot.|Thợ làm bảng hiệu cần tệp trước thứ Tư, nên mai cô gửi tôi bản mới được không? Cảm ơn nhiều.
-? Who most likely is the listener?|A graphic designer|A baker|A sign maker|A shop owner|The three logo designs you sent: người nghe gửi mẫu logo nên là nhà thiết kế.
+? Who most likely is the listener?|A graphic designer|A baker|A maker of street signs|A shop owner|The three logo designs you sent: người nghe gửi mẫu logo nên là nhà thiết kế.
 ? What does the speaker imply when he says, "she couldn't stop smiling"?|The owner liked a design|The owner made a joke|A photo was funny|A shop was busy|Nói ngay sau khi cho chủ tiệm xem mẫu có lò nướng: cô ấy rất thích mẫu đó.
 ? What does the speaker ask the listener to change?|A color|A price|A shop name|A delivery address|Blue instead of gray: đổi màu nền.
 @4 Lịch hội thảo | announcement | W:uk

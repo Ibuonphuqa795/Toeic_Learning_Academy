@@ -22,7 +22,7 @@
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
 2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
-4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có năm đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có sáu đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 

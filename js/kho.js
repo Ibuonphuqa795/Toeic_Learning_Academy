@@ -54,7 +54,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
   for(const[k,v]of Object.entries(vat(o.de)))if(/^\d+$/.test(k)){const g={},tl=x=>/^[A-D-]{200}$/.test(x)?x:null,kieu=x=>['ca','nghe','doc'].includes(x)?x:'ca',tg=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^[5-7]$/.test(a)).map(([a,b])=>[a,N(b)]));
-    if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x])}
+    if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x]);if(q.tn&&q.td){g.kq.tn=N(q.tn);g.kq.td=N(q.td)}}
     if(tl(v.dang?.tl)){const q=v.dang;g.dang={kieu:kieu(q.kieu),ph:q.ph=='doc'?'doc':'nghe',tl:q.tl,q:N(q.q),co:Array.isArray(q.co)?q.co.map(N).slice(0,200):[],con:Math.min(4500,N(q.con)),tg:tg(q.tg),xem:N(q.xem)}}
     if(g.kq||g.dang)s.de[k]=g}
   const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{})};

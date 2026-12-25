@@ -49,10 +49,12 @@ export function phongThi(T){
   // màn hình chỉ tự sang theo audio khi đang ở đúng câu vừa nghe; đang tự xem câu khác thì để yên, phím tắt vẫn ghi đúng câu trên màn hình
   function tiepBuoc(){const P=V(),cu=P.buoc[P.b];P.nghi=0;P.b++;const s=P.buoc[P.b];if(!s)return sangDoc();const theo=s.man!=cu.man&&P.xem==cu.man;if(theo)P.xem=s.man;phat();if(theo)ve()}
   function sangDoc(){const P=V();au.pause();if(P.kieu=='nghe')return nop();P.ph='doc';P.xem=P.dau5;P.con=PHUT*60;P.luc=Date.now();luu();ve();bao('Bắt đầu 75 phút phần Đọc')}
-  function nop(){const P=V();clearInterval(vao.h);au.pause();const tl=goi(P.bo),o=so(P.n);const r=tinh(P.n,tl,P.kieu,P.bo);
+  function nop(){const P=V();clearInterval(vao.h);au.pause();let tl=goi(P.bo),kieu=P.kieu;const o=so(P.n),cu=o.kq;let r=tinh(P.n,tl,P.kieu,P.bo);const nay=r,t=Date.now();
     P.bo.forEach(B=>B.qs.forEach((q,j)=>{if(q.c!=null)K.cau(idCau(B,j),dungCau(q))}));
-    o.kq={t:Date.now(),tl,kieu:P.kieu,lc:r.lc,rc:r.rc,dl:r.dl,dr:r.dr,tl2:r.tl2,tr2:r.tr2,tg:Object.fromEntries(Object.entries(P.tg).map(([a,b])=>[a,Math.round(b)]))};delete o.dang;
-    K.kho.d.thi.push({t:Date.now(),lc:r.lc,rc:r.rc,dl:r.dl,tl:r.tl2,dr:r.dr,tr:r.tr2,ten:`Đề ${P.n}${P.kieu=='ca'?'':P.kieu=='nghe'?', phần Nghe':', phần Đọc'}`});K.viec('thi');K.luu();T.dat(null);amCanh.cam(false);T.vui();history.replaceState(null,'',`#xem-de-${P.n}`);xemDe(P.n)}
+    // chỉ thi một nửa mà nửa kia đã có kết quả thì ghép lại cho đủ đề, không ghi đè mất
+    let tg=P.tg,ghep={};if(P.kieu!='ca'&&cu&&(cu.kieu||'ca')!=P.kieu){const n=P.kieu=='nghe';tl=n?tl.slice(0,100)+cu.tl.slice(100):cu.tl.slice(0,100)+tl.slice(100);kieu='ca';nap(P.bo,tl);r=tinh(P.n,tl,kieu,P.bo);if(n)tg=cu.tg||{};ghep={tn:n?t:cu.tn||cu.t,td:n?cu.td||cu.t:t}}
+    o.kq={t,tl,kieu,lc:r.lc,rc:r.rc,dl:r.dl,dr:r.dr,tl2:r.tl2,tr2:r.tr2,tg:Object.fromEntries(Object.entries(tg).map(([a,b])=>[a,Math.round(b)])),...ghep};delete o.dang;
+    K.kho.d.thi.push({t,lc:nay.lc,rc:nay.rc,dl:nay.dl,tl:nay.tl2,dr:nay.dr,tr:nay.tr2,ten:`Đề ${P.n}${P.kieu=='ca'?'':P.kieu=='nghe'?', phần Nghe':', phần Đọc'}`});K.viec('thi');K.luu();T.dat(null);amCanh.cam(false);T.vui();history.replaceState(null,'',`#xem-de-${P.n}`);xemDe(P.n)}
   const tinh=(n,tl,kieu,bo)=>{const ph=day(7).map(i=>[i+1,0,CAU[i+1],0]);for(const B of bo)for(const q of B.qs){if(dungCau(q))ph[B.p-1][1]++;if(q.c==null)ph[B.p-1][3]++}const g=(a,b)=>ph.slice(a,b).reduce((s,x)=>s+x[1],0),dl=g(0,4),dr=g(4,7);return{ph:ph.filter(x=>kieu=='ca'||(kieu=='nghe')==(x[0]<5)),dl,dr,tl2:kieu=='doc'?0:100,tr2:kieu=='nghe'?0:100,lc:kieu=='doc'?0:quy(QL,dl),rc:kieu=='nghe'?0:quy(QR,dr)}};
 
   /* ---------- màn hình làm bài ---------- */
@@ -77,7 +79,7 @@ export function phongThi(T){
   function xemDe(n){const o=so(n).kq;if(!o)return veDe(n);const{bo,man}=dung(n);nap(bo,o.tl);bo.forEach(B=>B.xong=true);const kieu=o.kieu||'ca',r=tinh(n,o.tl,kieu,bo),yeu=[...r.ph].sort((a,b)=>a[1]/a[2]-b[1]/b[2])[0],trong=r.ph.reduce((s,x)=>s+x[3],0),tg=Object.entries(o.tg||{}).filter(([p])=>NHIP[p]);
     T.dat({loai:'dekq',n,bo:kieu=='ca'?bo:bo.filter(b=>(kieu=='nghe')==(b.p<5)),kieu});const P=V();
     const lo5={};bo.filter(b=>b.p==5&&b.qs[0].c!=null&&!dungCau(b.qs[0])).forEach(b=>lo5[b.d.loai]=(lo5[b.d.loai]||0)+1);const l5=Object.entries(lo5).sort((a,b)=>b[1]-a[1]).slice(0,3);
-    bang(`Kết quả đề ${n}<small>${new Date(o.t).toLocaleDateString('vi-VN',{day:'numeric',month:'long'})}</small>`,`<div class="diem">${r.tl2&&r.tr2?`<div>Tổng ước tính<b>${r.lc+r.rc}</b></div>`:''}${r.tl2?`<div>Nghe ${r.dl}/100<b>${r.lc}</b></div>`:''}${r.tr2?`<div>Đọc ${r.dr}/100<b>${r.rc}</b></div>`:''}</div><p class="mo">Bảng quy đổi của mỗi đề thật khác nhau nên điểm có thể lệch vài chục.</p>${T.loiThuong()}
+    const ng=t=>new Date(t).toLocaleDateString('vi-VN',{day:'numeric',month:'long'});bang(`Kết quả đề ${n}<small>${o.tn&&o.td&&ng(o.tn)!=ng(o.td)?`Nghe ${ng(o.tn)}, Đọc ${ng(o.td)}`:ng(o.t)}</small>`,`<div class="diem">${r.tl2&&r.tr2?`<div>Tổng ước tính<b>${r.lc+r.rc}</b></div>`:''}${r.tl2?`<div>Nghe ${r.dl}/100<b>${r.lc}</b></div>`:''}${r.tr2?`<div>Đọc ${r.dr}/100<b>${r.rc}</b></div>`:''}</div><p class="mo">Bảng quy đổi của mỗi đề thật khác nhau nên điểm có thể lệch vài chục.</p>${T.loiThuong()}
     <h3>Đúng theo từng phần</h3><div class="thanh">${r.ph.map(([p,d,t])=>`<span>Part ${p}</span><i><u style="width:${d/t*100}%"></u></i><span>${d}/${t}</span>`).join('')}</div>
     <p class="luat"><b>Nên luyện trước:</b> ${PH[yeu[0]].ten}. ${PH[yeu[0]].luat}${l5.length?`<br><b>Ngữ pháp hay sai:</b> ${l5.map(([a,b])=>`<a href="#cam-nang">${e(a)}</a> (${b} câu)`).join(', ')}.`:''}${trong?`<br><b>${trong} câu bỏ trống.</b> TOEIC không trừ điểm câu sai, nên hai phút cuối hãy chọn đại hết các câu còn lại.`:''}</p>
     ${tg.length?`<h3>Thời gian phần Đọc</h3><div class="thanh">${tg.map(([p,s])=>`<span>Part ${p}</span><i class="${s/60>NHIP[p]*1.15?'cham':''}"><u style="width:${Math.min(100,s/60/75*100)}%"></u></i><span>${Math.round(s/60)} phút</span>`).join('')}</div><p class="mo">Nhịp nên giữ: Part 5 trong 12 phút, Part 6 trong 9 phút, để dành 54 phút cho Part 7.</p>`:''}
@@ -93,7 +95,7 @@ export function phongThi(T){
       denop:n=>{const P=V(),t=(P.kieu=='doc'?100:200)-P.bo.reduce((s,B)=>s+(P.kieu=='doc'&&B.p<5?0:B.qs.filter(q=>q.c!=null).length),0);if(hoiLai(n,t?`Còn ${t} câu trống, bấm lần nữa để nộp`:'Bấm lần nữa để nộp'))nop()},delai:n=>lai(+n.dataset.k),debang:()=>{const P=V();au.pause();xemDe(P.n)}};
   return{HD,luu,DAU,veDe,danhSach,xemDe,tomTat,chon,
     roi(){const P=V();if(P?.loai!='de')return;luu();clearInterval(vao.h);au.pause();amCanh.cam(false);bao(`Đã giữ bài làm. Mở lại đề ${P.n} để làm tiếp.`)},
-    dangLam:()=>V()?.loai=='de',daThi:n=>!!K.kho.d.de[n]?.kq,
+    dangLam:()=>V()?.loai=='de',daThi:(n,p)=>{const k=K.kho.d.de[n]?.kq;return!!k&&((k.kieu||'ca')=='ca'||(k.kieu=='nghe')==(p<5))},
     phim(ev){const P=V();if(P?.loai!='de')return false;const k=ev.key.toLowerCase(),i='1234'.indexOf(k)>=0?+k-1:k.length==1?'abcd'.indexOf(k):-1,M=P.man[P.xem];
       if(k=='escape'&&!$('#phieuthi').hidden){phieu(false);return true}
       if(i>=0){for(const B of M)for(let j=0;j<B.qs.length;j++)if(B.qs[j].c==null){if(i<B.qs[j].o.length){chon(B.k,j,i);$(`[data-k="${B.k}"][data-j="${j}"]`)?.closest('.ch')?.scrollIntoView({block:'nearest',behavior:'smooth'})}return true}return true}

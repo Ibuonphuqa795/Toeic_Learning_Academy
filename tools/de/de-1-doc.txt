@@ -77,8 +77,8 @@ All materials are included in the (2). You will take home at least three finishe
 : To|Omar Haddad
 : Time|Tuesday, 6:12 A.M.
 Hi Omar. My flight out of Osaka is delayed because of fog, so I won't land until 1:40 this afternoon. Could you start the client meeting without me at 2? The slides are in our shared folder. I'll go straight to the office and should be there for the last half hour.|Chào Omar. Chuyến bay của tôi từ Osaka bị trễ vì sương mù, nên tới 1 giờ 40 chiều nay tôi mới hạ cánh. Anh bắt đầu cuộc họp với khách lúc 2 giờ mà không có tôi được không? Slide ở trong thư mục chung. Tôi sẽ tới thẳng văn phòng và chắc kịp nửa tiếng cuối.
-? Why did Ms. Liu send the message?|To ask a colleague to begin a meeting|To request a new set of slides|To cancel a client visit|To book a different flight|Could you start the client meeting without me: nhờ đồng nghiệp bắt đầu trước.
-? What is suggested about Ms. Liu?|She expects to attend part of the meeting|She lives in Osaka|She has never met the clients|She will work from home|Should be there for the last half hour: dự được phần cuối cuộc họp.
+? Why did Ms. Liu send the message?|To ask a colleague to begin a meeting|To request a new set of slides for a client|To cancel a client visit|To book a different flight|Could you start the client meeting without me: nhờ đồng nghiệp bắt đầu trước.
+? What is suggested about Ms. Liu?|She expects to attend part of the meeting|She lives in Osaka|She has never met any of the clients in person|She will work from home|Should be there for the last half hour: dự được phần cuối cuộc họp.
 @7 Quảng cáo | Cho thuê phòng
 == Room for Rent
 Bright furnished room in a quiet house, ten minutes on foot from Marlow Station. $540 a month, including water, electricity, and Internet. Shared kitchen and garden. No pets, please.|Phòng sáng, có sẵn đồ đạc, trong nhà yên tĩnh, cách ga Marlow mười phút đi bộ. 540 đô một tháng, gồm nước, điện và Internet. Bếp và vườn dùng chung. Vui lòng không nuôi thú.
@@ -98,7 +98,7 @@ The room is available from September 1. The owner is looking for a tenant who ca
 + File folders (pack of 50)|3|$27.00
 + Total||$350.00
 Orders over $300 are delivered free of charge. Because this is your tenth order with us, a wireless mouse has been added as a gift. Desk lamps may be returned within 30 days if the box has not been opened.|Đơn trên 300 đô được giao miễn phí. Vì đây là đơn thứ mười của quý khách, chúng tôi tặng kèm một con chuột không dây. Đèn bàn được trả lại trong 30 ngày nếu chưa mở hộp.
-? What is indicated about Hartwell Law?|It has ordered from Barton Office Supply before|It paid an extra delivery fee|It is moving to a new office|It returned a desk lamp|Your tenth order with us: đã đặt chín lần trước đó. Đơn trên 300 đô nên giao miễn phí.
+? What is indicated about Hartwell Law?|It has ordered from Barton Office Supply before|It paid an extra delivery fee|It is moving to a new office on the other side of town|It returned a desk lamp|Your tenth order with us: đã đặt chín lần trước đó. Đơn trên 300 đô nên giao miễn phí.
 ? What will Ms. Moss receive for free?|A computer accessory|A desk lamp|A box of paper|A pack of folders|A wireless mouse: chuột là phụ kiện máy tính.
 @7 Trò chuyện nhóm | Chuẩn bị quay phim
 == Online chat discussion
@@ -109,8 +109,8 @@ Holly Beck (9:20 A.M.): That could be a problem. The bakers are busiest before t
 Gina Ferro (9:22 A.M.): Good point. We'll start with the customer interviews at the tables and move to the kitchen at ten thirty.|Gina Ferro (9:22): Đúng đó. Mình bắt đầu bằng phỏng vấn khách ở bàn, mười rưỡi chuyển vào bếp.
 Wes Tran (9:23 A.M.): Works for me. I'll bring an extra light for the dining area.|Wes Tran (9:23): Được đó. Tôi sẽ mang thêm đèn cho khu bàn ăn.
 ? Why is Mr. Tran concerned?|The weather may be bad|A camera is broken|The shop will be closed|A light is missing|The forecast says rain mà cảnh đầu lại quay ngoài trời.
-? At 9:22 A.M., what does Ms. Ferro mean when she writes, "Good point"?|She agrees that the kitchen should not be used early|She likes the bakery's location|She thinks the rain will stop|She wants to end the discussion|Ngay trước đó Holly nói thợ bánh bận trước mười giờ. Gina đồng ý và dời cảnh bếp tới 10:30.
-? What will the team most likely film first?|Conversations with customers|The front of the shop|The bakers at work|The delivery of bread|We'll start with the customer interviews at the tables.
+? At 9:22 A.M., what does Ms. Ferro mean when she writes, "Good point"?|She agrees that the kitchen should not be used early|She likes the location that was chosen for the bakery|She thinks the rain will stop|She wants to end the discussion|Ngay trước đó Holly nói thợ bánh bận trước mười giờ. Gina đồng ý và dời cảnh bếp tới 10:30.
+? What will the team most likely film first?|Conversations with customers|The front of the shop and its sign|The bakers at work|The delivery of bread|We'll start with the customer interviews at the tables.
 @7 Thông báo | Thư viện đổi giờ
 == Notice to Library Visitors
 Beginning July 1, the Eastgate Public Library will open one hour earlier on weekdays, at 8:00 A.M. - [1] -. We made this decision after more than four hundred visitors answered our spring survey.|Từ ngày 1 tháng 7, Thư viện Eastgate sẽ mở sớm hơn một giờ vào ngày thường, lúc 8 giờ sáng. - [1] -. Chúng tôi quyết định vậy sau khi hơn bốn trăm khách trả lời khảo sát mùa xuân.
@@ -132,8 +132,8 @@ However, our room this year was above the new fitness center. The machines could
 I am writing mainly so that Mr. Boyd's quick thinking does not go unnoticed. I would also suggest opening the fitness center a little later in the day.|Tôi viết thư chủ yếu để sự nhanh trí của anh Boyd được ghi nhận. Tôi cũng xin góp ý nên mở phòng tập muộn hơn một chút.
 Sincerely, Thomas Reiner|Trân trọng, Thomas Reiner
 ? What is the main purpose of the e-mail?|To praise an employee|To request a refund|To reserve a room|To complain about a meal|I am writing mainly so that Mr. Boyd's quick thinking does not go unnoticed: khen nhân viên. Chữ mainly chỉ đúng mục đích chính.
-? What is suggested about Mr. Reiner?|He is a regular guest at the inn|He works in a fitness center|He traveled alone|He stayed for a week|Every winter for eight years: khách quen. Ở từ 12 đến 15 nên không phải một tuần.
-? What problem did Mr. Reiner experience?|Noise from below his room|A delay at check-in|A broken heater|An error on his bill|Phòng ở trên phòng tập, tiếng máy nghe từ năm giờ sáng: tiếng ồn từ bên dưới.
+? What is suggested about Mr. Reiner?|He is a regular guest at the inn|He works in a fitness center near the inn|He traveled alone|He stayed for a week|Every winter for eight years: khách quen. Ở từ 12 đến 15 nên không phải một tuần.
+? What problem did Mr. Reiner experience?|Noise from below his room|A long delay at the front desk|A broken heater|An error on his bill|Phòng ở trên phòng tập, tiếng máy nghe từ năm giờ sáng: tiếng ồn từ bên dưới.
 @7 Bài báo | Hãng giày mở xưởng
 == Lindgren Shoes Returns to Its Roots
 KARLSUND (March 9) - Lindgren Shoes, known for its waterproof walking boots, will open a workshop in the center of Karlsund this June. The company was founded in the town in 1952 but moved its production abroad about twenty years ago.|KARLSUND (9 tháng 3) - Lindgren Shoes, nổi tiếng với giày đi bộ chống nước, sẽ mở một xưởng ở trung tâm Karlsund vào tháng 6 này. Công ty được lập ở thị trấn năm 1952 nhưng đã chuyển sản xuất ra nước ngoài khoảng hai mươi năm trước.
@@ -141,7 +141,7 @@ The workshop will not make new shoes. Instead, a team of twelve will repair old 
 "People told us that they loved their boots too much to throw them away," said chief executive Maja Lindgren, whose grandfather started the business. "Repairing a pair costs about a third of the price of a new one, and it is much better for the planet."|"Mọi người nói họ yêu đôi giày của mình tới mức không nỡ vứt," giám đốc điều hành Maja Lindgren, cháu của người sáng lập, cho biết. "Sửa một đôi tốn khoảng một phần ba giá đôi mới, và tốt hơn nhiều cho hành tinh."
 If the idea proves popular, the company hopes to open similar workshops in three other cities next year.|Nếu ý tưởng được ưa chuộng, công ty hy vọng năm sau mở xưởng tương tự ở ba thành phố khác.
 ? What will the new workshop do?|Fix used footwear|Produce walking boots|Train shoe designers|Sell shoes from abroad|Will not make new shoes. Instead, repair old ones: sửa giày cũ.
-? What is indicated about Maja Lindgren?|She is related to the company's founder|She moved the factory abroad|She was born in 1952|She will manage the workshop|Whose grandfather started the business: cháu của người sáng lập.
+? What is indicated about Maja Lindgren?|She is related to the company's founder|She moved the company's factory to another country|She was born in 1952|She will manage the workshop|Whose grandfather started the business: cháu của người sáng lập.
 ? What does the article say may happen next year?|More workshops may be opened|Prices may be lowered|A new kind of boot may be sold|The head office may move|Hopes to open similar workshops in three other cities next year.
 @7 Trang web | Chương trình đổi pin
 == Volta Bikes: Battery Exchange Program
@@ -149,9 +149,9 @@ Is the battery on your electric bicycle getting weaker? With our exchange progra
 The program is open to anyone who bought a Volta bicycle at least three years ago. You do not need the original receipt. Our staff can find your purchase date from the number on the frame.|Chương trình dành cho ai mua xe Volta từ ít nhất ba năm trước. Bạn không cần hóa đơn gốc. Nhân viên tra được ngày mua từ số trên khung xe.
 To take part, bring your bicycle to any Volta shop. The exchange takes about fifteen minutes, and we will also check your brakes for free. Old batteries are sent to a recycling center in Dalton, where most of the materials are used again.|Để tham gia, mang xe tới bất kỳ cửa hàng Volta nào. Đổi pin mất khoảng mười lăm phút, chúng tôi còn kiểm tra phanh miễn phí. Pin cũ được chuyển tới trung tâm tái chế ở Dalton, nơi phần lớn vật liệu được dùng lại.
 Please note that batteries that have been opened or repaired by other companies cannot be accepted.|Xin lưu ý không nhận pin đã bị mở hoặc do nơi khác sửa.
-? Who can take part in the program?|People who have owned a Volta bicycle for several years|People who buy a new bicycle this month|People who still have their receipt|People who live near Dalton|Bought at least three years ago. Hóa đơn không cần; Dalton là nơi tái chế.
+? Who can take part in the program?|People who have owned a Volta bicycle for several years|People who buy a new Volta bicycle before the end of the month|People who still have their receipt|People who live near Dalton|Bought at least three years ago. Hóa đơn không cần; Dalton là nơi tái chế.
 ? What will staff members do for free?|Inspect the brakes|Clean the bicycle|Paint the frame|Deliver the battery|We will also check your brakes for free: check được nói lại là inspect.
-? What batteries will NOT be accepted?|Those repaired by another company|Those older than three years|Those without a receipt|Those that are weak|Opened or repaired by other companies cannot be accepted. Câu NOT: tìm chỗ có cannot.
+? What batteries will NOT be accepted?|Those repaired by another company|Those that are older than three years|Those without a receipt|Those that are weak|Opened or repaired by other companies cannot be accepted. Câu NOT: tìm chỗ có cannot.
 @7 Thư | Mời hợp tác vườn cộng đồng
 == Letter
 : From|Beatriz Molina, Oakridge Community Garden
@@ -174,9 +174,9 @@ Today, she receives clocks from museums as well as from families. Because many o
 Her advice to owners is simple: wind your clock on the same day each week, and keep it away from direct sunlight. "And please," she adds, "do not try to oil it yourself. Half of my work is undoing somebody's good intentions."|Lời khuyên của cô rất đơn giản: lên dây vào cùng một ngày mỗi tuần và tránh nắng trực tiếp. "Và làm ơn," cô nói thêm, "đừng tự tra dầu. Một nửa công việc của tôi là sửa lại hậu quả của lòng tốt."
 Starting this fall, Ms. Duarte will teach a ten-week evening course at the Tavira Technical College. It is already full, but a second course is planned for January.|Từ mùa thu này, cô Duarte sẽ dạy khóa buổi tối mười tuần ở trường Cao đẳng Kỹ thuật Tavira. Khóa đã kín chỗ, nhưng khóa thứ hai dự kiến mở vào tháng Giêng.
 ? What is the article mainly about?|A person's unusual career|The history of a museum|How clocks are advertised|A new engineering company|Cả bài kể về nghề của cô Duarte và con đường tới nghề đó.
-? What caused Ms. Duarte to change jobs?|Repairing a relative's clock|Losing her position|Moving to another city|Winning a competition|Sửa chiếc đồng hồ của dì, rồi một tháng sau nộp đơn nghỉ.
+? What caused Ms. Duarte to change jobs?|Repairing a relative's clock|Losing her position at a bank|Moving to another city|Winning a competition|Sửa chiếc đồng hồ của dì, rồi một tháng sau nộp đơn nghỉ.
 ? What does Ms. Duarte do when a part cannot be bought?|She makes it herself|She orders it from a museum|She returns the clock|She uses a part from an elevator|Many of the parts are no longer made, she produces them herself.
-? What does Ms. Duarte suggest when she says, "Half of my work is undoing somebody's good intentions"?|Owners often damage clocks by trying to help|Customers rarely pay on time|She prefers to work alone|Her students make many mistakes|Nói ngay sau lời khuyên đừng tự tra dầu: người ta có ý tốt nhưng làm hỏng thêm.
+? What does Ms. Duarte suggest when she says, "Half of my work is undoing somebody's good intentions"?|Owners often damage clocks by trying to help|Customers rarely come back for their clocks on time|She prefers to work alone|Her students make many mistakes|Nói ngay sau lời khuyên đừng tự tra dầu: người ta có ý tốt nhưng làm hỏng thêm.
 @7 Bài đọc đôi | Lịch lớp học và email
 == Harbor Cooking School: June Classes
 + Class|Date|Time|Teacher
@@ -194,9 +194,9 @@ Hello,|Xin chào,
 Last week I reserved six places in your morning class on June 20 for my colleagues and me. We are really looking forward to it, especially since our company is about to open an office in Hanoi.|Tuần trước tôi đặt sáu chỗ ở lớp buổi sáng ngày 20 tháng 6 cho tôi và đồng nghiệp. Chúng tôi rất mong chờ, nhất là khi công ty sắp mở văn phòng ở Hà Nội.
 I have two requests. First, one of us cannot eat peanuts. Could Mr. Tran suggest something to use in their place? Second, two more people have asked to come along. Is there still room for them?|Tôi có hai yêu cầu. Thứ nhất, một người trong nhóm không ăn được đậu phộng. Thầy Tran có thể gợi ý món thay thế không? Thứ hai, có thêm hai người muốn đi cùng. Còn chỗ cho họ không?
 Thank you, Rosa Whitman|Cảm ơn, Rosa Whitman
-? What is indicated about Harbor Cooking School?|All of its classes are the same length|It offers classes every day|It has several locations|It sells kitchen equipment|Each class lasts three hours: lớp nào cũng ba giờ.
+? What is indicated about Harbor Cooking School?|All of its classes are the same length|It offers several classes on every day of the week|It has several locations|It sells kitchen equipment|Each class lasts three hours: lớp nào cũng ba giờ.
 ? What class did Ms. Whitman reserve?|Vietnamese Street Food|Bread for Beginners|Fresh Pasta|Summer Desserts|Morning class on June 20, đối chiếu bảng là Vietnamese Street Food.
-? What is most likely true about Ms. Whitman's group?|It will pay a lower price per person|It has taken a class before|It will visit Hanoi in June|It must change its booking date|Sáu người, từ năm người trở lên được giảm 20 phần trăm. Phải ghép hai văn bản mới ra.
+? What is most likely true about Ms. Whitman's group?|It will pay a lower price per person|It has taken a class before|It will visit Hanoi in June|It must choose another date for its booking|Sáu người, từ năm người trở lên được giảm 20 phần trăm. Phải ghép hai văn bản mới ra.
 ? Why does Ms. Whitman mention peanuts?|A group member cannot eat them|She wants to buy some|They are out of season|They were served at her office|One of us cannot eat peanuts.
 ? In the e-mail, the word "room" in paragraph 2 is closest in meaning to|space|kitchen|time|chance|Is there still room for them: còn chỗ cho họ không, room = space, không phải căn phòng.
 @7 Bài đọc đôi | Tin tuyển dụng và thư xin việc
@@ -216,7 +216,7 @@ My resume is attached. One of my references, Ms. Farrow, will be traveling until
 Sincerely, Jonah Weiss|Trân trọng, Jonah Weiss
 ? What is a duty of the store manager?|Creating work schedules|Delivering plants|Designing gardens|Writing advertisements|Plan weekly schedules: lập lịch làm việc.
 ? What requirement does Mr. Weiss clearly meet?|Experience in retail|Knowledge of plants|Skill in accounting|A university degree|Yêu cầu ba năm bán lẻ, anh có năm năm ở tiệm sách. Anh tự nhận biết ít về cây.
-? What is suggested about Fern & Co.?|It is willing to train new employees|It sells books|It has nine employees|It is closed on weekends|We are happy to teach the right person: sẵn lòng đào tạo. Nhóm chín người là ở tiệm sách.
+? What is suggested about Fern & Co.?|It is willing to train new employees|It sells books|It has nine employees|It is closed on weekends and on holidays|We are happy to teach the right person: sẵn lòng đào tạo. Nhóm chín người là ở tiệm sách.
 ? In the e-mail, the word "lead" in paragraph 1 is closest in meaning to|manage|follow|begin|win|Lead a team of nine: dẫn dắt, quản lý nhóm.
 ? Why should Ms. Farrow be contacted by e-mail?|She is away on a trip|She has changed jobs|She does not have a telephone|She prefers to write in English|Will be traveling until April 20.
 @7 Bài đọc ba | Tour, đánh giá và thư trả lời
@@ -239,7 +239,7 @@ We would love to welcome you back. If you show this message at our ticket office
 Warm regards, Neil Osei, Owner|Thân ái, Neil Osei, chủ công ty
 ? According to the information, what may cause a tour to be canceled?|Windy conditions|Low ticket sales|Heavy rain|A holiday|Canceled only in strong wind. Chữ only loại hết lý do khác.
 ? How much did Ms. Marsh most likely pay for her own ticket?|$70|$35|$45|$90|Cô ăn cá nướng trên đảo nên đi tour Island Lunch, giá 70 đô. Ghép văn bản 1 và 2.
-? What does Ms. Marsh suggest?|Adding protection from the sun|Hiring more guides|Serving different food|Shortening the tour|A simple cover over the seats: thêm mái che nắng.
+? What does Ms. Marsh suggest?|Adding protection from the sun|Hiring more guides|Serving different food|Shortening the tour by half an hour|A simple cover over the seats: thêm mái che nắng.
 ? What does Mr. Osei say about the boat?|It will be improved soon|It is too small|It has been sold|It was repaired last month|A cover will be added to the boat next month.
 ? What tour does Mr. Osei offer Ms. Marsh for free?|Sunset Sail|Morning Birds|Island Lunch|A private tour|The tour with live music, bảng ghi Sunset Sail có live guitar music. Ghép văn bản 1 và 3.
 @7 Bài đọc ba | Hội nghị, vé tàu và tin nhắn
@@ -293,4 +293,4 @@ Please leave a note for the resident when a task is complete.|Vui lòng để l�
 ? How much will Ms. Karim most likely pay for parking cards?|$25|$0|$50|$75|Được một thẻ miễn phí, thẻ thêm 25 đô, cô cần thẻ thứ hai. Ghép văn bản 1 và 2.
 ? In the guide, the word "permitted" in paragraph 2 is closest in meaning to|allowed|licensed|required|planned|Not permitted on Sundays: không được phép.
 ? Who will work in Ms. Karim's kitchen?|Ruiz|Osman|Lam|Ms. Karim's movers|Cửa sổ bếp căn 6B, bảng ghi 6B do Ruiz sửa. Ghép văn bản 2 và 3.
-? What is suggested about the window in apartment 6B?|It will be fixed before Ms. Karim moves in|It was broken by the movers|It will be replaced next month|It is too large|Sửa thứ Tư 13 tháng 5, cô chuyển vào thứ Năm 14 tháng 5.
+? What is suggested about the window in apartment 6B?|It will be fixed before Ms. Karim moves in|It was broken by the movers|It will be replaced by the end of next month|It is too large|Sửa thứ Tư 13 tháng 5, cô chuyển vào thứ Năm 14 tháng 5.

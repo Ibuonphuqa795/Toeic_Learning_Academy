@@ -162,7 +162,7 @@ M: That shouldn't be a problem. Do you have a design ready?|Chắc không sao. C
 W: Yes, but it has six colors. Does that make it more expensive?|Có, nhưng mẫu có sáu màu. Vậy có đắt hơn không?
 M: It does. If you send me the file, I'll tell you how to bring the price down.|Có. Chị gửi tệp cho tôi, tôi sẽ chỉ cách giảm giá xuống.
 ? What kind of event is the woman organizing?|A run|A concert|A sale|A picnic|T-shirts for a charity run.
-? Why does the woman want the shirts early?|To give them to people before the event|To check the sizes|To take photographs|To sell them online|So we can hand them out early = phát trước.
+? Why does the woman want the shirts early?|To give them to people before the event|To check the sizes before paying for them|To take photographs|To sell them online|So we can hand them out early = phát trước.
 ? What does the man ask the woman to do?|Send him a design|Pay in advance|Choose fewer shirts|Change the date|If you send me the file: file chính là mẫu in.
 @3 Đồng hồ đo điện | M:us W:uk
 M: Good afternoon. I'm from Northgate Electric. I'm here to replace your meter.|Chào chị. Tôi ở công ty điện Northgate, tới thay đồng hồ điện.
@@ -171,7 +171,7 @@ M: We sent a card last week with the new date. Maybe it got lost.|Tuần trướ
 W: Maybe. How long will the power be off? I work from home, and I have a video call at three.|Có lẽ vậy. Mất điện bao lâu? Tôi làm ở nhà và ba giờ có cuộc gọi video.
 M: No more than twenty minutes. You'll be fine if I start right away.|Không quá hai mươi phút. Tôi làm ngay thì kịp.
 W: All right. The meter's behind the garage. I'll unlock the gate for you.|Được. Đồng hồ ở sau nhà xe. Tôi mở cổng cho anh.
-? Why is the woman surprised?|The man came earlier than she expected|Her bill is very high|The power is already off|The man brought the wrong card|Cô tưởng thứ Ba tuần sau anh mới tới.
+? Why is the woman surprised?|The man came earlier than she expected|Her bill is very high|The power is already off|The man brought a card for another house|Cô tưởng thứ Ba tuần sau anh mới tới.
 ? What does the woman say she will do at three o'clock?|Take part in a call|Leave for work|Meet a neighbor|Pick up a package|I have a video call at three.
 ? What will the woman do next?|Open a gate|Move her car|Turn off a computer|Call the company|I'll unlock the gate for you.
 @3 Bảng lương sai | W:uk M:us
@@ -182,7 +182,7 @@ M: You're right. It looks like your time sheet for the twentieth never reached u
 W: I gave it to my supervisor that same afternoon. Should I fill out another one?|Chiều hôm đó tôi đưa cho quản lý rồi. Tôi có cần điền lại không?
 M: Please do. I'll add the money to your next payment.|Chị điền giúp. Tôi sẽ cộng tiền vào kỳ lương sau.
 ? What department does the man most likely work in?|Payroll|Sales|Security|Marketing|Anh xử lý lương nên ở bộ phận trả lương (payroll).
-? What caused the problem?|A document was not received|A computer was broken|A holiday was forgotten|A supervisor was absent|Your time sheet never reached us.
+? What caused the problem?|A document was not received|A computer stopped working for a day|A holiday was forgotten|A supervisor was absent|Your time sheet never reached us.
 ? What will the woman most likely do next?|Complete a form|Speak to a lawyer|Work on Saturday|Go to a bank|Should I fill out another one? Please do.
 @3 Ba người chuẩn bị quay video | M:uk W:us W2:uk
 M: Thanks for coming, both of you. We're filming the safety video on Wednesday, and we still need someone to be in it.|Cảm ơn hai bạn đã tới. Thứ Tư mình quay video an toàn mà vẫn thiếu người xuất hiện.
@@ -201,9 +201,9 @@ W: That's more than an hour from now. Is there anything else to see until then?|
 M: The rest of the museum is open to everyone with a ticket. And there's a short film about volcanoes at one forty-five.|Có vé thì xem được mọi phần còn lại. Và một giờ bốn mươi lăm có phim ngắn về núi lửa.
 W: My son would love that. Where is it shown?|Con trai tôi sẽ mê lắm. Chiếu ở đâu vậy?
 M: On the lower level, next to the cloakroom. You can leave your coats there, too.|Ở tầng dưới, cạnh phòng gửi áo khoác. Chị cũng gửi áo ở đó được.
-? What problem does the woman have?|She cannot enter an exhibit right away|She lost her tickets|She does not have enough money|She arrived after closing time|Hai rưỡi mới có chỗ, còn hơn một tiếng nữa.
+? What problem does the woman have?|She cannot enter an exhibit right away|She lost her tickets|She does not have enough money|She arrived after the museum had closed|Hai rưỡi mới có chỗ, còn hơn một tiếng nữa.
 ? What is the film about?|Volcanoes|Dinosaurs|Oceans|Artists|A short film about volcanoes.
-? What can the woman do on the lower level?|Leave some clothing|Buy a snack|Take a class|Find a map|You can leave your coats there: áo khoác là clothing.
+? What can the woman do on the lower level?|Leave some clothing|Buy a snack for her son|Take a class|Find a map|You can leave your coats there: áo khoác là clothing.
 @3 Chọn máy in cho văn phòng | M:us W:uk
 M: Ms. Patel, I've made a list of printers for our branch office. All of them can scan, too.|Chị Patel, tôi lập danh sách máy in cho chi nhánh rồi. Máy nào cũng quét được.
 W: Thanks, Greg. We can't go over three hundred dollars, though.|Cảm ơn Greg. Nhưng mình không được vượt ba trăm đô.
@@ -228,7 +228,7 @@ M: You'd like it here, then. Our members stay for years. Could you teach a trial
 W: Gladly. I'm free on Monday mornings.|Rất sẵn lòng. Sáng thứ Hai tôi rảnh.
 M: Monday at nine, then. Bring a copy of your teaching certificate, please.|Vậy chín giờ thứ Hai. Chị mang theo bản sao chứng chỉ dạy nhé.
 ? Why is the woman calling?|To ask about a job|To book a hotel room|To join a class|To cancel a lesson|Cô hỏi tin tuyển giáo viên yoga.
-? What does the woman dislike about her current job?|Her students change often|Her pay is low|The hours are long|The hotel is far away|Khách du lịch đổi liên tục, cô muốn dạy học viên cố định.
+? What does the woman dislike about her current job?|Her students change often|Her pay is low|The hours are long|The hotel is far from her home|Khách du lịch đổi liên tục, cô muốn dạy học viên cố định.
 ? What should the woman bring on Monday?|A certificate|A photograph|A yoga mat|A list of students|A copy of your teaching certificate.
 @3 Đi chậm vì đường ngập | M:uk W:us
 M: Hi, Jenna. I'm still at the Westbury warehouse. The river road is flooded.|Chào Jenna. Tôi vẫn ở kho Westbury. Đường ven sông bị ngập.
@@ -238,7 +238,7 @@ W: The meal doesn't start until four. I'll let the bride's mother know, so she d
 M: Thanks. Should I still pick up the empty trays from yesterday's party?|Cảm ơn. Tôi có còn phải ghé lấy khay trống của tiệc hôm qua không?
 W: Leave them for tomorrow. Just drive carefully.|Để mai đi. Anh cứ lái cẩn thận.
 ? What is the man delivering?|Cakes|Flowers|Furniture|Trays|You have the cakes for the Lakeside wedding.
-? What does the woman imply when she says, "The meal doesn't start until four"?|A late arrival will not be a problem|The man should wait in Westbury|The wedding has been postponed|The guests will be hungry|Anh tới lúc hai giờ vẫn kịp trước bữa tiệc.
+? What does the woman imply when she says, "The meal doesn't start until four"?|A late arrival will not be a problem|The man should wait in Westbury|The wedding has been moved to another day|The guests will be hungry|Anh tới lúc hai giờ vẫn kịp trước bữa tiệc.
 ? What will the woman do next?|Contact a customer|Pick up some trays|Check a map|Bake a cake|Cô báo cho mẹ cô dâu, tức khách hàng.
 @3 Trang trí lại sảnh khách sạn | W:us M:us2
 W: Thanks for sending the drawings, Victor. The new lobby is going to look so much brighter.|Cảm ơn anh gửi bản vẽ, Victor. Sảnh mới sẽ sáng hơn nhiều.
@@ -247,7 +247,7 @@ W: I do have one concern. Our guests arrive with a lot of luggage. Won't a white
 M: You have a point. We could use gray stone near the doors and keep the carpet by the sofas.|Chị nói đúng. Mình lát đá xám gần cửa và chỉ để thảm chỗ ghế sofa.
 W: I like that. How much would it add to the cost?|Tôi thích vậy. Tốn thêm bao nhiêu?
 M: I'll work it out tonight and e-mail you a new estimate.|Tối nay tôi tính rồi gửi chị báo giá mới.
-? Who most likely is the man?|An interior designer|A hotel guest|A cleaner|A travel agent|Anh vẽ sảnh mới và chọn vật liệu.
+? Who most likely is the man?|An interior designer|A hotel guest|A cleaner|An agent for a travel company|Anh vẽ sảnh mới và chọn vật liệu.
 ? What is the woman worried about?|Keeping a floor clean|Finishing work on time|Losing some luggage|Heating a large room|Won't a white carpet get dirty?
 ? What will the man send?|A cost estimate|A stone sample|A photograph|A contract|E-mail you a new estimate.
 @3 Chọn chỗ dựng quầy ở chợ | M:us W:us
@@ -284,7 +284,7 @@ W: The company is releasing a phone version next month. Would that help?|Tháng 
 M2: It would. Could we try it before everyone else?|Có chứ. Bên tôi dùng thử trước mọi người được không?
 W: I'll ask. They're always looking for people to test new features.|Để tôi hỏi. Họ lúc nào cũng tìm người thử tính năng mới.
 ? What is the conversation mainly about?|A computer program|A delivery route|A phone bill|A training course|New scheduling software.
-? What problem do the drivers have?|The software is difficult to use on a phone|Their shifts are too long|Their phones are old|They cannot trade shifts|It's hard to read on a phone.
+? What problem do the drivers have?|The software is difficult to use on a phone|Their shifts are too long|Their phones are old|They cannot trade shifts without calling a manager|It's hard to read on a phone.
 ? What will the woman ask the company about?|Testing a product early|Getting a refund|Hiring more drivers|Repairing some trucks|Could we try it before everyone else? I'll ask.
 @3 Tìm người thuê chung phòng làm việc | M:uk W:uk
 M: Hi, Aisha. Is the other half of your studio still empty?|Chào Aisha. Nửa kia xưởng của bạn còn trống không?
@@ -293,7 +293,7 @@ M: My sister. She makes jewelry, and her apartment is getting too small for her 
 W: Jewelry sounds fine, as long as it isn't noisy. I record music in the afternoons.|Làm nữ trang thì được, miễn là không ồn. Buổi chiều tôi thu nhạc.
 M: She does use a small drill, but only once in a while. She could do that in the mornings.|Chị có dùng máy khoan nhỏ, nhưng lâu lâu thôi. Chị làm buổi sáng cũng được.
 W: Then tell her to come and see it. I'm here until seven tonight.|Vậy bảo chị ấy tới xem đi. Tối nay tôi ở đây tới bảy giờ.
-? Why does the man's sister need a studio?|She does not have enough space at home|She is starting a music school|Her apartment is being repaired|She wants to live alone|Her apartment is getting too small for her tools.
+? Why does the man's sister need a studio?|She does not have enough space at home|She is starting a music school|Her apartment is being repaired this month|She wants to live alone|Her apartment is getting too small for her tools.
 ? What is the woman concerned about?|Noise|Rent|Safety|Parking|As long as it isn't noisy.
 ? What does the woman suggest?|Visiting the studio|Buying a drill|Calling Karl|Recording a song|Tell her to come and see it.
 @4 Tin nhắn từ thợ may | telephone message | W:uk
@@ -302,8 +302,8 @@ W: I made the sleeves a little shorter, as you asked. I also noticed a loose but
 W: I know that you need the suit for an interview on Friday. We're closed on Thursday, so please come by today or tomorrow.|Tôi biết ông cần bộ vest cho buổi phỏng vấn thứ Sáu. Thứ Năm tiệm đóng cửa, nên xin ông ghé hôm nay hoặc ngày mai.
 W: It's best to try it on here, in case anything needs to be changed.|Ông nên mặc thử tại tiệm, lỡ có gì cần sửa.
 ? What did the speaker do for free?|Repaired a button|Cleaned a suit|Delivered an item|Shortened some pants|I sewed it back on at no charge.
-? What will Mr. Osborne do on Friday?|Attend an interview|Go on a trip|Get married|Open a shop|You need the suit for an interview on Friday.
-? What does the speaker recommend?|Trying on some clothing|Calling on Thursday|Buying another suit|Paying by card|It's best to try it on here.
+? What will Mr. Osborne do on Friday?|Attend an interview|Go on a trip with a friend|Get married|Open a shop|You need the suit for an interview on Friday.
+? What does the speaker recommend?|Trying on some clothing|Calling on Thursday|Buying another suit for Friday|Paying by card|It's best to try it on here.
 @4 Thông báo ở sân vận động | announcement | M:us
 M: Attention, baseball fans. Because of the rain, tonight's game will not begin at seven as planned.|Xin chú ý, các bạn mê bóng chày. Vì mưa, trận tối nay sẽ không bắt đầu lúc bảy giờ như dự kiến.
 M: The field is covered now, and we hope to start at eight fifteen. Your tickets are still good, so please don't throw them away.|Sân đang được che, và chúng tôi hy vọng bắt đầu lúc tám giờ mười lăm. Vé vẫn dùng được, xin đừng vứt đi.
@@ -317,15 +317,15 @@ W: Always wanted to play the guitar, but never had time for lessons? Then try St
 W: Our app listens while you play and tells you right away when a note is wrong. Each lesson takes only ten minutes.|Ứng dụng nghe bạn chơi và báo ngay khi sai nốt. Mỗi bài chỉ mười phút.
 W: And unlike other apps, StringTime lets you send a recording to a real teacher once a month.|Và khác các ứng dụng khác, StringTime cho bạn gửi bản thu cho giáo viên thật mỗi tháng một lần.
 W: Download it today, and the first thirty days are free. You don't even need a guitar to start. Our Web site lists shops that rent them.|Tải hôm nay, ba mươi ngày đầu miễn phí. Bạn còn chưa cần có đàn. Trang web của chúng tôi có danh sách tiệm cho thuê đàn.
-? What does the app teach?|How to play an instrument|How to write songs|How to repair guitars|How to manage time|Always wanted to play the guitar.
-? According to the speaker, what is special about the app?|Users can get help from a teacher|It works without the Internet|It has the most songs|Users can meet other players|Unlike other apps: gửi bản thu cho giáo viên thật.
+? What does the app teach?|How to play an instrument|How to write songs|How to repair guitars|How to manage time more carefully|Always wanted to play the guitar.
+? According to the speaker, what is special about the app?|Users can get help from a teacher|It works without the Internet|It has the most songs|Users can meet other players in their city|Unlike other apps: gửi bản thu cho giáo viên thật.
 ? What can listeners find on the Web site?|A list of shops|A free lesson book|Some concert dates|A teacher's address|Our Web site lists shops that rent them.
 @4 Họp về đóng gói hàng | excerpt from a meeting | M:uk
 M: Before we finish, let's talk about packaging. Last month, almost one in ten glass vases arrived broken.|Trước khi kết thúc, mình nói về đóng gói. Tháng trước gần một phần mười bình thủy tinh tới nơi bị vỡ.
 M: We tried a thicker box, but that only made shipping more expensive. So, on Monday, we're switching to paper that's folded like a honeycomb.|Mình thử thùng dày hơn, nhưng chỉ làm phí gửi đắt thêm. Vậy nên từ thứ Hai mình chuyển sang loại giấy gấp như tổ ong.
 M: It's light, and customers can recycle it. In our tests, not a single vase broke.|Nó nhẹ, khách tái chế được. Khi thử, không vỡ cái bình nào.
 M: Wrapping takes some practice, though. Lucy will show each team how it's done tomorrow afternoon.|Nhưng gói phải tập một chút. Chiều mai Lucy sẽ chỉ từng nhóm cách làm.
-? What problem does the speaker mention?|Products were damaged|Orders were late|Boxes were lost|Prices were wrong|One in ten glass vases arrived broken.
+? What problem does the speaker mention?|Products were damaged|Orders were late|Boxes were lost on the way|Prices were wrong|One in ten glass vases arrived broken.
 ? What is an advantage of the new material?|It can be recycled|It is colorful|It is made locally|It can be used underwater|Customers can recycle it.
 ? What will happen tomorrow afternoon?|Employees will be trained|A test will be repeated|A new product will be sold|A customer will visit|Lucy will show each team how it's done.
 @4 Hướng dẫn viên trên tàu ngắm cá voi | talk | W:us
@@ -364,16 +364,16 @@ M: Last week, many of you wrote to ask why your herbs keep dying. Well, most peo
 M: Here's an easy test. Push your finger into the soil. If it feels wet, wait another day.|Đây là cách thử dễ. Ấn ngón tay vào đất. Nếu thấy ướt thì đợi thêm một ngày.
 M: After the break, I'll talk with Mei Tanaka, who grows forty kinds of tomatoes on the roof of her apartment building.|Sau giờ nghỉ, tôi sẽ nói chuyện với Mei Tanaka, người trồng bốn mươi loại cà chua trên mái chung cư.
 ? Who is the podcast intended for?|People without a garden|Professional farmers|Restaurant owners|Science students|People who love plants but don't have a garden.
-? According to the speaker, what mistake do many people make?|They give plants too much water|They buy cheap soil|They forget their plants|They use small pots|They water them too much.
+? According to the speaker, what mistake do many people make?|They give plants too much water|They buy cheap soil|They forget their plants|They put too many plants in one pot|They water them too much.
 ? What will the speaker do after the break?|Interview a guest|Answer phone calls|Play some music|Cook with tomatoes|I'll talk with Mei Tanaka.
 @4 Phát biểu nghỉ hưu | speech | W:us
 W: Thank you all for coming tonight. Thirty-one years ago, Harold Finch walked into this newspaper and asked for a summer job.|Cảm ơn mọi người đã tới tối nay. Ba mươi mốt năm trước, Harold Finch bước vào tòa báo này xin việc hè.
 W: He was supposed to stay for two months. Instead, he became the best photographer we've ever had.|Đáng lẽ ông chỉ ở hai tháng. Thay vào đó, ông thành nhiếp ảnh gia giỏi nhất chúng ta từng có.
 W: Harold, I know you don't like long speeches, so I'll keep this short. We've put together a book of your finest pictures, and everyone here has signed it.|Harold, tôi biết anh không thích diễn văn dài nên tôi nói ngắn thôi. Chúng tôi làm một cuốn sách những tấm ảnh đẹp nhất của anh, ai ở đây cũng ký tên.
 W: Please come up to the stage and say a few words before we cut the cake.|Mời anh lên sân khấu nói vài lời trước khi cắt bánh.
-? What was Harold's job?|Photographer|Editor|Printer|Reporter|The best photographer we've ever had.
-? What gift will Harold receive?|A book of pictures|A camera|A trip|A painting|A book of your finest pictures.
-? What is Harold asked to do next?|Speak to the audience|Sign a book|Take a photograph|Serve some cake|Say a few words = phát biểu ngắn.
+? What was Harold's job?|Photographer|Editor|Printer|Sports reporter|The best photographer we've ever had.
+? What gift will Harold receive?|A book of pictures|A camera|A trip|A painting of the town|A book of your finest pictures.
+? What is Harold asked to do next?|Speak to the audience|Sign a book|Take a photograph|Serve some cake to the guests|Say a few words = phát biểu ngắn.
 @4 Lời ghi sẵn của công ty du lịch | recorded message | M:us
 M: Thank you for calling Blue Heron Tours. Our office is closed for the national holiday and will open again on Wednesday at nine.|Cảm ơn đã gọi Blue Heron Tours. Văn phòng nghỉ lễ quốc gia và mở lại lúc chín giờ thứ Tư.
 M: If you're already on one of our tours and need help, press one to reach your guide at any hour.|Nếu bạn đang đi tour của chúng tôi và cần giúp, bấm phím một để gặp hướng dẫn viên bất cứ giờ nào.
