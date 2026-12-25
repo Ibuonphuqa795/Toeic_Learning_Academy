@@ -22,7 +22,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   if(r){cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(r){if(dang>=0)anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong(true)}});
     // iPad hay thu hồi card khi ứng dụng nằm nền lâu: tạm dùng ảnh, về màn hình ga thì mở lại cảnh 3D
     cv.addEventListener('webglcontextrestored',()=>{if(!cv.hidden)return;matCard=true;if(!ban)moLai()})}
-  const co=()=>{W=innerWidth;H=innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?m:Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
+  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?m:Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm
   const dat=()=>{if(!c||!cam)return;const K=c.khung,doc=W/H<.95,hep=W<=900,k=doc?K.doc:K.cam,troi=giam.matches?0:1;cam.fov=!doc&&W/H<1.45?k.f*1.45/(W/H)*.82+k.f*.18:k.f;cam.aspect=W/H;
     const x=rx*.5+Math.sin(t*.07)*.55*troi,y=ry*.35+Math.sin(t*.053+1)*.3*troi;const o=new T.Vector3(...k.o),n=new T.Vector3(...k.n),d=o.distanceTo(n),ph=new T.Vector3().subVectors(n,o).normalize(),ng=new T.Vector3().crossVectors(ph,new T.Vector3(0,1,0)).normalize(),e=1-vao;
