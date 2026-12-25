@@ -90,7 +90,7 @@ export function cauRong(q){
    for(let z=160;z>-560;z-=13)v.push([-216,z,8+R()*22,1.4+R()*2,['#ffbe62','#ffd9a0','#ff8a4a','#7fb0ff','#ff7ab0','#8fe0c0'][floor(R()*6)],.7]);for(const[z,h,m]of[[-330,80,'#8fd0ff'],[-392,78,'#ffc870'],[-236,62,'#9fc4ff'],[-60,44,'#ffcf87'],[40,56,'#ffb070'],[-196,40,'#ffb85a']])v.push([-215,z,h,5,m,.75]);
    for(let i=0;i<17;i++)v.push([i*11-88,-612,10,2.4,i%3?'#ffd08a':'#7f9aff',.8]);v.push([0,-612,44,5,'#9fb0ff',1.3]);for(let z=-120;z>-620;z-=34)v.push([199,z,8+R()*30,2.4,'#ffbe62',.7]);sc.add(dv('vet',v,{k:.6}))}
   // thuyền rồng chở khách dạo sông Hàn, pháo hoa phía xa
-  {const tr=thuyenRong(),h=tr.k.hinh(),g2=tr.s.hinh();[[131,104,-1.2,.92],[70,80,1.9,1],[20,-60,1.45,1.2]].forEach(([x,z,ry,k],i)=>{const g=new T.Group(),a=new T.Mesh(h,bong({side:HAI_MAT,specular:'#ffdf9a',shininess:40,emissive:'#24140a'}));g.add(a,new T.Mesh(g2,sang({},{sang:1.5})),quang([[0,2.2,2.2,3.4,'#ffb45a'],[0,2.2,-2,3.4,'#ffb45a'],[0,2.2,-5.4,3,'#ff9a4a']],{k:.5}));g.position.set(x,0,z);g.rotation.y=ry;g.scale.setScalar(k);sc.add(ten(g,'thuyen'+i))})}
+  {const tr=thuyenRong(),h=tr.k.hinh(),g2=tr.s.hinh();[[131,104,-1.2,.92],[70,80,1.9,1],[20,-60,1.45,1.2]].forEach(([x,z,ry,k],i)=>{const g=new T.Group(),a=new T.Mesh(h,bong({side:HAI_MAT,specular:'#ffdf9a',shininess:40,emissive:'#24140a'}));g.add(a,new T.Mesh(g2,sang({},{sang:.95})),quang([[0,2.2,2.2,3,'#ffb45a'],[0,2.2,-2,3,'#ffb45a'],[0,2.2,-5.4,2.8,'#ff9a4a']],{k:.26}));g.position.set(x,0,z);g.rotation.y=ry;g.scale.setScalar(k);sc.add(ten(g,'thuyen'+i))})}
   sc.add(ten(dv('phaoHoa',[[-60,96,-250,30,'#ff5a8a','#fff0c0'],[30,118,-280,38,'#ffb52e','#ff6a3a'],[-120,120,-300,34,'#7ad0ff','#ffffff'],[80,92,-240,26,'#c98bff','#ffd0f0'],[-20,134,-310,42,'#ff4a3a','#ffe08a'],[60,124,-290,30,'#7dffb0','#ffffff'],[-90,100,-260,32,'#ffd23f','#ff8a3a']]),'phao'));
   // lửa phun từ miệng rồng
   {const m=V(6.9,-1.1,0).applyMatrix4(md);sc.add(ten(dv('lua',[m.x,m.y,0]),'lua'))}
@@ -229,7 +229,7 @@ function xeMay(){const k=new Khoi();for(const z of[-.6,.62])k.them(new T.TorusGe
 export function haiVan(q){
   const sc=new T.Scene(),R=ngau(23);
   const mt={sun:V(-.66,.2,-.5).normalize(),fa:srgb('#a9cbe4'),fb:srgb('#ffd6a0'),fd:.0021,fh:.0,fy:0,gio:1.2,sac:{no:.32,nguong:.92,tia:.32,toi:[.0,.008,.03],am:[1.05,1.0,.93],bh:1.12,tp:1.07,vi:.14}};
-  sc.add(troi({dinh:'#2467bd',giua:'#86bfe8',may:'#fff6e6',mayToi:'#a5b2dc',doMay:.42,matTroi:.0008,mauMatTroi:'#fff2cc',mayCao:.8,tich:{k:.96,cao:2.1,mau:'#fff6e4',toi:'#a7b4d6',lech:1.3}}));
+  sc.add(troi({dinh:'#2467bd',giua:'#86bfe8',may:'#fff6e6',mayToi:'#a5b2dc',doMay:.42,matTroi:.0008,mauMatTroi:'#fff2cc',mayCao:.8,tich:{oc:q.nhe?4:5,k:.96,cao:2.1,mau:'#fff6e4',toi:'#a7b4d6',lech:1.3}}));
   sc.add(nang({troi:'#b8dcff',dat:'#6f7f52',kt:1.15,nang:'#ffdc9e',kn:4.3,tu:[-160,104,-20],den:[30,0,-60],bong:150,xa:480,net:q.net,nb:.4,phu:{mau:'#ffe8d0',k:.35,tu:[-60,40,120]}}));
   const dat=new Khoi(),G=q.nhe?120:176,xs=[],zs=[];for(let i=0;i<=G;i++){xs.push(-46+pow(i/G,1.35)*330);zs.push(74-pow(i/G,1.4)*640)}
   const c1=mau('#1f4f2c'),c2=mau('#6d9440'),da=mau('#a08b72'),da2=mau('#5f5852'),cat=mau('#f0dcaa'),H=xs.map(x=>zs.map(z=>cao(x,z)));

@@ -72,7 +72,7 @@ function chuDo(k,s,o={}){// người chèo đò ngồi cuối thuyền
 export function hoiAn(q){
   const sc=new T.Scene(),R=ngau(1593),den=[],da=new Khoi(),go=new Khoi(),ngoi=new Khoi(),lo=new Khoi(),dk=new Khoi(),dsg=new Khoi(),qs=[];
   const mt={sun:V(.2,.3,-1).normalize(),fa:srgb('#33407e'),fb:srgb('#b87a9a'),fd:.0062,fh:.10,fy:0,gio:.8,sac:{no:.27,nguong:.98,tia:0,toi:[.004,.006,.03],am:[1.05,1.0,.94],bh:1.2,tp:1.1,vi:.24}};
-  sc.add(troi({dinh:'#0c1240',giua:'#3a4390',may:'#d99aa6',mayToi:'#3d3f7e',doMay:.44,sao:1,matTroi:0,trang:{huong:[.2,.34,-1],co:.05,mau:'#ffe6b4'},mayCao:.7,tich:{k:.8,cao:1.5,mau:'#8f86c8',toi:'#2b2f6c',lech:5.4}}));
+  sc.add(troi({dinh:'#0c1240',giua:'#3a4390',may:'#d99aa6',mayToi:'#3d3f7e',doMay:.44,sao:1,matTroi:0,trang:{huong:[.2,.34,-1],co:.05,mau:'#ffe6b4'},mayCao:.7,tich:{oc:q.nhe?4:5,k:.8,cao:1.5,mau:'#8f86c8',toi:'#2b2f6c',lech:5.4}}));
   sc.add(nang({troi:'#7d8ee6',dat:'#6b4650',kt:1.25,nang:'#a9b8ff',kn:1.35,tu:[26,52,-22],den:[0,2,6],bong:44,xa:150,net:q.net,nb:.05,phu:{mau:'#ff9c66',k:.55,tu:[-10,9,40],den:[2,3,0]}}));
   const cc=chuaCau(den);da.gop(cc.da,M());go.gop(cc.go,M());ngoi.gop(cc.ngoi,M());lo.gop(cc.lo,M());dsg.gop(cc.sg,M());
   const treo=(m,ds,k=dk,s=dsg)=>{for(const[x,y,z,kieu,h,c]of ds){const p=V(x,y,z).applyMatrix4(m);denLong(kieu,h,k,s,M(p.x,p.y,p.z,0,0,0,c));den.push([p.x,p.y-.55*c,p.z,5.2,h,1.9*c]);qs.push([p.x,p.y-.55*c,p.z,1.9*c,h])}};

@@ -15,7 +15,7 @@ function rongNoc(k,x,y,z,r){for(const s of[-1,1]){let p;const n=26;for(let i=0;i
 export function ngoMon(q){
   const sc=new T.Scene(),R=ngau(31);
   const mt={sun:V(-.55,.23,.42).normalize(),fa:srgb('#f2cbc0'),fb:srgb('#ffd59a'),fd:.0021,fh:.0,fy:0,gio:1.1,sac:{no:.3,nguong:.92,toi:[.02,.0,.03],am:[1.05,1.0,.93],bh:1.12,tp:1.08,vi:.14}};
-  sc.add(troi({dinh:'#2a5db8',giua:'#95b8ea',may:'#ffeacc',mayToi:'#dba0a8',doMay:.44,matTroi:0,mayCao:1.2,tich:{k:.95,cao:1.75,mau:'#ffe6c2',toi:'#b59ac0',lech:11.2}}));
+  sc.add(troi({dinh:'#2a5db8',giua:'#95b8ea',may:'#ffeacc',mayToi:'#dba0a8',doMay:.44,matTroi:0,mayCao:1.2,tich:{oc:q.nhe?4:5,k:.95,cao:1.75,mau:'#ffe6c2',toi:'#b59ac0',lech:11.2}}));
   sc.add(nang({troi:'#c9d2ff',dat:'#9a6844',kt:1.35,nang:'#ffcb88',kn:4.4,tu:[-98,48,84],den:[0,4,14],bong:72,xa:300,net:q.net,nb:.09,phu:{mau:'#ffd9c0',k:.4,tu:[80,30,60]}}));
   const da=new Khoi(),go=new Khoi(),ngoi=new Khoi(),H=5.2,gach=loang('#cdb08c',.15,.42,'#9c8671');
   // nền: khối giữa và hai cánh
@@ -95,7 +95,7 @@ export function ngoMon(q){
 export function truongTien(q){
   const sc=new T.Scene(),R=ngau(41),D=7.6;
   const mt={sun:V(-.93,.066,-.28).normalize(),fa:srgb('#a583bd'),fb:srgb('#ffa468'),fd:.0019,fh:.04,fy:0,sac:{no:.27,nguong:.94,tia:.26,toi:[.012,.0,.035],am:[1.04,.99,.97],bh:1.16,tp:1.08,vi:.22}};
-  sc.add(troi({dinh:'#22306f',giua:'#b978b4',may:'#ffb98e',mayToi:'#8a5a9c',doMay:.42,sao:.4,matTroi:.0011,mauMatTroi:'#ffe2a0',mayCao:1.2,tich:{k:.9,cao:1.25,mau:'#f2937c',toi:'#6d4f98',lech:2.1}}));
+  sc.add(troi({dinh:'#22306f',giua:'#b978b4',may:'#ffb98e',mayToi:'#8a5a9c',doMay:.42,sao:.4,matTroi:.0011,mauMatTroi:'#ffe2a0',mayCao:1.2,tich:{oc:q.nhe?4:5,k:.9,cao:1.25,mau:'#f2937c',toi:'#6d4f98',lech:2.1}}));
   sc.add(nang({troi:'#b3a6ea',dat:'#8a6070',kt:1.55,nang:'#ffab70',kn:3.3,tu:[-200,34,-40],den:[0,5,0],bong:150,xa:520,net:q.net,phu:{mau:'#d9b8ff',k:1,tu:[120,60,140]}}));const dl=[];
   // cầu chạy theo trục z (bắc nam), nhìn từ phía đông về phía tây
   const S=67.1,n=6,Z0=-S*4.35,th=new Khoi(),be=new Khoi(),ds=new Khoi(),qs=[],thep=loang('#d7dbe6',.05,.3),B=3.4,AN=['#b46bff','#ff7ab8','#ffb347','#7ad0ff','#c98bff','#ff8f6b'];
@@ -180,7 +180,7 @@ export function thuyenRong(){const k=new Khoi(),s=new Khoi(),n=18,X0=1.08,w=z=>.
 export function thienMu(q){
   const sc=new T.Scene(),R=ngau(53),Y=9.2;
   const mt={sun:V(-.84,.2,-.42).normalize(),fa:srgb('#e9cfc4'),fb:srgb('#ffc27a'),fd:.0016,fh:.1,fy:0,gio:.8,sac:{no:.3,nguong:.93,toi:[.008,.004,.03],am:[1.05,1.0,.94],bh:1.16,tp:1.1,vi:.14}};
-  sc.add(troi({dinh:'#3a72c4',giua:'#b9c3e2',may:'#ffe6c2',mayToi:'#c79ab4',doMay:.46,matTroi:0,mayCao:1.1,tich:{k:.95,cao:1.55,mau:'#ffe0b4',toi:'#a992bd',lech:7.4}}));
+  sc.add(troi({dinh:'#3a72c4',giua:'#b9c3e2',may:'#ffe6c2',mayToi:'#c79ab4',doMay:.46,matTroi:0,mayCao:1.1,tich:{oc:q.nhe?4:5,k:.95,cao:1.55,mau:'#ffe0b4',toi:'#a992bd',lech:7.4}}));
   sc.add(nang({troi:'#bcd0f6',dat:'#7f7450',kt:1.2,nang:'#ffce86',kn:4.5,tu:[-84,42,40],den:[0,8,0],bong:62,xa:240,net:q.net,nb:.1,phu:{mau:'#ffd8d0',k:.35,tu:[60,20,80]}}));
   // đồi
   const cao=(x,z)=>{const s=smooth(35,13,z+abs(x)*.02),e=smooth(96,40,abs(x+6));return -1.4+s*(Y+1.4)*mix(.38,1,e)-(abs(x)<5&&z>13&&z<33?1.2:0)+(fbm(x*.06+1,z*.06+7,4)-.45)*2.4*(1-smooth(40,20,abs(x))*smooth(20,10,z))*s};
