@@ -50,14 +50,14 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 12 chủ đề, 180 từ: 4 chủ đề từ chính và 8 chủ đề từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 16 chủ đề, 240 từ: 4 chủ đề từ chính và 12 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 1.260 từ và cụm từ trong 84 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 1.680 từ và cụm từ trong 112 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -65,6 +65,8 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 2. **Nghe và đọc to** theo giọng Mỹ, giọng Anh hoặc giọng chậm.
 3. **Ghép** từ với nghĩa.
 4. **Tự gõ lại** từ trí nhớ. Từ sai được hỏi lại ở cuối toa.
+
+**Nghe từ rảnh tay** nằm đầu trang Từ vựng và trang Nghe. Máy đọc từ, chừa vài giây cho em tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn hôm nay, từ hay sai, từ đánh dấu, từ đã học hoặc một chủ đề, mỗi lượt tối đa 30 từ. Nên để màn hình mở, vì khóa màn hình thì điện thoại ngắt tiếng. Máy không có giọng tiếng Việt thì nghĩa chỉ hiện trên màn hình.
 
 **Lịch ôn** tự tính cho từng từ:
 

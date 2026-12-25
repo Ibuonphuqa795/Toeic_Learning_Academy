@@ -1,7 +1,23 @@
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
 const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
-let D=rong(),luuDuoc=true;try{const s=localStorage.getItem(K);if(s)D={...rong(),...JSON.parse(s)}}catch(e){luuDuoc=false}
-export const luu=()=>{try{localStorage.setItem(K,JSON.stringify(D));luuDuoc=true}catch(e){luuDuoc=false}return luuDuoc};
+const mo=s=>({...rong(),...JSON.parse(s||'{}')});
+let D=rong(),luuDuoc=true,goc='';/* goc: bản đang nằm trong bộ nhớ trình duyệt mà tab này biết */try{const s=localStorage.getItem(K);if(s){D=mo(s);goc=s}}catch(e){luuDuoc=false}
+// Ứng dụng có thể đang mở ở hai tab. Trước khi ghi, gộp phần tab kia vừa ghi vào sổ của tab này: chỗ nào chỉ một bên đổi thì lấy bên đó,
+// hai bên cùng đổi thì giữ bên đang ghi, riêng số đếm trong ngày thì cộng lại. g bản gốc chung, m sổ tab này (sửa tại chỗ), k bản tab kia
+const laVat=x=>!!x&&typeof x=='object'&&!Array.isArray(x),nhu=(a,b)=>a===b||JSON.stringify(a)===JSON.stringify(b);
+export function gop(g,m,k,cong){for(const x of new Set([...Object.keys(m),...Object.keys(k)])){const a=g[x],b=m[x],c=k[x];
+  if(cong&&x!='n'&&typeof b=='number'&&typeof c=='number'){m[x]=Math.max(0,b+c-(a||0));continue}
+  if((x=='ngay'||x=='viec'&&b?.n==c?.n)&&laVat(b)&&laVat(c)){gop(laVat(a)&&a.n==b.n?a:{},b,c,1);continue}// hai bên đếm ra cùng một số vẫn phải cộng
+  if(nhu(b,c)||!nhu(b,a)&&nhu(c,a))continue;
+  if(nhu(b,a)){if(c===undefined)delete m[x];else m[x]=c}
+  else if(x=='thi'&&Array.isArray(b)&&Array.isArray(c))m[x]=[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
+  else if(x=='viec'&&laVat(b)&&laVat(c)&&b.n!=c.n){if((c.n||0)>(b.n||0))m[x]=c}
+  else if(laVat(b)&&laVat(c)&&x!='dang'&&x!='kq')gop(laVat(a)?a:{},b,c)}return m}
+const nhan=s=>{if(s&&s!==goc)try{gop(mo(goc),D,mo(s));goc=s}catch(e){}};
+export const luu=de=>{try{if(de!==true)nhan(localStorage.getItem(K));goc=JSON.stringify(D);localStorage.setItem(K,goc);luuDuoc=true}catch(e){luuDuoc=false}return luuDuoc};
+const xemLai=()=>{try{nhan(localStorage.getItem(K))}catch(e){}};
+addEventListener('storage',e=>{if(e.key==K)xemLai()});// tin báo có thể tới trễ và mang bản cũ, nên luôn đọc lại sổ hiện tại
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)xemLai()});
 export const kho={get d(){return D},get ok(){return luuDuoc}};
 export const homNay=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
 const CACH=[0,1,2,4,8,16,32];// số ngày chờ của mỗi hộp nhớ
@@ -43,4 +59,4 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
     if(g.kq||g.dang)s.de[k]=g}
   const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{})};
   for(const[k,v]of Object.entries(vat(o.viec)))if(/^[a-z]\w{0,11}$/.test(k))s.viec[k]=N(v);
-  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu()}
+  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu(true)}

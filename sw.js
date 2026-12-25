@@ -1,6 +1,6 @@
 // Bộ nhớ ngoại tuyến. Trang, mã và dữ liệu: ưu tiên bản mới trên mạng, mất mạng thì dùng bản đã lưu.
 // Âm thanh, ảnh, phông: ưu tiên bản đã lưu. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-3383f8c2ea',KHO='kho-414d79fcba',BAN='51e7f0accf4e03b2';
+const LOI='loi-1815e724e4',KHO='kho-414d79fcba',BAN='42432588e8599b45';
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
 // Có bản mới thì mã KHO đổi dù chỉ một tệp nặng khác đi. Tệp nào còn đúng mã sha256 trong data/ban.json thì chuyển từ kho cũ sang,
 // tệp nào đổi thì tải lại, để người đã bấm "Tải hết về máy" vẫn học được khi mất mạng mà không phải tải lại từ đầu.

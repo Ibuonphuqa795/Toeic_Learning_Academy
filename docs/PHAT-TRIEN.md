@@ -26,9 +26,10 @@ node tools/tep.mjs
 |---|---|
 | `js/app.js` | Giao diện và các dạng bài |
 | `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này |
-| `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy |
+| `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/luyen-yeu.js` | Đo kỹ năng yếu và ghép lượt luyện 10 phút |
+| `js/nghe-tu.js` | Nghe từ rảnh tay: đọc từ, nghĩa, câu ví dụ nối tiếp |
 | `js/phong-thi.js` | Phòng thi 200 câu soạn sẵn; danh sách đề là `SODE` trong `js/app.js` |
 | `js/de-drive.js` | Đề PDF và audio do người dùng nạp, lưu trong IndexedDB, đọc đáp án bằng OCR |
 | `js/may-doc.js` | Bài nghe chưa có tệp thu thì nhờ giọng của máy đọc; `MayNghe` dùng y như thẻ `Audio`. Có tệp `audio/<mã>.mp3` và mốc trong `data/moc.json` thì tự chuyển sang phát tệp |

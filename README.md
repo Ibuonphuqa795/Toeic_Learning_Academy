@@ -21,7 +21,7 @@ Free, no sign-up, works offline.
 
 | Full tests | Practice questions | Vocabulary | Grammar guide |
 | :---: | :---: | :---: | :---: |
-| **5 × 200 questions** | **446** | **1,260 words** | **17 topics** |
+| **5 × 200 questions** | **446** | **1,680 words** | **17 topics** |
 
 - **Full tests** run like the real exam: audio plays by itself, then a 75-minute Reading section. The estimated score appears as soon as you submit.
 - **Every question is explained**: why the answer is right, and why each other option is wrong.

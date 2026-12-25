@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **1.680 từ và cụm từ**: thêm 28 chủ đề như hội nghị, tuyển dụng, tính cách, điện thoại và ứng dụng, nấu nướng, môi trường, từ nối, giới từ, tính từ đuôi -ed và -ing. Tiến độ cũ giữ nguyên.
+- **Nghe từ rảnh tay**: máy đọc từ, chừa vài giây để tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn, từ hay sai, từ đánh dấu hoặc một chủ đề.
+- **Sửa lỗi mất tiến độ**: mở ứng dụng ở hai tab cùng lúc, tab đang thi dở không còn ghi đè phần vừa học ở tab kia.
+
+**Từ bản 1.7.0**
+
 - **Đề thi 5**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có năm đề 200 câu.
 
 **Từ bản 1.6.0**
@@ -33,7 +39,7 @@
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
 - **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
-Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 1.260 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
+Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 1.680 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 
