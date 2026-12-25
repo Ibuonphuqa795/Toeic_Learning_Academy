@@ -30,7 +30,7 @@ function mo(){
 }
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
 async function thu(c){
-  const l=[];c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
+  const l=[];c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
   const js=s=>c.webContents.executeJavaScript(s,true),ngu=ms=>new Promise(x=>setTimeout(x,ms));let ma=0,kq={};
   try{
     await new Promise(x=>c.webContents.once('did-finish-load',x));
@@ -42,7 +42,7 @@ async function thu(c){
     fs.writeFileSync(CHUP.replace(/\.png$/,'-2.png'),(await c.webContents.capturePage()).toPNG());
     Object.assign(kq,await js(`(async()=>{const g=document.createElement('canvas').getContext('webgl2'),d=g&&g.getExtension('WEBGL_debug_renderer_info');let n=0;const t=performance.now();await new Promise(x=>{const v=()=>{n++;performance.now()-t<2000?requestAnimationFrame(v):x()};requestAnimationFrame(v)});return{gl:g?(d?g.getParameter(d.UNMASKED_RENDERER_WEBGL):'webgl2'):'không có WebGL',khungGiay:Math.round(n/2),tieu:document.querySelector('.tua h1').textContent,am:window.__am?window.__am():null,giong:speechSynthesis.getVoices().filter(v=>/^en/.test(v.lang)).length,luu:!!localStorage}})()`));
   }catch(e){kq.hong=String(e.stack||e);ma=1}
-  if(kq.len<0||l.length)ma=1;
+  if(kq.len<0||kq.canh<0||l.length){ma=1;try{kq.soi=await js(`(async()=>{const o={chu:document.body.innerText.slice(0,300),tai:performance.getEntriesByType('resource').map(r=>r.name.split('/').pop()+':'+Math.round(r.duration)+':'+r.decodedBodySize).join(' ')};for(const f of['data/tu.json','data/nghe.json','js/app.js','js/tho.js'])try{const r=await fetch(f);o[f]=r.status+' '+(await r.text()).length}catch(e){o[f]=String(e)}return o})()`)}catch(e){kq.soi=String(e)}}
   console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,chrome:process.versions.chrome,may:process.platform+'-'+process.arch,...kq,loi:l}));
   app.exit(ma)}
 

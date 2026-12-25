@@ -1,6 +1,6 @@
 {
   "name": "chuyen-tau-cua-quynh",
-  "productName": "Chuyến tàu của Quỳnh",
+  "productName": "Chuyen tau cua Quynh",
   "version": "1.0.0",
   "description": "Ứng dụng ôn TOEIC đi từ Hội An qua Đà Nẵng đến Huế",
   "author": "Khoa",
@@ -18,14 +18,81 @@
   },
   "build": {
     "appId": "io.github.ibuonphuqa795.chuyentau",
-    "directories": { "output": "ra", "buildResources": "tai-nguyen" },
-    "files": ["main.cjs", "package.json", "web/**/*", "!node_modules/**/*"],
-    "electronLanguages": ["en", "en-US", "vi"],
+    "directories": {
+      "output": "ra",
+      "buildResources": "tai-nguyen"
+    },
+    "files": [
+      "main.cjs",
+      "package.json",
+      "web/**/*",
+      "!node_modules/**/*"
+    ],
+    "electronLanguages": [
+      "en",
+      "en-US",
+      "vi"
+    ],
     "publish": null,
     "npmRebuild": false,
-    "mac": { "icon": "tai-nguyen/icon.png", "category": "public.app-category.education", "identity": "-", "hardenedRuntime": false, "gatekeeperAssess": false, "darkModeSupport": false },
-    "dmg": { "title": "Chuyen tau cua Quynh", "sign": false, "window": { "width": 540, "height": 360 }, "contents": [{ "x": 140, "y": 170 }, { "x": 400, "y": 170, "type": "link", "path": "/Applications" }] },
-    "win": { "icon": "tai-nguyen/icon.png", "executableName": "ChuyenTauCuaQuynh", "signAndEditExecutable": true },
-    "nsis": { "oneClick": true, "perMachine": false, "createDesktopShortcut": "always", "shortcutName": "Chuyến tàu của Quỳnh", "artifactName": "ChuyenTauCuaQuynh-Windows.exe", "installerLanguages": ["vi_VN"], "language": "1066", "deleteAppDataOnUninstall": false }
+    "mac": {
+      "icon": "tai-nguyen/icon.png",
+      "category": "public.app-category.education",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "darkModeSupport": false,
+      "extendInfo": {
+        "CFBundleDisplayName": "Chuyến tàu của Quỳnh",
+        "LSHasLocalizedDisplayName": true
+      },
+      "extraResources": [
+        {
+          "from": "tai-nguyen/ten.strings",
+          "to": "en.lproj/InfoPlist.strings"
+        },
+        {
+          "from": "tai-nguyen/ten.strings",
+          "to": "vi.lproj/InfoPlist.strings"
+        }
+      ]
+    },
+    "dmg": {
+      "title": "Chuyen tau cua Quynh",
+      "sign": false,
+      "window": {
+        "width": 540,
+        "height": 360
+      },
+      "contents": [
+        {
+          "x": 140,
+          "y": 170
+        },
+        {
+          "x": 400,
+          "y": 170,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    },
+    "win": {
+      "icon": "tai-nguyen/icon.png",
+      "executableName": "ChuyenTauCuaQuynh",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "shortcutName": "Chuyến tàu của Quỳnh",
+      "artifactName": "ChuyenTauCuaQuynh-Windows.exe",
+      "installerLanguages": [
+        "vi_VN"
+      ],
+      "language": "1066",
+      "deleteAppDataOnUninstall": false
+    }
   }
 }

@@ -44,8 +44,11 @@ jobs:
           A=$(ls -d /tmp/*.app) && codesign --verify --deep --strict --verbose=1 "$A" && file "$A"/Contents/MacOS/* && plutil -extract LSMinimumSystemVersion raw "$A/Contents/Info.plist"
           B=$(ls "$A"/Contents/MacOS/* | head -1)
           "$B" --chup="$PWD/thu/${{ matrix.ten }}.png" > thu/nhatky.txt 2>&1 & P=$!
-          for i in $(seq 1 240); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill $P 2>/dev/null || true
-          grep KIEMTHU thu/nhatky.txt || { tail -40 thu/nhatky.txt; exit 1; }
+          for i in $(seq 1 280); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill $P 2>/dev/null || true
+          MA=0; wait $P || MA=$?
+          grep KIEMTHU thu/nhatky.txt || true
+          for f in thu/*.png; do [ -e "$f" ] && sips -s format jpeg -s formatOptions 45 -Z 900 "$f" --out "${f%.png}.jpg" >/dev/null && echo "ANH $(basename "$f") $(base64 -i "${f%.png}.jpg" | tr -d '\n')"; done
+          if [ $MA -ne 0 ]; then tail -40 thu/nhatky.txt; sleep 8; C=$(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1); [ -n "$C" ] && head -c 14000 "$C"; exit 1; fi
       - name: Cài và mở thử trên Windows
         if: runner.os == 'Windows'
         shell: pwsh
@@ -59,6 +62,9 @@ jobs:
           $k = Select-String -Path thu\nhatky.txt,thu\loi.txt -Pattern KIEMTHU
           if (-not $k) { Get-Content thu\nhatky.txt,thu\loi.txt | Select-Object -Last 40; exit 1 }
           $k.Line
+          Add-Type -AssemblyName System.Drawing
+          Get-ChildItem thu\*.png | ForEach-Object { $a=[Drawing.Image]::FromFile($_.FullName); $b=New-Object Drawing.Bitmap $a,900,([int](900*$a.Height/$a.Width)); $m=New-Object IO.MemoryStream; $b.Save($m,[Drawing.Imaging.ImageFormat]::Jpeg); "ANH $($_.Name) $([Convert]::ToBase64String($m.ToArray()))" }
+          if ($k.Line -notmatch '"loi":\[\]') { exit 1 }
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'thu-${{ matrix.ten }}', path: thu, if-no-files-found: ignore }
