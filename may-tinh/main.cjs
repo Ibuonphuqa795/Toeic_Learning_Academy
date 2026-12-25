@@ -26,7 +26,7 @@ function mo(){
   cua.on('page-title-updated',e=>e.preventDefault());
   cua.webContents.setWindowOpenHandler(({url})=>{ngoai(url);return{action:'deny'}});
   cua.webContents.on('will-navigate',(e,u)=>{if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
-  cua.loadURL('tau://app/index.html');
+  cua.loadURL('tau://app/index.html'+(CHUP&&process.argv.includes('--ve')?'?ve=1':''));
   if(CHUP)thu(cua);
 }
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
@@ -38,7 +38,7 @@ async function thu(c){
     await new Promise(x=>c.webContents.once('did-finish-load',x));if(process.env.SOI)await c.webContents.executeJavaScript(`(()=>{let L=[];new PerformanceObserver(l=>{for(const e of l.getEntries())L.push(Math.round(e.startTime)+'+'+Math.round(e.duration))}).observe({entryTypes:['longtask']});setInterval(()=>{console.log('NHIP '+Math.round(performance.now())+' '+JSON.stringify(window.__sk&&window.__sk())+' '+document.body.className+' dài: '+L.splice(0).join(' '))},1500)})()`);
     const cho=async(s,ms)=>{const t=Date.now();while(Date.now()-t<ms){if(await js(s))return Date.now()-t;await ngu(250)}return -1};
     kq.len=await cho(`!!document.querySelector('.tuyen')`,30000);if(kq.len<0)throw Error('không vào được màn hình ga');
-    kq.canh=await cho(`!document.querySelector('#anhnen').classList.contains('hien')`,90000);
+    kq.canh=await cho(`!document.querySelector('#anhnen').classList.contains('hien')||document.querySelector('#canh').hidden`,90000);kq.tinh=await js(`document.querySelector('#canh').hidden`);
     await ngu(2500);fs.writeFileSync(CHUP,(await c.webContents.capturePage()).toPNG());
     await js(`document.querySelector('.tuyen [data-i="4"]').click()`);await ngu(300);kq.doi=await cho(`!document.body.classList.contains('dungcanh')`,90000);await ngu(3500);
     fs.writeFileSync(CHUP.replace(/\.png$/,'-2.png'),(await c.webContents.capturePage()).toPNG());

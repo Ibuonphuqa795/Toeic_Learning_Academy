@@ -48,32 +48,32 @@ def bao(n,vao,ra):e=np.ones(n);a=int(vao*FS);b=int(ra*FS);e[:a]*=np.sin(np.linsp
 def giot(R,f,cuong=1.):  # một bọt nước: cao độ hơi vút lên rồi tắt
     d=.13*f/3+.0072*(f/3)**1.5;d*=.55;n=int(min(.16,5/d)*FS);t=np.arange(n)/FS;return cuong*np.sin(PI2*f*(t+.5*R.uniform(.02,.12)*d*t*t))*np.exp(-d*t)*np.minimum(1,t/.0012)
 def vo(R,to=1.):  # một lượt sóng nhỏ vỗ vào bờ hoặc mạn thuyền
-    n=int(1.5*FS);t=np.arange(n)/FS;x=np.zeros(n);w=R.standard_normal(n);e=(t/.22)**2*np.exp(2*(1-t/.22));x+=loc(w,dai(190,620,2))*e*.55+loc(w,dai(700,1900,2))*(t/.34)**2*np.exp(2*(1-t/.34))*.10
-    for _ in range(int(R.uniform(10,26)*to)):
-        u=abs(R.normal(.34,.2));f=np.exp(R.normal(np.log(640),.42));g=giot(R,np.clip(f,260,2000),R.uniform(.05,.3)*(420/f)**.5);i=int(u*FS)
+    n=int(1.5*FS);t=np.arange(n)/FS;x=np.zeros(n);w=R.standard_normal(n);e=(t/.22)**2*np.exp(2*(1-t/.22));x+=loc(w,dai(190,620,2.4))*e*.42+loc(w,dai(700,1700,2.6))*(t/.34)**2*np.exp(2*(1-t/.34))*.05
+    for _ in range(int(R.uniform(18,40)*to)):
+        u=abs(R.normal(.34,.2));f=np.exp(R.normal(np.log(640),.42));g=giot(R,np.clip(f,260,2000),R.uniform(.08,.42)*(420/f)**.5);i=int(u*FS)
         if i+len(g)<n:x[i:i+len(g)]+=g
     return x
 def song_song(s,k=1.,day=1.5,sau=360):  # mặt sông: dòng chảy trầm và những lượt vỗ thưa
     for c in(0,1):
-        a=s.on(lambda f:hong(f)*dai(110,sau,1.4)(f));b=s.on(lambda f:hong(f)*dai(380,1500,1.5)(f));s.b[c]+=k*(a*.022*(.6+.5*s.cham(.12))+b*.0125*(.35+.9*s.cham(.35,1.3)))
+        a=s.on(lambda f:hong(f)*dai(110,sau,1.4)(f));b=s.on(lambda f:hong(f)*dai(330,900,2.4)(f));s.b[c]+=k*(a*.013*(.6+.5*s.cham(.12))+b*.0045*(.2+1.2*s.cham(.35,1.5)))
     t=0
-    while t<s.N/FS:s.dat(vo(s.R,1),t,s.R.uniform(-.8,.8),k*.075*s.R.uniform(.4,1));t+=s.R.gamma(3,day/3)+.25
+    while t<s.N/FS:s.dat(vo(s.R,1),t,s.R.uniform(-.8,.8),k*.115*s.R.uniform(.35,1));t+=s.R.gamma(3,day/3)+.25
 def gio(s,k=1.,thong=.0,cs=(160,260,420,680,1100)):  # gió thổi từng cơn; thong > 0 là tiếng rì rào lá thông, lá tre
     for c in(0,1):
         con=.36+.42*s.cham(.06,1.1)+.22*s.cham(.2);
         for i,(x,f) in enumerate(zip(s.bo(cs),cs)):s.b[c]+=k*.022*x*(.18+con**(1+.45*i)*1.25)*(300/f)**.12
         if thong:
-            l=s.on(lambda f:hong(f)*dai(1300,4200,1.6)(f));s.b[c]+=k*thong*.020*l*con**1.5*(.75+.5*s.cham(3.))
+            l=s.on(lambda f:hong(f)*dai(1200,2600,2.4)(f));s.b[c]+=k*thong*.011*l*con**1.5*(.75+.5*s.cham(3.))
 def bien(s,k=1.):  # sóng biển vỗ ghềnh đá: dâng, vỡ, rút
-    for c in(0,1):s.b[c]+=k*.018*s.on(lambda f:hong(f)*dai(90,520,1.3)(f))*(.6+.6*s.cham(.09))
+    for c in(0,1):s.b[c]+=k*.0075*s.on(lambda f:hong(f)*dai(90,420,2)(f))*(.6+.6*s.cham(.09))
     L=s.N/FS;n=round(L/7.5);
     for j in range(n):
         t0=(j+s.R.uniform(-.17,.17))*L/n;m=int(11*FS);t=np.arange(m)/FS;p=s.R.uniform(-.55,.55);to=s.R.uniform(.55,1);v=s.R.uniform(2.6,3.4);x=np.zeros((2,m))
         for c in(0,1):
             w=s.R.standard_normal(m);e1=np.exp(-((t-v)/1.5)**2)*(t<v)+np.exp(-((t-v)/1.9))*(t>=v);e2=np.where(t<v,np.exp(-((t-v)/.55)**2),np.exp(-(t-v)/1.25));e3=np.where(t<v+.7,np.exp(-((t-v-.7)/.6)**2),np.exp(-(t-v-.7)/2.3))
-            x[c]=loc(w,lambda f:hong(f)*dai(85,360,1.4)(f)*14)*e1*.7+loc(w,lambda f:hong(f)*dai(300,2100,1.3)(f)*14)*e2*1.15
-            bot=s.R.standard_normal(m)*(s.R.random(m)<.05)*3;x[c]+=loc(bot,dai(1400,5000,1.5))*e3*.22
-        x*=bao(m,.4,2.5);g=np.array([np.cos((p+1)*np.pi/4),np.sin((p+1)*np.pi/4)])[:,None]*1.414;s.dat(x*g,t0,0,k*.062*to)
+            x[c]=loc(w,lambda f:hong(f)*dai(85,360,1.4)(f)*14)*e1*.7+loc(w,lambda f:hong(f)*dai(300,1900,1.7)(f)*14)*e2*1.25
+            bot=s.R.standard_normal(m)*(s.R.random(m)<.05)*3;x[c]+=loc(bot,dai(1500,4600,2))*e3*.26
+        x*=bao(m,.4,2.5);g=np.array([np.cos((p+1)*np.pi/4),np.sin((p+1)*np.pi/4)])[:,None]*1.414;s.dat(x*g,t0,0,k*.085*to)
 
 # ---------- côn trùng, chim ----------
 def de(s,f,nhip,xung,k,pan,xa=2800):  # dế: mỗi tiếng gáy gồm vài xung ngắn
@@ -209,28 +209,28 @@ THAN={'t':lambda f:1+.5*np.exp(-((f-290)/90)**2)+.35*np.exp(-((f-620)/140)**2)+.
 # ---------- bảy cảnh ----------
 D4,E4,F4,G4,A4,C5=293.66,329.63,349.23,392.,440.,523.25
 def c_hoian(s):
-    song_song(s,1.05,1.45);gio(s,.35,.5);de(s,4050,.62,3,.0050,-.6);de(s,3720,.84,4,.0040,.7);ri(s,3150,38,.0024,.2)
+    song_song(s,1.05,1.3);gio(s,.16,.3);de(s,4050,.62,3,.0105,-.6);de(s,3720,.84,4,.0085,.7);ri(s,3150,38,.0019,.2)
 def c_caurong(s):
     song_song(s,.95,2.1,300)
-    for c in(0,1):s.b[c]+=.020*s.on(lambda f:hong(f)*dai(40,190,1.5)(f))*(.6+.5*s.cham(.06))  # phố xa
+    for c in(0,1):s.b[c]+=.013*s.on(lambda f:hong(f)*dai(60,190,2)(f))*(.6+.5*s.cham(.06))  # phố xa
     for _ in range(7):  # xe chạy trên cầu
-        L=s.R.uniform(5,8);n=int(L*FS);t=np.arange(n)/n;x=loc(s.R.standard_normal(n),lambda f:hong(f)*dai(140,780,1.5)(f)*14)*np.sin(np.pi*t)**2.4;p=np.linspace(-.7,.7,n)*s.R.choice([-1,1]);s.dat(np.stack([x*np.cos((p+1)*np.pi/4),x*np.sin((p+1)*np.pi/4)]),s.R.uniform(0,s.N/FS),0,.011*s.R.uniform(.5,1))
-    gio(s,.45);ri(s,3300,34,.0015,-.5)
+        L=s.R.uniform(5,8);n=int(L*FS);t=np.arange(n)/n;x=loc(s.R.standard_normal(n),lambda f:hong(f)*dai(140,780,1.5)(f)*14)*np.sin(np.pi*t)**2.4;p=np.linspace(-.7,.7,n)*s.R.choice([-1,1]);s.dat(np.stack([x*np.cos((p+1)*np.pi/4),x*np.sin((p+1)*np.pi/4)]),s.R.uniform(0,s.N/FS),0,0.016*s.R.uniform(.5,1))
+    gio(s,.22);ri(s,3300,34,.0013,-.5)
 def c_bana(s):
-    gio(s,1.15,.9,(130,220,360,580,950));k=Nen(s.N/FS,77);
-    for _ in range(9):k.dat(s.R.choice([chao_mao,chich_choe])(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.9,.9),.0042*s.R.uniform(.5,1))
+    gio(s,1.,1.1,(150,240,380,600,950));k=Nen(s.N/FS,77);
+    for _ in range(9):k.dat(s.R.choice([chao_mao,chich_choe])(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.9,.9),.0125*s.R.uniform(.5,1))
     s.cong(k.b*.3+k.vang(k.b,vong(2.6,.9,5))*.8,1)
-def c_haivan(s):bien(s,1.);gio(s,.45,.5);ve(s,.0016,3600)
+def c_haivan(s):bien(s,1.);gio(s,.14,.4);ve(s,.0019,3600)
 def c_ngomon(s):
-    gio(s,.75,.65);ve(s,.0030,3700);k=Nen(s.N/FS,78)
-    for _ in range(26):k.dat(hot(s.R,[(s.R.uniform(3000,3500),s.R.uniform(2500,2900),.06,.10,0)]*s.R.integers(1,4)),s.R.uniform(0,s.N/FS),s.R.uniform(-.8,.8),.0026*s.R.uniform(.4,1))
-    for _ in range(4):k.dat(chao_mao(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.8,.8),.0040)
+    gio(s,.55,.8);ve(s,.0032,3700);k=Nen(s.N/FS,78)
+    for _ in range(26):k.dat(hot(s.R,[(s.R.uniform(3000,3500),s.R.uniform(2500,2900),.06,.10,0)]*s.R.integers(1,4)),s.R.uniform(0,s.N/FS),s.R.uniform(-.8,.8),.0085*s.R.uniform(.4,1))
+    for _ in range(4):k.dat(chao_mao(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.8,.8),.0105)
     s.cong(loc(k.b,thap(4200))*.5+k.vang(k.b,vong(1.3,.5,6))*.5,1);song_song(s,.22,3.2)
 def c_truongtien(s):
-    song_song(s,1.,1.9,330);gio(s,.45,.35);de(s,3880,.74,3,.0040,.6);ri(s,2980,31,.0026,-.4);ri(s,3420,42,.0013,.7)
+    song_song(s,1.,1.9,330);gio(s,.2,.35);de(s,3880,.74,3,.0085,.6);ri(s,2980,31,.0019,-.4);ri(s,3420,42,.0010,.7)
 def c_thienmu(s):
-    gio(s,.55,1.15);song_song(s,.5,2.3);k=Nen(s.N/FS,79)
-    for _ in range(13):k.dat(s.R.choice([chich_choe,chich_choe,chao_mao])(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.9,.9),.0046*s.R.uniform(.4,1))
+    gio(s,.4,1.5);song_song(s,.5,2.1);k=Nen(s.N/FS,79)
+    for _ in range(13):k.dat(s.R.choice([chich_choe,chich_choe,chao_mao])(s.R),s.R.uniform(0,s.N/FS),s.R.uniform(-.9,.9),.0125*s.R.uniform(.4,1))
     s.cong(k.b*.4+k.vang(k.b,vong(1.8,.7,7))*.7,1)
 T_=lambda f,k:lambda R:(f(R),k)  # k: độ to đích (LUFS)
 CANH={

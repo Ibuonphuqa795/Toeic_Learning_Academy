@@ -9,13 +9,15 @@ const giam=matchMedia('(prefers-reduced-motion: reduce)');
 // Card đồ họa đời cũ (Intel trong MacBook Air 2016, máy văn phòng) hoặc máy không có card: dùng bản nhẹ ngay từ đầu.
 // Safari giấu tên card nên nhận Mac Intel qua việc thiếu kiểu nén ảnh ASTC mà mọi chip Apple đều có.
 const cardYeu=g=>{try{const d=g.getExtension('WEBGL_debug_renderer_info'),n=String(g.getParameter(d?d.UNMASKED_RENDERER_WEBGL:g.RENDERER)||'');if(/swiftshader|llvmpipe|basic render|software|microsoft basic/i.test(n))return true;if(/intel/i.test(n))return!/\barc\b/i.test(n);if(/nvidia|geforce|radeon|amd|apple m\d/i.test(n))return false;return/Mac/.test(navigator.platform)&&navigator.maxTouchPoints<2&&!g.getExtension('WEBGL_compressed_texture_astc')}catch(e){return false}};
+// không có card thật, vẽ bằng CPU: cảnh 3D sẽ làm đứng máy nên để ảnh tĩnh, trừ khi người dùng tự chọn
+const veBangCPU=g=>{try{const d=g.getExtension('WEBGL_debug_renderer_info');return/swiftshader|llvmpipe|softpipe|apple software/i.test(String(g.getParameter(d?d.UNMASKED_RENDERER_WEBGL:g.RENDERER)))}catch(e){return false}};
 const NHO_MAY='chuyentau.nhe';
 export function sanKhau(cv,anh,bao,chonHinh=0){
   const nho=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700,Q={net:2048,nhe:0};let nhe=nho,GIU=4,DIEM=2.7e6;const datMuc=()=>{Q.net=nhe?1024:2048;Q.nhe=nhe?1:0;GIU=nhe?2:4;DIEM=nhe?1.15e6:2.7e6};
   let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0;
   const nang=V(),tam=V();
-  const hong=()=>{r=null;c=null;cv.hidden=true;anh.classList.add('hien')};
-  try{r=new T.WebGLRenderer({canvas:cv,antialias:false,depth:false,alpha:false,powerPreference:'high-performance'});r.debug.checkShaderErrors=false;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;r.setPixelRatio(1);cam=new T.PerspectiveCamera(45,1,.3,4000);cam.layers.enable(1);let nhoMay=false;try{nhoMay=localStorage.getItem(NHO_MAY)=='1'}catch(e){}nhe=chonHinh==2||chonHinh!=1&&(nho||nhoMay||cardYeu(r.getContext()));datMuc();hk=new HauKy(r,nhe)}catch(e){hong()}
+  const hong=()=>{try{r?.forceContextLoss?.()}catch(e){}r=null;c=null;cv.hidden=true;anh.classList.add('hien')};
+  try{r=new T.WebGLRenderer({canvas:cv,antialias:false,depth:false,alpha:false,powerPreference:'high-performance'});r.debug.checkShaderErrors=false;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;r.setPixelRatio(1);cam=new T.PerspectiveCamera(45,1,.3,4000);cam.layers.enable(1);if(!chonHinh&&!/[?&]ve=1/.test(location.search)&&veBangCPU(r.getContext()))throw Error('Không có card đồ họa, dùng ảnh tĩnh');let nhoMay=false;try{nhoMay=localStorage.getItem(NHO_MAY)=='1'}catch(e){}nhe=chonHinh==2||chonHinh!=1&&(nho||nhoMay||cardYeu(r.getContext()));datMuc();hk=new HauKy(r,nhe)}catch(e){hong()}
   if(r)cv.addEventListener('webglcontextlost',e=>{e.preventDefault();hong()});
   const co=()=>{W=innerWidth;H=innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?m:Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm
@@ -65,7 +67,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     if(now-cu<(ch<1?(nhe?20:8):ban?(nhe?46:30):nhe&&!nho?30:11)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/1.5);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
     // tự hạ độ nét khi máy yếu; không tính lúc đang nạp cảnh
     if(viec.length){lam(Math.max(ch<1?2:4,dt*220));tong=dem=0;return}
-    tong+=that;if(tong>8&&dem<24&&nhe&&chonHinh!=1){console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong();return}
+    tong+=that;if(tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong();return}
     if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&pp>.6){pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<ppMax&&++cham>16){cham=0;pp=Math.min(ppMax,pp*1.12);co()}}};
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
   co();requestAnimationFrame(vong);
