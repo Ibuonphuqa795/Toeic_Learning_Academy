@@ -21,9 +21,9 @@
 | Máy của bạn | Cách dùng |
 |---|---|
 | **iPad, iPhone** | Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) bằng Safari, rồi [thêm vào Màn hình chính](docs/CAI-DAT.md#ipad-và-iphone) |
-| **MacBook Air 2016, Mac chip Intel** | Tải [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) (116 MB, macOS 10.13 trở lên) |
-| **Mac chip M1 trở lên** | Tải [`ChuyenTauCuaQuynh-Mac-ChipM.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) (147 MB, macOS 13 trở lên) |
-| **Windows 10, 11** | Tải [`ChuyenTauCuaQuynh-Windows.exe`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) (140 MB, bản 64-bit) |
+| **MacBook Air 2016, Mac chip Intel** | Tải [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) (156 MB, macOS 10.13 trở lên) |
+| **Mac chip M1 trở lên** | Tải [`ChuyenTauCuaQuynh-Mac-ChipM.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) (188 MB, macOS 13 trở lên) |
+| **Windows 10, 11** | Tải [`ChuyenTauCuaQuynh-Windows.exe`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) (180 MB, bản 64-bit) |
 | **Máy khác** | Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/), không cần cài |
 
 Lần đầu mở, Mac và Windows sẽ hỏi lại vì ứng dụng chưa có chữ ký trả phí. Làm theo [hướng dẫn mở lần đầu](docs/CAI-DAT.md), chỉ mất một lần.
@@ -33,7 +33,7 @@ Lần đầu mở, Mac và Windows sẽ hỏi lại vì ứng dụng chưa có c
 | Phần | Nội dung |
 |---|---|
 | **Từ vựng** | 28 chủ đề, 420 từ. Mỗi từ có phiên âm và giọng Mỹ, Anh, cách đọc gần giống, nghĩa, ví dụ có dịch, cách dùng |
-| **3 đề 200 câu** | Làm ngay trong ứng dụng, 45 phút Nghe và 75 phút Đọc. Audio tự phát, nộp là có điểm và lời giải cả 200 câu |
+| **3 đề 200 câu** | Làm ngay trong ứng dụng, khoảng 36 phút Nghe và 75 phút Đọc. Audio tự phát, nộp là có điểm và lời giải cả 200 câu |
 | **Nghe** | Part 1 đến Part 4, 68 câu lẻ, có lời thoại, bản dịch, nghe lại từng câu |
 | **Đọc** | Part 5 đến Part 7, 278 câu lẻ, có bản dịch và quy tắc làm nhanh |
 | **Cẩm nang** | 17 điểm ngữ pháp và mẹo từng phần, mỗi mục có nút luyện ngay |
@@ -57,7 +57,7 @@ Mỗi câu Nghe và Đọc đều có lý do chọn đáp án đúng **và** lý
 </tr>
 <tr>
 <td><img src="docs/anh/chep-chinh-ta.webp" alt="Câu chép chính tả đã chấm, từ nghe sót gạch chân đỏ"><br><sub>Chép chính tả: thấy ngay từ nào nghe sót</sub></td>
-<td><img src="docs/anh/thi-thu.webp" alt="Trang thi thử với đề ngắn, đề nửa và luyện tốc độ"><br><sub>Thi thử: đề ngắn, đề nửa, luyện tốc độ</sub></td>
+<td><img src="docs/anh/de-200.webp" alt="Đề 200 câu đang phát phần Nghe, ảnh Part 1 và bốn đáp án hiện trên màn hình"><br><sub>Đề 200 câu: câu hỏi hiện sẵn, audio tự phát</sub></td>
 </tr>
 </table>
 

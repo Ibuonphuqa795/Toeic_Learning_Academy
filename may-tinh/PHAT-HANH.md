@@ -1,6 +1,6 @@
 **Mới trong bản này**
 
-- **3 đề thi 200 câu ngay trong ứng dụng**: câu hỏi hiện trực tiếp, audio tự phát, 45 phút Nghe rồi 75 phút Đọc, nộp là có điểm và lời giải từng câu.
+- **3 đề thi 200 câu ngay trong ứng dụng**: câu hỏi hiện trực tiếp, audio tự phát, khoảng 36 phút Nghe rồi 75 phút Đọc, nộp là có điểm và lời giải từng câu.
 - **Nhạc êm khi học**: bảy bản nhạc không lời, mỗi ga một bản, tự im khi nghe bài hoặc đang thi.
 - **Cẩm nang**: 17 điểm ngữ pháp và mẹo từng phần, có nút luyện ngay.
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.

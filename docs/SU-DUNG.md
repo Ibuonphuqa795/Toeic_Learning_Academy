@@ -115,13 +115,13 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 
 | Đề | Số câu | Thời gian | Dùng khi |
 |---|---|---|---|
-| **Đề 1, 2, 3** | 200 | 2 giờ | Thi như thật |
+| **Đề 1, 2, 3** | 200 | gần 2 giờ | Thi như thật |
 | **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
 | **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
 | **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |
 | **Part 6 và 7** | 6 bài | 18 phút | Tập đọc nhanh |
 
-**Đề 200 câu:** bấm **Bắt đầu**, câu hỏi hiện ngay trên màn hình và audio tự phát. Hết 45 phút Nghe thì tự sang 75 phút Đọc. Lỡ thoát giữa chừng thì lần sau mở lại làm tiếp. Nộp xong có điểm và lời giải của cả 200 câu.
+**Đề 200 câu:** bấm **Bắt đầu**, câu hỏi hiện ngay trên màn hình và audio tự phát. Hết phần Nghe, khoảng 36 phút, thì tự sang 75 phút Đọc. Lỡ thoát giữa chừng thì lần sau mở lại làm tiếp. Nộp xong có điểm và lời giải của cả 200 câu.
 
 Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc thi không báo đúng sai. Nộp bài xong có điểm ước tính, tỉ lệ đúng từng phần và danh sách câu sai để xem lại. Đường điểm qua các lần thi nằm ở trang Thi thử và Hành trình.
 
