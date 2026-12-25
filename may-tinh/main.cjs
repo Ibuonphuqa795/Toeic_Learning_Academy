@@ -17,11 +17,13 @@ const VET=[];let cua=null;const nho=()=>path.join(app.getPath('userData'),'cua-s
 const docNho=()=>{try{const o=JSON.parse(fs.readFileSync(nho(),'utf8')),b=screen.getDisplayMatching(o).workArea;return o.width>=700&&o.height>=500&&o.x<b.x+b.width-80&&o.x+o.width>b.x+80&&o.y>=b.y-10&&o.y<b.y+b.height-80?o:null}catch(e){return null}};
 const ngoai=u=>{if(/^https:\/\//.test(u))shell.openExternal(u)};
 function mo(){
-  const o=docNho(),v=screen.getPrimaryDisplay().workAreaSize;
-  cua=new BrowserWindow({title:TEN,width:Math.min(1360,v.width),height:Math.min(860,v.height),...(o?{x:o.x,y:o.y,width:o.width,height:o.height}:{}),minWidth:420,minHeight:560,backgroundColor:'#2a1240',show:false,autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,nodeIntegration:false,spellcheck:false,backgroundThrottling:!CHUP}});
+  const o=docNho(),v=screen.getPrimaryDisplay().workAreaSize,mac=process.platform==='darwin';
+  cua=new BrowserWindow({title:TEN,width:Math.min(1600,Math.round(v.width*.95)),height:Math.min(1000,Math.round(v.height*.95)),...(o?{x:o.x,y:o.y,width:o.width,height:o.height}:{}),minWidth:420,minHeight:560,backgroundColor:'#2a1240',show:false,autoHideMenuBar:true,...(mac?{titleBarStyle:'hiddenInset',trafficLightPosition:{x:24,y:32}}:{}),webPreferences:{contextIsolation:true,sandbox:true,nodeIntegration:false,spellcheck:false,backgroundThrottling:!CHUP}});
   if(o?.max)cua.maximize();
   cua.once('ready-to-show',()=>cua.show());
   cua.on('close',()=>{try{fs.writeFileSync(nho(),JSON.stringify({...cua.getNormalBounds(),max:cua.isMaximized()}))}catch(e){}});
+  // toàn màn hình thì ba nút của macOS biến mất, trả lại chỗ trống cho đầu trang
+  if(mac)for(const[k,v]of[['enter-full-screen',true],['leave-full-screen',false]])cua.on(k,()=>cua?.webContents.executeJavaScript(`document.documentElement.classList.toggle('day',${v})`).catch(()=>{}));
   cua.on('closed',()=>{cua=null});
   cua.on('page-title-updated',e=>e.preventDefault());
   cua.webContents.setWindowOpenHandler(({url})=>{ngoai(url);return{action:'deny'}});
@@ -31,7 +33,7 @@ function mo(){
 }
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
 async function thu(c){
-  const l=[];setTimeout(()=>{console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,hong:'quá 200 giây',vet:VET.slice(0,60),loi:l}));app.exit(3)},200000);c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
+  const l=[];setTimeout(()=>{console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,hong:'quá 260 giây',vet:VET.slice(0,60),loi:l}));app.exit(3)},260000);c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
   const js=s=>Promise.race([c.webContents.executeJavaScript(s,true),new Promise((x,z)=>setTimeout(()=>z(Error('trang không trả lời: '+s.slice(0,60))),45000))]),ngu=ms=>new Promise(x=>setTimeout(x,ms));let ma=0,kq={};
   try{
     await new Promise(x=>c.webContents.once('did-finish-load',x));
@@ -42,6 +44,10 @@ async function thu(c){
     await js(`document.querySelector('.tuyen [data-i="4"]').click()`);await ngu(300);kq.doi=await cho(`!document.body.classList.contains('dungcanh')`,90000);await ngu(3500);
     fs.writeFileSync(CHUP.replace(/\.png$/,'-2.png'),(await c.webContents.capturePage()).toPNG());
     Object.assign(kq,await js(`(async()=>{const g=document.createElement('canvas').getContext('webgl2'),d=g&&g.getExtension('WEBGL_debug_renderer_info');let n=0;const t=performance.now();await new Promise(x=>{setTimeout(x,2000);const v=()=>{n++;if(performance.now()-t<1990)requestAnimationFrame(v)};requestAnimationFrame(v)});return{gl:g?(d?g.getParameter(d.UNMASKED_RENDERER_WEBGL):'webgl2'):'không có WebGL',khungGiay:Math.round(n/2),tieu:document.querySelector('.tua h1').textContent,giong:speechSynthesis.getVoices().filter(v=>/^en/.test(v.lang)).length,luu:!!localStorage}})()`));
+    // --do: đo tốc độ và độ nét ở ba cảnh, dùng cho máy Mac chip M thật của GitHub
+    if(process.argv.includes('--do')){kq.manHinh=await js(`innerWidth+'x'+innerHeight+'@'+devicePixelRatio+(matchMedia('(color-gamut:p3)').matches?' p3':'')`);kq.muc=[];
+      for(const i of[0,2,6]){await js(`document.querySelectorAll('.tuyen button.g')[${i}].click()`);await ngu(12000);kq.muc.push(await js(`(async()=>{let n=0;const t=performance.now(),v=()=>{n++;requestAnimationFrame(v)};requestAnimationFrame(v);await new Promise(x=>setTimeout(x,4000));const s=window.__sk();return[${i},Math.round(n/(performance.now()-t)*1000)+' hình/giây',s.w+'x'+s.h,'bậc '+s.bac,'p3 '+s.p3]})()`))}}
+    if(process.argv.includes('--do'))for(const[i,h]of['ga','hom-nay','p7-13'].entries()){await js(`location.hash='${h}'`);await ngu(2500);fs.writeFileSync(CHUP.replace(/\.png$/,'-'+(i+3)+'.png'),(await c.webContents.capturePage()).toPNG())}
     kq.am=await js(`(async()=>{for(let i=0;i<40&&!(window.__am&&window.__am().nguon);i++)await new Promise(x=>setTimeout(x,200));return window.__am&&window.__am()})()`);
   }catch(e){kq.hong=String(e.stack||e);ma=1}
   if(kq.len<0||kq.canh<0||l.length){ma=1;try{kq.soi=await js(`(async()=>{const o={chu:document.body.innerText.slice(0,300),tai:performance.getEntriesByType('resource').map(r=>r.name.split('/').pop()+':'+Math.round(r.duration)+':'+r.decodedBodySize).join(' ')};for(const f of['data/tu.json','data/nghe.json','js/app.js','js/tho.js'])try{o[f]=await Promise.race([fetch(f).then(async r=>r.status+' '+(await r.text()).length),new Promise(x=>setTimeout(()=>x('treo'),4000))])}catch(e){o[f]=String(e)}return o})()`);kq.vet=VET.slice(0,60)}catch(e){kq.soi=String(e)}}
@@ -52,6 +58,7 @@ const thucDon=()=>{const mac=process.platform==='darwin';Menu.setApplicationMenu
   ...(mac?[{label:TEN,submenu:[{role:'about',label:'Giới thiệu'},{type:'separator'},{role:'hide',label:'Ẩn'},{role:'hideOthers',label:'Ẩn ứng dụng khác'},{role:'unhide',label:'Hiện tất cả'},{type:'separator'},{role:'quit',label:'Thoát'}]}]:[]),
   {label:'Sửa',submenu:[{role:'undo',label:'Hoàn tác'},{role:'redo',label:'Làm lại'},{type:'separator'},{role:'cut',label:'Cắt'},{role:'copy',label:'Chép'},{role:'paste',label:'Dán'},{role:'selectAll',label:'Chọn tất cả'}]},
   {label:'Xem',submenu:[{role:'reload',label:'Tải lại'},{type:'separator'},{role:'resetZoom',label:'Cỡ chữ thường'},{role:'zoomIn',label:'Phóng to'},{role:'zoomOut',label:'Thu nhỏ'},{type:'separator'},{role:'togglefullscreen',label:'Toàn màn hình'}]},
+  {label:'Đi tới',submenu:[['Ga tàu','ga'],['Hôm nay','hom-nay'],['Từ vựng','tu'],['Nghe','nghe'],['Đọc','doc'],['Thi thử','thi'],['Sổ từ','so']].map(([label,h],i)=>({label,accelerator:'CmdOrCtrl+'+(i+1),click:()=>cua?.webContents.executeJavaScript(`document.querySelector('#nav a[href="#${h}"]')?.click()`).catch(()=>{})}))},
   {label:'Cửa sổ',submenu:[{role:'minimize',label:'Thu xuống'},{role:'close',label:'Đóng'}]}]))};
 
 app.whenReady().then(()=>{

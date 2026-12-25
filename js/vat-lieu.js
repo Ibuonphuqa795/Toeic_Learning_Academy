@@ -50,7 +50,7 @@ function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
       float qx=sin(uT*1.9+wP.x*2.1+wP.y*1.7)*.1*uGio;mvPosition=viewMatrix*wP;mvPosition.xy+=(g.xy+vec2(-g.y,g.x)*qx)*sI;gl_Position=projectionMatrix*mvPosition;`);
     f=KHAI+(ho?'varying vec3 vNw;':'')+(la?'uniform sampler2D tLa;varying vec2 vUl;':'')+(ct.ld?'varying vec3 vLd;':'')+NOISE+'\n'+f;
     if(la)f=f.replace('#include <color_fragment>',`#include <color_fragment>
-      vec4 tl=texture2D(tLa,vUl);vec2 dU=fwidth(vUl)*1024.;float lo=max(0.,log2(max(dU.x,dU.y)));diffuseColor.rgb*=tl.rgb/max(tl.a,.02);diffuseColor.a=tl.a*(1.+lo*.28);`)
+      vec4 tl=texture2D(tLa,vUl);vec2 dU=fwidth(vUl)*${1024*NET.la}.;float lo=max(0.,log2(max(dU.x,dU.y)));diffuseColor.rgb*=tl.rgb/max(tl.a,.02);diffuseColor.a=tl.a*(1.+lo*.28);`)
       .replace('#include <normal_fragment_begin>','float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;')
       .replace('#include <opaque_fragment>',`float nX=pow(max(dot(normalize(vWs-cameraPosition),uSun),0.),5.);outgoingLight+=diffuseColor.rgb*uFb*nX*${(ct.xuyen??1.1).toFixed(2)};
       #include <opaque_fragment>`);
@@ -68,8 +68,8 @@ export function vatLieu([loai,o,ct],rai){const k=JSON.stringify([loai,o,ct,!!rai
   va(m,ct,loai);khoVL.set(k,m);return m}
 
 /* ---------- tập vẽ lá: 4 x 4 ô, vẽ bằng nét cọ ---------- */
-let tapLa=null;
-export function veLa(){if(tapLa)return tapLa;const c=document.createElement('canvas'),N=1024,S=256;c.width=c.height=N;const x=c.getContext('2d'),R=ngau(77),xam=(v,a=1)=>{v=floor(clamp(v)*255);return`rgba(${v},${v},${v},${a})`};
+let tapLa=null;export const NET={la:1};// la: 2 thì vẽ tập lá nét gấp đôi cho màn hình Retina
+export function veLa(){if(tapLa)return tapLa;const c=document.createElement('canvas'),N=1024,S=256;c.width=c.height=N*NET.la;const x=c.getContext('2d');x.scale(NET.la,NET.la);const R=ngau(77),xam=(v,a=1)=>{v=floor(clamp(v)*255);return`rgba(${v},${v},${v},${a})`};
   const o=(i,f)=>{x.save();x.beginPath();x.rect(i%4*S+2,floor(i/4)*S+2,S-4,S-4);x.clip();x.translate(i%4*S+S/2,floor(i/4)*S+S/2);f();x.restore()};
   const la=(px,py,d,r,g,v)=>{x.save();x.translate(px,py);x.rotate(g);x.fillStyle=xam(v);x.beginPath();x.moveTo(-d,0);x.quadraticCurveTo(-d*.2,-r,d,0);x.quadraticCurveTo(-d*.2,r,-d,0);x.fill();x.strokeStyle=xam(v*.8,.6);x.lineWidth=1.2;x.beginPath();x.moveTo(-d*.8,0);x.lineTo(d*.7,0);x.stroke();x.restore()};
   const cum=(n,d,r,ban,dau)=>{for(let i=0;i<n;i++){const t=i/n,q=Math.sqrt(R())*ban*(1.06-t*.32),a=R()*6.28;la(cos(a)*q,sin(a)*q,d*(.75+R()*.5),r*(.8+R()*.4),a+(R()-.5)*1.7+(dau||0),.48+t*.42+R()*.12)}};
@@ -84,7 +84,7 @@ export function veLa(){if(tapLa)return tapLa;const c=document.createElement('can
   o(O.CANH,()=>{const g=x.createLinearGradient(-90,0,90,0);g.addColorStop(0,xam(1));g.addColorStop(1,xam(.72));x.fillStyle=g;x.beginPath();x.moveTo(-104,0);x.bezierCurveTo(-50,-84,60,-76,104,-12);x.bezierCurveTo(92,0,92,2,104,14);x.bezierCurveTo(60,76,-50,84,-104,0);x.fill()});
   o(O.LATHUA,()=>cum(52,22,11,104));
   o(O.GIAY,()=>{for(let i=0;i<96;i++){const q=Math.sqrt(R())*100,a=R()*6.28,px=cos(a)*q,py=sin(a)*q,t=i/96,r=13+R()*6,g=R()*6;for(let j=0;j<3;j++){const b=g+j*2.094;x.fillStyle=xam(.6+t*.34+R()*.08);x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+cos(b-.8)*r*1.1,py+sin(b-.8)*r*1.1,px+cos(b)*r*1.4,py+sin(b)*r*1.4);x.quadraticCurveTo(px+cos(b+.8)*r*1.1,py+sin(b+.8)*r*1.1,px,py);x.fill()}x.fillStyle=xam(1);x.fillRect(px-1.5,py-1.5,3,3)}});
-  tapLa=new T.CanvasTexture(c);tapLa.premultiplyAlpha=true;tapLa.anisotropy=4;tapLa.generateMipmaps=true;tapLa.minFilter=T.LinearMipmapLinearFilter;return tapLa}
+  tapLa=new T.CanvasTexture(c);tapLa.premultiplyAlpha=true;tapLa.anisotropy=NET.la>1?8:4;tapLa.generateMipmaps=true;tapLa.minFilter=T.LinearMipmapLinearFilter;return tapLa}
 let quangMo=null;const tronMo=()=>{if(quangMo)return quangMo;const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);for(const[t,a]of[[0,1],[.06,.72],[.16,.36],[.34,.13],[.6,.035],[1,0]])g.addColorStop(t,`rgba(255,255,255,${a})`);x.fillStyle=g;x.fillRect(0,0,128,128);return quangMo=new T.CanvasTexture(c)};
 
 /* ---------- vật thể đặc biệt ---------- */
@@ -102,7 +102,7 @@ XUONG.troi=o=>{const tr=o.trang;const m=new T.ShaderMaterial({side:T.BackSide,de
   void main(){vec3 v=normalize(d);float y=max(v.y,0.),s=max(dot(v,uSun),0.);vec3 hz=mix(uFa,uFb,pow(s,3.));
   vec3 c=mix(hz,b,smoothstep(0.,.26,y));c=mix(c,a,smoothstep(.16,.75,y));c+=(uFb-c)*pow(s,14.)*.55;
   vec2 q=v.xz/(y+.13);vec2 w=q*vec2(.55,.9)+vec2(uT*.006,0.);vec2 uo=vec2(fbm(w*.7+3.),fbm(w*.7+8.));float n=fbm(w+uo*1.1),n2=fbm(w+uSun.xz*.2+uo*1.1);
-  n+=(fbm(w*3.6+uo*2.)-.48)*.2;float e=smoothstep(1.-k,1.2-k*.55,n)*smoothstep(.015,.16,y);float l=clamp(.5+(n-n2)*3.6,0.,1.);
+  n+=(fbm(w*3.6+uo*2.)-.48)*.2;float e=smoothstep(1.-k,1.2-k*.55,n)*smoothstep(.015,.16,y);float l=clamp(.62+(n-n2)*3.6-smoothstep(.0,.42,n-1.12+k)*.5,0.,1.);
   float ti=fbm(vec2(q.x*.35+q.y*.2,q.y*2.6)+uT*.004);ti=smoothstep(.52,.86,ti)*smoothstep(.1,.4,y)*.4*cao;
   float dM=0.;if(st>0.){vec2 g=v.xz/(y+.35)*70.;vec2 ig=floor(g);float h=h21(ig);float o=h21(ig+7.);vec2 f=fract(g)-.5-(vec2(h,o)-.5)*.6;c+=st*step(.9,h)*smoothstep(.02+.09*o,0.,length(f))*(.5+.5*sin(uT*1.6+h*90.))*smoothstep(.08,.4,y)*mix(vec3(.75,.85,1.),vec3(1.,.9,.7),o)*1.3;
     float da=smoothstep(.35,0.,abs(dot(v,normalize(vec3(.62,-.35,.5)))))*fbm(v.xz*5.+v.y*3.);c+=st*vec3(.16,.15,.26)*da*da*1.6*smoothstep(.1,.5,y);}
@@ -123,7 +123,7 @@ XUONG.nuoc=o=>{const rt=new T.WebGLRenderTarget(512,512,{samples:0,type:T.HalfFl
     vec2 g=gr(p*vec2(.28,.42)+uT*vec2(.25,.12))*.55+gr(p*vec2(.9,1.25)-uT*vec2(.3,.42))*.3+gr(p*vec2(2.6,3.1)+uT*vec2(.5,-.7))*.13*smoothstep(160.,20.,L)+gr(p*vec2(6.1,7.3)-uT*vec2(.9,.6))*.05*smoothstep(60.,6.,L);
     g*=s;float far=1./(1.+L*.012);vec3 n=normalize(vec3(-g.x*far,1.,-g.y*far));
     vec2 uv=q.xy/q.w+g*vec2(.018,.05)*(.35+.65*far);float gt=h21(gl_FragCoord.xy+fract(uT)*17.)-.5;vec3 r=vec3(0.);float tw=0.;
-    for(int i=0;i<6;i++){float k=(float(i)-2.5+gt)/2.5;float w=exp(-k*k*1.4);r+=texture2D(tR,clamp(uv+vec2(k*g.x*.006,k*.024*keo*(.35+min(s,1.5))),.002,.998)).rgb*w;tw+=w;}r/=tw;
+    for(int i=0;i<${NET.la>1?12:6};i++){float k=(float(i)-${NET.la>1?'5.5+gt)/5.5':'2.5+gt)/2.5'};float w=exp(-k*k*1.4);r+=texture2D(tR,clamp(uv+vec2(k*g.x*.006,k*.024*keo*(.35+min(s,1.5))),.002,.998)).rgb*w;tw+=w;}r/=tw;
     float fr=f0+(1.-f0)*pow(1.-clamp(-v.y,0.,1.),3.2);vec3 deep=mix(c2,c1,smoothstep(.1,.55,fbm(p*.03+g*.2)));deep+=c2*max(0.,g.x+g.y)*.1;
     vec3 c=mix(deep,r,clamp(fr,0.,.96));vec3 h=normalize(uSun-v);float gl=pow(max(dot(n,h),0.),420.)+pow(max(dot(normalize(vec3(-g.x*.5,1.,-g.y*.5)),h),0.),90.)*.22;
     c+=gs*gl*sp*1.6;float fS=1.-exp(-pow(L*uFd,1.35));fS=clamp(fS+(1.-fS)*uFh*smoothstep(20.,160.,L),0.,1.);

@@ -2,7 +2,7 @@
 // Để đổi cảnh không khựng: dựng hình ở luồng riêng, biên dịch shader không chặn, nạp GPU từng phần mỗi khung hình,
 // dựng sẵn ga kế bên, và chỉ đổi khi cảnh mới đã sẵn sàng. Hỏng WebGL thì dùng ảnh tĩnh.
 import {T,V} from './nen3d.js';
-import {U,moGoi} from './vat-lieu.js';
+import {U,moGoi,NET} from './vat-lieu.js';
 import {HauKy} from './hau-ky.js';
 import {THU_TU,DONG} from './canh.js';
 const giam=matchMedia('(prefers-reduced-motion: reduce)');
@@ -11,18 +11,24 @@ const giam=matchMedia('(prefers-reduced-motion: reduce)');
 const cardYeu=g=>{try{const d=g.getExtension('WEBGL_debug_renderer_info'),n=String(g.getParameter(d?d.UNMASKED_RENDERER_WEBGL:g.RENDERER)||'');if(/swiftshader|llvmpipe|basic render|software|microsoft basic/i.test(n))return true;if(/intel/i.test(n))return!/\barc\b/i.test(n);if(/nvidia|geforce|radeon|amd|apple m\d/i.test(n))return false;return/Mac/.test(navigator.platform)&&navigator.maxTouchPoints<2&&!g.getExtension('WEBGL_compressed_texture_astc')}catch(e){return false}};
 // không có card thật, vẽ bằng CPU: cảnh 3D sẽ làm đứng máy nên để ảnh tĩnh, trừ khi người dùng tự chọn
 const veBangCPU=g=>{try{const d=g.getExtension('WEBGL_debug_renderer_info');return/swiftshader|llvmpipe|softpipe|apple software/i.test(String(g.getParameter(d?d.UNMASKED_RENDERER_WEBGL:g.RENDERER)))}catch(e){return false}};
+// máy dư sức cho bậc cao nhất: Mac chip M và card rời đời mới. Safari trên Mac chỉ ghi "Apple GPU", lúc này ASTC cho biết đó là chip Apple.
+const cardManh=g=>{try{if(navigator.maxTouchPoints>1)return false;const d=g.getExtension('WEBGL_debug_renderer_info'),n=String(g.getParameter(d?d.UNMASKED_RENDERER_WEBGL:g.RENDERER)||'');return/apple (m\d|paravirtual)|\brtx\b|radeon rx|radeon pro (5|w)|arc\(tm\)|\barc [ab]\d/i.test(n)||/apple gpu/i.test(n)&&/Mac/.test(navigator.platform)&&!!g.getExtension('WEBGL_compressed_texture_astc')}catch(e){return false}};
 const NHO_MAY='chuyentau.nhe';
 export function sanKhau(cv,anh,bao,chonHinh=0){
-  const nho=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700,Q={net:2048,nhe:0};let nhe=nho,GIU=4,DIEM=2.7e6;const datMuc=()=>{Q.net=nhe?1024:2048;Q.nhe=nhe?1:0;GIU=nhe?2:4;DIEM=nhe?1.15e6:2.7e6};
-  let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0;
+  const nho=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700,cham_=navigator.maxTouchPoints>1&&!nho,Q={net:2048,nhe:0};let nhe=nho,cao=false,GIU=4,DIEM=2.7e6;
+  // DIEM là số điểm ảnh tối đa: bậc cao nhất vẽ đủ màn hình Retina của MacBook Pro, iPad bắt đầu ở mức vừa rồi tự nhích lên khi máy còn sức
+  const datMuc=()=>{Q.net=nhe?1024:cao?4096:2048;Q.nhe=nhe?1:0;GIU=nhe?2:cao?7:4;DIEM=nhe?1.15e6:cao?8.3e6:cham_?4.4e6:2.7e6;NET.la=cao?2:1};
+  let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0,leo=false,tran=9;
   const nang=V(),tam=V();
   let matCard=false;const moLai=()=>{let n=0;try{n=+sessionStorage.getItem('molai')||0;sessionStorage.setItem('molai',n+1)}catch(e){n=9}if(n<3)location.reload()};
   const hong=giu=>{if(!giu)try{r?.forceContextLoss?.()}catch(e){}r=null;c=null;cv.hidden=true;anh.classList.add('hien')};
-  try{r=new T.WebGLRenderer({canvas:cv,antialias:false,depth:false,alpha:false,powerPreference:'high-performance'});r.debug.checkShaderErrors=false;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;r.setPixelRatio(1);cam=new T.PerspectiveCamera(45,1,.3,4000);cam.layers.enable(1);if(!chonHinh&&!/[?&]ve=1/.test(location.search)&&veBangCPU(r.getContext()))throw Error('Không có card đồ họa, dùng ảnh tĩnh');let nhoMay=false;try{nhoMay=localStorage.getItem(NHO_MAY)=='1'}catch(e){}nhe=chonHinh==2||chonHinh!=1&&(nho||nhoMay||cardYeu(r.getContext()));datMuc();hk=new HauKy(r,nhe)}catch(e){hong()}
+  try{r=new T.WebGLRenderer({canvas:cv,antialias:false,depth:false,alpha:false,powerPreference:'high-performance'});r.debug.checkShaderErrors=false;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;r.setPixelRatio(1);cam=new T.PerspectiveCamera(45,1,.3,4000);cam.layers.enable(1);if(!chonHinh&&!/[?&]ve=1/.test(location.search)&&veBangCPU(r.getContext()))throw Error('Không có card đồ họa, dùng ảnh tĩnh');let nhoMay=false;try{nhoMay=localStorage.getItem(NHO_MAY)=='1'}catch(e){}nhe=chonHinh==2||chonHinh!=1&&(nho||nhoMay||cardYeu(r.getContext()));cao=!nhe&&(cardManh(r.getContext())||/[?&]cao=1/.test(location.search));datMuc();hk=new HauKy(r,nhe?0:cao?2:1);
+    // màn hình dải màu rộng (MacBook Pro, iPad Pro): lồng đèn, hoàng hôn, ngói vàng rực đúng sắc hơn
+    try{const g=r.getContext();if(!nhe&&matchMedia('(color-gamut:p3)').matches&&'drawingBufferColorSpace'in g){g.drawingBufferColorSpace='display-p3';if(g.drawingBufferColorSpace=='display-p3')hk.gh.uniforms.p3.value=1}}catch(e){}}catch(e){hong()}
   if(r){cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(r){if(dang>=0)anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong(true)}});
     // iPad hay thu hồi card khi ứng dụng nằm nền lâu: tạm dùng ảnh, về màn hình ga thì mở lại cảnh 3D
     cv.addEventListener('webglcontextrestored',()=>{if(!cv.hidden)return;matCard=true;if(!ban)moLai()})}
-  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?m:Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
+  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?(cham_&&!nhe?Math.min(m,Math.sqrt(2.7e6/(W*H))):m):Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);hk.gh.uniforms.net.value=Math.max(.05,Math.min(.24,(1-pp/Math.min(devicePixelRatio||1,2))*.6));const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm
   const dat=()=>{if(!c||!cam)return;const K=c.khung,doc=W/H<.95,hep=W<=900,k=doc?K.doc:K.cam,troi=giam.matches?0:1;cam.fov=!doc&&W/H<1.45?k.f*1.45/(W/H)*.82+k.f*.18:k.f;cam.aspect=W/H;
     const x=rx*.5+Math.sin(t*.07)*.55*troi,y=ry*.35+Math.sin(t*.053+1)*.3*troi;const o=new T.Vector3(...k.o),n=new T.Vector3(...k.n),d=o.distanceTo(n),ph=new T.Vector3().subVectors(n,o).normalize(),ng=new T.Vector3().crossVectors(ph,new T.Vector3(0,1,0)).normalize(),e=1-vao;
@@ -66,19 +72,20 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     if(i==dang)bao?.(false)}
   const anhU=()=>{const m=c.mt;for(const k of['sun','fa','fb'])U[k].value.copy(m[k]);U.fd.value=m.fd;U.fh.value=m.fh||0;U.fy.value=m.fy||0;U.gio.value=m.gio??1;U.den.value=m.den??1};
   const ve=dt=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.chay?.(t,dt);c.den?.chay(t,dt);if(c.khung.bongDong&&++khung%c.khung.bongDong==0)r.shadowMap.needsUpdate=true;
-    if(!nhe||luot++%2==0||ch<1)c.nuoc?.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*(nhe?.36:.5))),Math.max(256,Math.round(hk.h*(nhe?.36:.5))));hk.ve(c.sc,cam,c.mt.sac||{},nang,ch<1?ch*ch*(3-2*ch):1)};
+    if(!nhe||luot++%2==0||ch<1)c.nuoc?.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*(nhe?.36:cao?.6:.5))),Math.max(256,Math.round(hk.h*(nhe?.36:cao?.6:.5))));hk.ve(c.sc,cam,c.mt.sac||{},nang,ch<1?ch*ch*(3-2*ch):1)};
   // máy vẫn chậm dù đã hạ độ nét: dựng lại cảnh bằng bản nhẹ và nhớ cho lần sau
+  const haCao=()=>{cao=false;hk.tatAO();datMuc();ppMax=0;co()};
   const haBac=()=>{if(nhe||chonHinh==1)return;nhe=true;datMuc();try{localStorage.setItem(NHO_MAY,'1')}catch(e){}for(const k of[...kho.values()])if(k.c!=c)bo(k);else kho.delete(k.i);cuBo=c;hk.haNhe();const i=dang;dang=-1;chon(i)};
   const vong=now=>{requestAnimationFrame(vong);if(document.hidden||!r){cu=now;return}if(!c){lam(12);cu=now;return}
     const that=(now-cu)/1000||.016,dt=Math.min(.1,that),lang=giam.matches;const mt=ban?1:0;if(Math.abs(mt-ro)>.002){ro=lang?mt:ro+(mt-ro)*Math.min(1,dt*4);veLai=true}
     if(lang){lam(8);if(!veLai&&now-kq<1200)return;kq=now;cu=now;veLai=false;dat();ve(0);return}
     // giữ nhịp đều: máy khỏe 60 hình/giây, đang học 30; bản nhẹ 30 và 20 cho mát máy, đỡ ồn quạt
-    if(now-cu<(ch<1?(nhe?20:8):ban?(nhe?46:30):nhe&&!nho?30:11)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/1.5);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
+    if(now-cu<(ch<1?(nhe?20:8):ban?(nhe?46:cao?22:30):nhe&&!nho?30:11)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/1.5);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
     // tự hạ độ nét khi máy yếu; không tính lúc đang nạp cảnh
     if(viec.length){lam(Math.max(ch<1?2:4,dt*220));tong=dem=0;return}
     tong+=that;if(tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong();return}
-    if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&pp>.6){pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<ppMax&&++cham>16){cham=0;pp=Math.min(ppMax,pp*1.12);co()}}};
+    if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&cao&&pp<=ppMax*.62){haCao();return}if(!ban&&tb>dich&&pp>.6){if(leo){leo=false;tran=pp*.95}pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<Math.min(ppMax,tran)-.01&&++cham>(cham_?5:16)){cham=0;leo=true;pp=Math.min(ppMax,tran,pp*1.12);co()}}};
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
   co();requestAnimationFrame(vong);
-  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get so_(){return{viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get bac(){return nhe?0:cao?2:1},get so_(){return{bac:nhe?0:cao?2:1,p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

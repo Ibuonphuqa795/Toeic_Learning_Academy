@@ -17,7 +17,7 @@ jobs:
       matrix:
         include:
           - { ten: mac-intel, may: macos-15-intel, lenh: intel, tep: ChuyenTauCuaQuynh-Mac-Intel.dmg }
-          - { ten: mac-chipm, may: macos-15, lenh: chipm, tep: ChuyenTauCuaQuynh-Mac-ChipM.dmg }
+          - { ten: mac-chipm, may: macos-15, lenh: chipm, tep: ChuyenTauCuaQuynh-Mac-ChipM.dmg, them: '--do --force-device-scale-factor=2' }
           - { ten: windows, may: windows-latest, lenh: win, tep: ChuyenTauCuaQuynh-Windows.exe }
     name: ${{ matrix.ten }}
     runs-on: ${{ matrix.may }}
@@ -43,11 +43,11 @@ jobs:
           ls -la /tmp/dia && cp -R /tmp/dia/*.app /tmp/ && hdiutil detach /tmp/dia
           A=$(ls -d /tmp/*.app) && codesign --verify --deep --strict --verbose=1 "$A" && file "$A"/Contents/MacOS/* && plutil -extract LSMinimumSystemVersion raw "$A/Contents/Info.plist"
           B=$(ls "$A"/Contents/MacOS/* | head -1)
-          "$B" --chup="$PWD/thu/${{ matrix.ten }}.png" > thu/nhatky.txt 2>&1 & P=$!
+          "$B" --chup="$PWD/thu/${{ matrix.ten }}.png" ${{ matrix.them }} > thu/nhatky.txt 2>&1 & P=$!
           for i in $(seq 1 280); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill -9 $P 2>/dev/null || true
           MA=0; wait $P || MA=$?
           grep KIEMTHU thu/nhatky.txt || true
-          for f in thu/*.png; do [ -e "$f" ] && sips -s format jpeg -s formatOptions 45 -Z 900 "$f" --out "${f%.png}.jpg" >/dev/null && echo "ANH $(basename "$f") $(base64 -i "${f%.png}.jpg" | tr -d '\n')"; done
+          for f in thu/*.png; do [ -e "$f" ] && sips -s format jpeg -s formatOptions 45 -Z ${{ matrix.lenh == 'chipm' && 1600 || 900 }} "$f" --out "${f%.png}.jpg" >/dev/null && echo "ANH $(basename "$f") $(base64 -i "${f%.png}.jpg" | tr -d '\n')"; done
           if [ $MA -ne 0 ]; then tail -40 thu/nhatky.txt; sleep 8; C=$(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1); [ -n "$C" ] && head -c 14000 "$C"; exit 1; fi
       - name: Cài và mở thử trên Windows
         if: runner.os == 'Windows'
