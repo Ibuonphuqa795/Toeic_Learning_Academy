@@ -1,12 +1,10 @@
 **Mới trong bản này**
 
-- **Hôm nay**: đặt ngày thi, điểm mong muốn và số phút mỗi ngày, ứng dụng xếp sẵn việc cần làm.
-- **Sổ câu sai**: câu làm sai tự vào sổ, hỏi lại sau 1, 3 rồi 7 ngày.
-- **Chép chính tả**: nghe từng câu rồi gõ lại, chỉ rõ từ nghe sót.
-- **Thêm 132 câu Đọc** có giải thích, tổng cộng 300 câu. Có đề nửa gần 100 câu, Part 5 và phần Đọc tính giờ.
-- **Mac chip M**: cảnh 3D vẽ đủ độ nét Retina, thêm bóng ở kẽ và góc, dải màu P3. MacBook Air 2016 vẫn tự dùng bản nhẹ.
-- **Màn hình rộng**: bài đọc một bên, câu hỏi một bên; chọn đáp án bằng phím `A` đến `D`.
-- Sửa chữ đè lên nhau và khoảng trống cuối màn hình khi mở trên iPhone từ Màn hình chính.
+- **3 đề thi 200 câu ngay trong ứng dụng**: câu hỏi hiện trực tiếp, audio tự phát, 45 phút Nghe rồi 75 phút Đọc, nộp là có điểm và lời giải từng câu.
+- **Nhạc êm khi học**: bảy bản nhạc không lời, mỗi ga một bản, tự im khi nghe bài hoặc đang thi.
+- **Cẩm nang**: 17 điểm ngữ pháp và mẹo từng phần, có nút luyện ngay.
+- **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
+- **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
 Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 420 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
@@ -36,6 +34,7 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - Tiến độ lưu riêng trên từng máy. Vào **Hành trình** để chép mã sang máy khác.
 - Ứng dụng không tự cập nhật. Khi có bản mới, tải về và cài đè lên.
 - Cảnh 3D đã đo trên máy Mac chip M ảo của GitHub, nhưng chưa thử trên MacBook Air 2016, MacBook Pro M4 và iPad Pro thật. Nếu chạy chậm, bấm nút loa và chọn **Nhẹ máy**.
-- Âm thanh nền được tổng hợp bằng máy tính, không phải thu tại chỗ.
+- Câu hỏi được soạn mới theo cấu trúc đề TOEIC, không phải đề thật của ETS. Điểm là ước tính.
+- Nhạc và âm thanh nền được tổng hợp bằng máy tính, không phải thu tại chỗ.
 
 `SHA256.txt` dùng để kiểm tra tệp tải về có đúng bản gốc không.

@@ -7,6 +7,7 @@
 - [Ga tàu](#ga-tàu)
 - [Từ vựng](#từ-vựng)
 - [Nghe và Đọc](#nghe-và-đọc)
+- [Cẩm nang](#cẩm-nang)
 - [Chép chính tả](#chép-chính-tả)
 - [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
@@ -20,7 +21,7 @@
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
 2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
-4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Kết quả chỉ ra phần nên luyện trước.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có ba đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 
@@ -71,21 +72,28 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
 <img src="anh/giai-doc.webp" alt="Câu Part 5 đã chấm với lý do đúng, lý do loại và quy tắc nhanh" width="760">
 
+Số câu lẻ, chưa tính ba đề 200 câu:
+
 | Phần | Số câu | Ghi chú |
 |---|---|---|
 | Part 1, tả ảnh | 8 | Ảnh lấy từ các cảnh trong ứng dụng |
 | Part 2, hỏi đáp | 24 | |
 | Part 3, đoạn hội thoại | 18 | 6 đoạn, mỗi đoạn 3 câu |
 | Part 4, bài nói ngắn | 18 | 6 bài, mỗi bài 3 câu |
-| Part 5, hoàn thành câu | 154 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
+| Part 5, hoàn thành câu | 200 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
 | Part 7, đọc hiểu | 46 | 13 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
+- Câu của ba đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
 - Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
 - Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
+
+## Cẩm nang
+
+Mở từ trang **Đọc**. Có 17 điểm ngữ pháp Part 5 và mẹo cho từng phần. Mỗi điểm gồm quy tắc, dấu hiệu nhận ra, bẫy, ví dụ, và nút luyện đúng nhóm câu đó.
 
 ## Chép chính tả
 
@@ -107,19 +115,21 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 
 | Đề | Số câu | Thời gian | Dùng khi |
 |---|---|---|---|
+| **Đề 1, 2, 3** | 200 | 2 giờ | Thi như thật |
 | **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
 | **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
 | **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |
 | **Part 6 và 7** | 6 bài | 18 phút | Tập đọc nhanh |
 
+**Đề 200 câu:** bấm **Bắt đầu**, câu hỏi hiện ngay trên màn hình và audio tự phát. Hết 45 phút Nghe thì tự sang 75 phút Đọc. Lỡ thoát giữa chừng thì lần sau mở lại làm tiếp. Nộp xong có điểm và lời giải của cả 200 câu.
+
 Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc thi không báo đúng sai. Nộp bài xong có điểm ước tính, tỉ lệ đúng từng phần và danh sách câu sai để xem lại. Đường điểm qua các lần thi nằm ở trang Thi thử và Hành trình.
 
-**Phòng thi 200 câu, 2 giờ.** Dùng để làm đề gốc trong thư mục Drive:
+**Đề của bạn trong Drive, không bắt buộc.** Dùng khi đã tải sẵn tệp đề PDF và audio về máy:
 
-1. Chọn bộ đề và số đề, bấm **Mở thư mục đề**.
-2. Bấm **Bấm giờ 45 phút Nghe**, rồi tô đáp án vào phiếu. Đồng hồ tự chuyển sang 75 phút Đọc.
-3. Mở phần **Đáp án**, chạm từng ô hoặc dán cả chuỗi. Nhận dạng `1A 2C 3B` và dạng `ACBDA`.
-4. Bấm **Chấm bài**.
+1. Ở trang Thi thử, bấm **Mở đề trong Drive**, rồi **Chọn tệp đã tải** và chọn tất cả tệp cùng lúc. Tệp ZIP cũng được.
+2. Ứng dụng tự ghép PDF với audio theo số đề và tự đọc trang đáp án. Đáp án đọc từ ảnh scan có thể sai vài câu, nên xem lướt một lượt.
+3. Bấm play để thi. Tệp chỉ nằm trên máy này, máy khác phải nạp lại.
 
 Điểm quy đổi chỉ là ước tính, vì mỗi đề có bảng quy đổi riêng.
 
@@ -134,7 +144,7 @@ Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày 
 Bấm **nút loa** cạnh tên ứng dụng:
 
 - **Âm thanh của ga**: tiếng nước, gió, chim, chuông của từng nơi. Bật, tắt và chỉnh âm lượng.
-- **Tiếng đàn, sáo**: tắt riêng nếu chỉ muốn nghe tiếng thiên nhiên.
+- **Nhạc**: *Nhạc êm* là bản nhạc không lời của ga, *Đàn thưa* chỉ vài tiếng đàn sáo, *Tắt* thì chỉ còn tiếng thiên nhiên. Âm lượng chỉnh riêng, bấm **Đổi bài** để nghe bản khác.
 - **Hình ảnh**: *Tự chọn* hợp với đa số máy.
 
   | Máy | Ứng dụng tự chọn |

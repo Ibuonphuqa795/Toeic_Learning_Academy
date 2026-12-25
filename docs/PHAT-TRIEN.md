@@ -28,7 +28,9 @@ node tools/tep.mjs
 | `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này |
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
-| `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; âm thanh nền |
+| `js/phong-thi.js` | Phòng thi 200 câu soạn sẵn; danh sách đề là `SODE` trong `js/app.js` |
+| `js/de-drive.js` | Đề PDF và audio do người dùng nạp, lưu trong IndexedDB, đọc đáp án bằng OCR |
+| `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; nhạc và âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
 | `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js` | Bảy cảnh 3D |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
@@ -48,12 +50,26 @@ Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào 
 node tools/gop.mjs
 ```
 
+Đề 200 câu ở `tools/de/de-<n>-nghe.txt` và `de-<n>-doc.txt`. Lệnh sau kiểm tra số câu, định dạng rồi ghi `data/de-<n>.json`; thêm `viec <tệp.json>` để xuất việc tạo giọng đọc còn thiếu cho `tools/doc.py`:
+
+```bash
+node tools/de.mjs
+```
+
+Cẩm nang sửa thẳng ở `data/cam-nang.json`.
+
 Xem bậc hình cao nhất trên máy bất kỳ: thêm `?cao=1` vào địa chỉ. Trang thử cảnh cũng nhận `&cao=1`, `&ko=1` (tắt bóng ở kẽ), `&p3=1`.
 
 Tạo lại âm thanh nền (cần numpy, scipy, ffmpeg):
 
 ```bash
 python3 tools/am-canh.py
+```
+
+Tạo lại nhạc (cần thêm fluidsynth và bộ tiếng MuseScore General):
+
+```bash
+python3 tools/nhac.py <thư mục tạm>
 ```
 
 ## Đóng gói cho máy tính

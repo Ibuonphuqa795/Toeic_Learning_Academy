@@ -1,5 +1,5 @@
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},cd:{giong:0,am:1,to:60,dan:1,hinh:0,phut:40,thi:'',mt:0}});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
 let D=rong(),luuDuoc=true;try{const s=localStorage.getItem(K);if(s)D={...rong(),...JSON.parse(s)}}catch(e){luuDuoc=false}
 export const luu=()=>{try{localStorage.setItem(K,JSON.stringify(D));luuDuoc=true}catch(e){luuDuoc=false}return luuDuoc};
 export const kho={get d(){return D},get ok(){return luuDuoc}};
@@ -39,4 +39,4 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
     if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x])}
     if(tl(v.dang?.tl)){const q=v.dang;g.dang={kieu:kieu(q.kieu),ph:q.ph=='doc'?'doc':'nghe',tl:q.tl,q:N(q.q),co:Array.isArray(q.co)?q.co.map(N).slice(0,200):[],con:Math.min(4500,N(q.con)),tg:tg(q.tg),xem:N(q.xem)}}
     if(g.kq||g.dang)s.de[k]=g}
-  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu()}
+  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu()}

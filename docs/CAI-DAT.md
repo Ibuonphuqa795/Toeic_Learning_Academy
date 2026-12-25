@@ -19,7 +19,7 @@ iPad và iPhone không mở được tệp dmg hay exe. Bản web thêm vào Mà
 2. Bấm nút **Chia sẻ** (hình vuông có mũi tên lên). Nếu chưa thấy mục ở bước 3, bấm **Xem thêm**.
 3. Chọn **Thêm vào Màn hình chính** (Add to Home Screen). Nếu có công tắc **Open as Web App** thì bật lên.
 4. Bấm **Thêm**, rồi mở ứng dụng từ biểu tượng mới.
-5. Trong ứng dụng, bấm **nút loa** cạnh tên, chọn **Tải hết về máy (32 MB)** để học được cả khi mất mạng.
+5. Trong ứng dụng, bấm **nút loa** cạnh tên, chọn **Tải hết về máy (73 MB)** để học được cả khi mất mạng.
 
 > [!IMPORTANT]
 > Hãy luôn học từ biểu tượng trên Màn hình chính. Tiến độ trong biểu tượng và trong Safari được lưu tách nhau.
@@ -71,7 +71,7 @@ Cần Windows 10 hoặc 11 bản 64-bit.
 | Bản | Cần làm |
 |---|---|
 | **Mac, Windows** | Không cần làm gì, bài học đã nằm sẵn trong ứng dụng |
-| **Web, iPad, iPhone** | Bấm nút loa, chọn **Tải hết về máy (32 MB)** một lần khi có mạng |
+| **Web, iPad, iPhone** | Bấm nút loa, chọn **Tải hết về máy (73 MB)** một lần khi có mạng |
 
 Thư mục đề gốc cho phòng thi 200 câu nằm trên Google Drive nên phần đó vẫn cần mạng.
 

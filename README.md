@@ -33,12 +33,16 @@ Lần đầu mở, Mac và Windows sẽ hỏi lại vì ứng dụng chưa có c
 | Phần | Nội dung |
 |---|---|
 | **Từ vựng** | 28 chủ đề, 420 từ. Mỗi từ có phiên âm và giọng Mỹ, Anh, cách đọc gần giống, nghĩa, ví dụ có dịch, cách dùng |
-| **Nghe** | Part 1 đến Part 4, 68 câu, có lời thoại, bản dịch, nghe lại từng câu |
-| **Đọc** | Part 5 đến Part 7, 232 câu, có bản dịch và quy tắc làm nhanh |
+| **3 đề 200 câu** | Làm ngay trong ứng dụng, 45 phút Nghe và 75 phút Đọc. Audio tự phát, nộp là có điểm và lời giải cả 200 câu |
+| **Nghe** | Part 1 đến Part 4, 68 câu lẻ, có lời thoại, bản dịch, nghe lại từng câu |
+| **Đọc** | Part 5 đến Part 7, 278 câu lẻ, có bản dịch và quy tắc làm nhanh |
+| **Cẩm nang** | 17 điểm ngữ pháp và mẹo từng phần, mỗi mục có nút luyện ngay |
 | **Việc hôm nay** | Đặt ngày thi, điểm mong muốn và số phút mỗi ngày; ứng dụng chia sẵn việc cần làm |
 | **Sổ câu sai** | Mọi câu làm sai tự vào sổ, hỏi lại sau 1, 3 rồi 7 ngày |
 | **Chép chính tả** | Nghe từng câu, điền từ thiếu hoặc gõ cả câu, chỉ rõ từ nghe sót |
-| **Thi thử** | Đề ngắn 27 phút, đề nửa 50 phút, luyện tốc độ Part 5 và phần Đọc, phiếu trả lời 200 câu để làm đề gốc |
+| **Thi thử** | Đề ngắn 27 phút, đề nửa 50 phút, luyện tốc độ Part 5 và phần Đọc |
+| **Đề của bạn** | Có sẵn đề PDF và audio thì nạp một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy |
+| **Nhạc êm** | Bảy bản nhạc không lời, mỗi ga một bản, tự im khi nghe bài hoặc đang thi |
 
 Mỗi câu Nghe và Đọc đều có lý do chọn đáp án đúng **và** lý do loại từng đáp án sai. Từ đã học tự quay lại sau 1, 2, 4, 8, 16 rồi 32 ngày.
 
@@ -59,7 +63,7 @@ Mỗi câu Nghe và Đọc đều có lý do chọn đáp án đúng **và** lý
 
 ## Bảy ga
 
-Mỗi ga là một cảnh 3D có người đi dạo, thuyền trôi, xe chạy, một câu ca dao và âm thanh nền riêng. Mỗi từ học xong thắp một hoa đăng ở ga đó.
+Mỗi ga là một cảnh 3D có người đi dạo, thuyền trôi, xe chạy, một câu ca dao, một bản nhạc và âm thanh nền riêng. Mỗi từ học xong thắp một hoa đăng ở ga đó.
 
 <table>
 <tr>
@@ -74,7 +78,7 @@ Mỗi ga là một cảnh 3D có người đi dạo, thuyền trôi, xe chạy, 
 </tr>
 <tr>
 <td><img src="img/nen-thienmu.webp" alt="Tháp Phước Duyên bên sông Hương"><br><sub><b>Chùa Thiên Mụ</b>, Huế</sub></td>
-<td colspan="2"><sub>Âm thanh nền tự nhỏ lại khi đọc từ, và im hẳn khi nghe bài hoặc đang thi. Tất cả được tổng hợp bằng máy tính, không phải thu tại chỗ.</sub></td>
+<td colspan="2"><sub>Nhạc và âm thanh nền tự nhỏ lại khi đọc từ, và im hẳn khi nghe bài hoặc đang thi. Nhạc viết riêng cho ứng dụng. Tất cả được tổng hợp bằng máy tính, không phải thu tại chỗ.</sub></td>
 </tr>
 </table>
 
@@ -86,11 +90,12 @@ Mỗi ga là một cảnh 3D có người đi dạo, thuyền trôi, xe chạy, 
 
 ## Lưu ý
 
-- Câu hỏi trong ứng dụng được soạn mới theo dạng đề TOEIC, không chép từ sách. Điểm quy đổi là ước tính.
+- Câu hỏi trong ứng dụng được soạn mới theo cấu trúc đề TOEIC, không chép từ sách hay đề thật. Điểm quy đổi là ước tính.
+- Đề và audio bạn tự nạp chỉ lưu trên máy của bạn, không gửi lên đâu.
 - 60 từ ở ga Hội An chưa có tệp thu sẵn nên dùng giọng đọc của máy; giọng có thể khác nhau giữa các máy.
 - Tiến độ chỉ lưu trên máy của bạn, không gửi đi đâu.
 - TOEIC là nhãn hiệu của ETS. Dự án này không liên kết với ETS.
 
 ## Nguồn mở đã dùng
 
-[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, có sửa tay), giọng đọc tạo bằng [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), phông Yeseva One, Be Vietnam Pro, Noto Sans và Mali (SIL OFL).
+[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, có sửa tay), giọng đọc tạo bằng [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), [PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache 2.0), tiếng nhạc cụ từ MuseScore General (MIT), phông Yeseva One, Be Vietnam Pro, Noto Sans và Mali (SIL OFL).
