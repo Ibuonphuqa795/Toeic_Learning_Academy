@@ -5,6 +5,7 @@
 import fs from'node:fs';
 const G=new URL('..',import.meta.url).pathname,loi=[],DEM=[0,6,25,39,30,30,16,54];
 const de=[...new Set(fs.readdirSync(G+'tools/de').map(f=>+/^de-(\d+)-/.exec(f)?.[1]).filter(Boolean))].sort((a,b)=>a-b);
+const coTep=new Set(Object.keys(JSON.parse(fs.readFileSync(G+'data/moc.json'))));
 const tach=l=>l.split('|').map(x=>x.trim()),viec=[];
 // giọng: chữ đầu là vùng, số là người thứ mấy
 const GIONG={W:{us:['af_heart','af_bella','af_sarah'],uk:['bf_emma','bf_isabella']},M:{us:['am_michael','am_fenrir','am_puck'],uk:['bm_george','bm_fable','bm_lewis']}},DAN='am_michael';
@@ -20,7 +21,8 @@ for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array
       else viec.push({ra:I,doan:[{t:q[0],v,s:.97,n:.85},...c.flatMap((x,i)=>[{t:'ABC'[i]+'.',v:v2,s:.95,n:.13},{t:x[0],v:v2,s:.96,n:.65}])]})}
     else if(p==3||p==4){const I=id(p),ten=dau[0],loai=p==4?dau[1]:'',vai=Object.fromEntries(dau.at(-1).split(/\s+/).map(x=>x.split(':'))),l=[],q=[],bg=[];
       for(const[o,x]of d){if(x[0]=='+')bg.push([o,x]);else if(x[0]=='?')q.push(hoi(o,x));else{const m=/^([WM]2?):\s*(.*)$/.exec(x);if(!m||!vai[m[1]]){loi.push(o+': không rõ ai nói');continue}const t=tach(m[2]);if(t.length!=2)loi.push(o+': thiếu nghĩa');l.push([m[1],...t])}}
-      if(q.length!=3)loi.push(`${cho}: ${q.length} câu hỏi`);const r=bangTu(bg);const x={id:I,ten,l,q};if(r.length)x.bang={ten:r[0][0],cot:r[1],dong:r.slice(2)};if(p==4)x.loai=loai;
+      if(q.length!=3)loi.push(`${cho}: ${q.length} câu hỏi`);const r=bangTu(bg);const x={id:I,ten,l,q};if(r.length)x.bang={ten:r[0][0],cot:r[1],dong:r.slice(2)};if(p==4)x.loai=loai;if(!coTep.has(I))x.v=vai;// bài chưa có tệp thu cần biết ai nói giọng nào
+     
       if(r.length!=0&&!q.some(y=>/graphic/.test(y[0])))loi.push(cho+': có bảng mà không hỏi bảng');D['p'+p].push(x);dem[p]+=3;
       // chọn người đọc, không để hai người cùng giới dùng một giọng
       const g={};let k=quay++;for(const[w,a]of Object.entries(vai)){const vung=a.slice(0,2),L=GIONG[w[0]][vung];if(!L){loi.push(cho+': vùng '+a);continue}let v=L[(k+(w[1]?1:0)+(a[2]?1:0))%L.length];if(Object.values(g).includes(v))v=L[(L.indexOf(v)+1)%L.length];g[w]=v}

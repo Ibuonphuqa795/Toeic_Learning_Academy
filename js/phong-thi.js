@@ -14,7 +14,7 @@ export function phongThi(T){
   // các bước phát của phần Nghe: lời dẫn, bài nghe, rồi từng câu hỏi được đọc lên kèm thời gian trả lời
   function buocNghe(man){const r=[];let p=0;man.forEach((m,i)=>{const B=m[0];if(B.p>4)return;if(B.p!=p){p=B.p;r.push({id:'dan-'+p,a:0,z:null,nghi:1.2,man:i})}const id=B.d.id,M=MOC[id]||[];
       if(p<3)r.push({id,a:0,z:null,nghi:5,man:i,q:B.so});else{const L=B.d.l.length,t=k=>M[k]/100;r.push({id,a:0,z:M.length?t(L*2-1)+.12:null,nghi:.5,man:i,q:B.so,ba:1});B.d.q.forEach((x,j)=>{const k=(L+1+j)*2;if(M.length>k+1)r.push({id,a:t(k)-.05,z:t(k+1)+.05,nghi:/graphic/.test(x[0])?12:8,man:i,q:B.so+j})})}});
-    r.push({id:'dan-5',a:0,z:null,nghi:1,man:man.findIndex(m=>m[0].p==4),het:1});return r}
+    r.push({id:'dan-5',a:0,z:null,nghi:1,man:man.findIndex(m=>m[0].p==5)-1,het:1});return r}
   const dai=s=>(s.z??((MOC[s.id]||[0,800]).at(-1)/100+.4))-s.a+s.nghi,conNghe=P=>P.buoc.slice(P.b).reduce((t,s)=>t+dai(s),0)-Math.max(0,P.nghi?dai(P.buoc[P.b])-Math.max(0,(P.hen-Date.now())/1000):au.currentTime-(P.buoc[P.b]?.a||0));
   const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 
@@ -24,9 +24,12 @@ export function phongThi(T){
   const danhSach=()=>`<div class="dsde">${Object.keys(DB).map(n=>{const o=so(n);return`<a href="#de-${n}" class="${o.dang?'dang':o.kq?'xong':''}"><b>Đề ${n}</b><span>${tomTat(n)}</span></a>`}).join('')}</div>`;
   function veDe(n){const o=so(n),d=o.dang,D=DB[n];
     bang(`Đề ${n}<small>200 câu, 45 phút Nghe và 75 phút Đọc</small>`,`${d?`<section class="phan"><h2>Đang làm dở<small>${d.ph=='nghe'?'phần Nghe, câu '+(d.q||1):'phần Đọc, còn '+mmss(d.con)}</small></h2><p>Đã trả lời ${[...d.tl].filter(c=>c!='-').length} câu. ${d.ph=='nghe'?'Bài nghe phát tiếp từ đúng câu đang dở.':'Đồng hồ chỉ chạy khi đang mở bài.'}</p><div class="nutnhom"><button class="nut" data-a="detiep" data-n="${n}">Làm tiếp</button><button class="nut p" data-a="debo" data-n="${n}">Bỏ bài này</button></div></section>`
-      :`<section class="phan"><h2>Thi như thật<small>gần 2 giờ</small></h2><p>Bấm một lần rồi làm một mạch: bài nghe tự phát, tự sang câu, không nghe lại được. Hết phần Nghe thì đồng hồ 75 phút phần Đọc tự chạy. Nộp bài xong mới biết đúng sai.</p><button class="nut" data-a="debat" data-n="${n}" data-k="ca">Bắt đầu thi</button><div class="nutnhom"><button class="nut p n" data-a="debat" data-n="${n}" data-k="nghe">Chỉ phần Nghe</button><button class="nut p n" data-a="debat" data-n="${n}" data-k="doc">Chỉ phần Đọc</button></div></section>`}
+      :`<section class="phan"><h2>Thi như thật<small>gần 2 giờ</small></h2><p>Bấm một lần rồi làm một mạch: bài nghe tự phát, tự sang câu, không nghe lại được. Hết phần Nghe thì đồng hồ 75 phút phần Đọc tự chạy. Nộp bài xong mới biết đúng sai.</p>${D.p3.some(x=>T.GIA.has(x.id))?`<p class="luat">Bài nghe của đề này do <b>giọng của máy</b> đọc, có đủ giọng Mỹ và Anh nếu máy đã cài. <span id="thieugiong"${T.coGiong()?' hidden':' data-cho'}></span>Giữ màn hình sáng trong lúc nghe.</p>`:''}<button class="nut" data-a="debat" data-n="${n}" data-k="ca">Bắt đầu thi</button><div class="nutnhom"><button class="nut p n" data-a="debat" data-n="${n}" data-k="nghe">Chỉ phần Nghe</button><button class="nut p n" data-a="debat" data-n="${n}" data-k="doc">Chỉ phần Đọc</button></div></section>`}
     ${o.kq?`<a class="hang" href="#xem-de-${n}"><span>Kết quả lần gần nhất<small>${tomTat(n)}, xem lại từng câu có giải thích</small></span>${ic('thi')}</a>`:''}
-    <section class="phan"><h2>Luyện từng phần</h2><p>Chọn xong biết đúng sai ngay, có dịch và lý do loại. ${o.kq?'':'Muốn đo điểm thật thì thi trước rồi hãy luyện.'}</p>${thanhPhan(n).map(([p,x,t])=>{const L=T.kho7(p),i0=L.indexOf(D['p'+p][0]),k=D['p'+p].findIndex(y=>!trangThai(p,y));return`<${p==5?`button data-a="dep5" data-n="${n}"`:`a href="#p${p}-${i0+(k<0?0:k)+1}"`} class="hang"><span>${PH[p].ten}<small>${t} câu, đúng ${x}</small></span>${ic('phat')}</${p==5?'button':'a'}>`}).join('')}</section>`,{lui:'thi'})}
+    <section class="phan"><h2>Luyện từng phần</h2><p>Chọn xong biết đúng sai ngay, có dịch và lý do loại. ${o.kq?'':'Muốn đo điểm thật thì thi trước rồi hãy luyện.'}</p>${thanhPhan(n).map(([p,x,t])=>{const L=T.kho7(p),i0=L.indexOf(D['p'+p][0]),k=D['p'+p].findIndex(y=>!trangThai(p,y));return`<${p==5?`button data-a="dep5" data-n="${n}"`:`a href="#p${p}-${i0+(k<0?0:k)+1}"`} class="hang"><span>${PH[p].ten}<small>${t} câu, đúng ${x}</small></span>${ic('phat')}</${p==5?'button':'a'}>`}).join('')}</section>`,{lui:'thi'});xetGiong()}
+
+  // danh sách giọng nạp chậm trên iPhone và iPad, nên đợi hai giây rồi mới kết luận là máy thiếu giọng
+  const xetGiong=()=>{const o=$('#thieugiong[data-cho]');if(!o)return;T.coGiong();setTimeout(()=>{if(!o.isConnected||T.coGiong())return;o.innerHTML='<b>Máy này chưa thấy giọng tiếng Anh nào</b>, hãy tải thêm trong phần cài đặt giọng đọc của máy. '},2000)};
 
   /* ---------- vào thi ---------- */
   function vao(n,kieu,d){const{bo,man}=dung(n),ph=d?d.ph:kieu=='doc'?'doc':'nghe',P={loai:'de',n,kieu,bo,man,buoc:buocNghe(man),b:0,xem:0,ph,co:new Set(d?.co||[]),con:d?.con??PHUT*60,tg:d?.tg||{},luc:Date.now(),nghi:0,hen:0};
@@ -41,7 +44,7 @@ export function phongThi(T){
     if(P.nghi&&t>=P.hen)tiepBuoc();else if(P.nghi){const n=Math.ceil((P.hen-t)/1000),x=$('#dn small');if(x&&n>1)x.textContent=`trả lời, ${n} giây`}
     if((P.dem=(P.dem||0)+1)%10==0)luu()}
   // phát một bước; hết bước thì chờ số giây trả lời rồi sang bước kế
-  function phat(){const P=V(),s=P.buoc[P.b];if(!s)return sangDoc();P.nghi=0;P.loi=0;napAu(s.id);khoang(s.a,s.z);au.play().catch(()=>{const P2=V();if(P2==P&&au.paused)P.can=1,thanhNghe()});thanhNghe();const k=P.buoc.slice(P.b+1).find(x=>x.id!=s.id);if(k)fetch('audio/'+k.id+'.mp3').catch(()=>{})}
+  function phat(){const P=V(),s=P.buoc[P.b];if(!s)return sangDoc();P.nghi=0;P.loi=0;napAu(s.id);khoang(s.a,s.z);au.play().catch(()=>{const P2=V();if(P2==P&&au.paused)P.can=1,thanhNghe()});thanhNghe();const k=P.buoc.slice(P.b+1).find(x=>x.id!=s.id);if(k&&!T.GIA.has(k.id))fetch('audio/'+k.id+'.mp3').catch(()=>{})}
   function xongBuoc(){const P=V();if(P?.loai!='de'||P.ph!='nghe'||P.nghi)return;const s=P.buoc[P.b];P.nghi=1;P.hen=Date.now()+s.nghi*1000;thanhNghe()}
   // màn hình chỉ tự sang theo audio khi đang ở đúng câu vừa nghe; đang tự xem câu khác thì để yên, phím tắt vẫn ghi đúng câu trên màn hình
   function tiepBuoc(){const P=V(),cu=P.buoc[P.b];P.nghi=0;P.b++;const s=P.buoc[P.b];if(!s)return sangDoc();const theo=s.man!=cu.man&&P.xem==cu.man;if(theo)P.xem=s.man;phat();if(theo)ve()}
@@ -54,7 +57,7 @@ export function phongThi(T){
 
   /* ---------- màn hình làm bài ---------- */
   const thanhNghe=()=>{const P=V(),o=$('#dn');if(!o||P?.loai!='de')return;const s=P.buoc[P.b],xa=s&&s.man!=P.xem,cau=!s?'':s.het?'Hết phần Nghe':s.q?(s.ba?`câu ${s.q} đến ${s.q+2}`:`câu ${s.q}`):'lời hướng dẫn';
-    o.innerHTML=P.loi||P.can?`<span>${P.loi?'Chưa tải được bài nghe. Kiểm tra mạng rồi bấm phát lại.':'Bấm để phát bài nghe'}</span><button class="nut n" data-a="dephat">${ic('phat')}Phát</button>`:`<i class="song${P.nghi?' im':''}" aria-hidden="true"><b></b><b></b><b></b></i><span>${s?.het?cau:P.nghi?s?.q?`Trả lời ${cau}`:'Sắp vào câu đầu tiên':`Đang nghe ${cau}`}<small>${P.nghi?'':s?.q?'chỉ phát một lần':''}</small></span>${xa?`<button class="nut p n" data-a="deve">Về câu đang nghe</button>`:!s?.q&&!s?.het?'<button class="nut p n" data-a="dequa">Bỏ qua hướng dẫn</button>':''}`};
+    o.innerHTML=P.loi||P.can?`<span>${P.loi?au.mayDoc?'Giọng đọc của máy bị ngắt. Bấm phát lại.':'Chưa tải được bài nghe. Kiểm tra mạng rồi bấm phát lại.':'Bấm để phát bài nghe'}</span><button class="nut n" data-a="dephat">${ic('phat')}Phát</button>`:`<i class="song${P.nghi?' im':''}" aria-hidden="true"><b></b><b></b><b></b></i><span>${s?.het?cau:P.nghi?s?.q?`Trả lời ${cau}`:'Sắp vào câu đầu tiên':`Đang nghe ${cau}`}<small>${P.nghi?'':s?.q?'chỉ phát một lần':''}</small></span>${xa?`<button class="nut p n" data-a="deve">Về câu đang nghe</button>`:!s?.q&&!s?.het?'<button class="nut p n" data-a="dequa">Bỏ qua hướng dẫn</button>':''}`};
   const cau5=B=>`<div class="ch"><p class="cau" lang="en"><b class="soc">${B.so}.</b> ${e(B.d.cau).replace('___','<span class="trong">&nbsp;</span>')}</p>${nutChon(B,0)}</div>`;
   const daLam=P=>P.bo.reduce((s,B)=>s+B.qs.filter(q=>q.c!=null).length,0);
   function ve(){const P=V(),moPhieu=$('#phieuthi')?.hidden===false,M=P.man[P.xem],B=M[0],a=B.so,z=M.at(-1).so+M.at(-1).qs.length-1,nghe=P.ph=='nghe',lo=nghe?0:P.dau5,hi=nghe?P.dau5-1:P.man.length-1,co=M.some(b=>P.co.has(b.so));
@@ -88,7 +91,7 @@ export function phongThi(T){
       deman:n=>toiMan(V().xem+ +n.dataset.d),dedi:n=>{phieu(false);toiMan(+n.dataset.m)},deve:()=>{const P=V();toiMan(P.buoc[P.b].man)},dequa:()=>{const P=V();if(P.buoc[P.b].q)return;tiepBuoc()},dephat:()=>{const P=V();P.can=P.loi=0;au.load();phat()},
       deco:()=>{const P=V(),M=P.man[P.xem],b=M.some(x=>P.co.has(x.so));for(const x of M)b?P.co.delete(x.so):P.co.add(x.so);$('.nut.co')?.setAttribute('aria-pressed',!b);luu()},dephieu:()=>phieu(),
       denop:n=>{const P=V(),t=(P.kieu=='doc'?100:200)-P.bo.reduce((s,B)=>s+(P.kieu=='doc'&&B.p<5?0:B.qs.filter(q=>q.c!=null).length),0);if(hoiLai(n,t?`Còn ${t} câu trống, bấm lần nữa để nộp`:'Bấm lần nữa để nộp'))nop()},delai:n=>lai(+n.dataset.k),debang:()=>{const P=V();au.pause();xemDe(P.n)}};
-  return{HD,luu,veDe,danhSach,xemDe,tomTat,chon,
+  return{HD,luu,DAU,veDe,danhSach,xemDe,tomTat,chon,
     roi(){const P=V();if(P?.loai!='de')return;luu();clearInterval(vao.h);au.pause();amCanh.cam(false);bao(`Đã giữ bài làm. Mở lại đề ${P.n} để làm tiếp.`)},
     dangLam:()=>V()?.loai=='de',daThi:n=>!!K.kho.d.de[n]?.kq,
     phim(ev){const P=V();if(P?.loai!='de')return false;const k=ev.key.toLowerCase(),i='1234'.indexOf(k)>=0?+k-1:k.length==1?'abcd'.indexOf(k):-1,M=P.man[P.xem];

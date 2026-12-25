@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Đề thi 4, thêm 200 câu mới**: đủ Part 1 đến Part 7, có dịch và lý do cho từng đáp án, làm được ngay trong ứng dụng.
+- **Bài nghe bằng giọng của máy**: đề mới được đọc bằng giọng Anh, Mỹ có sẵn trên máy, vẫn dừng, tua, nghe lại từng câu như thường.
+
+**Từ bản 1.4.0**
+
 - **840 từ vựng, gấp đôi trước**: thêm 28 chủ đề mở rộng như thời tiết, bếp núc, tả ảnh Part 1, pháp luật, y tế, nhà máy. Tiến độ cũ giữ nguyên.
 - **Chạm từ để tra**: chấm bài xong, chạm từ có gạch chấm trong bài đọc hay lời thoại để xem nghĩa và đưa vào lịch ôn.
 - **Cụm đồng nghĩa**: 120 cặp hay đổi cách nói ở Part 7, câu sai được hỏi lại.

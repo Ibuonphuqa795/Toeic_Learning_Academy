@@ -5,6 +5,7 @@ import {sanKhau} from './san-khau.js';
 import {THU} from './la-thu.js';
 import {keHoach,ngaySo,soCau,choTrong} from './ke-hoach.js';
 import {phongThi,hoanVi} from './phong-thi.js';
+import {GIA,MayNghe,dangKy,coGiong} from './may-doc.js';
 import {deDrive} from './de-drive.js';
 import {luyenThem} from './luyen-them.js';
 const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
@@ -38,7 +39,7 @@ const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','T�
 
 /* ---------- trạng thái ---------- */
 const MB=74;// dung lượng tải hết, tools/tep.mjs tự ghi
-const SODE=[1,2,3];// các đề 200 câu trong data/de-<số>.json
+const SODE=[1,2,3,4];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
 const thuoc=b=>day(15).filter(i=>K.daHoc(b,i)).length,LOI=28,// 28 chủ đề đầu là từ chính, mỗi ga 4 chủ đề. Ga 1 là Hội An (chủ đề 25 đến 28, thêm sau nên giữ nguyên mã cũ để không mất tiến độ)
@@ -187,7 +188,7 @@ const haiCot=B=>B.p>5||B.xong&&B.p>2&&B.p<5,cuonCu=()=>[$('.than'),...$$('.cot')
 const dongLoa=(id,k,c)=>`<button class="loa t" data-a="doan" data-id="${e(id)}" data-k="${k}" data-c="${e(c)}" aria-label="Nghe lại câu này">${ic('loa')}</button>`;
 const baiDoc=(b,dich,f)=>`<article class="bai" lang="en">${b.tieu?`<h3>${e(b.tieu)}</h3>`:''}${b.dau?`<dl>${b.dau.map(([a,c])=>`<dt>${e(a)}</dt><dd>${e(c)}</dd>`).join('')}</dl>`:''}${bangSo(b.bang)}${(b.doan||[]).map(([en,vi])=>`<p>${dich?LT.gach(f(en)):f(en)}${dich?`<span class="dich" lang="vi">${e(vi)}</span>`:''}</p>`).join('')}</article>`;
 // máy phát bài nghe
-const au=new Audio();au.preload='auto';let auId='',thiNghe=false;
+const au=new MayNghe();let auId='',thiNghe=false;
 // tệp của đề 200 câu có thêm lời dẫn ở đầu và câu hỏi đọc ở cuối, khi luyện chỉ nghe đoạn giữa
 let doan=null,hDoan=0;const DAI={};
 const tua=t=>{if(au.readyState)au.currentTime=t;else au.addEventListener('loadedmetadata',()=>{au.currentTime=t},{once:true})};
@@ -197,8 +198,16 @@ const canhDoan=()=>{clearTimeout(hDoan);if(!doan||doan.z==null||au.paused)return
 const phatAu=()=>{dung();if(doan&&(au.currentTime<doan.a-.2||doan.z!=null&&au.currentTime>=doan.z-.1))tua(doan.a);au.play().catch(()=>{const n=$('.may .pl');if(n){n.hidden=false}const t=$('#tt');if(t)t.textContent='Bấm nút để nghe'})};
 au.addEventListener('timeupdate',()=>{const v=$('.may .vach i');if(v&&au.duration){const a=doan?.a||0,z=doan?.z??au.duration;v.style.width=Math.min(100,Math.max(0,(au.currentTime-a)/(z-a)*100))+'%'}});
 for(const s of['play','pause','ended'])au.addEventListener(s,()=>{amCanh.cam(!au.paused&&!au.ended||V?.loai=='thi'||V?.loai=='de');const n=$('.may .pl');if(n)n.innerHTML=ic(au.paused?'phat':'dung');const t=$('#tt');if(t){t.textContent=s=='ended'?'Đã phát xong':au.paused?'Tạm dừng':'Đang phát';if(s=='play')n.hidden=true}});
-au.addEventListener('error',()=>{if(!auId||V?.loai=='de')return;const t=$('.may');if(t&&au.error)bao('Không tải được tệp nghe. Kiểm tra mạng rồi mở lại câu này.')});
+au.addEventListener('error',()=>{if(!auId||V?.loai=='de')return;const t=$('.may');if(t&&au.error)bao(au.mayDoc?'Giọng đọc của máy bị ngắt. Bấm nút phát để nghe tiếp.':'Không tải được tệp nghe. Kiểm tra mạng rồi mở lại câu này.')});
 const imAu=()=>{au.pause();dung()};
+
+// bài nghe chưa có tệp thu: xếp lời theo đúng thứ tự phòng thi (lời dẫn, bài, câu hỏi) để giọng của máy đọc
+const G8=['W:us','M:uk','M:us','W:uk','W:us2','M:uk2','M:us2','W:uk2'];
+function docMay(p,x){const n=+x.id.split('-')[1]%1000,so=PT.DAU[p]+(p>2?(n-1)*3:n-1),d=[];
+  if(p==1)x.o.forEach((o,i)=>d.push({t:CC[i]+'.',v:G8[n%4],n:.15,k:i*2},{t:o[0],v:G8[n%4],n:.75,k:i*2+1}));
+  else if(p==2){const v=G8[(n+3)%4];d.push({t:x.q[0],v:G8[n%4],n:.85,k:0});x.o.forEach((o,i)=>d.push({t:CC[i]+'.',v,n:.13,k:i*2+1},{t:o[0],v,n:.65,k:i*2+2}))}
+  else{const L=x.l.length;d.push({t:`Questions ${so} through ${so+2} refer to the following ${p==3?'conversation'+(Object.keys(x.v||{}).length>2?' with three speakers':''):x.loai}${x.bang?' and graphic':''}.`,v:'M:us',n:.6,k:L});x.l.forEach((l,i)=>d.push({t:l[1],v:l[0][0]+':'+(x.v?.[l[0]]||'us')+(l[0][1]||''),n:p==3?.32:.42,k:i}));x.q.forEach((q,j)=>d.push({t:`Number ${so+j}. ${q[0]}`,v:'M:us',n:.2,k:L+1+j}))}
+  dangKy(x.id,d,MOC)}
 
 /* ---------- mục lục Nghe, Đọc ---------- */
 const trangThai=(p,d)=>{const n=p==1||p==2||p==5?[d.id]:d.q.map((_,j)=>d.id+'.'+j),a=n.map(k=>K.kho.d.cau[k]).filter(Boolean);return a.length<n.length?'':a.every(x=>x.d)?'d':a.some(x=>x.d)?'l':'s'};
@@ -319,7 +328,7 @@ async function docCham(x,nut){dung();imChep();const m=MOC[x[0]];if(!m)return pha
   if(!acMo){acMo=true;ac.muted=true;ac.src='audio/'+x[0]+'.mp3';ac.play().catch(()=>{})}
   try{if(chepId!=x[0]){const r=await fetch('audio/'+x[0]+'.mp3');if(!r.ok)throw 0;const b=await r.blob();if(chepUrl)URL.revokeObjectURL(chepUrl);chepUrl=URL.createObjectURL(b);chepId=x[0];ac.pause();ac.muted=false;ac.src=chepUrl;await new Promise((a,z)=>{ac.onloadedmetadata=a;ac.onerror=z})}ac.preservesPitch=true;ac.currentTime=Math.max(0,m[x[1]*2]/100-.02);ac.playbackRate=.72;dungLuc=m[x[1]*2+1]/100+.08;noi(true);nut?.classList.add('keu');await ac.play()}catch(q){chepId='';noi(false);phat(x[0],x[1],x[2])}}
 const docCau=async(x,nut)=>{imChep();$$('.keu').forEach(n=>n.classList.remove('keu'));nut?.classList.add('keu');await phat(x[0],x[1],x[2]);nut?.classList.remove('keu')};
-function moChep(){const D=K.kho.d.chep,hop=x=>{const n=x[2].split(' ').length;return MOC[x[0]]&&n>=4&&n<=15&&!/\d/.test(x[2])},xep=L=>tron(L.filter(hop)).sort((a,b)=>(D[a[0]+'.'+a[1]]||0)-(D[b[0]+'.'+b[1]]||0));
+function moChep(){const D=K.kho.d.chep,hop=x=>{const n=x[2].split(' ').length;return MOC[x[0]]&&!GIA.has(x[0])&&n>=4&&n<=15&&!/\d/.test(x[2])},xep=L=>tron(L.filter(hop)).sort((a,b)=>(D[a[0]+'.'+a[1]]||0)-(D[b[0]+'.'+b[1]]||0));
   const ng=xep([...khoMo(2).map(d=>[d.id,0,...d.q]),...[...khoMo(3),...khoMo(4)].flatMap(d=>d.l.map((l,i)=>[d.id,i,l[1],l[2]]))]),tu=xep(TU.flatMap(t=>t.w.map((x,i)=>K.daHoc(t.id,i)?['t'+t.id,i*4+3,x[6],x[7]]:null).filter(Boolean)));
   const b=tu.slice(0,2);V={loai:'chep',ds:tron([...ng.slice(0,5-b.length),...b]),n:0,dung:0,tong:0,kq:null};veChep();docCau(V.ds[0],$('.loa'))}
 function veChep(){const P=V,x=P.ds[P.n],ca=K.kho.d.cd.chep==1,pc=Math.round(P.n/P.ds.length*100);if(P.lo?.x!=x)P.lo={x,o:choTrong(x[2])};const tu=x[2].split(/\s+/).filter(Boolean),k=P.kq,dau=t=>t.match(/^([^A-Za-z]*)(.*?)([^A-Za-z]*)$/);
@@ -380,7 +389,7 @@ const HD={
   giong:n=>{K.kho.d.cd.giong=+n.dataset.i;K.luu();$$('[data-a=giong]').forEach(x=>x.setAttribute('aria-pressed',x==n))},
   chepma:async()=>{const t=$('#ma').textContent;try{await navigator.clipboard.writeText(t);bao('Đã chép mã. Dán vào tin nhắn hoặc ghi chú để giữ.')}catch(x){const r=document.createRange();r.selectNodeContents($('#ma'));const s=getSelection();s.removeAllRanges();s.addRange(r);bao('Trình duyệt không cho chép tự động. Mã đã được bôi đen, hãy chép bằng tay.')}},
   napma:async n=>{const v=$('#nap').value;if(!v.trim())return bao('Dán mã vào khung trước đã.');if(n.dataset.x!='1'){n.dataset.x='1';n.textContent='Bấm lần nữa để thay';return}try{await K.napMa(v);xem=gaDang();await veHanh();canh(xem);bao('Đã nạp tiến độ')}catch(x){bao('Mã không đọc được. Kiểm tra lại đã chép đủ chưa.')}}};
-PT=phongThi({$,$$,e,ic,K,MOC,DB,PH,au,napAu,khoang,amCanh,bang,bao,taoBo,noiDung,nutChon,haiCot,cuonCu,cuonLai,dungCau,idCau,quy,QL,QR,trangThai,kho7,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()},loiThuong:()=>LOITHUONG});Object.assign(HD,PT.HD);
+PT=phongThi({GIA,coGiong,$,$$,e,ic,K,MOC,DB,PH,au,napAu,khoang,amCanh,bang,bao,taoBo,noiDung,nutChon,haiCot,cuonCu,cuonLai,dungCau,idCau,quy,QL,QR,trangThai,kho7,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()},loiThuong:()=>LOITHUONG});Object.assign(HD,PT.HD);
 DD=deDrive({$,$$,e,ic,K,DR,dr,amCanh,bang,bao,quy,QL,QR,imAu,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,DD.HD);
 LT=luyenThem({$,$$,e,ic,K,bang,bao,tron,day,w,loaT,giong,nutSao,loaiVi,tieng,phat,TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,LT.HD);
 document.addEventListener('click',ev=>{const n=ev.target.closest('[data-a]');if(n&&!n.disabled){if(n.closest('summary'))ev.preventDefault();HD[n.dataset.a]?.(n)}});
@@ -410,7 +419,7 @@ document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,se
 
 addEventListener('pagehide',()=>{PT.luu();DD.luu()});if(!APP)addEventListener('beforeunload',ev=>{if(V?.loai=='thi')ev.preventDefault()});else if(/Mac/.test(navigator.platform))document.documentElement.classList.add('macapp');
 (async()=>{try{const lay=async f=>{const r=await fetch('data/'+f+'.json');if(!r.ok)throw Error(f);return r.json()};const[a,b,c,d]=await Promise.all(['tu','nghe','doc','moc'].map(lay)),de=await Promise.all(SODE.map(n=>lay('de-'+n)));TU=a;NG=b;DO=c;Object.assign(MOC,d);
-  de.forEach((D,i)=>{DB[SODE[i]]=D;for(let p=1;p<8;p++)for(const x of D['p'+p]){x.de=SODE[i];kho7(p).push(x);if(p==3||p==4)DAI[x.id]=x.l.length}})}
+  de.forEach((D,i)=>{DB[SODE[i]]=D;for(let p=1;p<8;p++)for(const x of D['p'+p]){x.de=SODE[i];kho7(p).push(x);if(p==3||p==4)DAI[x.id]=x.l.length;if(p<5&&!MOC[x.id])docMay(p,x)}})}
   catch(x){$('.cho h1').textContent='Tàu chưa vào ga được';$('#cho').textContent='Không tải được dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.';return}
   {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,nhac:c.nh??2,toNhac:(c.ton??50)/100})}amCanh.doi=()=>{const o=$('#baihat');if(o)o.textContent=amCanh.baiNhac};window.__am=()=>amCanh.tinh;window.__sk=()=>sk?.so_;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
   xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);veCai();duong()})();
