@@ -25,6 +25,7 @@ node tools/tep.mjs
 | Đường dẫn | Vai trò |
 |---|---|
 | `js/app.js` | Giao diện và các dạng bài |
+| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này |
 | `js/kho.js` | Lưu tiến độ, lịch ôn, mã chuyển máy |
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |

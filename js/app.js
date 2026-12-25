@@ -2,6 +2,7 @@ import * as K from './kho.js';
 import {MOC,moKhoa,phat,dung,tieng,noi,napTruoc} from './am.js';
 import {amCanh} from './am-canh.js';
 import {sanKhau} from './san-khau.js';
+import {THU} from './la-thu.js';
 const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
 const E={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'},e=s=>String(s??'').replace(/[&<>"']/g,c=>E[c]);
 const tron=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -73,11 +74,23 @@ async function taiHet(n){if(n.dataset.x)return;n.dataset.x=1;try{const t=await(a
 function veGa(){const g=xem,G=GA[g],b=baiKe(g),n=thuocGa(g),h=K.denHan().length,ch=K.chuoi(),toa=b?K.kho.d.bai[b]?.toa||0:0;
   document.body.classList.remove('ban');sk?.ban(false);amCanh.ban(false);m.className='';
   m.innerHTML=`<section class="ga"><div class="tua"><p>Ga ${g+1}, ${G.noi}</p><h1${G.ten.length>12?' class="dai"':''}>${G.ten}</h1><p class="ca">${G.ca.map(c=>`<span>${c}</span>`).join('')}</p><p class="ke">${G.ke}</p></div>
-  <div class="duoi"><div class="ve"><div><small>Vé của Diễm Quỳnh${ch>1?`, đã học ${ch} ngày liền`:''}</small>
+  <div class="duoi"><div class="hangve"><div class="ve"><div><small>Vé của Diễm Quỳnh${ch>1?`, đã học ${ch} ngày liền`:''}</small>
    ${b?`<h2>${e(TU[b-1].vi)}</h2>${lo(b,toa)}<a class="nut" href="#hoc-${b}">${toa?`Học tiếp toa ${toa+1}`:'Lên tàu, học 5 từ'}</a>`:`<h2>Đã thắp đủ ${n} hoa đăng ở ga này</h2><a class="nut" href="#tu">Chọn chủ đề khác</a>`}</div>
-   <div><div><span class="so">${h}</span><small>từ cần ôn hôm nay</small></div>${h?'<a class="nut p n" href="#on">Ôn ngay</a>':'<a class="nut p n" href="#hanh-trinh">Hành trình</a>'}</div></div>
+   <div><div><span class="so">${h}</span><small>từ cần ôn hôm nay</small></div>${h?'<a class="nut p n" href="#on">Ôn ngay</a>':'<a class="nut p n" href="#hanh-trinh">Hành trình</a>'}</div></div>${loiThu()}</div>
   <div class="tuyen" role="group" aria-label="Bảy ga từ Hội An đến Huế">${GA.map((x,i)=>{const t=thuocGa(i);return`<button class="g${t>=60?' q':''}" data-a="ga" data-i="${i}"${i==g?' aria-current="true"':''} aria-label="Ga ${i+1}, ${x.ten}, ${t} trên 60 từ">${x.ten}<small>${t}/60 hoa đăng</small></button>`}).join('')}</div></div></section>`}
 const lo=(b,toa)=>`<div class="lo" role="img" aria-label="Đã thuộc ${thuoc(b)} trên 15 từ">${day(15).map(i=>`<i class="${K.daHoc(b,i)?'r':toa!=null&&Math.floor(i/5)==toa?'n':''}"></i>`).join('')}</div>`;
+
+/* ---------- thư ---------- */
+const TIM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C5.400 15.600 3 12.300 3 8.900 3 6.200 5.100 4.200 7.600 4.200c1.800 0 3.400 1 4.400 2.700 1-1.700 2.600-2.700 4.400-2.700C18.900 4.200 21 6.200 21 8.900c0 3.400-2.400 6.700-9 11.400z"/></svg>',
+ PHONGBI=`<span class="bi-sau"></span><span class="bi-giay"></span><span class="bi-truoc"></span><span class="bi-nap"></span><span class="bi-dau">${TIM}</span>`;
+const loiThu=()=>{const d=K.kho.d.cd.thu;return`<a class="lathu${d?'':' moi'}" href="#thu"><span class="bi nho" aria-hidden="true">${PHONGBI}</span><span>${d?'Thư của anh':'Có thư cho em'}<small>${d?'đọc lại khi nào nản nhé':'chạm để mở'}</small></span></a>`};
+const toHong=s=>e(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+function veThu(mo){document.body.classList.add('ban');sk?.ban(true);amCanh.ban(false);m.className='';const c=K.kho.d.cd,n=tongThuoc();
+  if(!mo&&!c.thu){m.innerHTML=`<section class="thu dong"><h1>Có một lá thư cho em</h1><button class="bi" data-a="mothu" aria-label="Mở thư">${PHONGBI}</button><p>Chạm vào phong bì để mở</p></section>`;return}
+  const h=K.denHan().length,b=baiKe(),doan=THU.doan.map(d=>{const o=typeof d=='string'?{chu:d}:d,t=toHong(o.chu.replace('{hoadang}',THU.hoaDang(n)));return`${o.anh?`<figure><img src="img/nen-hoian.webp" alt="Hoa đăng trôi trên sông Hoài"><figcaption>${e(THU.duoiAnh)}</figcaption></figure>`:''}<p${/^<b>.*<\/b>$/.test(t)?' class="to"':''}>${t}</p>`}).join('');
+  m.innerHTML=`<section class="thu" tabindex="-1"><article class="giay"><div class="tem" aria-hidden="true"><img src="img/nen-truongtien.webp" alt=""><i>Hội An<br>Đà Nẵng<br>Huế</i></div><h1>${e(THU.chao)}</h1>${doan}<p class="ky">${e(THU.ky[0])}<span>${e(THU.ky[1])}${TIM}</span></p>${THU.taiBut.map((t,i)=>`<p class="tb"><b>Tái bút${i?' lần nữa':''}:</b> ${e(t)}</p>`).join('')}</article>
+  <div class="thunut"><a class="nut" href="${h?'#on':b?'#hoc-'+b:'#tu'}">${THU.nutHoc}</a><a class="nut p" href="#ga">${THU.nutGap}</a></div></section>`;$('.thu').focus({preventScroll:true})}
+function moThu(n){if(n.classList.contains('mo'))return;n.classList.add('mo');n.parentNode.classList.add('mo');tieng.xong();setTimeout(()=>{if(!n.isConnected)return;K.kho.d.cd.thu=1;K.luu();veThu(1);sk?.vui()},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1250)}
 
 /* ---------- danh sách từ vựng ---------- */
 function veTu(){const h=K.denHan().length;bang('Từ vựng',`<div class="haio"><a class="o" href="#on"><b>${h}</b>từ cần ôn hôm nay</a><a class="o v" href="#so"><b>${tongThuoc()}/${TONG()}</b>từ đã thuộc, mở sổ từ</a></div>
@@ -203,7 +216,7 @@ function hetThi(){const P=V;clearInterval(gio);setTimeout(()=>{if(V?.loai!='thi'
   K.kho.d.thi.push({t:Date.now(),lc,rc,dl,tl,dr,tr,ten:'Đề ngắn'});K.luu();P.loai='kq';P.r={lc,rc,ph:day(7).map(i=>[i+1,...dem(p=>p==i+1)])};sk?.vui();tieng.xong();veKQ()}
 function veKQ(){const P=V,r=P.r,yeu=[...r.ph].sort((a,b)=>a[1]/a[2]-b[1]/b[2])[0],sai=P.bo.map((b,i)=>[b,i]).filter(([b])=>b.qs.some(q=>!dungCau(q)));
   const lo5={};P.bo.filter(b=>b.p==5&&!dungCau(b.qs[0])).forEach(b=>lo5[b.d.loai]=(lo5[b.d.loai]||0)+1);const l5=Object.entries(lo5).sort((a,b)=>b[1]-a[1]);
-  bang('Kết quả đề ngắn',`<div class="diem"><div>Tổng ước tính<b>${r.lc+r.rc}</b></div><div>Nghe<b>${r.lc}</b></div><div>Đọc<b>${r.rc}</b></div></div><p class="mo">Quy từ tỉ lệ đúng của ${P.bo.reduce((s,b)=>s+b.qs.length,0)} câu nên có thể lệch nhiều. Dùng để so các lần thi với nhau, không thay điểm thật.</p>
+  bang('Kết quả đề ngắn',`<div class="diem"><div>Tổng ước tính<b>${r.lc+r.rc}</b></div><div>Nghe<b>${r.lc}</b></div><div>Đọc<b>${r.rc}</b></div></div><p class="mo">Quy từ tỉ lệ đúng của ${P.bo.reduce((s,b)=>s+b.qs.length,0)} câu nên có thể lệch nhiều. Dùng để so các lần thi với nhau, không thay điểm thật.</p><a class="loithuong" href="#thu">${TIM}<span>Điểm nào thì anh cũng thương em. <u>Đọc thư của anh</u></span></a>
   <h3>Đúng theo từng phần</h3><div class="thanh">${r.ph.map(([p,d,t])=>`<span>Part ${p}</span><i><u style="width:${d/t*100}%"></u></i><span>${d}/${t}</span>`).join('')}</div>
   <p class="luat"><b>Nên luyện trước:</b> ${PH[yeu[0]].ten}. ${PH[yeu[0]].luat}${l5.length?`<br><b>Ngữ pháp hay sai:</b> ${l5.map(([a,b])=>`${e(a)} (${b} câu)`).join(', ')}.`:''}</p>
   ${sai.length?`<h3>Xem lại ${sai.length} bài có câu sai</h3><div class="so10">${sai.map(([b,i])=>`<button class="s" data-a="lai" data-i="${i}" aria-label="Xem lại bài ${i+1}, Part ${b.p}">P${b.p}</button>`).join('')}</div>`:'<h3>Không sai câu nào.</h3>'}`,{lui:'thi',chan:'<div class="chan hai"><a class="nut" href="#ga">Về ga</a><a class="nut p" href="#thi">Thi lại sau</a></div>'})}
@@ -244,10 +257,10 @@ const di=h=>{if(location.hash=='#'+h)duong();else location.hash=h};
 function duong(){const r=(location.hash.slice(1)||'ga'),P=V;if(P?.loai=='thi'&&!r.startsWith('thi-dang')){clearInterval(gio);thiNghe=false}imAu();V=null;let x;const goc=/^(hoc|on)/.test(r)?'tu':/^p[1-4]-/.test(r)?'nghe':/^p[5-7]/.test(r)?'doc':/^(phong|thi)/.test(r)?'thi':r;nav(goc);$('#cai').hidden=true;$('#amnut').setAttribute('aria-expanded',false);amCanh.cam(r=='phong-thi'&&K.kho.d.drive?.pha=='nghe');
   if(x=r.match(/^hoc-(\d+)$/)){const b=+x[1];if(b>=1&&b<=TU.length){xem=gaCua(b);return hocBai(b)}}
   if(x=r.match(/^p([1-467])-(\d+)$/))return moBai(+x[1],x[2]-1);
-  {const g={nghe:3,doc:4,thi:6,'phong-thi':6,so:5,'hanh-trinh':5}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
-  ({tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh}[r]||(()=>{nav('ga');canh(xem);veGa()}))()}
+  {const g={nghe:3,doc:4,thi:6,'phong-thi':6,so:5,'hanh-trinh':5,thu:0}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
+  ({tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh,thu:()=>veThu()}[r]||(()=>{nav('ga');canh(xem);veGa()}))()}
 const HD={
-  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},cai:()=>{const c=$('#cai'),m=c.hidden;c.hidden=!m;$('#amnut').setAttribute('aria-expanded',m);if(m){veCai();c.focus({preventScroll:true})}},
+  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},mothu:moThu,cai:()=>{const c=$('#cai'),m=c.hidden;c.hidden=!m;$('#amnut').setAttribute('aria-expanded',m);if(m){veCai();c.focus({preventScroll:true})}},
   batam:()=>{const c=K.kho.d.cd;c.am=c.am===0?1:0;K.luu();amCanh.dat({bat:c.am});veCai()},batdan:()=>{const c=K.kho.d.cd;c.dan=c.dan===0?1:0;K.luu();amCanh.dat({dan:c.dan});veCai()},hinh:n=>{K.kho.d.cd.hinh=+n.dataset.i;K.luu();location.reload()},taihet:taiHet,
   doc:n=>doc(+n.dataset.b,+n.dataset.i,+n.dataset.k,n),doan:async n=>{au.pause();$$('.keu').forEach(x=>x.classList.remove('keu'));n.classList.add('keu');await phat(n.dataset.id,+n.dataset.k,n.dataset.c);n.classList.remove('keu')},
   sao:n=>{const s=K.sao(+n.dataset.b,+n.dataset.i);n.setAttribute('aria-pressed',s);bao(s?'Đã đánh dấu, xem lại trong Sổ từ':'Đã bỏ đánh dấu')},

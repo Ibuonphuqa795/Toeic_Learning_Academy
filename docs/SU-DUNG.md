@@ -28,6 +28,7 @@
 - **Vé** cho biết chủ đề đang học, toa đang dở và số từ cần ôn.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
 - **Hoa đăng** là số từ đã học. Mỗi ga có 4 chủ đề, 60 từ.
+- **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 

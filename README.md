@@ -86,4 +86,4 @@ Mỗi ga là một cảnh 3D có người đi dạo, thuyền trôi, xe chạy, 
 
 ## Nguồn mở đã dùng
 
-[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, có sửa tay), giọng đọc tạo bằng [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), phông Yeseva One, Be Vietnam Pro và Noto Sans (SIL OFL).
+[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, có sửa tay), giọng đọc tạo bằng [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), phông Yeseva One, Be Vietnam Pro, Noto Sans và Mali (SIL OFL).

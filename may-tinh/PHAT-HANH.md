@@ -1,4 +1,6 @@
-Bản đầu tiên cho Mac và Windows: bảy cảnh 3D từ Hội An đến Huế, 420 từ vựng, 168 câu luyện tập có giải thích, thi thử, và học được khi không có mạng.
+**Mới trong bản này:** có một lá thư trên tàu. Chạm vào phong bì hồng ở màn hình ga để mở. Màn hình ga cũng gọn hơn trên điện thoại nhỏ.
+
+Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 420 từ vựng, 168 câu luyện tập có giải thích, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 
