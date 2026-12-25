@@ -1,12 +1,12 @@
 # Đề 6, phần Nghe. Tự soạn theo cấu trúc đề TOEIC.
 @1 1-1 B
-A woman is removing a binder from a shelf.|Người phụ nữ đang lấy bìa hồ sơ khỏi kệ.|Bìa hồ sơ ở kệ phía sau, cô không chạm vào.
+A woman is removing a binder from the bottom shelf.|Người phụ nữ đang lấy bìa hồ sơ khỏi kệ dưới cùng.|Bìa hồ sơ ở kệ phía sau, cô không chạm vào.
 A woman is placing a sheet of paper on a machine.|Người phụ nữ đang đặt tờ giấy lên máy.|Đúng: tay cô đặt tờ giấy trên mặt kính máy photo.
 Some papers have been scattered on the floor.|Giấy tờ bị vương vãi trên sàn.|Sàn sạch, chỉ có một tờ giấy trên máy.
 A woman is closing a window.|Người phụ nữ đang đóng cửa sổ.|Cửa sổ ở phía sau, tay cô giữ nắp máy.
 @1 2-1 C
 A man is taking off his helmet.|Người đàn ông đang tháo mũ bảo hộ.|Mũ vẫn ở trên đầu, hai tay anh cầm bản vẽ.
-A man is rolling up a carpet.|Người đàn ông đang cuộn tấm thảm.|Thứ anh cầm là bản vẽ, không phải thảm.
+A man is rolling up a carpet on the floor.|Người đàn ông đang cuộn tấm thảm trên sàn.|Thứ anh cầm là bản vẽ, không phải thảm.
 A man is standing at a construction site.|Người đàn ông đang đứng ở công trường.|Đúng: phía sau là tòa nhà đang xây và cần cẩu.
 A man is operating a crane.|Người đàn ông đang lái cần cẩu.|Cần cẩu ở xa phía sau, anh đứng dưới đất.
 @1 2-6 D
@@ -15,7 +15,7 @@ All of the musicians are standing.|Tất cả nhạc công đều đang đứng.
 Some birds are being fed by a child.|Mấy con chim đang được một đứa trẻ cho ăn.|Có chim ở phía xa nhưng không ai cho ăn.
 An instrument case has been left open on the ground.|Một hộp đàn được để mở trên mặt đất.|Đúng: hộp đàn màu đen mở nắp ở phía trước.
 @1 3-2 B
-A man is climbing through a window.|Người đàn ông đang trèo qua cửa sổ.|Anh đứng trên thang bên ngoài cửa sổ.
+A man is climbing through an open window.|Người đàn ông đang trèo qua cửa sổ mở.|Anh đứng trên thang bên ngoài cửa sổ.
 A man is wiping a window with a cloth.|Người đàn ông đang lau cửa sổ bằng khăn.|Đúng: tay anh cầm khăn xanh lau kính.
 A ladder is being folded up.|Cái thang đang được gập lại.|Thang đang mở và anh đứng trên đó.
 Some bushes are being trimmed.|Bụi cây đang được cắt tỉa.|Bụi cây ở góc trái, không ai tỉa.
@@ -23,7 +23,7 @@ Some bushes are being trimmed.|Bụi cây đang được cắt tỉa.|Bụi cây
 A briefcase has been set on a counter.|Một chiếc cặp được đặt trên quầy.|Đúng: chiếc cặp nâu nằm trên mặt quầy.
 A man is putting on a tie.|Người đàn ông đang thắt cà vạt.|Anh đã đeo sẵn cà vạt (wearing), không phải đang thắt.
 A plant is being moved.|Chậu cây đang được dời đi.|Chậu cây đứng yên phía sau.
-A woman is handing a man a pen.|Người phụ nữ đang đưa bút cho người đàn ông.|Hai người bắt tay, bút nằm trong ống trên quầy.
+A woman is handing a man a pen and some paper.|Người phụ nữ đang đưa bút và giấy cho người đàn ông.|Hai người bắt tay, bút nằm trong ống trên quầy.
 @1 3-5 C
 Some lamps are being turned off.|Mấy cây đèn đang được tắt.|Đèn đang sáng, không ai chạm vào.
 A woman is carrying a stack of chairs.|Người phụ nữ đang bê một chồng ghế.|Cô đứng trên bậc gỗ, tay với lên kệ sách.
@@ -41,17 +41,17 @@ It's not very expensive.|Nó không đắt lắm.|Bẫy âm expenses và expensi
 By train, usually.|Thường là đi tàu.|Trả lời cho How.
 @2 B
 Where should I hang this calendar?|Tôi nên treo tờ lịch này ở đâu?
-On December first.|Vào ngày 1 tháng 12.|Trả lời cho When, bẫy chủ đề lịch.
+On the first of December, as usual.|Vào ngày 1 tháng 12 như mọi khi.|Trả lời cho When, bẫy chủ đề lịch.
 Above the filing cabinet.|Phía trên tủ hồ sơ.|Where cần nơi chốn.
 I'll hang up now.|Tôi cúp máy đây.|Bẫy từ hang, hang up là cúp máy.
 @2 C
 Would you mind turning down the music?|Bạn vặn nhỏ nhạc được không?
-Turn left at the light.|Rẽ trái ở đèn giao thông.|Bẫy từ turn nghĩa rẽ.
+Turn left when you get to the second light.|Tới đèn thứ hai thì rẽ trái.|Bẫy từ turn nghĩa rẽ.
 I play the violin.|Tôi chơi vi ô lông.|Bẫy chủ đề âm nhạc.
 Sorry, I didn't know it was so loud.|Xin lỗi, tôi không biết nó to vậy.|Would you mind là lời nhờ, đáp bằng lời xin lỗi.
 @2 B
 How was the seminar on public speaking?|Buổi học về nói trước công chúng thế nào?
-In the main hall.|Ở sảnh chính.|Trả lời cho Where.
+In the main hall on the ground floor.|Ở sảnh chính tầng trệt.|Trả lời cho Where.
 I learned a lot from it.|Tôi học được nhiều lắm.|How was hỏi cảm nhận.
 The speaker is broken.|Cái loa hỏng rồi.|Bẫy âm speaking và speaker.
 @2 A
@@ -63,21 +63,21 @@ It's a very modern office.|Đó là văn phòng rất hiện đại.|Bẫy lặp
 Did you remember to lock the supply closet?|Bạn có nhớ khóa tủ vật tư không?
 I'd better go and check.|Để tôi đi xem lại.|Không chắc nên đi kiểm tra, ngụ ý không nhớ.
 Yes, it's close by.|Vâng, nó gần đây.|Bẫy âm closet và close.
-A new supplier.|Một nhà cung cấp mới.|Bẫy âm supply và supplier.
+We've found a new supplier.|Mình tìm được nhà cung cấp mới.|Bẫy âm supply và supplier.
 @2 C
 Should we take a taxi or wait for the bus?|Mình đi taxi hay đợi xe buýt?
 Yes, that's right.|Vâng, đúng rồi.|Câu hỏi chọn or không trả lời Yes.
-The driver was very polite.|Tài xế rất lịch sự.|Bẫy chủ đề đi lại.
+The driver was very polite and helpful.|Tài xế rất lịch sự và nhiệt tình.|Bẫy chủ đề đi lại.
 The bus will be here in two minutes.|Hai phút nữa xe buýt tới rồi.|Ngụ ý nên đợi xe buýt.
 @2 B
 What's the best way to reach the customer service desk?|Liên hệ quầy chăm sóc khách hàng cách nào là tốt nhất?
-It's a beautiful beach.|Đó là bãi biển đẹp.|Bẫy âm reach và beach.
+It's one of the most beautiful beaches.|Đó là một trong những bãi biển đẹp nhất.|Bẫy âm reach và beach.
 Send them a message online.|Nhắn tin cho họ trên mạng.|What's the best way được trả lời bằng cách làm.
 A desk and two chairs.|Một cái bàn và hai cái ghế.|Bẫy lặp từ desk.
 @2 A
 The screen in the training room won't turn on.|Màn hình ở phòng đào tạo không bật lên.
 There's a spare one in my office.|Phòng tôi có một cái dự phòng.|Đáp lại vấn đề bằng cách giải quyết.
-I think it's on sale.|Tôi nghĩ nó đang giảm giá.|Không liên quan tới việc màn hình hỏng.
+I think it's on sale until the weekend.|Tôi nghĩ nó giảm giá tới cuối tuần.|Không liên quan tới việc màn hình hỏng.
 Turn right at the corner.|Rẽ phải ở góc đường.|Bẫy lặp từ turn.
 @2 C
 How often do you visit your clients in person?|Bao lâu bạn gặp trực tiếp khách hàng một lần?
@@ -93,11 +93,11 @@ Before nine o'clock.|Trước chín giờ.|Bẫy lặp từ before.
 Which of these jackets is waterproof?|Cái nào trong mấy áo khoác này chống nước?
 The green one with the hood.|Cái màu xanh có mũ.|Which được trả lời bằng the one.
 A glass of water, please.|Cho tôi một ly nước.|Bẫy âm waterproof và water.
-They fit you perfectly.|Chúng vừa với bạn lắm.|Không cho biết cái nào.
+They fit you perfectly, I think.|Tôi thấy chúng vừa với bạn lắm.|Không cho biết cái nào.
 @2 C
 When will the test results be available?|Khi nào có kết quả xét nghiệm?
 At the medical center.|Ở trung tâm y tế.|Trả lời cho Where.
-It was a difficult test.|Bài kiểm tra khó lắm.|Bẫy lặp từ test.
+It was a very difficult test for everyone.|Bài kiểm tra khó với mọi người.|Bẫy lặp từ test.
 The lab is still working on them.|Phòng xét nghiệm vẫn đang làm.|Không có ngày cụ thể, ngụ ý chưa có.
 @2 B
 Can I help you carry those plates?|Tôi bưng giúp bạn mấy cái dĩa nhé?
@@ -117,7 +117,7 @@ No, I didn't play last night.|Không, tối qua tôi không chơi.|Sai thời gi
 @2 C
 Do you know how to set up the video call?|Bạn biết cách cài cuộc gọi video không?
 A set of four.|Một bộ bốn cái.|Bẫy từ set.
-I'll call a taxi for you.|Tôi gọi taxi cho bạn.|Bẫy lặp từ call.
+I'll call a taxi for you if you like.|Tôi gọi taxi cho bạn nếu bạn muốn.|Bẫy lặp từ call.
 Carla usually takes care of that.|Carla thường lo việc đó.|Chỉ người khác biết làm.
 @2 A
 Let's order the new uniforms this week.|Tuần này mình đặt đồng phục mới đi.
@@ -126,7 +126,7 @@ In alphabetical order.|Theo thứ tự chữ cái.|Bẫy từ order nghĩa thứ
 He's wearing a uniform.|Anh ấy đang mặc đồng phục.|Bẫy lặp từ uniform.
 @2 B
 How far is the hotel from the convention center?|Khách sạn cách trung tâm hội nghị bao xa?
-Three nights, I believe.|Ba đêm, tôi nghĩ vậy.|Trả lời cho How long.
+Three nights, with breakfast included.|Ba đêm, có kèm bữa sáng.|Trả lời cho How long.
 You can walk there in five minutes.|Bạn đi bộ năm phút là tới.|How far được trả lời bằng thời gian đi.
 It was a great convention.|Hội nghị đó rất hay.|Bẫy lặp từ convention.
 @2 C
@@ -141,19 +141,19 @@ The service was slow.|Phục vụ chậm.|Bẫy âm serving và service.
 Yes, I've seen that exhibit.|Vâng, tôi xem khu trưng bày đó rồi.|Bẫy chủ đề bảo tàng.
 @2 C
 Why don't we meet at the station instead?|Hay mình gặp nhau ở nhà ga đi?
-Because the train was late.|Vì tàu trễ.|Why don't we là lời rủ, không hỏi lý do.
+Because the train was ten minutes late.|Vì tàu trễ mười phút.|Why don't we là lời rủ, không hỏi lý do.
 Nice to meet you, too.|Tôi cũng rất vui được gặp bạn.|Bẫy lặp từ meet.
 That would be easier for me.|Vậy tiện cho tôi hơn.|Đồng ý với đề xuất.
 @2 B
 Hasn't the plumber fixed the kitchen sink?|Thợ ống nước chưa sửa bồn rửa trong bếp à?
 A cup of tea, please.|Cho tôi tách trà.|Bẫy chủ đề nhà bếp.
 He's waiting for a new part.|Anh ấy đang đợi linh kiện mới.|Ngụ ý chưa sửa xong.
-I think so, too.|Tôi cũng nghĩ vậy.|Dùng để đồng ý với một ý kiến, không trả lời câu hỏi này.
+I think we should, too, if possible.|Tôi cũng nghĩ mình nên làm vậy, nếu được.|Dùng để đồng ý với một ý kiến, không trả lời câu hỏi này.
 @2 A
 I can't find my badge anywhere.|Tôi tìm khắp nơi không thấy thẻ nhân viên.
 Did you look in your coat?|Bạn tìm trong áo khoác chưa?|Giúp bằng cách gợi ý chỗ tìm.
 It's in bad condition.|Nó ở tình trạng xấu.|Bẫy âm badge và bad.
-Anywhere is fine with me.|Với tôi chỗ nào cũng được.|Bẫy lặp từ anywhere.
+Anywhere near the window is fine with me.|Chỗ nào gần cửa sổ cũng được.|Bẫy lặp từ anywhere.
 @3 Sửa đồng hồ của ông | W:uk M:us
 W: Good morning. This clock belonged to my grandfather, and it stopped working last week. Can you repair it?|Chào anh. Đồng hồ này của ông tôi, tuần trước nó ngừng chạy. Anh sửa được không?
 M: What a beautiful piece. Let me open the back. Ah, I see. One of the wheels is cracked.|Món này đẹp quá. Để tôi mở nắp sau. À, thấy rồi. Một bánh răng bị nứt.

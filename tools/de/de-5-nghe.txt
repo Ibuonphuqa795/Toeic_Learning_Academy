@@ -1,7 +1,7 @@
 # Đề 5, phần Nghe. Tự soạn theo cấu trúc đề TOEIC.
 @1 1-3 A
 A server is carrying some drinks on a tray.|Người phục vụ đang bưng khay đồ uống.|Đúng: anh bưng khay có hai ly nước cam và một tách.
-Some customers are paying their bill.|Vài khách đang trả tiền.|Khách đang nói chuyện, không ai trả tiền.
+Some customers are paying their bill at a counter.|Vài khách đang trả tiền ở quầy.|Khách đang nói chuyện, không ai trả tiền.
 A man is folding an umbrella.|Người đàn ông đang gập dù.|Dù đều đang mở và không ai chạm vào.
 Some tables are being carried outside.|Mấy cái bàn đang được khiêng ra ngoài.|Bàn đã đặt sẵn, không ai khiêng.
 @1 1-4 D
@@ -26,7 +26,7 @@ A sail is being raised.|Cánh buồm đang được kéo lên.|Buồm đang cu�
 A bridge crosses over the water.|Có cây cầu bắc qua mặt nước.|Đó là cầu tàu sát bờ, không bắc qua nước.
 @1 3-6 A
 A cup has been placed near a laptop.|Có một cái tách đặt gần máy tính.|Đúng: tách cà phê ở ngay cạnh máy.
-A woman is drinking from a cup.|Người phụ nữ đang uống từ tách.|Hai tay cô đang gõ phím.
+A woman is drinking from a cup by the window.|Người phụ nữ đang uống từ tách bên cửa sổ.|Hai tay cô đang gõ phím.
 A woman is opening a window.|Người phụ nữ đang mở cửa sổ.|Cửa sổ đóng và cô không chạm vào.
 A bag has been left on the table.|Có cái túi để trên bàn.|Túi treo ở lưng ghế.
 @2 B
@@ -53,17 +53,17 @@ Down the hall on your left.|Cuối hành lang bên trái.|Bẫy âm hallway và 
 How can I join the company soccer team?|Làm sao để vào đội bóng của công ty?
 We won three to one.|Chúng tôi thắng ba một.|Bẫy chủ đề bóng đá.
 Talk to Marco in accounting.|Nói với Marco ở phòng kế toán.|How được trả lời bằng cách chỉ người cần gặp.
-A joint project.|Một dự án chung.|Bẫy âm join và joint.
+It was a joint project with another company.|Đó là dự án chung với công ty khác.|Bẫy âm join và joint.
 @2 C
 Do you want the large box or the small one?|Bạn muốn thùng lớn hay thùng nhỏ?
 Yes, please.|Vâng, cảm ơn.|Câu hỏi chọn or không trả lời Yes.
-It's in the mail room.|Nó ở phòng thư.|Trả lời cho Where.
+It's in the mail room on the first floor.|Nó ở phòng thư tầng một.|Trả lời cho Where.
 The large one, if it's not too heavy.|Cái lớn, nếu không quá nặng.|Chọn một trong hai kèm điều kiện.
 @2 A
 Why was the flight to Denver canceled?|Sao chuyến bay đi Denver bị hủy?
 There's a snowstorm over there.|Ở đó đang có bão tuyết.|Nêu lý do, không cần because.
 A window seat, please.|Cho tôi ghế cạnh cửa sổ.|Bẫy chủ đề máy bay.
-It takes about four hours.|Mất khoảng bốn tiếng.|Trả lời cho How long.
+It takes about four hours by plane.|Đi máy bay mất khoảng bốn tiếng.|Trả lời cho How long.
 @2 B
 Could you show me how to use this scanner?|Bạn chỉ tôi dùng máy quét này được không?
 No, I haven't seen the show.|Không, tôi chưa xem chương trình đó.|Bẫy từ show.
@@ -76,7 +76,7 @@ She's a longtime member.|Cô ấy là hội viên lâu năm.|Bẫy âm membershi
 All classes and a free towel.|Mọi lớp học và một khăn miễn phí.|What's included cần danh sách những thứ được hưởng.
 @2 B
 The heating in my office isn't working.|Máy sưởi trong phòng tôi bị hỏng.
-Yes, he works very hard.|Vâng, anh ấy làm việc chăm.|Bẫy âm working và works.
+Yes, he works very hard every day.|Vâng, ngày nào anh ấy cũng làm việc chăm.|Bẫy âm working và works.
 I'll have someone look at it.|Tôi sẽ cho người tới xem.|Đáp lại vấn đề bằng cách giải quyết.
 Heat it for ten minutes.|Hâm nóng mười phút.|Bẫy âm heating và heat.
 @2 A
@@ -86,12 +86,12 @@ At baggage claim.|Ở chỗ lấy hành lý.|Trả lời cho Where.
 Thanks, I can carry it.|Cảm ơn, tôi mang được.|Trả lời cho lời đề nghị giúp.
 @2 C
 Has Ms. Rivera signed the lease yet?|Cô Rivera ký hợp đồng thuê chưa?
-At least two bedrooms.|Ít nhất hai phòng ngủ.|Bẫy âm lease và least.
+At least two bedrooms and a garden.|Ít nhất hai phòng ngủ và một khu vườn.|Bẫy âm lease và least.
 The sign is broken.|Tấm biển bị hỏng.|Bẫy âm signed và sign.
 She's reading it over now.|Bà ấy đang đọc lại.|Ngụ ý chưa ký.
 @2 B
 Which entrance should visitors use?|Khách nên đi cửa nào?
-Yes, visit us anytime.|Vâng, cứ ghé bất cứ lúc nào.|Câu hỏi Which không trả lời Yes.
+Yes, visit us anytime this summer.|Vâng, hè này cứ ghé bất cứ lúc nào.|Câu hỏi Which không trả lời Yes.
 The one facing the park.|Cửa quay ra công viên.|Which được trả lời bằng the one.
 It's very useful.|Nó rất hữu ích.|Bẫy âm use và useful.
 @2 A
@@ -112,22 +112,22 @@ We saved a lot of money.|Chúng tôi tiết kiệm được nhiều tiền.|Bẫ
 @2 A
 Where did the marketing team go?|Nhóm tiếp thị đi đâu rồi?
 They're having lunch downstairs.|Họ đang ăn trưa dưới lầu.|Where được trả lời bằng nơi họ đang ở.
-It went very well.|Việc đó suôn sẻ lắm.|Bẫy âm go và went.
+It went very well, considering the weather.|Suôn sẻ lắm, dù thời tiết như vậy.|Bẫy âm go và went.
 Yes, they're a great team.|Vâng, nhóm đó giỏi lắm.|Câu hỏi Where không trả lời Yes, và lặp từ team.
 @2 C
 Isn't this the last page of the report?|Đây không phải trang cuối của báo cáo à?
 Yes, at the last minute.|Vâng, vào phút chót.|Bẫy lặp từ last.
-A news reporter.|Một phóng viên.|Bẫy âm report và reporter.
+He's a reporter for the evening news.|Anh ấy là phóng viên bản tin tối.|Bẫy âm report và reporter.
 No, there's a chart after it.|Không, sau nó còn một biểu đồ.|Phủ định và cho biết còn trang nữa.
 @2 B
 How soon can you have my watch repaired?|Bao lâu thì bạn sửa xong đồng hồ của tôi?
 Around the wrist.|Quanh cổ tay.|Bẫy chủ đề đồng hồ.
 I'd need to order a part first.|Tôi phải đặt linh kiện trước đã.|Không cho ngày cụ thể nhưng ngụ ý phải chờ.
-I watched it last night.|Tối qua tôi xem rồi.|Bẫy từ watch nghĩa xem.
+I watched it with my family last night.|Tối qua tôi xem với gia đình rồi.|Bẫy từ watch nghĩa xem.
 @2 C
 Let's hold the picnic at Miller Park this year.|Năm nay mình tổ chức dã ngoại ở công viên Miller đi.
 Please hold the door.|Làm ơn giữ cửa.|Bẫy từ hold nghĩa giữ.
-I parked behind the store.|Tôi đỗ xe sau tiệm.|Bẫy âm park và parked.
+I parked my car in the lot behind the store.|Tôi đỗ xe ở bãi sau tiệm.|Bẫy âm park và parked.
 Good idea, it has plenty of shade.|Hay đó, ở đó nhiều bóng mát.|Đồng ý với đề xuất kèm lý do.
 @2 A
 Are you going to replace your phone or have it fixed?|Bạn định thay điện thoại hay đem sửa?
@@ -138,7 +138,7 @@ Yes, I'll call you later.|Vâng, lát tôi gọi.|Câu hỏi chọn or không tr
 What time does the cooking class begin?|Lớp nấu ăn bắt đầu mấy giờ?
 In the kitchen.|Trong bếp.|Trả lời cho Where.
 The schedule's on the door.|Lịch dán trên cửa.|Không biết giờ nhưng chỉ chỗ xem.
-For beginners only.|Chỉ cho người mới học.|Bẫy âm begin và beginners.
+It's for beginners only, I'm afraid.|Tiếc là chỉ cho người mới học.|Bẫy âm begin và beginners.
 @2 C
 Do we have enough chairs for tomorrow's audience?|Mình có đủ ghế cho khán giả ngày mai không?
 He chaired the committee.|Ông ấy làm chủ tọa ủy ban.|Bẫy từ chair nghĩa chủ tọa.

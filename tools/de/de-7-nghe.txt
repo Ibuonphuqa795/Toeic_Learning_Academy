@@ -32,27 +32,27 @@ A woman is taking off her sweater.|Người phụ nữ đang cởi áo len.|Cô 
 @2 A
 Who left this umbrella by the door?|Ai để cây dù này cạnh cửa vậy?
 I think it's Mr. Costa's.|Tôi nghĩ của ông Costa.|Who được trả lời bằng tên người.
-Because it was raining.|Vì trời mưa.|Trả lời cho Why, bẫy chủ đề dù.
+Because it was raining all morning.|Vì sáng nay mưa suốt.|Trả lời cho Why, bẫy chủ đề dù.
 Please close the door.|Làm ơn đóng cửa.|Bẫy lặp từ door.
 @2 C
 When is the next train to Bristol?|Chuyến tàu kế tiếp đi Bristol lúc mấy giờ?
 From platform six.|Từ sân ga số sáu.|Trả lời cho Where.
-A training session.|Một buổi đào tạo.|Bẫy âm train và training.
+It's a training session for new staff.|Đó là buổi đào tạo cho nhân viên mới.|Bẫy âm train và training.
 In about ten minutes.|Khoảng mười phút nữa.|When cần thời gian.
 @2 B
 Where do you keep the extra batteries?|Bạn để pin dự phòng ở đâu?
-Yes, please keep it.|Vâng, bạn cứ giữ đi.|Bẫy lặp từ keep.
+Yes, please keep it as long as you need.|Vâng, bạn cứ giữ tới khi nào không cần nữa.|Bẫy lặp từ keep.
 In the drawer under the printer.|Trong ngăn kéo dưới máy in.|Where cần nơi chốn.
 They last about a month.|Dùng được khoảng một tháng.|Trả lời cho How long.
 @2 A
 Would you like me to carry that box for you?|Để tôi bưng thùng đó giúp bạn nhé?
 Thanks, it's heavier than I thought.|Cảm ơn, nó nặng hơn tôi tưởng.|Nhận lời giúp và nêu lý do.
-I like that one, too.|Tôi cũng thích cái đó.|Bẫy lặp từ like.
+I like that one, too, but it's expensive.|Tôi cũng thích cái đó, nhưng nó đắt.|Bẫy lặp từ like.
 At the box office.|Ở quầy vé.|Bẫy lặp từ box.
 @2 C
 Why was the staff picnic canceled?|Sao buổi dã ngoại của nhân viên bị hủy?
 Sandwiches and fruit.|Bánh mì kẹp và trái cây.|Bẫy chủ đề dã ngoại.
-At Riverside Park.|Ở công viên Riverside.|Trả lời cho Where.
+At Riverside Park, just like last year.|Ở công viên Riverside, như năm ngoái.|Trả lời cho Where.
 Didn't you see the weather forecast?|Bạn không xem dự báo thời tiết à?|Hỏi lại để ngụ ý thời tiết xấu.
 @2 B
 Isn't the copy center open on Saturdays?|Thứ Bảy tiệm photo không mở cửa à?
@@ -61,14 +61,14 @@ Only until noon.|Chỉ tới trưa thôi.|Ngụ ý có mở nhưng nghỉ sớm.
 No, on Main Street.|Không, trên đường Main.|Trả lời cho nơi chốn.
 @2 B
 What color should we paint the waiting room?|Mình nên sơn phòng chờ màu gì?
-A brush and a roller.|Một cây cọ và một con lăn.|Bẫy chủ đề sơn.
+A brush, a roller, and some tape.|Một cây cọ, một con lăn và ít băng keo.|Bẫy chủ đề sơn.
 Light gray would look nice.|Màu xám nhạt chắc đẹp.|What color được trả lời bằng một màu.
 Yes, I painted it myself.|Vâng, tôi tự sơn.|Câu What color không trả lời Yes.
 @2 A
 How long will the road be closed?|Đường sẽ bị chặn bao lâu?
 Until the end of the week.|Tới cuối tuần.|How long được trả lời bằng Until.
 It's a very long road.|Đó là con đường rất dài.|Bẫy lặp từ long và road.
-The store closes at six.|Tiệm đóng cửa lúc sáu giờ.|Bẫy âm closed và closes.
+The store closes at six on weekends.|Cuối tuần tiệm đóng cửa lúc sáu giờ.|Bẫy âm closed và closes.
 @2 C
 You've booked our flights to Seoul, haven't you?|Bạn đặt vé máy bay đi Seoul rồi phải không?
 I read that book last year.|Năm ngoái tôi đọc cuốn đó rồi.|Bẫy từ book.
@@ -77,7 +77,7 @@ I was waiting for you to choose the seats.|Tôi đang đợi bạn chọn chỗ 
 @2 A
 Was the client happy with our design?|Khách có hài lòng với thiết kế của mình không?
 She asked for a few small changes.|Cô ấy xin sửa vài chỗ nhỏ.|Cho biết ý kiến của khách.
-Next to the sign.|Cạnh tấm biển.|Bẫy âm design và sign.
+It's next to the sign by the road.|Nó ở cạnh tấm biển bên đường.|Bẫy âm design và sign.
 Happy birthday to you.|Chúc mừng sinh nhật bạn.|Bẫy lặp từ happy.
 @2 B
 Should I e-mail you the photos or bring them on a memory card?|Tôi gửi ảnh qua email hay chép vào thẻ nhớ mang tới?
@@ -96,27 +96,27 @@ A ripe banana.|Một trái chuối chín.|Bẫy âm banner và banana.
 I helped him last week.|Tuần trước tôi giúp anh ấy rồi.|Bẫy lặp từ help.
 @2 B
 Who's giving the tour of the factory tomorrow?|Mai ai dẫn tham quan nhà máy?
-About fifteen visitors.|Khoảng mười lăm khách.|Trả lời cho How many.
+About fifteen visitors from Korea.|Khoảng mười lăm khách từ Hàn Quốc.|Trả lời cho How many.
 It depends on who's free.|Tùy ai rảnh.|Chưa quyết định người dẫn.
 Shoes, mostly.|Chủ yếu là giày.|Trả lời nhà máy làm gì.
 @2 C
 Do you need a receipt for the parking fee?|Bạn cần biên lai tiền đỗ xe không?
-There's a park nearby.|Gần đây có công viên.|Bẫy âm parking và park.
+There's a park not far from the station.|Gần ga có một công viên.|Bẫy âm parking và park.
 It was free last time.|Lần trước miễn phí.|Không trả lời có cần biên lai không.
 Yes, my company pays for it.|Có, công ty tôi trả.|Cần biên lai để công ty hoàn tiền.
 @2 A
 Where will the new employees sit?|Nhân viên mới sẽ ngồi ở đâu?
 We've ordered some more desks.|Mình đặt thêm bàn rồi.|Ngụ ý sẽ có chỗ mới khi bàn tới.
-They started on Monday.|Họ vào làm hôm thứ Hai.|Trả lời cho When.
+They started work on Monday morning.|Họ vào làm sáng thứ Hai.|Trả lời cho When.
 Yes, please have a seat.|Vâng, mời ngồi.|Bẫy âm sit và seat.
 @2 B
 Why don't you take a break before the next patient comes in?|Sao bạn không nghỉ chút trước khi bệnh nhân sau vào?
 It broke this morning.|Sáng nay nó hỏng.|Bẫy âm break và broke.
 I might get some coffee.|Chắc tôi đi lấy cà phê.|Nhận lời gợi ý nghỉ ngơi.
-Because he was sick.|Vì ông ấy bệnh.|Why don't you là gợi ý, không hỏi lý do.
+Because he was sick last week.|Vì tuần trước ông ấy bệnh.|Why don't you là gợi ý, không hỏi lý do.
 @2 C
 How do I get to the staff entrance?|Tôi tới cửa dành cho nhân viên bằng cách nào?
-The staff is very kind.|Nhân viên rất tử tế.|Bẫy lặp từ staff.
+The staff is very kind to every guest.|Nhân viên tử tế với mọi khách.|Bẫy lặp từ staff.
 I got it yesterday.|Hôm qua tôi nhận được.|Bẫy từ get và got.
 Follow me, I'm going there now.|Đi theo tôi, tôi đang tới đó.|Chỉ đường bằng cách dẫn đi.
 @2 A
@@ -132,7 +132,7 @@ A wedding album.|Một cuốn album cưới.|Bẫy chủ đề chụp ảnh.
 @2 C
 This elevator seems slower than usual.|Thang máy này có vẻ chậm hơn mọi khi.
 Take the stairs to the lobby.|Đi thang bộ xuống sảnh.|Bẫy chủ đề thang máy, dùng để chỉ đường.
-As usual, he was late.|Anh ấy trễ như mọi khi.|Bẫy lặp từ usual.
+As usual, he was late for the meeting.|Anh ấy lại tới họp trễ như mọi khi.|Bẫy lặp từ usual.
 Someone's coming to look at it today.|Hôm nay có người tới xem.|Đáp lại vấn đề: sẽ có thợ kiểm tra.
 @2 A
 Are you going to apply for the manager position?|Bạn định nộp đơn vào vị trí quản lý không?
@@ -141,7 +141,7 @@ Yes, he's the manager.|Vâng, ông ấy là quản lý.|Bẫy lặp từ manager
 Put it over there.|Để nó ở đằng kia.|Bẫy nghĩa position là vị trí đặt đồ.
 @2 B
 When did we last clean the air filters?|Lần cuối mình vệ sinh bộ lọc khí là khi nào?
-With warm water.|Bằng nước ấm.|Trả lời cho How.
+With warm water and a soft cloth.|Bằng nước ấm và khăn mềm.|Trả lời cho How.
 Check the chart on the wall.|Xem bảng trên tường.|Không nhớ nên chỉ chỗ tra.
 It's fresh air.|Không khí trong lành.|Bẫy lặp từ air.
 @2 C

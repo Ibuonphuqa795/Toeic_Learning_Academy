@@ -43,6 +43,8 @@ for(const n of de){const D={p1:[],p2:[],p3:[],p4:[],p5:[],p6:[],p7:[]},dem=Array
   for(const p of[3,4])for(const x of D['p'+p])for(const q of x.q){const h=/says, "([^"]+)"/.exec(q[0]);if(h&&!x.l.some(a=>a[1].toLowerCase().includes(h[1].toLowerCase())))loi.push(`${x.id}: không thấy câu trích ${h[1]}`)}
   // đáp án đúng hay dài nhất thì người làm đoán được mà không cần đọc
   {let t=0,c=0;for(const p of[3,4,7])for(const x of D['p'+p])for(const q of x.q){t++;if(q[1][0].length>Math.max(...q[1].slice(1).map(s=>s.length)))c++}if(t&&c/t>.3)loi.push(`đề ${n}: ${c}/${t} câu có đáp án đúng dài nhất, cần dưới 30%`)}
+  // Part 1, 2 cũng vậy. Đề 1 đến 3 đã thu tiếng nên giữ nguyên lời
+  if(n>3){const L=[...D.p1,...D.p2],lo=L.filter(x=>x.o.every((o,j)=>j==x.a||o[0].length<x.o[x.a][0].length)).length;if(lo>L.length*.45)loi.push(`đề ${n}: ${lo}/${L.length} câu Part 1, 2 có đáp án đúng dài nhất, cần dưới 45%`)}
   const a=[0,0,0,0];for(const x of[...D.p1,...D.p2])a[x.a]++;fs.writeFileSync(`${G}data/de-${n}.json`,JSON.stringify(D));console.log(`đề ${n}: ${dem.reduce((s,x)=>s+x,0)} câu, đáp án Part 1 và 2 A${a[0]} B${a[1]} C${a[2]} D${a[3]}`)}
 // lời dẫn đầu mỗi phần, dùng chung cho mọi đề
 const L=(ra,...t)=>viec.push({ra,doan:t.map(x=>({t:x,v:DAN,s:.95,n:.45}))});

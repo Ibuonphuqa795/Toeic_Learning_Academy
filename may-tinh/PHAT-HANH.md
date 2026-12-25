@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Luyện Part 2 theo loại câu hỏi**: chín loại như Who, When, Where, câu chọn A hay B, câu nhờ hoặc rủ, mỗi loại có quy tắc và bẫy riêng. Trang Nghe cho biết loại nào đang sai nhiều nhất.
+- **Thêm 123 câu Part 2**: từ 24 lên 147 câu lẻ, có bản dịch và lý do từng lựa chọn.
+- **Khó đoán mò hơn**: ở Part 1 và Part 2 của đề 4 đến 7, đáp án đúng hay là câu dài nhất. Hơn 50 lựa chọn sai đã được viết lại. Bốn câu trùng giữa các đề cũng được thay.
+
+**Từ bản 1.11.0**
+
 - **Đề thi 7**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có bảy đề, tổng cộng 1.400 câu.
 
 **Từ bản 1.10.0**

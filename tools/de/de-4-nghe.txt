@@ -33,37 +33,37 @@ Some people are standing in line.|Vài người đang đứng xếp hàng.|Mọi
 Who ordered the vegetarian sandwich?|Ai gọi bánh mì chay vậy?
 I think that was Priya.|Hình như là Priya.|Who cần người, đáp án nêu tên.
 In alphabetical order.|Theo thứ tự bảng chữ cái.|Bẫy từ order nghĩa khác.
-It comes with a salad.|Món này kèm rau trộn.|Bẫy chủ đề đồ ăn, không nêu người.
+It comes with a salad and some soup.|Món này kèm rau trộn và súp.|Bẫy chủ đề đồ ăn, không nêu người.
 @2 C
 Where should I put these empty boxes?|Tôi để mấy cái thùng rỗng này ở đâu?
-Yes, they're quite heavy.|Vâng, chúng khá nặng.|Câu hỏi Where không trả lời Yes.
+Yes, they're too heavy for one person.|Vâng, một người khiêng không nổi.|Câu hỏi Where không trả lời Yes.
 About a dozen.|Khoảng một tá.|Trả lời cho How many.
 Just leave them by the back door.|Cứ để cạnh cửa sau.|Where cần nơi chốn.
 @2 B
 When will the new catalog be printed?|Khi nào in danh mục mới?
 On thicker paper.|Trên giấy dày hơn.|Bẫy chủ đề in ấn, không nêu thời gian.
 As soon as the photos are ready.|Ngay khi có ảnh.|When được trả lời bằng một điều kiện thời gian.
-Two hundred pages.|Hai trăm trang.|Trả lời cho How long hoặc How many pages.
+Two hundred pages, including the index.|Hai trăm trang, tính cả mục lục.|Trả lời cho How long hoặc How many pages.
 @2 A
 Didn't you take the train to the conference?|Chẳng phải bạn đi tàu tới hội nghị sao?
 No, a coworker gave me a ride.|Không, đồng nghiệp chở tôi đi.|Phủ định rồi cho biết đi bằng cách nào.
-The training starts at nine.|Buổi đào tạo bắt đầu lúc chín giờ.|Bẫy âm train và training.
+The training starts at nine in the morning.|Buổi đào tạo bắt đầu lúc chín giờ sáng.|Bẫy âm train và training.
 It was held in Lisbon.|Hội nghị tổ chức ở Lisbon.|Trả lời cho Where.
 @2 C
 How do I turn on the heater?|Bật máy sưởi thế nào vậy?
 At the next corner.|Ở góc đường kế tiếp.|Bẫy từ turn nghĩa rẽ.
-It's warmer today.|Hôm nay ấm hơn.|Bẫy chủ đề nhiệt độ.
+It's much warmer today than it was yesterday.|Hôm nay ấm hơn hôm qua nhiều.|Bẫy chủ đề nhiệt độ.
 There's a switch behind the desk.|Có công tắc sau bàn.|How được trả lời bằng cách làm gián tiếp.
 @2 B
 Would you rather meet on Monday or Tuesday?|Bạn muốn gặp thứ Hai hay thứ Ba?
 Yes, that's fine.|Vâng, được.|Câu hỏi chọn or không trả lời Yes.
 Either day works for me.|Ngày nào cũng được.|Either: chọn cả hai, cách trả lời hay gặp.
-We met last year.|Chúng tôi gặp nhau năm ngoái.|Bẫy âm meet và met.
+We met at a trade fair last year.|Chúng tôi gặp nhau ở hội chợ năm ngoái.|Bẫy âm meet và met.
 @2 A
 Why is the parking garage closed?|Sao nhà để xe đóng cửa vậy?
 They're repainting the lines.|Người ta đang sơn lại vạch.|Nêu lý do, không cần because.
 It's close to the station.|Nó gần nhà ga.|Bẫy âm closed và close.
-Until eight o'clock.|Tới tám giờ.|Trả lời cho How long.
+Until eight o'clock in the evening.|Tới tám giờ tối.|Trả lời cho How long.
 @2 B
 Could you help me carry this projector upstairs?|Bạn giúp tôi khiêng máy chiếu lên lầu được không?
 The project went well.|Dự án suôn sẻ.|Bẫy âm projector và project.
@@ -75,10 +75,10 @@ By courier.|Bằng dịch vụ chuyển phát.|Trả lời cho How gửi.
 Next to the client's office.|Cạnh văn phòng của khách.|Bẫy lặp từ client.
 She'd like a few changes.|Bà ấy muốn sửa vài chỗ.|Nêu ý kiến của khách.
 @2 A
-The printer on this floor is out of ink again.|Máy in tầng này lại hết mực rồi.
-You can use the one in my office.|Bạn dùng máy trong phòng tôi đi.|Đáp lại một vấn đề bằng cách giúp.
-I think it's a blue pen.|Tôi nghĩ là bút xanh.|Bẫy chủ đề mực.
-Yes, I went out yesterday.|Vâng, hôm qua tôi ra ngoài.|Bẫy từ out.
+The light above my desk keeps flickering.|Cái đèn trên bàn tôi cứ chớp tắt.
+You can work in my office for now.|Bạn qua phòng tôi làm tạm đi.|Đáp lại một vấn đề bằng cách giúp.
+It's a surprisingly light suitcase.|Cái va li nhẹ bất ngờ.|Bẫy hai nghĩa của light.
+Yes, I kept the receipt.|Vâng, tôi giữ biên lai.|Bẫy keeps và kept.
 @2 B
 How long have you been working here?|Bạn làm ở đây bao lâu rồi?
 Around the corner.|Ở gần góc đường.|Trả lời cho Where.
@@ -87,23 +87,23 @@ It's twenty meters long.|Dài hai mươi mét.|Bẫy từ long nghĩa chiều d�
 @2 C
 Isn't the staff lounge being cleaned this morning?|Sáng nay không dọn phòng nghỉ nhân viên à?
 A cup of coffee, please.|Cho tôi ly cà phê.|Bẫy chủ đề phòng nghỉ.
-We hired more staff.|Chúng tôi tuyển thêm người.|Bẫy lặp từ staff.
+We hired two more staff members.|Chúng tôi tuyển thêm hai người.|Bẫy lặp từ staff.
 It was finished an hour ago.|Dọn xong một tiếng trước rồi.|Cho biết việc đã xong.
 @2 A
-Which of these jackets is on sale?|Áo khoác nào đang giảm giá?
-The ones with the red tags.|Mấy cái có thẻ đỏ.|Which được trả lời bằng the ones.
-Yes, it fits very well.|Vâng, nó rất vừa.|Câu hỏi Which không trả lời Yes.
-The sales team is upstairs.|Nhóm bán hàng ở trên lầu.|Bẫy âm sale và sales.
+Which of these suitcases is the lightest?|Va li nào trong mấy cái này nhẹ nhất?
+The one without wheels.|Cái không có bánh xe.|Which được trả lời bằng the one.
+Yes, it fits under the seat.|Vâng, nó vừa dưới gầm ghế.|Câu hỏi Which không trả lời Yes.
+The light switch is over there.|Công tắc đèn ở đằng kia.|Bẫy âm lightest và light.
 @2 C
 You've seen the updated floor plan, haven't you?|Bạn xem bản vẽ mặt bằng mới rồi phải không?
 On the second floor.|Ở tầng hai.|Bẫy từ floor.
-The date hasn't been set.|Ngày chưa được chốt.|Bẫy âm updated và date.
+The date for the move hasn't been set yet.|Ngày dọn đi chưa được chốt.|Bẫy âm updated và date.
 Not yet, could you send it to me?|Chưa, bạn gửi cho tôi được không?|Trả lời chưa rồi nhờ gửi.
 @2 B
 Who's going to replace Mr. Hahn when he retires?|Ai sẽ thay ông Hahn khi ông nghỉ hưu?
 In a different place.|Ở một nơi khác.|Bẫy âm replace và place.
 They haven't decided yet.|Họ chưa quyết định.|Câu trả lời chưa biết luôn hợp với câu hỏi Wh.
-He looked very tired.|Ông ấy trông rất mệt.|Bẫy âm retires và tired.
+He looked very tired this morning.|Sáng nay ông ấy trông rất mệt.|Bẫy âm retires và tired.
 @2 A
 Should I print the agenda or just e-mail it?|Tôi nên in chương trình họp hay chỉ gửi email?
 Everyone has a tablet.|Ai cũng có máy tính bảng.|Ngụ ý không cần in, gửi email là đủ.
@@ -111,7 +111,7 @@ The first item on the list.|Mục đầu tiên trong danh sách.|Bẫy chủ đ�
 Yes, I got your message.|Vâng, tôi nhận được tin của bạn.|Câu hỏi chọn or không trả lời Yes.
 @2 C
 Where did you buy that desk lamp?|Bạn mua đèn bàn đó ở đâu?
-It was thirty dollars.|Nó giá ba mươi đô.|Trả lời cho How much.
+It was only about thirty dollars.|Nó chỉ khoảng ba mươi đô.|Trả lời cho How much.
 Next to my computer.|Cạnh máy tính của tôi.|Chỉ chỗ đặt đèn, không phải chỗ mua.
 Actually, it was a gift.|Thật ra là quà tặng.|Ngụ ý không mua. Actually hay mở đầu đáp án đúng.
 @2 B
@@ -127,7 +127,7 @@ It's paid automatically each month.|Mỗi tháng tự động trả rồi.|Trả
 @2 A
 Do you know if the pharmacy is still open?|Bạn biết nhà thuốc còn mở không?
 There's a light on inside.|Bên trong còn sáng đèn.|Ngụ ý có lẽ còn mở.
-I take it twice a day.|Tôi uống hai lần mỗi ngày.|Bẫy chủ đề thuốc.
+I take it twice a day with food.|Tôi uống ngày hai lần kèm thức ăn.|Bẫy chủ đề thuốc.
 Please open the window.|Làm ơn mở cửa sổ.|Bẫy từ open.
 @2 B
 I can't find the key to the supply cabinet.|Tôi không tìm thấy chìa khóa tủ vật tư.
@@ -135,10 +135,10 @@ We have enough supplies.|Chúng ta đủ vật tư.|Bẫy âm supply và supplie
 Have you checked with Naomi?|Bạn hỏi Naomi chưa?|Đáp lại vấn đề bằng một gợi ý.
 It's the key point of the report.|Đó là điểm chính của báo cáo.|Bẫy từ key nghĩa khác.
 @2 C
-How many people signed up for the workshop?|Bao nhiêu người đăng ký buổi học?
-The sign is too small.|Tấm biển nhỏ quá.|Bẫy từ sign.
+How many copies of the handout do we need?|Mình cần bao nhiêu bản tài liệu phát tay?
+Black coffee for me, please.|Cho tôi cà phê đen.|Bẫy âm copies và coffee.
 From ten until noon.|Từ mười giờ tới trưa.|Trả lời cho What time.
-More than we expected.|Nhiều hơn mình nghĩ.|How many không nhất thiết cần con số.
+One for each participant.|Mỗi người dự một bản.|How many không nhất thiết cần con số.
 @2 A
 Has the shipment from Rotterdam arrived?|Lô hàng từ Rotterdam tới chưa?
 I'm just about to unload it.|Tôi sắp dỡ hàng đây.|Ngụ ý hàng đã tới.
@@ -148,11 +148,11 @@ He's arriving by ship.|Anh ấy tới bằng tàu.|Bẫy âm shipment và ship.
 What's the fastest way to the convention center?|Đường nào nhanh nhất tới trung tâm hội nghị?
 It was a great convention.|Đó là một hội nghị hay.|Bẫy lặp từ convention.
 At this hour, I'd take the subway.|Giờ này thì tôi sẽ đi tàu điện ngầm.|Nêu cách đi nhanh nhất.
-About five hundred seats.|Khoảng năm trăm chỗ.|Trả lời cho How many.
+It has about five hundred seats in total.|Tổng cộng có khoảng năm trăm chỗ.|Trả lời cho How many.
 @2 A
 Shall I book the same caterer as last time?|Tôi đặt lại bên nấu tiệc lần trước nhé?
 Everyone loved their food.|Ai cũng thích món của họ.|Ngụ ý đồng ý vì lần trước ngon.
-The last time I checked.|Lần cuối tôi kiểm tra.|Bẫy lặp từ last time.
+The last time was about a month ago.|Lần cuối là khoảng một tháng trước.|Bẫy lặp từ last time.
 It's a good book.|Đó là cuốn sách hay.|Bẫy từ book nghĩa đặt chỗ và cuốn sách.
 @3 Trả giày ở cửa hàng | W:us M:uk
 W: Hi, I bought these running shoes here on Sunday, but the left one hurts after a few minutes.|Chào anh, Chủ Nhật tôi mua đôi giày chạy này ở đây, nhưng chiếc bên trái mang vài phút là đau.

@@ -87,7 +87,7 @@ Số câu lẻ, chưa tính bảy đề 200 câu:
 | Phần | Số câu | Ghi chú |
 |---|---|---|
 | Part 1, tả ảnh | 8 | Ảnh lấy từ các cảnh trong ứng dụng |
-| Part 2, hỏi đáp | 24 | |
+| Part 2, hỏi đáp | 147 | Chia theo chín loại câu hỏi |
 | Part 3, đoạn hội thoại | 18 | 6 đoạn, mỗi đoạn 3 câu |
 | Part 4, bài nói ngắn | 18 | 6 bài, mỗi bài 3 câu |
 | Part 5, hoàn thành câu | 300 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
@@ -96,6 +96,7 @@ Số câu lẻ, chưa tính bảy đề 200 câu:
 
 - Bài nghe của đề 4, 5, 6 và 7 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
 - Câu của bảy đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
+- **Part 2 theo loại câu hỏi**: Who, When, Where, What, Why và How, Yes/No, câu chọn A hay B, câu nhờ hoặc rủ, câu kể. Bấm một loại để luyện 10 câu, kèm quy tắc và bẫy hay gặp của loại đó. Trang Nghe cho biết loại nào đang sai nhiều nhất. Bấm **Trộn 10 câu** thì không báo trước là loại nào, giống phòng thi. Phần lớn câu ở đây do giọng của máy đọc.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai.
