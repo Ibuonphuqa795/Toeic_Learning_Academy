@@ -23,7 +23,7 @@
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
 2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
-4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có sáu đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có bảy đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 
@@ -82,7 +82,7 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
 <img src="anh/giai-doc.webp" alt="Câu Part 5 đã chấm với lý do đúng, lý do loại và quy tắc nhanh" width="760">
 
-Số câu lẻ, chưa tính sáu đề 200 câu:
+Số câu lẻ, chưa tính bảy đề 200 câu:
 
 | Phần | Số câu | Ghi chú |
 |---|---|---|
@@ -94,8 +94,8 @@ Số câu lẻ, chưa tính sáu đề 200 câu:
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
 | Part 7, đọc hiểu | 46 | 13 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
-- Bài nghe của đề 4, 5 và 6 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
-- Câu của sáu đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
+- Bài nghe của đề 4, 5, 6 và 7 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
+- Câu của bảy đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai.
@@ -135,7 +135,7 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 
 | Đề | Số câu | Thời gian | Dùng khi |
 |---|---|---|---|
-| **Đề 1 đến đề 6** | 200 | gần 2 giờ | Thi như thật |
+| **Đề 1 đến đề 7** | 200 | gần 2 giờ | Thi như thật |
 | **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
 | **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
 | **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |

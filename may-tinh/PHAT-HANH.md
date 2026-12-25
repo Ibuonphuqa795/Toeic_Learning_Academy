@@ -1,5 +1,9 @@
 **Mới trong bản này**
 
+- **Đề thi 7**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có bảy đề, tổng cộng 1.400 câu.
+
+**Từ bản 1.10.0**
+
 - **2.100 từ và cụm từ**: thêm 28 chủ đề như biểu mẫu, món ăn, thể thao, ngân hàng, kế toán, tiếp thị trên mạng, trường học, hành động trong ảnh Part 1, từ hay gặp ở Part 5. Tiến độ cũ giữ nguyên.
 - **Họ từ**: 83 họ như decide, decision, decisive, decisively, có nghĩa từng dạng và 166 câu luyện kiểu Part 5 kèm lý do. Mở từ trang Đọc.
 
