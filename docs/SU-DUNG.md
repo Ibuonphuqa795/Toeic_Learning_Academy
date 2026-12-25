@@ -58,7 +58,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 2.520 từ và cụm từ trong 168 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 2.940 từ và cụm từ trong 196 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ nền tảng gặp nhiều nhất trong đề và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -103,7 +103,7 @@ Số câu lẻ, chưa tính chín đề 200 câu:
 - Bài lẻ Part 3 từ số 7 và Part 4 từ số 7 do giọng của máy đọc.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
-- **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai.
+- **Chạm từ để tra**: chấm xong, từ nào có gạch chấm bên dưới thì chạm vào để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai. Từ đã đổi dạng như *bought*, *took off*, *looked after* cũng tra ra được từ gốc.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
 - Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
 - Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.

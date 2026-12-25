@@ -1,0 +1,224 @@
+# 183|Tàu thuyền và phương tiện|Ships and vehicles
+ship|n, v|ʃɪp|ʃɪp|ship|con tàu; gửi hàng đi|A large ship is entering the harbor.|Một con tàu lớn đang vào cảng.|ship an order (gửi đơn hàng)
+plane|n|pleɪn|pleɪn|plêin|máy bay|The plane landed ten minutes early.|Máy bay hạ cánh sớm mười phút.|by plane; đầy đủ: airplane
+taxi|n|ˈtæksi|ˈtæksi|TÉC-xi|xe chở khách tính tiền theo cây số|Let's share a taxi to the airport.|Mình đi chung taxi ra sân bay đi.|taxi stand (bến taxi); gần nghĩa: cab
+wagon|n|ˈwæɡən|ˈwæɡən|QUE-gần|xe kéo, toa xe|The children are sitting in a wooden wagon.|Bọn trẻ ngồi trong chiếc xe kéo bằng gỗ.|station wagon (xe gia đình đuôi dài)
+motorbike|n|ˈmoʊtərbaɪk|ˈməʊtəbaɪk|MÂU-tờ-baik|xe máy|He parked his motorbike under a tree.|Anh ấy đậu xe máy dưới gốc cây.|gần nghĩa: motorcycle
+scooter|n|ˈskuːtər|ˈskuːtə|XKU-tờ|xe tay ga; xe trượt|You can rent an electric scooter by the hour.|Bạn thuê xe tay ga điện theo giờ được.|electric scooter
+helicopter|n|ˈhelɪkɑːptər|ˈhelɪkɒptə|HE-li-cóp-tờ|trực thăng|A helicopter brought supplies to the island.|Trực thăng chở đồ tiếp tế ra đảo.|helicopter tour (bay ngắm cảnh)
+tram|n|træm|træm|trem|xe điện chạy trên đường phố|The tram runs from the port to the old town.|Xe điện chạy từ cảng tới phố cổ.|Mỹ còn gọi: streetcar
+canoe|n|kəˈnuː|kəˈnuː|cờ-NU|xuồng chèo|Two people are paddling a canoe.|Hai người đang chèo xuồng.|paddle a canoe (chèo xuồng)
+sailboat|n|ˈseɪlboʊt|ˈseɪlbəʊt|XÊIU-bâut|thuyền buồm|A sailboat is tied to the dock.|Thuyền buồm được buộc ở bến.|hay gặp trong ảnh Part 1
+deck|n|dek|dek|đéc|boong tàu; sân gỗ|Passengers are standing on the upper deck.|Hành khách đang đứng trên boong trên.|on deck (trên boong)
+captain|n|ˈkæptɪn|ˈkæptɪn|KÉP-tần|thuyền trưởng, cơ trưởng; đội trưởng|The captain welcomed everyone on board.|Thuyền trưởng chào mọi người lên tàu.|team captain (đội trưởng)
+sailor|n|ˈseɪlər|ˈseɪlə|XÊI-lờ|thủy thủ|The old sailor told stories about the sea.|Người thủy thủ già kể chuyện biển.|động từ: sail
+anchor|n, v|ˈæŋkər|ˈæŋkə|ENG-kờ|mỏ neo; thả neo|The crew dropped the anchor near the beach.|Thủy thủ thả neo gần bãi biển.|news anchor (người dẫn bản tin)
+voyage|n|ˈvɔɪɪdʒ|ˈvɔɪɪdʒ|VOI-ịj|chuyến đi biển dài|The voyage to the islands takes three days.|Chuyến đi biển ra quần đảo mất ba ngày.|gần nghĩa: journey
+# 184|Nơi chốn trong phố|Places in town
+bookstore|n|ˈbʊkstɔːr|ˈbʊkstɔː|BÚC-xto|tiệm sách|The author will sign copies at the bookstore.|Tác giả sẽ ký tặng sách ở tiệm.|Anh dùng: bookshop
+supermarket|n|ˈsuːpərmɑːrkɪt|ˈsuːpəmɑːkɪt|XU-pờ-ma-kịt|siêu thị|The supermarket is open until midnight.|Siêu thị mở tới nửa đêm.|gần nghĩa: grocery store
+florist|n|ˈflɔːrɪst|ˈflɒrɪst|PHLO-rixt|người bán hoa, tiệm hoa|The florist will deliver the roses by noon.|Tiệm hoa sẽ giao hoa hồng trước trưa.|flower shop (tiệm hoa)
+boutique|n|buːˈtiːk|buːˈtiːk|bu-TIIK|cửa hàng thời trang nhỏ|She opened a boutique on a quiet street.|Cô ấy mở tiệm thời trang nhỏ trên con đường yên tĩnh.|boutique hotel (khách sạn nhỏ, sang)
+mall|n|mɔːl|mɔːl|mol|trung tâm mua sắm|The mall has free parking on weekends.|Trung tâm mua sắm cho đậu xe miễn phí cuối tuần.|shopping mall
+kiosk|n|ˈkiːɑːsk|ˈkiːɒsk|KI-oxk|quầy nhỏ; máy tự phục vụ|Print your boarding pass at the kiosk.|In thẻ lên máy bay ở máy tự phục vụ.|self-service kiosk
+laundromat|n|ˈlɔːndrəmæt|ˈlɔːndrəmæt|LON-đrơ-mét|tiệm giặt tự phục vụ|The laundromat has twelve new machines.|Tiệm giặt có mười hai máy mới.|bring coins (nhớ đem tiền xu)
+playground|n|ˈpleɪɡraʊnd|ˈpleɪɡraʊnd|PLÊI-graon(đ)|sân chơi trẻ em|Volunteers painted the benches in the playground.|Tình nguyện viên sơn ghế ở sân chơi.|school playground
+church|n|tʃɜːrtʃ|tʃɜːtʃ|chơch|nhà thờ|The concert will be held in the church.|Buổi hòa nhạc tổ chức ở nhà thờ.|go to church (đi lễ)
+temple|n|ˈtempl|ˈtempl|TEM-pồl|đền, chùa|Visitors must remove their hats in the temple.|Khách phải bỏ nón trong đền.|ancient temple (đền cổ)
+castle|n|ˈkæsl|ˈkɑːsl|KE-xồl|lâu đài|The tour of the castle lasts two hours.|Chuyến tham quan lâu đài kéo dài hai tiếng.|chữ t câm
+tower|n|ˈtaʊər|ˈtaʊə|TAO-ờ|tòa tháp|You can see the whole city from the tower.|Từ tòa tháp nhìn được cả thành phố.|clock tower (tháp đồng hồ)
+cathedral|n|kəˈθiːdrəl|kəˈθiːdrəl|cờ-THI-đrồl|nhà thờ lớn|The cathedral took a hundred years to build.|Nhà thờ lớn mất một trăm năm mới xây xong.|to hơn church
+courthouse|n|ˈkɔːrthaʊs|ˈkɔːthaʊs|COT-hao-x|tòa án (tòa nhà)|The courthouse is across from the bank.|Tòa án nằm đối diện ngân hàng.|court (tòa, phiên tòa)
+embassy|n|ˈembəsi|ˈembəsi|EM-bơ-xi|đại sứ quán|You must apply for the visa at the embassy.|Bạn phải xin thị thực ở đại sứ quán.|số nhiều: embassies
+# 185|Địa hình và vùng đất|Land and water
+cave|n|keɪv|keɪv|kêiv|hang động|The guide led us into a dark cave.|Người hướng dẫn đưa chúng tôi vào hang tối.|cave tour
+canal|n|kəˈnæl|kəˈnæl|cờ-NEO|kênh đào|Boats are lined up along the canal.|Thuyền xếp hàng dọc kênh.|canal cruise (đi thuyền trên kênh)
+volcano|n|vɑːlˈkeɪnoʊ|vɒlˈkeɪnəʊ|vol-KÊI-nâu|núi lửa|The volcano has been quiet for a century.|Ngọn núi lửa im lìm cả thế kỷ.|số nhiều: volcanoes
+jungle|n|ˈdʒʌŋɡl|ˈdʒʌŋɡl|JĂNG-gồl|rừng rậm|The path goes deep into the jungle.|Lối đi vào sâu trong rừng rậm.|forest thưa hơn jungle
+canyon|n|ˈkænjən|ˈkænjən|KEN-dần|hẻm núi|The train crosses the canyon on a high bridge.|Tàu qua hẻm núi trên cây cầu cao.|gần nghĩa: gorge
+glacier|n|ˈɡleɪʃər|ˈɡlæsiə|GLÊI-shờ|sông băng|The glacier gets smaller every year.|Sông băng nhỏ lại mỗi năm.|glacier hike (đi bộ trên băng)
+bay|n|beɪ|beɪ|bêi|vịnh nhỏ|Our room looks out over the bay.|Phòng chúng tôi nhìn ra vịnh.|loading bay (chỗ bốc hàng)
+lagoon|n|ləˈɡuːn|ləˈɡuːn|lờ-GUN|đầm nước, phá|The water in the lagoon is calm and clear.|Nước trong đầm êm và trong.|blue lagoon
+swamp|n|swɑːmp|swɒmp|xuomp|đầm lầy|A wooden walkway crosses the swamp.|Lối đi bằng gỗ bắc qua đầm lầy.|be swamped with work (ngập việc)
+peninsula|n|pəˈnɪnsələ|pəˈnɪnsjələ|pờ-NIN-xơ-lờ|bán đảo|A new road connects the peninsula to the city.|Con đường mới nối bán đảo với thành phố.|có nước bao quanh ba mặt
+summit|n|ˈsʌmɪt|ˈsʌmɪt|XĂ-mịt|đỉnh núi; hội nghị cấp cao|We reached the summit before sunrise.|Chúng tôi tới đỉnh trước bình minh.|business summit (hội nghị doanh nghiệp)
+terrain|n|təˈreɪn|təˈreɪn|tờ-RÊIN|địa hình|These tires are made for rough terrain.|Lốp này làm cho địa hình gồ ghề.|rough terrain
+pasture|n|ˈpæstʃər|ˈpɑːstʃə|PEX-chờ|đồng cỏ chăn thả|Horses are eating grass in the pasture.|Ngựa đang ăn cỏ trên đồng.|green pasture
+vicinity|n|vəˈsɪnəti|vəˈsɪnəti|vơ-XI-nơ-ti|vùng lân cận|There are several cafés in the vicinity of the office.|Quanh văn phòng có vài quán cà phê.|in the vicinity of (gần)
+province|n|ˈprɑːvɪns|ˈprɒvɪns|PRO-vin-x|tỉnh|The company has a warehouse in every province.|Công ty có kho ở mỗi tỉnh.|tính từ: provincial
+# 186|Bút, giấy và bảng|Writing supplies
+dictionary|n|ˈdɪkʃəneri|ˈdɪkʃənri|ĐÍC-shơ-ne-ri|từ điển|Look up the word in a dictionary.|Tra từ đó trong từ điển.|số nhiều: dictionaries
+notebook|n|ˈnoʊtbʊk|ˈnəʊtbʊk|NÂUT-búc|quyển sổ, vở|She writes every expense in a small notebook.|Cô ấy ghi từng khoản chi vào sổ nhỏ.|có khi chỉ máy tính xách tay
+pen|n|pen|pen|pen|bút mực|May I borrow your pen for a moment?|Cho tôi mượn cây bút một lát được không?|ballpoint pen (bút bi)
+pencil|n|ˈpensl|ˈpensl|PEN-xồl|bút chì|Please complete the form in pen, not pencil.|Xin điền mẫu bằng bút mực, không dùng bút chì.|sharpen a pencil (chuốt bút chì)
+eraser|n|ɪˈreɪsər|ɪˈreɪzə|i-RÊI-xờ|cục tẩy|This pencil has an eraser on the end.|Bút chì này có cục tẩy ở đầu.|Anh dùng: rubber
+ruler|n|ˈruːlər|ˈruːlə|RU-lờ|cây thước|Use a ruler to draw a straight line.|Dùng thước kẻ đường thẳng.|a 30-centimeter ruler
+marker|n|ˈmɑːrkər|ˈmɑːkə|MA-kờ|bút lông|He wrote the number on the box with a black marker.|Anh ấy viết số lên thùng bằng bút lông đen.|permanent marker (bút không phai)
+crayon|n|ˈkreɪɑːn|ˈkreɪən|KRÊI-on|bút sáp màu|The restaurant gives every child a crayon and some paper.|Nhà hàng phát cho mỗi bé cây bút sáp và ít giấy.|a box of crayons
+tape|n, v|teɪp|teɪp|têip|băng keo; dán băng keo|Close the box with strong tape.|Dán thùng bằng băng keo chắc.|tape measure (thước dây)
+ink|n|ɪŋk|ɪŋk|ingk|mực|The printer is almost out of ink.|Máy in gần hết mực.|ink cartridge (hộp mực)
+whiteboard|n|ˈwaɪtbɔːrd|ˈwaɪtbɔːd|QUAIT-bo(đ)|bảng trắng|The schedule is written on the whiteboard.|Lịch được viết trên bảng trắng.|erase the whiteboard (xóa bảng)
+chalk|n|tʃɔːk|tʃɔːk|chok|phấn viết|Today's menu is written in chalk by the door.|Thực đơn hôm nay viết bằng phấn cạnh cửa.|chữ l câm
+staple|v, n|ˈsteɪpl|ˈsteɪpl|XTÊI-pồl|bấm ghim; ghim bấm|Please staple the pages together.|Xin bấm các trang lại với nhau.|cái bấm: stapler
+index|n|ˈɪndeks|ˈɪndeks|IN-đéc-x|bảng tra ở cuối sách; chỉ số|Look for the topic in the index at the back.|Tìm đề mục trong bảng tra ở cuối sách.|index finger (ngón trỏ)
+outline|n, v|ˈaʊtlaɪn|ˈaʊtlaɪn|AUT-lain|dàn ý; nêu những ý chính|Send me an outline of your talk by Friday.|Gửi tôi dàn ý bài nói trước thứ Sáu.|outline a plan (nêu nét chính)
+# 187|Chăm sóc bản thân|Personal care
+soap|n|soʊp|səʊp|xâup|xà bông|There is no soap in the restroom.|Nhà vệ sinh hết xà bông.|a bar of soap (cục xà bông)
+shampoo|n|ʃæmˈpuː|ʃæmˈpuː|shem-PU|dầu gội|The hotel provides shampoo and towels.|Khách sạn có sẵn dầu gội và khăn.|a bottle of shampoo
+toothbrush|n|ˈtuːθbrʌʃ|ˈtuːθbrʌʃ|TUTH-brăsh|bàn chải đánh răng|I forgot to pack my toothbrush.|Tôi quên bỏ bàn chải đánh răng vào hành lý.|electric toothbrush
+toothpaste|n|ˈtuːθpeɪst|ˈtuːθpeɪst|TUTH-pêixt|kem đánh răng|This toothpaste is made for children.|Kem đánh răng này làm cho trẻ em.|a tube of toothpaste
+comb|n, v|koʊm|kəʊm|câum|cái lược; chải|He keeps a comb in his pocket.|Ông ấy để cái lược trong túi.|chữ b câm
+razor|n|ˈreɪzər|ˈreɪzə|RÊI-zờ|dao cạo|You may not carry a razor onto the plane.|Bạn không được mang dao cạo lên máy bay.|electric razor (máy cạo râu)
+lotion|n|ˈloʊʃn|ˈləʊʃn|LÂU-shần|sữa dưỡng da|Apply the lotion twice a day.|Thoa sữa dưỡng hai lần mỗi ngày.|hand lotion
+perfume|n|pərˈfjuːm|ˈpɜːfjuːm|pờ-PHIUM|nước hoa|The shop sells perfume and jewelry.|Tiệm bán nước hoa và trang sức.|a bottle of perfume
+makeup|n|ˈmeɪkʌp|ˈmeɪkʌp|MÊIK-ăp|đồ trang điểm|The actors need an hour for makeup.|Diễn viên cần một tiếng để trang điểm.|put on makeup (trang điểm)
+tissue|n|ˈtɪʃuː|ˈtɪʃuː|TI-shu|khăn giấy|Wrap the glasses in tissue paper.|Gói ly bằng giấy lụa.|a box of tissues
+haircut|n|ˈherkʌt|ˈheəkʌt|HE-căt|lần cắt tóc, kiểu tóc|I need a haircut before the interview.|Tôi cần cắt tóc trước buổi phỏng vấn.|get a haircut (đi cắt tóc)
+barber|n|ˈbɑːrbər|ˈbɑːbə|BA-bờ|thợ cắt tóc nam|The barber is sweeping the floor.|Người thợ cắt tóc đang quét sàn.|barbershop (tiệm cắt tóc nam)
+salon|n|səˈlɑːn|ˈsælɒn|xơ-LON|tiệm làm tóc, làm đẹp|The salon does not take walk-in customers on Fridays.|Thứ Sáu tiệm làm tóc chỉ nhận khách đặt trước.|beauty salon
+stylist|n|ˈstaɪlɪst|ˈstaɪlɪst|XTAI-lixt|thợ tạo mẫu tóc|My usual stylist is on vacation.|Thợ quen làm tóc cho tôi đang nghỉ phép.|hair stylist
+manicure|n|ˈmænɪkjʊr|ˈmænɪkjʊə|ME-ni-kiua|làm móng tay|A manicure takes about forty minutes.|Làm móng tay mất chừng bốn mươi phút.|manicure and pedicure (móng tay và chân)
+# 188|Các môn thể thao|Kinds of sports
+tennis|n|ˈtenɪs|ˈtenɪs|TE-nịs|quần vợt|The hotel has two tennis courts.|Khách sạn có hai sân quần vợt.|play tennis
+golf|n|ɡɑːlf|ɡɒlf|golf|đánh gôn|The clients would like to play golf on Friday.|Khách hàng muốn đánh gôn thứ Sáu.|golf course (sân gôn)
+baseball|n|ˈbeɪsbɔːl|ˈbeɪsbɔːl|BÊIX-bol|bóng chày|The baseball game was canceled because of rain.|Trận bóng chày bị hủy vì mưa.|baseball cap (nón lưỡi trai)
+basketball|n|ˈbæskɪtbɔːl|ˈbɑːskɪtbɔːl|BEX-kịt-bol|bóng rổ|Employees play basketball after work.|Nhân viên chơi bóng rổ sau giờ làm.|basketball court (sân bóng rổ)
+soccer|n|ˈsɑːkər|ˈsɒkə|XO-kờ|bóng đá|Children are playing soccer in the park.|Trẻ em đang đá bóng trong công viên.|Anh gọi: football
+volleyball|n|ˈvɑːlibɔːl|ˈvɒlibɔːl|VO-li-bol|bóng chuyền|A volleyball net was set up on the beach.|Lưới bóng chuyền được giăng trên bãi biển.|beach volleyball
+bowling|n|ˈboʊlɪŋ|ˈbəʊlɪŋ|BÂU-ling|môn ném bóng gỗ|The staff went bowling to celebrate.|Nhân viên đi ném bóng gỗ để ăn mừng.|go bowling
+chess|n|tʃes|tʃes|chéx|cờ vua|Two men are playing chess on a bench.|Hai người đàn ông đang chơi cờ vua trên ghế dài.|chess club
+skiing|n|ˈskiːɪŋ|ˈskiːɪŋ|XKI-ing|trượt tuyết|The resort is popular for skiing in winter.|Khu nghỉ mát đông khách trượt tuyết vào mùa đông.|go skiing
+skating|n|ˈskeɪtɪŋ|ˈskeɪtɪŋ|XKÊI-ting|trượt băng, trượt patin|Skating lessons are held at the rink.|Lớp trượt băng học ở sân băng.|ice skating (trượt băng)
+surfing|n|ˈsɜːrfɪŋ|ˈsɜːfɪŋ|XƠ-phing|lướt sóng|Surfing is not allowed near the pier.|Không được lướt sóng gần cầu tàu.|surf the Internet (lướt mạng)
+diving|n|ˈdaɪvɪŋ|ˈdaɪvɪŋ|ĐAI-ving|lặn|The island is known for diving and fishing.|Hòn đảo nổi tiếng về lặn và câu cá.|scuba diving (lặn có bình khí)
+racket|n|ˈrækɪt|ˈrækɪt|RE-kịt|cây vợt|You can rent a racket at the front desk.|Bạn thuê vợt ở quầy được.|tennis racket
+trophy|n|ˈtroʊfi|ˈtrəʊfi|TRÂU-phi|cúp|The winning team will receive a silver trophy.|Đội thắng nhận cúp bạc.|award a trophy (trao cúp)
+champion|n|ˈtʃæmpiən|ˈtʃæmpiən|CHEM-pi-ần|nhà vô địch|The former champion now teaches children.|Cựu vô địch giờ dạy trẻ em.|giải đấu: championship
+# 189|Nghề nghiệp, nhóm hai|More occupations
+surgeon|n|ˈsɜːrdʒən|ˈsɜːdʒən|XƠ-jần|bác sĩ phẫu thuật|The surgeon will see you after lunch.|Bác sĩ phẫu thuật sẽ gặp bạn sau bữa trưa.|việc mổ: surgery
+optician|n|ɑːpˈtɪʃn|ɒpˈtɪʃn|op-TI-shần|người bán và làm kính mắt|The optician adjusted my new glasses.|Người làm kính chỉnh lại mắt kính mới cho tôi.|glasses, lenses
+therapist|n|ˈθerəpɪst|ˈθerəpɪst|THE-rơ-pixt|nhà trị liệu|A physical therapist showed him some exercises.|Người tập vật lý trị liệu chỉ ông ấy vài động tác.|physical therapist
+paramedic|n|ˌpærəˈmedɪk|ˌpærəˈmedɪk|pe-rơ-ME-đik|nhân viên cấp cứu|A paramedic will be present at the race.|Sẽ có nhân viên cấp cứu ở cuộc đua.|đi cùng xe ambulance
+pilot|n, adj|ˈpaɪlət|ˈpaɪlət|PAI-lợt|phi công; thử nghiệm|The pilot announced a short delay.|Phi công báo trễ một lát.|pilot program (chương trình thử)
+interpreter|n|ɪnˈtɜːrprɪtər|ɪnˈtɜːprɪtə|in-TƠ-pri-tờ|người phiên dịch (nói)|We need an interpreter for the meeting with our Japanese clients.|Mình cần phiên dịch cho buổi họp với khách Nhật.|dịch viết: translator
+gardener|n|ˈɡɑːrdnər|ˈɡɑːdnə|GA-đơ-nờ|người làm vườn|The gardener is watering the roses.|Người làm vườn đang tưới hoa hồng.|landscaper (người làm cảnh quan)
+fisherman|n|ˈfɪʃərmən|ˈfɪʃəmən|PHI-shờ-mần|ngư dân|A fisherman is repairing his net.|Người ngư dân đang vá lưới.|số nhiều: fishermen
+miner|n|ˈmaɪnər|ˈmaɪnə|MAI-nờ|thợ mỏ|Each miner wears a helmet with a light.|Mỗi thợ mỏ đội mũ có đèn.|nơi làm: mine
+jeweler|n|ˈdʒuːələr|ˈdʒuːələ|JU-ơ-lờ|thợ kim hoàn|The jeweler can make the ring smaller.|Thợ kim hoàn thu nhỏ chiếc nhẫn được.|đồ trang sức: jewelry
+locksmith|n|ˈlɑːksmɪθ|ˈlɒksmɪθ|LÓC-xmith|thợ khóa|She called a locksmith because she lost her keys.|Cô ấy mất chìa khóa nên gọi thợ khóa.|be locked out (bị khóa ở ngoài)
+firefighter|n|ˈfaɪərfaɪtər|ˈfaɪəfaɪtə|PHAI-ờ-phai-tờ|lính cứu hỏa|A firefighter spoke to the pupils about safety.|Lính cứu hỏa nói chuyện với học trò về an toàn.|fire station (trạm cứu hỏa)
+detective|n|dɪˈtektɪv|dɪˈtektɪv|đi-TÉC-tiv|thám tử|The novel is about a detective in Paris.|Tiểu thuyết kể về một thám tử ở Paris.|detective story (truyện trinh thám)
+astronaut|n|ˈæstrənɔːt|ˈæstrənɔːt|EX-trơ-not|phi hành gia|An astronaut will open the science fair.|Một phi hành gia sẽ khai mạc hội chợ khoa học.|space (không gian)
+programmer|n|ˈproʊɡræmər|ˈprəʊɡræmə|PRÂU-gre-mờ|lập trình viên|The programmer fixed the error in an hour.|Lập trình viên sửa lỗi trong một tiếng.|software programmer
+# 190|Nhạc cụ và biểu diễn|Instruments and performances
+guitar|n|ɡɪˈtɑːr|ɡɪˈtɑː|ghi-TA|đàn ghi-ta|A man is playing the guitar on the sidewalk.|Một người đang chơi ghi-ta trên vỉa hè.|play the + nhạc cụ
+piano|n|piˈænoʊ|piˈænəʊ|pi-E-nâu|đàn dương cầm|The piano needs to be tuned.|Đàn dương cầm cần lên dây.|người chơi: pianist
+drum|n|drʌm|drʌm|đrăm|cái trống|He is hitting a drum with both hands.|Anh ấy đang vỗ trống bằng hai tay.|drum set (dàn trống)
+violin|n|ˌvaɪəˈlɪn|ˌvaɪəˈlɪn|vai-ơ-LIN|đàn vĩ cầm|She carries her violin in a black case.|Cô ấy đựng đàn vĩ cầm trong hộp đen.|người chơi: violinist
+cello|n|ˈtʃeloʊ|ˈtʃeləʊ|CHE-lâu|đàn xen-lô|The cello is larger than the violin.|Đàn xen-lô lớn hơn đàn vĩ cầm.|chữ c đọc như ch
+flute|n|fluːt|fluːt|phlut|cây sáo|She has played the flute since she was seven.|Cô ấy thổi sáo từ hồi bảy tuổi.|play the flute
+trumpet|n|ˈtrʌmpɪt|ˈtrʌmpɪt|TRĂM-pịt|kèn đồng|Someone was practicing the trumpet next door.|Nhà bên có người tập thổi kèn.|play the trumpet
+tune|n, v|tuːn|tjuːn|tun|giai điệu; lên dây, chỉnh|I can't remember the name of that tune.|Tôi không nhớ tên giai điệu đó.|stay tuned (đón nghe tiếp)
+singer|n|ˈsɪŋər|ˈsɪŋə|XING-ờ|ca sĩ|The singer has a cold, so the show is canceled.|Ca sĩ bị cảm nên buổi diễn bị hủy.|lead singer (ca sĩ chính)
+lyrics|n|ˈlɪrɪks|ˈlɪrɪks|LI-rikx|lời bài hát|He wrote both the music and the lyrics.|Anh ấy viết cả nhạc lẫn lời.|luôn ở dạng số nhiều
+rhythm|n|ˈrɪðəm|ˈrɪðəm|RI-đầm|nhịp điệu|The audience clapped to the rhythm.|Khán giả vỗ tay theo nhịp.|chú ý cách viết
+fireworks|n|ˈfaɪərwɜːrks|ˈfaɪəwɜːks|PHAI-ờ-quơkx|pháo hoa|The fireworks begin at nine by the river.|Pháo hoa bắt đầu lúc chín giờ bên sông.|fireworks display (màn bắn pháo hoa)
+circus|n|ˈsɜːrkəs|ˈsɜːkəs|XƠ-kợs|rạp xiếc|The circus is in town until Sunday.|Đoàn xiếc ở thị trấn tới Chủ nhật.|circus tent (lều xiếc)
+clown|n|klaʊn|klaʊn|claon|chú hề|A clown is giving balloons to the children.|Chú hề đang phát bong bóng cho trẻ em.|hay gặp ở lễ hội, tiệc trẻ em
+magician|n|məˈdʒɪʃn|məˈdʒɪʃn|mơ-JI-shần|nhà ảo thuật|We hired a magician for the company picnic.|Chúng tôi thuê nhà ảo thuật cho buổi dã ngoại công ty.|trò ảo thuật: magic trick
+# 191|Chuyện trò và quan hệ|Getting along
+apology|n|əˈpɑːlədʒi|əˈpɒlədʒi|ờ-PO-lơ-ji|lời xin lỗi|Please accept our apology for the delay.|Xin nhận lời xin lỗi của chúng tôi vì sự chậm trễ.|động từ: apologize
+excuse|n, v|ɪkˈskjuːs|ɪkˈskjuːs|ịk-XKIU-x|cái cớ, lý do; thứ lỗi|He always has an excuse for being late.|Anh ấy lúc nào cũng có cớ để đi trễ.|động từ đọc là ịk-XKIUZ
+favor|n, v|ˈfeɪvər|ˈfeɪvə|PHÊI-vờ|sự giúp đỡ; ủng hộ|Could you do me a favor?|Bạn giúp tôi một việc được không?|in favor of (ủng hộ)
+gratitude|n|ˈɡrætɪtuːd|ˈɡrætɪtjuːd|GRE-ti-tu(đ)|lòng biết ơn|We would like to express our gratitude to the volunteers.|Chúng tôi muốn tỏ lòng biết ơn các tình nguyện viên.|tính từ: grateful
+secret|n, adj|ˈsiːkrət|ˈsiːkrət|XI-crợt|bí mật|The recipe is a family secret.|Công thức này là bí mật gia đình.|keep a secret (giữ bí mật)
+surprise|n, v|sərˈpraɪz|səˈpraɪz|xờ-PRAIZ|điều bất ngờ; làm ngạc nhiên|The party is a surprise, so don't tell her.|Bữa tiệc là bất ngờ nên đừng nói cô ấy nghe.|surprise party
+habit|n|ˈhæbɪt|ˈhæbɪt|HE-bịt|thói quen|Walking to work is a healthy habit.|Đi bộ đi làm là thói quen tốt.|break a habit (bỏ thói quen)
+memory|n|ˈmeməri|ˈmeməri|ME-mơ-ri|trí nhớ; kỷ niệm; bộ nhớ|The phone doesn't have enough memory for the update.|Điện thoại không đủ bộ nhớ để cập nhật.|in memory of (để tưởng nhớ)
+dream|n, v|driːm|driːm|đriim|giấc mơ, ước mơ|Opening a café was her dream.|Mở quán cà phê là ước mơ của cô ấy.|dream of + V-ing
+joke|n, v|dʒoʊk|dʒəʊk|jâuk|chuyện cười; nói đùa|The speaker began with a joke.|Diễn giả mở đầu bằng một chuyện cười.|tell a joke
+rumor|n|ˈruːmər|ˈruːmə|RU-mờ|tin đồn|There is a rumor that the store will close.|Có tin đồn là tiệm sẽ đóng cửa.|Anh viết: rumour
+luck|n|lʌk|lʌk|lăk|may mắn|Good luck with your presentation!|Chúc bạn trình bày may mắn!|tính từ: lucky
+trouble|n, v|ˈtrʌbl|ˈtrʌbl|TRĂ-bồl|rắc rối; làm phiền|I had trouble opening the file.|Tôi gặp khó khăn khi mở tệp.|have trouble + V-ing
+fault|n|fɔːlt|fɔːlt|phol(t)|lỗi|The mistake was not your fault.|Sai sót đó không phải lỗi của bạn.|tính từ: faulty (bị lỗi)
+blame|v, n|bleɪm|bleɪm|blêim|đổ lỗi|Don't blame the driver for the traffic.|Đừng đổ lỗi cho tài xế vì kẹt xe.|blame A for B
+# 192|Màu sắc và bề mặt|Colors and surfaces
+gray|adj, n|ɡreɪ|ɡreɪ|grêi|màu xám|He is wearing a gray suit.|Ông ấy mặc bộ đồ xám.|Anh viết: grey
+purple|adj, n|ˈpɜːrpl|ˈpɜːpl|PƠ-pồl|màu tím|The purple flowers bloom in April.|Hoa tím nở vào tháng Tư.|light purple (tím nhạt)
+pink|adj, n|pɪŋk|pɪŋk|pingk|màu hồng|The invitation is printed on pink paper.|Thiệp mời in trên giấy hồng.|pale pink (hồng nhạt)
+orange|adj, n|ˈɔːrɪndʒ|ˈɒrɪndʒ|O-rinj|màu cam; quả cam|Workers in orange vests are repairing the road.|Công nhân mặc áo cam đang sửa đường.|orange juice (nước cam)
+gold|n, adj|ɡoʊld|ɡəʊld|gâul(đ)|vàng; màu vàng kim|The ring is made of gold.|Chiếc nhẫn làm bằng vàng.|gold medal (huy chương vàng)
+navy|adj, n|ˈneɪvi|ˈneɪvi|NÊI-vi|màu xanh đậm; hải quân|The uniform is a navy jacket and a white shirt.|Đồng phục là áo khoác xanh đậm và sơ mi trắng.|navy blue
+beige|adj, n|beɪʒ|beɪʒ|bêizh|màu be|The sofa is available in beige or brown.|Ghế sofa có màu be hoặc nâu.|đọc cuối là zh
+plain|adj|pleɪn|pleɪn|plêin|trơn, đơn giản; rõ ràng|I'd like a plain white envelope.|Cho tôi phong bì trắng trơn.|plain yogurt (sữa chua không vị)
+striped|adj|straɪpt|straɪpt|xtraipt|có sọc|The man in the striped shirt is my boss.|Người mặc áo sọc là sếp tôi.|danh từ: stripe
+spotted|adj|ˈspɑːtɪd|ˈspɒtɪd|XPO-tịt|có đốm|She bought a spotted scarf.|Cô ấy mua khăn quàng có đốm.|danh từ: spot
+pale|adj|peɪl|peɪl|pêiu|nhạt màu; xanh xao|The walls were painted a pale yellow.|Tường được sơn vàng nhạt.|trái nghĩa: dark, bright
+solid|adj|ˈsɑːlɪd|ˈsɒlɪd|XO-lịt|rắn, chắc; một màu|The table is made of solid oak.|Cái bàn làm bằng gỗ sồi nguyên khối.|solid wood (gỗ nguyên khối)
+transparent|adj|trænsˈpærənt|trænsˈpærənt|tren-XPE-rần(t)|trong suốt; minh bạch|Put liquids in a transparent bag.|Bỏ chất lỏng vào túi trong suốt.|gần nghĩa: clear
+shiny|adj|ˈʃaɪni|ˈʃaɪni|SHAI-ni|sáng bóng|The floor is shiny after the cleaning.|Sàn sáng bóng sau khi lau.|động từ: shine
+matte|adj|mæt|mæt|mét|mờ, không bóng|Would you like the photos in matte or glossy?|Bạn muốn ảnh giấy mờ hay giấy bóng?|trái nghĩa: glossy
+# 193|Động từ Part 5, nhóm năm|Part 5 verbs, set five
+accommodate|v|əˈkɑːmədeɪt|əˈkɒmədeɪt|ờ-CO-mơ-đêit|đủ chỗ cho; đáp ứng|The hall can accommodate three hundred guests.|Sảnh đủ chỗ cho ba trăm khách.|chỗ ở: accommodations
+accumulate|v|əˈkjuːmjəleɪt|əˈkjuːmjəleɪt|ờ-KIU-miu-lêit|tích lũy, dồn lại|Members accumulate points with every purchase.|Hội viên tích điểm sau mỗi lần mua.|accumulate points
+analyze|v|ˈænəlaɪz|ˈænəlaɪz|E-nơ-laiz|phân tích|We will analyze the survey results next week.|Tuần sau mình sẽ phân tích kết quả khảo sát.|danh từ: analysis
+compensate|v|ˈkɑːmpenseɪt|ˈkɒmpenseɪt|COM-pần-xêit|bồi thường, bù lại|The airline will compensate passengers for lost bags.|Hãng bay sẽ bồi thường cho khách mất hành lý.|compensate someone for
+convince|v|kənˈvɪns|kənˈvɪns|cần-VIN-x|thuyết phục|She managed to convince the board to approve the plan.|Cô ấy thuyết phục được hội đồng duyệt kế hoạch.|convince someone to + V
+dedicate|v|ˈdedɪkeɪt|ˈdedɪkeɪt|ĐE-đi-kêit|cống hiến, dành cho|He plans to dedicate more time to his family.|Ông ấy định dành thêm thời gian cho gia đình.|dedicate A to B; dedicated (tận tụy)
+devote|v|dɪˈvoʊt|dɪˈvəʊt|đi-VÂUT|dành hết cho|The store will devote an entire floor to toys.|Cửa hàng sẽ dành nguyên một tầng cho đồ chơi.|devote A to + danh từ, V-ing
+distinguish|v|dɪˈstɪŋɡwɪʃ|dɪˈstɪŋɡwɪʃ|đi-XTING-guịsh|phân biệt|It is hard to distinguish the copy from the original.|Khó phân biệt bản sao với bản gốc.|distinguish A from B
+emerge|v|ɪˈmɜːrdʒ|ɪˈmɜːdʒ|i-MƠJ|nổi lên, xuất hiện|Several problems may emerge during testing.|Vài vấn đề có thể xuất hiện khi thử.|emerging market (thị trường mới nổi)
+exclude|v|ɪkˈskluːd|ɪkˈskluːd|ịk-XCLU(Đ)|loại trừ, không gồm|These prices exclude tax.|Giá này chưa gồm thuế.|trái nghĩa: include
+execute|v|ˈeksɪkjuːt|ˈeksɪkjuːt|ÉC-xi-kiut|thực hiện|The team is ready to execute the plan.|Cả nhóm sẵn sàng thực hiện kế hoạch.|người điều hành: executive
+expose|v|ɪkˈspoʊz|ɪkˈspəʊz|ịk-XPÂUZ|để lộ ra, cho tiếp xúc|Do not expose the film to light.|Đừng để phim tiếp xúc với ánh sáng.|expose A to B
+fulfill|v|fʊlˈfɪl|fʊlˈfɪl|phun-PHIU|hoàn thành, đáp ứng|We can fulfill your order by Thursday.|Chúng tôi có thể giao đủ đơn của bạn trước thứ Năm.|fulfill a requirement (đáp ứng yêu cầu)
+impress|v|ɪmˈpres|ɪmˈpres|im-PREX|gây ấn tượng|His portfolio is sure to impress the director.|Bộ hồ sơ tác phẩm của anh ấy chắc chắn gây ấn tượng với giám đốc.|be impressed with
+initiate|v|ɪˈnɪʃieɪt|ɪˈnɪʃieɪt|i-NI-shi-êit|khởi đầu, khởi xướng|The city will initiate a recycling program in June.|Tháng Sáu thành phố sẽ khởi xướng chương trình tái chế.|danh từ: initiative
+# 194|Động từ Part 5, nhóm sáu|Part 5 verbs, set six
+inquire|v|ɪnˈkwaɪər|ɪnˈkwaɪə|in-QUAI-ờ|hỏi thông tin|I am writing to inquire about the apartment.|Tôi viết thư để hỏi về căn hộ.|inquire about; danh từ: inquiry
+insert|v|ɪnˈsɜːrt|ɪnˈsɜːt|in-XƠ(T)|đưa vào, chèn vào|Insert your card and enter your number.|Đưa thẻ vào rồi nhập số.|insert A into B
+interpret|v|ɪnˈtɜːrprɪt|ɪnˈtɜːprɪt|in-TƠ-prịt|hiểu, diễn giải; phiên dịch|The chart is difficult to interpret.|Biểu đồ này khó hiểu.|danh từ: interpretation
+justify|v|ˈdʒʌstɪfaɪ|ˈdʒʌstɪfaɪ|JĂX-ti-phai|biện minh, chứng tỏ là đúng|You must justify every expense over $100.|Mọi khoản chi trên 100 đô bạn phải nêu lý do chính đáng.|justify the cost
+merge|v|mɜːrdʒ|mɜːdʒ|mơj|sáp nhập, nhập lại|The two banks will merge next spring.|Hai ngân hàng sẽ sáp nhập mùa xuân tới.|danh từ: merger
+occupy|v|ˈɑːkjupaɪ|ˈɒkjupaɪ|O-kiu-pai|chiếm, ở|Our offices occupy the top two floors.|Văn phòng chúng tôi chiếm hai tầng trên cùng.|occupied (có người dùng)
+omit|v|əˈmɪt|əˈmɪt|ờ-MÍT|bỏ sót, bỏ đi|Do not omit any details from the report.|Đừng bỏ sót chi tiết nào trong báo cáo.|omit A from B
+overtake|v|ˌoʊvərˈteɪk|ˌəʊvəˈteɪk|âu-vờ-TÊIK|vượt qua|Online sales may overtake store sales this year.|Năm nay doanh số trên mạng có thể vượt doanh số tại tiệm.|overtake, overtook, overtaken
+proceed|v|prəˈsiːd|prəˈsiːd|prờ-XII(Đ)|tiến tới, tiếp tục|Passengers should proceed to Gate 12.|Hành khách xin tới cổng 12.|proceed to + nơi; proceed with + việc
+prohibit|v|prəˈhɪbɪt|prəˈhɪbɪt|prờ-HI-bịt|cấm|The rules prohibit photography in the gallery.|Nội quy cấm chụp ảnh trong phòng tranh.|prohibit someone from + V-ing
+reinforce|v|ˌriːɪnˈfɔːrs|ˌriːɪnˈfɔːs|ri-in-PHO-x|gia cố, củng cố|Workers will reinforce the bridge with steel.|Công nhân sẽ gia cố cầu bằng thép.|danh từ: reinforcement
+reject|v|rɪˈdʒekt|rɪˈdʒekt|ri-JÉC(T)|bác bỏ, từ chối|The committee decided to reject the proposal.|Ủy ban quyết định bác đề xuất.|trái nghĩa: accept
+restrict|v|rɪˈstrɪkt|rɪˈstrɪkt|ri-XTRÍC(T)|giới hạn|The museum may restrict the number of visitors.|Bảo tàng có thể giới hạn số khách.|restricted area (khu vực hạn chế)
+reward|v, n|rɪˈwɔːrd|rɪˈwɔːd|ri-WO(Đ)|thưởng; phần thưởng|The company likes to reward hard work.|Công ty thích thưởng cho người chăm chỉ.|rewards program (chương trình tích điểm)
+utilize|v|ˈjuːtəlaɪz|ˈjuːtəlaɪz|DIU-tơ-laiz|sử dụng, tận dụng|We should utilize the empty space upstairs.|Mình nên tận dụng chỗ trống trên lầu.|trang trọng hơn use
+# 195|Tính từ Part 5, nhóm năm|Part 5 adjectives, set five
+apparent|adj|əˈpærənt|əˈpærənt|ờ-PE-rần(t)|rõ ràng, thấy được|There is no apparent reason for the delay.|Không thấy lý do nào cho sự chậm trễ.|trạng từ: apparently
+distinct|adj|dɪˈstɪŋkt|dɪˈstɪŋkt|đi-XTINGK(T)|khác biệt, rõ rệt|Each region has a distinct style of cooking.|Mỗi vùng có cách nấu khác biệt.|distinct from
+economical|adj|ˌiːkəˈnɑːmɪkl|ˌiːkəˈnɒmɪkl|i-cơ-NO-mi-kồl|tiết kiệm|Buying in large amounts is more economical.|Mua số lượng lớn thì tiết kiệm hơn.|khác economic (thuộc kinh tế)
+equivalent|adj, n|ɪˈkwɪvələnt|ɪˈkwɪvələnt|i-QUI-vơ-lần(t)|tương đương|A degree or equivalent experience is required.|Cần có bằng cấp hoặc kinh nghiệm tương đương.|equivalent to
+evident|adj|ˈevɪdənt|ˈevɪdənt|E-vi-đần(t)|hiển nhiên|It was evident that the crowd loved the show.|Hiển nhiên là khán giả rất thích buổi diễn.|danh từ: evidence
+excessive|adj|ɪkˈsesɪv|ɪkˈsesɪv|ịk-XE-xiv|quá mức|Neighbors complained about the excessive noise.|Hàng xóm than phiền vì ồn quá mức.|động từ: exceed
+faulty|adj|ˈfɔːlti|ˈfɔːlti|PHOL-ti|bị lỗi, hỏng|We will replace any faulty part free of charge.|Bộ phận nào bị lỗi chúng tôi thay miễn phí.|gần nghĩa: defective
+fundamental|adj|ˌfʌndəˈmentl|ˌfʌndəˈmentl|phăn-đơ-MEN-tồl|căn bản|Trust is fundamental to good teamwork.|Lòng tin là điều căn bản để làm việc nhóm tốt.|fundamental to
+identical|adj|aɪˈdentɪkl|aɪˈdentɪkl|ai-ĐEN-ti-kồl|giống hệt|The two keys look identical.|Hai chìa khóa trông giống hệt nhau.|identical to
+inevitable|adj|ɪnˈevɪtəbl|ɪnˈevɪtəbl|in-E-vi-tơ-bồl|không tránh được|With so many orders, some delays are inevitable.|Đơn nhiều như vậy thì trễ vài đơn là không tránh được.|trạng từ: inevitably
+keen|adj|kiːn|kiːn|kiin|say mê, háo hức; sắc sảo|She has a keen interest in design.|Cô ấy rất mê thiết kế.|keen to + V; keen on
+misleading|adj|ˌmɪsˈliːdɪŋ|ˌmɪsˈliːdɪŋ|mix-LI-đing|gây hiểu lầm|The advertisement was misleading about the price.|Quảng cáo gây hiểu lầm về giá.|động từ: mislead
+moderate|adj|ˈmɑːdərət|ˈmɒdərət|MO-đơ-rợt|vừa phải|Expect moderate rain in the afternoon.|Buổi chiều sẽ có mưa vừa.|trạng từ: moderately
+notable|adj|ˈnoʊtəbl|ˈnəʊtəbl|NÂU-tơ-bồl|đáng chú ý|The town is notable for its wooden houses.|Thị trấn đáng chú ý nhờ nhà gỗ.|notable for; trạng từ: notably
+numerous|adj|ˈnuːmərəs|ˈnjuːmərəs|NU-mơ-rợs|rất nhiều|She has won numerous awards.|Cô ấy đã thắng rất nhiều giải.|theo sau là danh từ số nhiều
+# 196|Tính từ Part 5, nhóm sáu|Part 5 adjectives, set six
+optimistic|adj|ˌɑːptɪˈmɪstɪk|ˌɒptɪˈmɪstɪk|op-ti-MIX-tik|lạc quan|Managers are optimistic about next year.|Các quản lý lạc quan về năm tới.|optimistic about; trái nghĩa: pessimistic
+partial|adj|ˈpɑːrʃl|ˈpɑːʃl|PA-shồl|một phần|Customers who cancel will receive a partial refund.|Khách hủy sẽ được hoàn một phần tiền.|trạng từ: partially
+prestigious|adj|preˈstɪdʒəs|preˈstɪdʒəs|prex-TI-jợs|danh giá|He won a prestigious prize for his film.|Ông ấy thắng giải thưởng danh giá nhờ bộ phim.|prestigious award
+redundant|adj|rɪˈdʌndənt|rɪˈdʌndənt|ri-ĐĂN-đần(t)|thừa, trùng lặp|Delete any redundant information from the form.|Xóa thông tin thừa khỏi mẫu.|Anh: be made redundant (bị cho nghỉ)
+relevant|adj|ˈreləvənt|ˈreləvənt|RE-lơ-vần(t)|có liên quan|Please list your relevant work experience.|Xin ghi kinh nghiệm làm việc có liên quan.|relevant to; trái nghĩa: irrelevant
+reputable|adj|ˈrepjətəbl|ˈrepjətəbl|RE-piu-tơ-bồl|có uy tín|Buy only from a reputable dealer.|Chỉ mua của người bán có uy tín.|danh từ: reputation
+scarce|adj|skers|skeəs|xke-x|khan hiếm|Parking spaces are scarce downtown.|Khu trung tâm hiếm chỗ đậu xe.|khác scarcely (hầu như không)
+sole|adj|soʊl|səʊl|xâul|duy nhất|She is the sole owner of the restaurant.|Cô ấy là chủ duy nhất của nhà hàng.|trạng từ: solely
+strict|adj|strɪkt|strɪkt|xtríc(t)|nghiêm ngặt|The factory has strict safety rules.|Nhà máy có quy định an toàn nghiêm ngặt.|trạng từ: strictly
+subsequent|adj|ˈsʌbsɪkwənt|ˈsʌbsɪkwənt|XĂP-xi-quần(t)|tiếp theo, về sau|Subsequent meetings will be held online.|Các buổi họp về sau sẽ tổ chức qua mạng.|trạng từ: subsequently
+substantial|adj|səbˈstænʃl|səbˈstænʃl|xợp-XTEN-shồl|đáng kể, lớn|The company made a substantial donation.|Công ty đóng góp một khoản lớn.|gần nghĩa: considerable
+vague|adj|veɪɡ|veɪɡ|vêig|mơ hồ|His answer was too vague to be useful.|Câu trả lời của anh ấy quá mơ hồ, chẳng giúp được gì.|trái nghĩa: clear, specific
+versatile|adj|ˈvɜːrsətl|ˈvɜːsətaɪl|VƠ-xơ-tồl|đa năng, linh hoạt|This versatile tool can cut, open, and measure.|Dụng cụ đa năng này cắt, mở và đo được.|danh từ: versatility
+visible|adj|ˈvɪzəbl|ˈvɪzəbl|VI-zơ-bồl|nhìn thấy được|Wear your badge where it is visible.|Đeo thẻ ở chỗ dễ thấy.|trạng từ: visibly
+voluntary|adj|ˈvɑːlənteri|ˈvɒləntri|VO-lần-te-ri|tự nguyện|Attendance at the workshop is voluntary.|Tham dự buổi học là tự nguyện.|người làm tự nguyện: volunteer

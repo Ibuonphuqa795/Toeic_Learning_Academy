@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Thêm 420 từ trong 28 chủ đề**, giờ có 2.940 từ. Trong đó có những từ nền tảng gặp nhiều nhất trong đề, thêm chủ đề cơ thể, con vật, tiệm bánh, nơi chốn trong phố, địa hình, thể thao, nhạc cụ, màu sắc, và 60 động từ, tính từ cho Part 5.
+- **Chạm từ để tra** nhận ra từ đã đổi dạng: *bought* ra *buy*, *took off* ra *take off*, *looked after* ra *look after*. Cũng hết nhầm *won't* thành *won*.
+
+**Từ bản 1.16.0**
+
 - **Đề thi 9**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có chín đề, tổng cộng 1.800 câu.
 - **Chạm từ để tra** có thêm nghĩa cho chín từ như produce, primary, shelter, seal, drop.
 
