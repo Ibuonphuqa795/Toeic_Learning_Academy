@@ -73,12 +73,15 @@ Cần Windows 10 hoặc 11 bản 64-bit.
 | **Mac, Windows** | Không cần làm gì, bài học đã nằm sẵn trong ứng dụng |
 | **Web, iPad, iPhone** | Bấm nút loa, chọn **Tải hết về máy (73 MB)** một lần khi có mạng |
 
-Thư mục đề gốc cho phòng thi 200 câu nằm trên Google Drive nên phần đó vẫn cần mạng.
+Ba đề 200 câu và audio đã nằm trong đó. Đề tự nạp từ Drive cũng lưu trên máy nên không cần mạng.
 
 ## Cập nhật
 
 - **Web, iPad, iPhone**: mở khi có mạng là nhận bản mới. Nếu vẫn thấy bản cũ, đóng hẳn rồi mở lại.
-- **Mac, Windows**: ứng dụng không tự cập nhật. Tải tệp mới ở [trang phát hành](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest) và cài đè lên. Tiến độ được giữ nguyên.
+- **Mac, Windows, từ bản 1.3.1**: có mạng thì ứng dụng tự tải câu hỏi, nhạc, cảnh và giao diện mới, chỉ tải phần đã đổi, rồi dùng từ lần mở sau. Đang học hay đang thi không bị đổi giữa chừng. Bản mới mà không mở được thì ứng dụng tự quay về bản trong bộ cài.
+- **Mac, Windows, bản 1.3.0 trở về trước**: tải tệp mới ở [trang phát hành](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest) và cài đè lên một lần. Tiến độ được giữ nguyên.
+
+Thỉnh thoảng phần vỏ ứng dụng cần thay, khi đó ứng dụng báo **Có bộ cài mới** và bạn cài đè lên như trên.
 
 ## Gỡ ứng dụng
 

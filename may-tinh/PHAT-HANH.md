@@ -1,5 +1,9 @@
 **Mới trong bản này**
 
+- **Tự cập nhật nội dung**: có mạng thì ứng dụng tự tải câu hỏi, nhạc và giao diện mới, dùng từ lần mở sau. Cài bản này xong, các lần sau không phải tải lại bộ cài.
+
+**Từ bản 1.3.0**
+
 - **3 đề thi 200 câu ngay trong ứng dụng**: câu hỏi hiện trực tiếp, audio tự phát, khoảng 36 phút Nghe rồi 75 phút Đọc, nộp là có điểm và lời giải từng câu.
 - **Nhạc êm khi học**: bảy bản nhạc không lời, mỗi ga một bản, tự im khi nghe bài hoặc đang thi.
 - **Cẩm nang**: 17 điểm ngữ pháp và mẹo từng phần, có nút luyện ngay.
@@ -32,7 +36,7 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 ## Cần biết
 
 - Tiến độ lưu riêng trên từng máy. Vào **Hành trình** để chép mã sang máy khác.
-- Ứng dụng không tự cập nhật. Khi có bản mới, tải về và cài đè lên.
+- Chỉ khi phần vỏ ứng dụng thay đổi mới cần tải bộ cài. Ứng dụng sẽ báo khi có.
 - Cảnh 3D đã đo trên máy Mac chip M ảo của GitHub, nhưng chưa thử trên MacBook Air 2016, MacBook Pro M4 và iPad Pro thật. Nếu chạy chậm, bấm nút loa và chọn **Nhẹ máy**.
 - Câu hỏi được soạn mới theo cấu trúc đề TOEIC, không phải đề thật của ETS. Điểm là ước tính.
 - Nhạc và âm thanh nền được tổng hợp bằng máy tính, không phải thu tại chỗ.

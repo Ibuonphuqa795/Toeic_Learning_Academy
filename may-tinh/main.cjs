@@ -1,12 +1,15 @@
-// Vỏ ứng dụng cho macOS và Windows: mở đúng trang web đã đóng gói sẵn bên trong, không cần mạng.
+// Vỏ ứng dụng cho macOS và Windows: mở đúng trang web đã đóng gói sẵn bên trong, không cần mạng. Có mạng thì tự lấy nội dung mới, xem cap-nhat.cjs.
 const {performance}=require('perf_hooks');
-const {app,BrowserWindow,Menu,protocol,shell,session,screen}=require('electron');
+const {app,BrowserWindow,Menu,protocol,shell,session,screen,net}=require('electron');
 const fs=require('fs'),path=require('path');
 const GOC=path.join(__dirname,'web'),TEN='Chuyến tàu của Quỳnh';
 const co=n=>{const a=process.argv.find(x=>x.startsWith('--'+n+'='));return a&&a.slice(n.length+3)},CHUP=co('chup');// --chup=tệp.png: tự chụp rồi thoát, dùng khi kiểm thử
 const KIEU={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',webmanifest:'application/manifest+json',mp3:'audio/mpeg',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff2:'font/woff2',txt:'text/plain; charset=utf-8',gz:'application/octet-stream'};
 const CSP="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'";
-app.setPath('userData',path.join(app.getPath('appData'),'ChuyenTauCuaQuynh'));
+// --kiem=thư mục --nguon=http://127.0.0.1:...: thử tự cập nhật với trang giả, xem thu-cap-nhat.mjs
+const KIEM=co('kiem'),NGUON=KIEM&&/^http:\/\/127\.0\.0\.1:\d+\/$/.test(co('nguon')||'')?co('nguon'):'https://ibuonphuqa795.github.io/Toeic_Learning_Academy/';
+app.setPath('userData',KIEM||path.join(app.getPath('appData'),'ChuyenTauCuaQuynh'));
+const CN=require('./cap-nhat.cjs')({goc:GOC,kho:path.join(app.getPath('userData'),'noi-dung'),tai:async u=>{const r=await net.fetch(NGUON+u,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(120000)});if(r.status!==200)throw Error(r.status+' '+u);return Buffer.from(await r.arrayBuffer())}});
 protocol.registerSchemesAsPrivileged([{scheme:'tau',privileges:{standard:true,secure:true,supportFetchAPI:true,stream:true,codeCache:true}}]);
 app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');
 app.commandLine.appendSwitch('ignore-gpu-blocklist');
@@ -28,9 +31,20 @@ function mo(){
   cua.on('page-title-updated',e=>e.preventDefault());
   cua.webContents.setWindowOpenHandler(({url})=>{ngoai(url);return{action:'deny'}});
   cua.webContents.on('will-navigate',(e,u)=>{if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
-  cua.loadURL('tau://app/index.html'+(CHUP&&process.argv.includes('--ve')?'?ve=1':''));
-  if(CHUP)thu(cua);
+  if(CHUP){cua.loadURL('tau://app/index.html'+(process.argv.includes('--ve')?'?ve=1':''));return thu(cua)}
+  moTrang(cua);
 }
+// Chạy bản nội dung đã tải. Sau 60 giây chưa lên được màn hình ga thì quay về bản có sẵn trong bộ cài.
+let daNhac=false;
+async function moTrang(c){
+  const nap=async()=>{if(CN.vuaDoi())await session.defaultSession.clearCodeCaches({}).catch(()=>{});if(!c.isDestroyed())c.loadURL('tau://app/index.html').catch(()=>{})};CN.chon();await nap();if(c.isDestroyed())return;
+  const len=()=>c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false);let giay=0,lui=false;
+  const h=setInterval(async()=>{if(c.isDestroyed())return clearInterval(h);giay++;
+    if(await len()){clearInterval(h);CN.on();if(KIEM)kiem(c,lui)}
+    else if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();nap()}
+    else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));clearInterval(h);app.exit(3)}},1000)}
+async function xemMoi(){const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k}'}))`).catch(()=>{})}return k}
+async function kiem(c,lui){const k=await CN.xem();console.log('CAPNHAT '+JSON.stringify({ket:k,lui,dang:CN.dang()||null,trang:await c.webContents.executeJavaScript(`document.documentElement.dataset.thu||''`)}));app.exit(0)}
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
 async function thu(c){
   const l=[];setTimeout(()=>{console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,hong:'quá 260 giây',vet:VET.slice(0,60),loi:l}));app.exit(3)},260000);c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
@@ -65,7 +79,7 @@ app.whenReady().then(()=>{
   // trả tệp trong gói cho trang; hiểu cả yêu cầu từng đoạn để tua được bài nghe
   const lay=(url,doan)=>{const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
     if(u.host!=='app'||!f.startsWith(GOC+path.sep))return{ma:403,b:Buffer.from('')};
-    let b;try{b=fs.readFileSync(f)}catch(e){return{ma:404,b:Buffer.from('')}}
+    let b;try{b=fs.readFileSync(CN.duong(p.slice(1)))}catch(e){return{ma:404,b:Buffer.from('')}}
     const h={'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-security-policy':CSP,'cache-control':'no-cache','accept-ranges':'bytes'},m=/bytes=(\d*)-(\d*)/.exec(doan||''),n=b.length;let ma=200;
     if(m&&(m[1]||m[2])){const a=m[1]?+m[1]:Math.max(0,n-+m[2]),z=Math.min(n-1,m[1]&&m[2]?+m[2]:n-1);if(a>z)return{ma:416,b:Buffer.from(''),h:{'content-range':'bytes */'+n}};b=b.subarray(a,z+1);ma=206;h['content-range']=`bytes ${a}-${z}/${n}`}
     h['content-length']=String(b.length);return{ma,b,h}};
@@ -74,7 +88,8 @@ app.whenReady().then(()=>{
   if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',(q,x)=>{const k=vet(q.url,lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
   else protocol.handle('tau',q=>{const k=vet(q.url,lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
   session.defaultSession.setPermissionRequestHandler((w,q,x)=>x(q==='clipboard-sanitized-write'||q==='fullscreen'));
-  thucDon();mo();
+  thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,15000);setInterval(xemMoi,6*36e5)}
   app.on('activate',()=>{if(!cua)mo()})});
 app.on('second-instance',()=>{if(cua){if(cua.isMinimized())cua.restore();cua.focus()}});
+app.on('before-quit',()=>CN.on());
 app.on('window-all-closed',()=>{if(process.platform!=='darwin')app.quit()});

@@ -96,6 +96,11 @@ Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được tr�
 2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có. Trên máy chip M còn đo số hình mỗi giây ở độ nét Retina.
 3. Riêng nhánh `main`: đưa ba tệp cùng `SHA256.txt` lên trang phát hành, kèm ghi chú trong `may-tinh/PHAT-HANH.md`.
 
-Để ra bản mới, đổi `version` trong `may-tinh/package.json` và viết lại `may-tinh/PHAT-HANH.md`, rồi đẩy lên `main`. Nếu giữ nguyên `version`, các tệp của bản đó được thay bằng tệp mới.
+**Nội dung tự cập nhật.** Bản đã cài so `data/ban.json` trong máy với bản trên trang web sau khi mở 15 giây, rồi mỗi 6 giờ. Tệp nào đổi mã băm thì tải về, kiểm lại mã, dùng từ lần mở sau. Mã ở `may-tinh/cap-nhat.cjs`, bài thử ở `may-tinh/thu-cap-nhat.mjs`.
+
+- Sửa câu hỏi, nhạc, giao diện: chạy `node tools/tep.mjs` rồi đẩy lên `main`. Máy đã cài tự nhận, không cần bản phát hành mới.
+- Nội dung cần vỏ mới (ví dụ dùng tính năng mới trong `main.cjs`): tăng `VO` ở cả `tools/ban.mjs` và `may-tinh/cap-nhat.cjs`. Máy cũ sẽ giữ bản đang có và báo cần tải bộ cài.
+
+Để ra bộ cài mới, đổi `version` trong `may-tinh/package.json` và viết lại `may-tinh/PHAT-HANH.md`, rồi đẩy lên `main`. Nếu giữ nguyên `version`, các tệp của bản đó được thay bằng tệp mới.
 
 Trang web do GitHub Pages phục vụ từ nhánh `main`.

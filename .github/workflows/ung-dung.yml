@@ -49,6 +49,10 @@ jobs:
           grep KIEMTHU thu/nhatky.txt || true
           for f in thu/*.png; do [ -e "$f" ] && sips -s format jpeg -s formatOptions 45 -Z ${{ matrix.lenh == 'chipm' && 1600 || 900 }} "$f" --out "${f%.png}.jpg" >/dev/null && echo "ANH $(basename "$f") $(base64 -i "${f%.png}.jpg" | tr -d '\n')"; done
           if [ $MA -ne 0 ]; then tail -40 thu/nhatky.txt; sleep 8; C=$(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1); [ -n "$C" ] && head -c 14000 "$C"; exit 1; fi
+      - name: Thử tự cập nhật nội dung trên macOS
+        if: runner.os == 'macOS'
+        shell: bash
+        run: A=$(ls -d /tmp/*.app) && node may-tinh/thu-cap-nhat.mjs "$(ls "$A"/Contents/MacOS/* | head -1)"
       - name: Cài và mở thử trên Windows
         if: runner.os == 'Windows'
         shell: pwsh
@@ -65,6 +69,10 @@ jobs:
           Add-Type -AssemblyName System.Drawing
           Get-ChildItem thu\*.png | ForEach-Object { $a=[Drawing.Image]::FromFile($_.FullName); $b=New-Object Drawing.Bitmap $a,900,([int](900*$a.Height/$a.Width)); $m=New-Object IO.MemoryStream; $b.Save($m,[Drawing.Imaging.ImageFormat]::Jpeg); "ANH $($_.Name) $([Convert]::ToBase64String($m.ToArray()))" }
           if ($k.Line -notmatch '"loi":\[\]') { exit 1 }
+      - name: Thử tự cập nhật nội dung trên Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: node may-tinh\thu-cap-nhat.mjs (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter ChuyenTauCuaQuynh.exe | Select-Object -First 1).FullName
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'thu-${{ matrix.ten }}', path: thu, if-no-files-found: ignore }

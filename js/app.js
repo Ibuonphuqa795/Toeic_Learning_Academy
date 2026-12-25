@@ -47,6 +47,8 @@ const tongThuoc=()=>GA.reduce((s,_,g)=>s+thuocGa(g),0);
 const baiKe=(g=null)=>{const toa=b=>K.kho.d.bai[b]?.toa||0;if(g!=null)return chuDe(g).find(b=>toa(b)<3)||0;const ds=GA.flatMap((_,i)=>chuDe(i)),do_=ds.find(b=>toa(b)>0&&toa(b)<3);if(do_)return do_;const n=ds.reduce((a,b,i)=>toa(b)?i:a,0);return[...ds.slice(n),...ds.slice(0,n)].find(b=>toa(b)<3)||0};
 const gaDang=()=>{const b=baiKe();return b?gaCua(b):0};
 const bao=s=>{const o=$('#bao');o.textContent=s;o.classList.add('hien');clearTimeout(hen);hen=setTimeout(()=>o.classList.remove('hien'),3200)};
+// bản máy tính báo khi đã tải xong nội dung mới (may-tinh/cap-nhat.cjs)
+addEventListener('ban-moi',e=>{if(!/^#lam-/.test(location.hash))bao(e.detail=='vo'?'Có bộ cài mới, tải ở trang GitHub của ứng dụng.':'Đã tải nội dung mới, lần mở sau sẽ dùng.')});
 const canh=g=>{document.body.dataset.ga=g;amCanh.canh(GA[g].anh);veCai();sk?.chon(g);sk?.den(thuocGa(g))};
 const bien=s=>new RegExp('(^|[^A-Za-z])('+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![A-Za-z])','i');
 const dam=(c,t)=>e(c).replace(bien(e(t)),'$1<mark>$2</mark>');
