@@ -249,3 +249,114 @@ availability|Please check the ___ of rooms in July.|Vui lòng xem tháng Bảy c
 # n:rarity:sự hiếm có|adj:rare:hiếm|adv:rarely:hiếm khi
 rarely|The store is ___ busy on Monday mornings.|Sáng thứ Hai tiệm hiếm khi đông.|Đứng giữa is và tính từ busy nên cần trạng từ.
 rare|The museum owns several ___ coins.|Bảo tàng có vài đồng xu hiếm.|Đứng trước danh từ coins nên cần tính từ.
+# v:achieve:đạt được|n:achievement:thành tựu|n:achiever:người có thành tích|adj:achievable:có thể đạt được
+achieve|The team worked hard to ___ its sales goal.|Cả nhóm làm việc chăm chỉ để đạt mục tiêu doanh số.|Sau to và trước tân ngữ its sales goal cần động từ.
+achievable|We set small, ___ goals for each month.|Chúng tôi đặt mục tiêu nhỏ, vừa sức cho từng tháng.|Đứng trước danh từ goals nên cần tính từ.
+# v:adapt:thích nghi|n:adaptation:sự thích nghi, bản chuyển thể|adj:adaptable:dễ thích nghi
+adapt|New employees usually ___ to the schedule within a week.|Nhân viên mới thường quen với lịch làm trong một tuần.|Câu chưa có động từ chính; adapt to là thích nghi với.
+adaptable|We are looking for an ___ person who enjoys change.|Chúng tôi tìm người dễ thích nghi và thích thay đổi.|Đứng giữa an và danh từ person nên cần tính từ.
+# v:adjust:điều chỉnh|n:adjustment:sự điều chỉnh|adj:adjustable:chỉnh được
+adjustable|The office chairs have ___ arms.|Ghế văn phòng có tay vịn chỉnh được.|Đứng trước danh từ arms nên cần tính từ.
+adjustments|The tailor made a few ___ to the jacket.|Thợ may sửa vài chỗ trên áo khoác.|Sau a few cần danh từ số nhiều.
+# v:appreciate:cảm kích|n:appreciation:lòng cảm kích|adj:appreciative:tỏ ý biết ơn|adv:appreciatively:một cách biết ơn
+appreciation|Please accept this gift as a sign of our ___.|Xin nhận món quà này như lời cảm ơn của chúng tôi.|Sau our cần danh từ.
+appreciate|We ___ your help with the move.|Chúng tôi rất cảm kích bạn đã giúp dọn đồ.|Sau chủ ngữ We cần động từ chính.
+# v:benefit:có lợi, giúp ích|n:benefit:lợi ích, phúc lợi|n:beneficiary:người thụ hưởng|adj:beneficial:có lợi|adv:beneficially:một cách có lợi
+beneficial|A short walk after lunch is ___ to your health.|Đi bộ một chút sau bữa trưa có lợi cho sức khỏe.|Sau is cần tính từ tả chủ ngữ; be beneficial to là có lợi cho.
+benefits|Health insurance is one of the ___ that we offer.|Bảo hiểm y tế là một trong những phúc lợi chúng tôi có.|Sau one of the cần danh từ số nhiều; bảo hiểm là một phúc lợi.
+# v:calculate:tính toán|n:calculation:phép tính|n:calculator:máy tính bỏ túi
+calculate|This program can ___ your monthly payment.|Chương trình này tính được khoản trả hằng tháng của bạn.|Sau can cần động từ nguyên mẫu.
+calculations|The accountant checked all of the ___ twice.|Kế toán kiểm tra mọi phép tính hai lần.|Sau all of the cần danh từ số nhiều; thứ được kiểm tra là phép tính.
+# v:caution:cảnh báo|n:caution:sự thận trọng|adj:cautious:thận trọng|adv:cautiously:một cách thận trọng
+cautiously|Drive ___ because the road is wet.|Hãy lái xe cẩn thận vì đường ướt.|Bổ nghĩa cho động từ Drive nên cần trạng từ.
+cautious|Investors are ___ about the new market.|Nhà đầu tư thận trọng với thị trường mới.|Sau are cần tính từ tả chủ ngữ.
+# v:combine:kết hợp|n:combination:sự kết hợp|adj:combined:gộp chung lại
+combination|The sauce is a ___ of lemon and honey.|Nước xốt là sự kết hợp của chanh và mật ong.|Đứng giữa a và of nên cần danh từ.
+combined|The two stores have a ___ staff of sixty people.|Hai cửa hàng gộp lại có sáu mươi nhân viên.|Đứng giữa a và danh từ staff nên cần tính từ.
+# v:communicate:trao đổi, giao tiếp|n:communication:sự giao tiếp|n:communicator:người giao tiếp|adj:communicative:cởi mở, hay nói
+communicate|Our teams ___ by video every morning.|Các nhóm của chúng tôi trao đổi qua video mỗi sáng.|Sau chủ ngữ Our teams cần động từ chính.
+communication|Good ___ prevents many mistakes.|Trao đổi tốt tránh được nhiều sai sót.|Sau tính từ Good cần danh từ không đếm được; prevents ở số ít.
+# v:compare:so sánh|n:comparison:sự so sánh|adj:comparable:tương đương|adv:comparatively:tương đối
+comparison|The Web site offers a ___ of ten hotels.|Trang web có bài so sánh mười khách sạn.|Đứng giữa a và of nên cần danh từ.
+comparable|The two phones are ___ in price.|Hai điện thoại có giá tương đương.|Sau are cần tính từ tả chủ ngữ.
+# v:conclude:kết luận, kết thúc|n:conclusion:kết luận|adj:conclusive:thuyết phục, chắc chắn|adv:conclusively:một cách chắc chắn
+conclude|The ceremony will ___ with a short film.|Buổi lễ sẽ kết thúc bằng một phim ngắn.|Sau will cần động từ nguyên mẫu.
+conclusion|The researchers reached the same ___.|Các nhà nghiên cứu đi tới cùng một kết luận.|Sau the same cần danh từ; reach a conclusion là đi tới kết luận.
+# n:confidence:sự tự tin, lòng tin|adj:confident:tự tin|adj:confidential:bí mật|adv:confidently:một cách tự tin
+confidential|Please keep these salary records ___.|Vui lòng giữ kín hồ sơ lương này.|keep something + tính từ; hồ sơ thì phải bí mật chứ không tự tin.
+confidently|Ms. Bui spoke ___ in front of the audience.|Cô Bùi nói tự tin trước khán giả.|Bổ nghĩa cho động từ spoke nên cần trạng từ.
+# v:consult:hỏi ý kiến|n:consultation:buổi tư vấn|n:consultant:chuyên viên tư vấn
+consultant|The company hired a ___ to improve its Web site.|Công ty thuê một chuyên viên tư vấn để làm trang web tốt hơn.|Đối tượng được thuê là người, nên chọn danh từ chỉ người.
+consultation|The first ___ with our lawyer is free.|Buổi tư vấn đầu tiên với luật sư của chúng tôi miễn phí.|Thứ miễn phí và diễn ra with our lawyer là buổi tư vấn.
+# v:consume:tiêu thụ|n:consumption:lượng tiêu thụ|n:consumer:người tiêu dùng
+consumption|The new lights cut our energy ___ in half.|Đèn mới giảm một nửa lượng điện chúng tôi dùng.|Cụm energy consumption là lượng điện tiêu thụ.
+consumers|More ___ are shopping online this year.|Năm nay nhiều người tiêu dùng mua sắm trên mạng hơn.|Người mới đi mua sắm được, nên chọn danh từ chỉ người.
+# v:cooperate:hợp tác|n:cooperation:sự hợp tác|adj:cooperative:sẵn lòng hợp tác|adv:cooperatively:cùng nhau
+cooperate|The two hospitals ___ on many projects.|Hai bệnh viện hợp tác trong nhiều dự án.|Sau chủ ngữ số nhiều cần động từ chính; cooperate on là hợp tác về.
+cooperative|The witnesses were very ___ during the interview.|Các nhân chứng rất hợp tác trong buổi phỏng vấn.|Sau were very cần tính từ tả chủ ngữ.
+# v:demonstrate:trình diễn, cho thấy|n:demonstration:buổi trình diễn|n:demonstrator:người trình diễn sản phẩm
+demonstrate|The clerk will ___ how the oven works.|Nhân viên sẽ chỉ cách dùng lò nướng.|Sau will cần động từ nguyên mẫu.
+demonstration|A cooking ___ begins at noon in the main hall.|Buổi trình diễn nấu ăn bắt đầu lúc trưa ở sảnh chính.|Thứ bắt đầu lúc trưa là buổi trình diễn, không phải người.
+# v:describe:mô tả|n:description:bài mô tả|adj:descriptive:mang tính mô tả
+description|Please read the job ___ before you apply.|Vui lòng đọc bản mô tả công việc trước khi nộp đơn.|Cụm job description là bản mô tả công việc.
+describe|Could you ___ the bag that you lost?|Bạn tả cái túi bị mất được không?|Sau Could you cần động từ nguyên mẫu.
+# v:distribute:phân phát, phân phối|n:distribution:việc phân phối|n:distributor:nhà phân phối
+distributor|Our ___ in Canada delivers to two hundred stores.|Nhà phân phối của chúng tôi ở Canada giao cho hai trăm cửa hàng.|Bên đi giao hàng là nhà phân phối, không phải việc phân phối.
+distribute|Volunteers will ___ maps at the entrance.|Tình nguyện viên sẽ phát bản đồ ở lối vào.|Sau will cần động từ nguyên mẫu.
+# n:effect:tác động|n:effectiveness:mức độ hiệu quả|adj:effective:hiệu quả|adv:effectively:một cách hiệu quả
+effective|Radio is an ___ way to reach older customers.|Radio là cách hiệu quả để tới được khách lớn tuổi.|Đứng giữa an và danh từ way nên cần tính từ.
+effectively|She manages her time ___.|Cô quản lý thời gian hiệu quả.|Bổ nghĩa cho động từ manages nên cần trạng từ.
+# v:explain:giải thích|n:explanation:lời giải thích|adj:explanatory:để giải thích
+explanation|The airline gave no ___ for the delay.|Hãng bay không giải thích gì về việc trễ chuyến.|Sau gave no cần danh từ.
+explain|The guide will ___ the safety rules.|Hướng dẫn viên sẽ giải thích quy tắc an toàn.|Sau will cần động từ nguyên mẫu.
+# v:explore:khám phá|n:exploration:sự thám hiểm|n:explorer:nhà thám hiểm|adj:exploratory:để thăm dò
+explore|Guests can ___ the island by bicycle.|Khách có thể khám phá đảo bằng xe đạp.|Sau can cần động từ nguyên mẫu.
+explorer|The museum shows the diary of a famous ___.|Bảo tàng trưng bày nhật ký của một nhà thám hiểm nổi tiếng.|Người mới viết nhật ký, nên chọn danh từ chỉ người.
+# v:grow:phát triển, lớn lên|n:growth:sự tăng trưởng|n:grower:người trồng|adj:growing:đang tăng
+growth|The report shows steady ___ in online sales.|Báo cáo cho thấy doanh số trên mạng tăng đều.|Sau tính từ steady cần danh từ; growth in là sự tăng về.
+growing|There is a ___ demand for electric bicycles.|Nhu cầu xe đạp điện ngày càng tăng.|Đứng giữa a và danh từ demand nên cần tính từ.
+# v:hesitate:ngần ngại|n:hesitation:sự do dự|adj:hesitant:do dự|adv:hesitantly:một cách ngập ngừng
+hesitate|Do not ___ to call us with any questions.|Có câu hỏi gì, đừng ngại gọi cho chúng tôi.|Sau Do not cần động từ nguyên mẫu.
+hesitation|He accepted the job offer without ___.|Anh nhận việc mà không do dự.|Sau giới từ without cần danh từ.
+# v:identify:nhận ra, xác định|n:identification:giấy tờ tùy thân|n:identity:danh tính|adj:identifiable:dễ nhận ra
+identify|The engineer was able to ___ the problem quickly.|Kỹ sư tìm ra sự cố rất nhanh.|Sau was able to cần động từ nguyên mẫu.
+identifiable|Our drivers are easily ___ by their red caps.|Tài xế của chúng tôi dễ nhận ra nhờ nón đỏ.|Sau are easily cần tính từ tả chủ ngữ.
+# v:imagine:tưởng tượng|n:imagination:trí tưởng tượng|adj:imaginative:giàu sáng tạo|adj:imaginary:không có thật
+imagination|The children used their ___ to finish the story.|Các em dùng trí tưởng tượng để viết nốt câu chuyện.|Sau their cần danh từ.
+imaginative|The judges praised the chef's ___ use of local fruit.|Ban giám khảo khen đầu bếp dùng trái cây địa phương đầy sáng tạo.|Trước danh từ use cần tính từ; được khen là giàu sáng tạo, imaginary là không có thật.
+# v:improve:cải thiện|n:improvement:sự cải thiện|adj:improved:tốt hơn trước
+improvement|Customers noticed an ___ in our service.|Khách nhận thấy dịch vụ của chúng tôi tốt hơn.|Đứng giữa an và in nên cần danh từ.
+improve|The company hopes to ___ its delivery times.|Công ty mong giao hàng nhanh hơn.|Sau hopes to cần động từ nguyên mẫu.
+# v:install:lắp đặt|n:installation:việc lắp đặt|n:installer:thợ lắp đặt
+installation|The price of the oven includes free ___.|Giá lò nướng gồm cả lắp đặt miễn phí.|Sau tính từ free cần danh từ; thứ được tặng là việc lắp đặt.
+install|A technician will ___ the new cameras on Monday.|Thứ Hai kỹ thuật viên sẽ lắp máy quay mới.|Sau will cần động từ nguyên mẫu.
+# v:instruct:hướng dẫn, chỉ thị|n:instruction:lời chỉ dẫn|n:instructor:người dạy|adj:instructive:bổ ích
+instructor|The swimming ___ has twenty years of experience.|Người dạy bơi có hai mươi năm kinh nghiệm.|Người mới có kinh nghiệm, nên chọn danh từ chỉ người.
+instructions|Follow the ___ on the back of the box.|Hãy làm theo chỉ dẫn ở mặt sau hộp.|Sau Follow the cần danh từ; thứ in trên hộp là chỉ dẫn.
+# v:invest:đầu tư|n:investment:khoản đầu tư|n:investor:nhà đầu tư
+investment|Buying better tools was a wise ___.|Mua dụng cụ tốt hơn là khoản đầu tư khôn ngoan.|Sau tính từ wise cần danh từ; việc mua dụng cụ là khoản đầu tư, không phải người.
+invest|The city plans to ___ two million dollars in new parks.|Thành phố định đầu tư hai triệu đô vào công viên mới.|Sau plans to cần động từ nguyên mẫu.
+# v:observe:quan sát|n:observation:sự quan sát|n:observer:người quan sát|adj:observant:tinh ý
+observe|Visitors can ___ the bakers through a large window.|Khách có thể nhìn thợ bánh làm việc qua cửa kính lớn.|Sau can cần động từ nguyên mẫu.
+observant|An ___ guard noticed that the door was open.|Một bảo vệ tinh ý nhận ra cửa đang mở.|Đứng giữa An và danh từ guard nên cần tính từ.
+# v:operate:vận hành|n:operation:sự vận hành, ca mổ|n:operator:người vận hành|adj:operational:hoạt động được
+operational|The new factory will be fully ___ by March.|Tháng Ba nhà máy mới sẽ hoạt động đầy đủ.|Sau be fully cần tính từ tả chủ ngữ.
+operators|All machine ___ must wear ear protection.|Mọi người vận hành máy phải đeo đồ bảo vệ tai.|Người mới đeo đồ bảo vệ, nên chọn danh từ chỉ người.
+# v:organize:tổ chức, sắp xếp|n:organization:tổ chức|n:organizer:người tổ chức|adj:organized:ngăn nắp
+organizers|The festival ___ thanked the volunteers.|Ban tổ chức lễ hội cảm ơn các tình nguyện viên.|Người mới nói lời cảm ơn, nên chọn danh từ chỉ người.
+organized|A good secretary must be ___.|Thư ký giỏi phải ngăn nắp.|Sau must be cần tính từ tả người thư ký.
+# v:perform:biểu diễn, thực hiện|n:performance:buổi diễn, thành tích|n:performer:người biểu diễn
+performance|Tonight's ___ starts at eight o'clock.|Buổi diễn tối nay bắt đầu lúc tám giờ.|Thứ bắt đầu lúc tám giờ là buổi diễn, không phải người.
+performers|The street ___ will sing in front of the station.|Các nghệ sĩ đường phố sẽ hát trước nhà ga.|Người mới hát được, nên chọn danh từ chỉ người.
+# v:predict:dự đoán|n:prediction:lời dự đoán|adj:predictable:đoán trước được|adv:predictably:đúng như dự đoán
+predict|Experts ___ that prices will fall next year.|Chuyên gia dự đoán năm sau giá sẽ giảm.|Sau chủ ngữ Experts cần động từ chính.
+predictable|The movie was enjoyable, but the ending was ___.|Phim xem vui, nhưng cái kết đoán trước được.|Sau was cần tính từ tả cái kết.
+# v:protect:bảo vệ|n:protection:sự bảo vệ|n:protector:vật hoặc người che chở|adj:protective:để bảo vệ|adv:protectively:một cách che chở
+protective|Workers must wear ___ gloves in the lab.|Nhân viên phải đeo găng bảo hộ trong phòng thí nghiệm.|Đứng trước danh từ gloves nên cần tính từ.
+protection|This cream offers ___ from the sun.|Kem này giúp chống nắng.|Sau động từ offers cần danh từ; protection from là sự bảo vệ khỏi.
+# n:safety:sự an toàn|adj:safe:an toàn|adv:safely:một cách an toàn
+safely|All of the passengers returned ___.|Mọi hành khách đã trở về an toàn.|Bổ nghĩa cho động từ returned nên cần trạng từ.
+safety|For your ___, please hold the handrail.|Để an toàn, xin vịn tay vào lan can.|Sau your cần danh từ.
+# v:supervise:giám sát|n:supervision:sự giám sát|n:supervisor:người giám sát|adj:supervisory:thuộc về giám sát
+supervisor|Ask your ___ to sign the form.|Hãy nhờ người giám sát ký vào mẫu đơn.|Người mới ký được, nên chọn danh từ chỉ người.
+supervision|Children may swim only under the ___ of an adult.|Trẻ em chỉ được bơi khi có người lớn trông.|Cụm under the supervision of là dưới sự giám sát của.

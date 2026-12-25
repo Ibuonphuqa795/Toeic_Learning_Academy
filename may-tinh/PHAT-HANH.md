@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Đề thi 8**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có tám đề, tổng cộng 1.600 câu.
+- **Họ từ**: từ 83 lên 120 họ, từ 166 lên 240 câu luyện kiểu Part 5, thêm những họ hay gặp như improve, confidential, effective, protective. Tiến độ cũ giữ nguyên.
+- **Chạm từ để tra** hiểu đúng hơn vài cụm và vài nghĩa còn thiếu.
+
+**Từ bản 1.13.0**
+
 - **2.520 từ và cụm từ**: thêm 28 chủ đề, 420 từ. Phần lớn là từ có trong bảy đề mà kho từ trước đây còn thiếu, như động từ và tính từ cơ bản, câu hỏi suy luận, nhà cửa, thời tiết, chỉ đường, nghỉ phép, máy móc, bảo mật, triệu chứng, cảm xúc. Tiến độ cũ giữ nguyên.
 - **Lọc nhanh từ đã biết**: mỗi từ vài giây, chọn nghĩa hoặc bấm Không biết. Bài học bỏ qua từ đã biết, nên học thẳng vào từ mới. Mở từ trang Từ vựng.
 - **Chạm từ để tra đúng nghĩa hơn**, sửa cách đọc của hai từ và năm câu ví dụ bị trùng.

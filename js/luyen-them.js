@@ -9,7 +9,7 @@ const bangTu=new Map();
 const bienThe=(t,pos)=>{const r=[],v=/\bv\b/.test(pos),n=/\bn\b/.test(pos);if(!v&&!n)return r;const y=/[^aeiou]y$/.test(t),es=/(s|x|z|ch|sh)$/.test(t);r.push(y?t.slice(0,-1)+'ies':t+(es?'es':'s'));
   if(v){if(/e$/.test(t))r.push(t+'d',t.replace(/e$/,'ing'));else{r.push(y?t.slice(0,-1)+'ied':t+'ed',t+'ing');if(/[^aeiou][aeiou][bdgklmnprt]$/.test(t)){const k=t+t.at(-1);r.push(k+'ed',k+'ing')}}}return r};
 // cụm có nghĩa riêng, khác hẳn nghĩa của từ nằm trong nó: nhận ra cả cụm để không gạch
-const BOCUM=['of course','no wonder','lead up to','leads up to','so far away'];
+const BOCUM=['of course','no wonder','lead up to','leads up to','so far away','a look after','many thanks to','setting the tables'];
 function lapBang(){const TU=c.TU();const cum=[...BOCUM];for(const t of TU)t.w.forEach((x,i)=>{const s=x[0].toLowerCase();if(BO.has(s))return;if(!bangTu.has(s))bangTu.set(s,[t.id,i]);if(/ /.test(s))cum.push(s)});
   for(const t of TU)t.w.forEach((x,i)=>{const s=x[0].toLowerCase();if(!/ /.test(s)&&!BO.has(s))for(const d of bienThe(s,x[1]))if(!bangTu.has(d))bangTu.set(d,[t.id,i])});
   re=new RegExp("<[^>]+>|&[#\\w]+;|"+cum.sort((a,b)=>b.length-a.length).map(s=>'\\b'+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b').join('|')+"|[A-Za-z][A-Za-z-]*",'gi')}
