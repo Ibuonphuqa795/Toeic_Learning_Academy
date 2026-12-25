@@ -1,5 +1,5 @@
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},cd:{giong:0,canh:0}});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},cd:{giong:0,am:1,to:60,dan:1,hinh:0}});
 let D=rong(),luuDuoc=true;try{const s=localStorage.getItem(K);if(s)D={...rong(),...JSON.parse(s)}}catch(e){luuDuoc=false}
 export const luu=()=>{try{localStorage.setItem(K,JSON.stringify(D));luuDuoc=true}catch(e){luuDuoc=false}return luuDuoc};
 export const kho={get d(){return D},get ok(){return luuDuoc}};
@@ -26,4 +26,4 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   for(const[k,v]of Object.entries(vat(o.cau)))if(/^p\d-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)};
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
-  s.cd={giong:N(o.cd?.giong)?1:0,canh:0};D=s;luu()}
+  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0};D=s;luu()}

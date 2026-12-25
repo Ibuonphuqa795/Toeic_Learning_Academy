@@ -1,5 +1,6 @@
 import * as K from './kho.js';
-import {MOC,moKhoa,phat,dung,tieng,khongGian,napTruoc} from './am.js';
+import {MOC,moKhoa,phat,dung,tieng,noi,napTruoc} from './am.js';
+import {amCanh} from './am-canh.js';
 import {sanKhau} from './san-khau.js';
 const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
 const E={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'},e=s=>String(s??'').replace(/[&<>"']/g,c=>E[c]);
@@ -26,12 +27,12 @@ const PH={
  7:{ten:'Part 7, đọc hiểu',luat:'Đọc câu hỏi trước, tìm từ khóa trong bài. Đáp án đúng nói lại ý trong bài bằng từ khác. Đáp án chép nguyên từ trong bài nhưng sai ý là bẫy.'}};
 const NP={'Từ loại':'Xem từ sát hai bên chỗ trống. Sau <b>a, the, my</b> cần danh từ; trước danh từ cần tính từ; bổ nghĩa cho động từ cần trạng từ.','Thì và thể':'Tìm mốc thời gian trước. Sau đó hỏi: chủ ngữ tự làm hay bị làm?','Giới từ':'<b>by</b> là hạn chót, <b>until</b> là kéo dài đến lúc đó. <b>in</b> tháng, năm; <b>on</b> ngày; <b>at</b> giờ.','Từ nối':'Sau chỗ trống là chủ ngữ + động từ: chọn liên từ. Chỉ là cụm danh từ: chọn giới từ.','Đại từ':'Trước động từ: <b>they</b>. Trước danh từ: <b>their</b>. Sau động từ, giới từ: <b>them</b>.','So sánh':'Thấy <b>than</b>: so sánh hơn. Thấy <b>the</b> và phạm vi <b>of, in</b>: so sánh nhất.','Từ vựng':'Đọc từ đi liền hai bên chỗ trống để tìm cụm cố định, rồi mới xét nghĩa cả câu.'};
 const DR=[['PAGODA Actual 2026','1dKS5NnFqvL1ykzENzrUDFneAweb2s_FU'],['HACKERS 2026','1GFKrGbNy-MQZRzuGvTpTiCmSACnuKf3T'],['MAGIC TOEIC 2026','1Z0X0nL3ONheOqphqr4JRTj0g8J33vH5q'],['YBM 2 2026','1yNdGXwszGdMPse9rkDDibexmyStzJpBA'],['Bộ đề 2025','1VwQ2QpSPJpVIlbROUj83x5GxK89IRPPD'],['Bộ đề 2024','1Cpp1ahRAvtOncb0D1FpmBMK9y5oB9trm'],['Bộ đề 2023','1GnL9qzy3SFALNnxvx_cQuAGDiLtqMye0'],['Bộ đề 2022','1mGvKZGRUPLsmtsEfVTkwQQDpXwU9iLvH'],['Bộ đề 2021','1NqS5zWPsT_CSV39DulFpRjb5rM2hVuNJ'],['Bộ đề 2020','1GsAMcZaqsiHM_W5nJkNluULe9kNsQ4ou'],['Bộ đề 2019','1AyOLOOknr27TGtsbpUidh4Xy-Sf52PWF']];
-const IC={loa:'<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/>',cham:'<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.8M9.5 2.8h5"/>',phat:'<path d="M8 5.2v13.6L19 12z" fill="currentColor"/>',dung:'<path d="M8 5v14M16 5v14" stroke-width="3.4"/>',sao:'<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',lui:'<path d="M14.5 5.5 8 12l6.5 6.5"/>',ga:'<rect x="5" y="3.5" width="14" height="13" rx="3"/><path d="M5 10.5h14M8.5 20l1.7-3.5M15.500 20l-1.700-3.500M9 13.600h.01M15 13.600h.01"/>',tu:'<path d="M4 19 8.500 6h1.200L14 19M5.600 14.500h6.900M17.500 11.500v7.500M20.500 12.500c-3.500-2-6 .2-6 3s2.700 4.800 6 2.700"/>',nghe:'<path d="M4.500 15v-2.500a7.500 7.500 0 0 1 15 0V15"/><rect x="3.500" y="14" width="4" height="6" rx="1.600"/><rect x="16.500" y="14" width="4" height="6" rx="1.600"/>',doc:'<path d="M6 3.500h8.500L19 8v12.500H6z"/><path d="M9 11h7M9 14h7M9 17h4.500"/>',thi:'<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 2M9.500 2.800h5"/>',dungr:'<path d="m5 12.500 4.500 4.500L19 7.500"/>',sair:'<path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/>',nhac:'<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>',xuong:'<path d="m6.500 9.500 5.500 5.500 5.500-5.500"/>'};
+const IC={loa:'<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/>',cham:'<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.8M9.5 2.8h5"/>',phat:'<path d="M8 5.2v13.6L19 12z" fill="currentColor"/>',dung:'<path d="M8 5v14M16 5v14" stroke-width="3.4"/>',sao:'<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',lui:'<path d="M14.5 5.5 8 12l6.5 6.5"/>',ga:'<rect x="5" y="3.5" width="14" height="13" rx="3"/><path d="M5 10.5h14M8.5 20l1.7-3.5M15.500 20l-1.700-3.500M9 13.600h.01M15 13.600h.01"/>',tu:'<path d="M4 19 8.500 6h1.200L14 19M5.600 14.500h6.900M17.500 11.500v7.500M20.500 12.500c-3.500-2-6 .2-6 3s2.700 4.800 6 2.700"/>',nghe:'<path d="M4.500 15v-2.500a7.500 7.500 0 0 1 15 0V15"/><rect x="3.500" y="14" width="4" height="6" rx="1.600"/><rect x="16.500" y="14" width="4" height="6" rx="1.600"/>',doc:'<path d="M6 3.500h8.500L19 8v12.500H6z"/><path d="M9 11h7M9 14h7M9 17h4.500"/>',thi:'<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 2M9.500 2.800h5"/>',dungr:'<path d="m5 12.500 4.500 4.500L19 7.500"/>',sair:'<path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/>',tat:'<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.500 5 5M21 9.500l-5 5"/>',nhac:'<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>',xuong:'<path d="m6.500 9.500 5.500 5.500 5.500-5.500"/>'};
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
 const NAV=[['ga','Ga tàu','ga'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-let TU=[],NG={},DO={},sk=null,xem=0,V=null,nhac=false,hen=0;
+let TU=[],NG={},DO={},sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
 const thuoc=b=>day(15).filter(i=>K.daHoc(b,i)).length,// ga 1 là Hội An (chủ đề 25 đến 28, thêm sau nên giữ nguyên mã cũ để không mất tiến độ), các ga sau lần lượt 4 chủ đề
  chuDe=g=>day(4).map(k=>g?(g-1)*4+k+1:25+k),gaCua=b=>b>24?0:Math.floor((b-1)/4)+1,thuocGa=g=>chuDe(g).reduce((s,b)=>s+thuoc(b),0),TONG=()=>TU.length*15;
@@ -40,14 +41,14 @@ const tongThuoc=()=>GA.reduce((s,_,g)=>s+thuocGa(g),0);
 const baiKe=(g=null)=>{const toa=b=>K.kho.d.bai[b]?.toa||0;if(g!=null)return chuDe(g).find(b=>toa(b)<3)||0;const ds=GA.flatMap((_,i)=>chuDe(i)),do_=ds.find(b=>toa(b)>0&&toa(b)<3);if(do_)return do_;const n=ds.reduce((a,b,i)=>toa(b)?i:a,0);return[...ds.slice(n),...ds.slice(0,n)].find(b=>toa(b)<3)||0};
 const gaDang=()=>{const b=baiKe();return b?gaCua(b):0};
 const bao=s=>{const o=$('#bao');o.textContent=s;o.classList.add('hien');clearTimeout(hen);hen=setTimeout(()=>o.classList.remove('hien'),3200)};
-const canh=g=>{document.body.dataset.ga=g;sk?.chon(g);sk?.den(thuocGa(g))};
+const canh=g=>{document.body.dataset.ga=g;amCanh.canh(GA[g].anh);veCai();sk?.chon(g);sk?.den(thuocGa(g))};
 const bien=s=>new RegExp('(^|[^A-Za-z])('+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![A-Za-z])','i');
 const dam=(c,t)=>e(c).replace(bien(e(t)),'$1<mark>$2</mark>');
 const khuyet=(c,t)=>e(c).replace(bien(e(t)),'$1<span class="trong">&nbsp;</span>');
 
 /* ---------- khung ---------- */
 const nav=r=>{$('#nav').innerHTML=NAV.map(([h,t,i,c])=>`<a href="#${h}" class="${c||''}"${r==h?' aria-current="page"':''}>${ic(i)}<span>${t}</span></a>`).join('')};
-const bang=(td,than,o={})=>{m.className=o.lam?'lam':'';m.innerHTML=`<section class="bang"><div class="bdau">${o.lui?`<a class="tron" href="#${o.lui}" aria-label="Quay lại">${ic('lui')}</a>`:''}<h1>${td}</h1>${o.phai||''}</div><div class="than" tabindex="-1">${than}</div>${o.chan||''}</section>`;document.body.classList.add('ban');sk?.ban(true)};
+const bang=(td,than,o={})=>{m.className=o.lam?'lam':'';m.innerHTML=`<section class="bang"><div class="bdau">${o.lui?`<a class="tron" href="#${o.lui}" aria-label="Quay lại">${ic('lui')}</a>`:''}<h1>${td}</h1>${o.phai||''}</div><div class="than" tabindex="-1">${than}</div>${o.chan||''}</section>`;document.body.classList.add('ban');sk?.ban(true);amCanh.ban(true)};
 const loa=(b,i,k,nh,ipa)=>`<button class="loa" data-a="doc" data-b="${b}" data-i="${i}" data-k="${k}">${ic(k==2?'cham':'loa')}<span>${nh}${ipa?`<span class="ipa">/${e(ipa)}/</span>`:''}</span></button>`;
 const loaT=(b,i,k,nh)=>`<button class="loa t" data-a="doc" data-b="${b}" data-i="${i}" data-k="${k}" aria-label="${e(nh)}">${ic('loa')}</button>`;
 const doc=async(b,i,k,nut)=>{const x=w(b,i);$$('.keu').forEach(n=>n.classList.remove('keu'));nut?.classList.add('keu');await phat('t'+b,i*4+k,k==3?x.cau:x.en,k==1);nut?.classList.remove('keu')};
@@ -58,15 +59,24 @@ const chiTiet=x=>`<div class="am3">${loa(x.b,x.i,0,'Giọng Mỹ',x.us)}${loa(x.
  <div class="vd">${loaT(x.b,x.i,3,'Nghe câu ví dụ')}<p lang="en">${dam(x.cau,x.en)}<small lang="vi">${e(x.dich)}</small></p></div>
  <p class="ghi"><b>Cách dùng:</b> ${e(x.ghi)}</p>`;
 
+/* ---------- âm thanh, hình ảnh, tải về máy ---------- */
+const APP=location.protocol=='tau:',TIENG=['Nước sông Hoài vỗ mạn thuyền, dế đêm, mái chèo, chuông gió','Sóng sông Hàn, phố đêm xa xa, còi thuyền','Gió núi qua rừng thông, chim hót, chuông chùa Linh Ứng','Sóng vỗ ghềnh đá, ve rừng, chim bìm bịp, đoàn tàu chạy xa','Gió sân chầu, chim sẻ, sáo diều, tiếng cu gáy','Sông Hương chiều tím, dế bờ sông, mái chèo khua','Chim sớm, gió qua rặng tre, chuông Thiên Mụ'];
+const gat=(a,ten,phu,b)=>`<button class="gat" role="switch" aria-checked="${b}" data-a="${a}"><span>${ten}<small>${phu}</small></span><i></i></button>`;
+function veCai(){const c=K.kho.d.cd,b=c.am!==0,o=$('#cai'),n=$('#amnut'),g=+document.body.dataset.ga||0;n.innerHTML=ic(b?'loa':'tat');n.setAttribute('aria-label',`Âm thanh nền và hình ảnh, ${b?'đang bật':'đang tắt'}`);if(o.hidden)return;const f=document.activeElement?.dataset?.a;
+  o.innerHTML=`${gat('batam','Âm thanh '+GA[g].ten,TIENG[g],b)}<label class="keo${b?'':' mo2'}">Âm lượng<input type="range" id="to" min="0" max="100" step="5" value="${c.to??60}"${b?'':' disabled'}></label>${gat('batdan','Tiếng đàn, sáo','Đàn tranh, đàn bầu, đàn nguyệt, sáo trúc, chơi thưa hơn khi đang học',c.dan!==0)}
+  <h3>Hình ảnh</h3><div class="loc" role="group" aria-label="Hình ảnh">${['Tự chọn','Đẹp nhất','Nhẹ máy'].map((x,i)=>`<button data-a="hinh" data-i="${i}" aria-pressed="${(c.hinh||0)==i}">${x}</button>`).join('')}</div>${sk?.nhe&&!c.hinh?'<p class="mo">Máy này đang dùng bản nhẹ để chạy mượt.</p>':''}
+  ${APP||!('serviceWorker'in navigator)?'':`<h3>Học khi không có mạng</h3><p class="mo">Trên iPad: mở bằng Safari, bấm Chia sẻ, chọn Thêm vào Màn hình chính, rồi mở từ đó và bấm nút dưới.</p><button class="nut p n" data-a="taihet">Tải hết về máy (31 MB)</button><p class="mo">Dùng Mac hoặc Windows? <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest" target="_blank" rel="noopener">Tải ứng dụng</a></p>`}`;
+  if(f)$(`[data-a=${f}]`,o)?.focus({preventScroll:true})}
+async function taiHet(n){if(n.dataset.x)return;n.dataset.x=1;try{const t=await(await fetch('data/tep.json')).json(),ds=[...t.loi,...t.kho];let i=0,xong=0,hut=0;await navigator.serviceWorker.ready;navigator.storage?.persist?.().catch(()=>{});await Promise.all(day(6).map(async()=>{while(i<ds.length){const f=ds[i++];try{const r=await fetch(f);if(!r.ok)throw 0;await r.arrayBuffer()}catch(x){hut++}n.textContent=`Đang tải ${Math.round(++xong/ds.length*100)}%`}}));n.textContent=hut?`Còn thiếu ${hut} tệp, bấm để tải tiếp`:'Đã tải xong, học được khi mất mạng';if(hut)delete n.dataset.x}catch(x){n.textContent='Chưa tải được. Kiểm tra mạng rồi bấm lại';delete n.dataset.x}}
+
 /* ---------- ga: màn hình đầu ---------- */
 function veGa(){const g=xem,G=GA[g],b=baiKe(g),n=thuocGa(g),h=K.denHan().length,ch=K.chuoi(),toa=b?K.kho.d.bai[b]?.toa||0:0;
-  document.body.classList.remove('ban');sk?.ban(false);m.className='';
+  document.body.classList.remove('ban');sk?.ban(false);amCanh.ban(false);m.className='';
   m.innerHTML=`<section class="ga"><div class="tua"><p>Ga ${g+1}, ${G.noi}</p><h1${G.ten.length>12?' class="dai"':''}>${G.ten}</h1><p class="ca">${G.ca.map(c=>`<span>${c}</span>`).join('')}</p><p class="ke">${G.ke}</p></div>
   <div class="duoi"><div class="ve"><div><small>Vé của Diễm Quỳnh${ch>1?`, đã học ${ch} ngày liền`:''}</small>
    ${b?`<h2>${e(TU[b-1].vi)}</h2>${lo(b,toa)}<a class="nut" href="#hoc-${b}">${toa?`Học tiếp toa ${toa+1}`:'Lên tàu, học 5 từ'}</a>`:`<h2>Đã thắp đủ ${n} hoa đăng ở ga này</h2><a class="nut" href="#tu">Chọn chủ đề khác</a>`}</div>
    <div><div><span class="so">${h}</span><small>từ cần ôn hôm nay</small></div>${h?'<a class="nut p n" href="#on">Ôn ngay</a>':'<a class="nut p n" href="#hanh-trinh">Hành trình</a>'}</div></div>
-  <div class="tuyen" role="group" aria-label="Bảy ga từ Hội An đến Huế">${GA.map((x,i)=>{const t=thuocGa(i);return`<button class="g${t>=60?' q':''}" data-a="ga" data-i="${i}"${i==g?' aria-current="true"':''} aria-label="Ga ${i+1}, ${x.ten}, ${t} trên 60 từ">${x.ten}<small>${t}/60 hoa đăng</small></button>`}).join('')}<button class="am" data-a="nhac" aria-pressed="${nhac}" aria-label="Âm thanh sông nước và tiếng đàn">${ic('nhac')}</button></div></div></section>`;
-  if(nhac)khongGian(true)}
+  <div class="tuyen" role="group" aria-label="Bảy ga từ Hội An đến Huế">${GA.map((x,i)=>{const t=thuocGa(i);return`<button class="g${t>=60?' q':''}" data-a="ga" data-i="${i}"${i==g?' aria-current="true"':''} aria-label="Ga ${i+1}, ${x.ten}, ${t} trên 60 từ">${x.ten}<small>${t}/60 hoa đăng</small></button>`}).join('')}</div></div></section>`}
 const lo=(b,toa)=>`<div class="lo" role="img" aria-label="Đã thuộc ${thuoc(b)} trên 15 từ">${day(15).map(i=>`<i class="${K.daHoc(b,i)?'r':toa!=null&&Math.floor(i/5)==toa?'n':''}"></i>`).join('')}</div>`;
 
 /* ---------- danh sách từ vựng ---------- */
@@ -154,7 +164,7 @@ const au=new Audio();au.preload='auto';let auId='',thiNghe=false;
 const napAu=id=>{if(auId!=id){au.src='audio/'+id+'.mp3';auId=id}au.playbackRate=1};
 const phatAu=()=>{dung();au.play().catch(()=>{const n=$('.may .pl');if(n){n.hidden=false}const t=$('#tt');if(t)t.textContent='Bấm nút để nghe'})};
 au.addEventListener('timeupdate',()=>{const v=$('.may .vach i');if(v&&au.duration)v.style.width=au.currentTime/au.duration*100+'%'});
-for(const s of['play','pause','ended'])au.addEventListener(s,()=>{const n=$('.may .pl');if(n)n.innerHTML=ic(au.paused?'phat':'dung');const t=$('#tt');if(t){t.textContent=s=='ended'?'Đã phát xong':au.paused?'Tạm dừng':'Đang phát';if(s=='play')n.hidden=true}});
+for(const s of['play','pause','ended'])au.addEventListener(s,()=>{amCanh.cam(!au.paused&&!au.ended||V?.loai=='thi');const n=$('.may .pl');if(n)n.innerHTML=ic(au.paused?'phat':'dung');const t=$('#tt');if(t){t.textContent=s=='ended'?'Đã phát xong':au.paused?'Tạm dừng':'Đang phát';if(s=='play')n.hidden=true}});
 au.addEventListener('error',()=>{if(!auId)return;const t=$('.may');if(t&&au.error)bao('Không tải được tệp nghe. Kiểm tra mạng rồi mở lại câu này.')});
 const imAu=()=>{au.pause();dung()};
 
@@ -181,7 +191,7 @@ function trangThi(){const L=K.kho.d.thi;bang('Thi thử',`<section class="phan">
   <section class="phan"><h2>Kết quả đã lưu</h2>${L.length?`<div class="cuon"><table><thead><tr><th>Ngày</th><th>Đề</th><th>Nghe</th><th>Đọc</th><th>Tổng</th></tr></thead><tbody>${[...L].reverse().slice(0,20).map(x=>`<tr><td>${new Date(x.t).toLocaleDateString('vi-VN',{day:'numeric',month:'numeric'})}</td><td>${e(x.ten)}</td><td>${x.lc}</td><td>${x.rc}</td><td><b>${x.lc+x.rc}</b></td></tr>`).join('')}</tbody></table></div><p class="mo">Điểm quy đổi chỉ là ước tính.</p>`:'<p>Chưa có lần thi nào. Nên làm một đề ngắn trước để biết phần nào yếu nhất.</p>'}</section>`)}
 let gio=0;
 function batThi(){const uu=p=>tron(kho7(p)).sort((a,b)=>(trangThai(p,a)?1:0)-(trangThai(p,b)?1:0));let bo=[];for(const p of[1,2,3,4,5,6]){bo.push(...uu(p).slice(0,CO[p]).map(d=>taoBo(p,d)))}const don=uu(7).filter(d=>d.bai.length<2).slice(0,2),doi=uu(7).filter(d=>d.bai.length>1).slice(0,1);bo.push(...[...don,...doi].map(d=>taoBo(7,d)));
-  V={loai:'thi',bo,n:0,nghe:bo.filter(b=>b.p<5).length,het:Date.now()+12*6e4,ph:'nghe'};thiNghe=true;clearInterval(gio);gio=setInterval(tichTac,500);veThi();ngheThi()}
+  V={loai:'thi',bo,n:0,nghe:bo.filter(b=>b.p<5).length,het:Date.now()+12*6e4,ph:'nghe'};thiNghe=true;clearInterval(gio);gio=setInterval(tichTac,500);amCanh.cam(true);veThi();ngheThi()}
 const ngheThi=()=>{const B=V.bo[V.n];if(B.p<5){napAu(B.d.id);au.currentTime=0;phatAu()}else imAu()};
 function tichTac(){const P=V;if(P?.loai!='thi'&&P?.loai!='phong'){clearInterval(gio);return}if(!P.het)return;const s=Math.max(0,Math.ceil((P.het-Date.now())/1000)),o=$('#dh');if(o){o.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');o.classList.toggle('g',s<60)}if(s==0){if(P.loai=='phong')return hetGioPhong();if(P.ph=='nghe')sangDoc();else hetThi()}}
 function sangDoc(){const P=V;P.ph='doc';P.n=P.nghe;P.het=Date.now()+20*6e4;imAu();bao('Hết phần Nghe. 20 phút cho phần Đọc bắt đầu.');veThi()}
@@ -189,7 +199,7 @@ function veThi(giu){const P=V,B=P.bo[P.n],cuoi=P.n==P.bo.length-1,truoc=P.bo.sli
   if(giu&&B.p<5){// giữ nguyên máy phát, chỉ vẽ lại lựa chọn
     $$('.lc').forEach((n,j)=>{$$('button',n).forEach((b,i)=>{const c=B.qs[j].c==i;b.classList.toggle('c',c);b.setAttribute('aria-pressed',c)})});return}
   bang(`${PH[B.p].ten}<small>Câu ${truoc+1}${B.qs.length>1?' đến '+(truoc+B.qs.length):''} trên ${tong}</small>`,noiDung(B,true),{lam:1,phai:'<span class="dh" id="dh" role="timer"></span>',chan:`<div class="chan hai">${P.ph=='doc'&&P.n>P.nghe?'<button class="nut p" data-a="thitruoc">Câu trước</button>':''}<button class="nut" data-a="thitiep">${cuoi?'Nộp bài':P.ph=='nghe'&&P.n==P.nghe-1?'Sang phần Đọc':'Câu tiếp'}</button></div>`});$('.than').scrollTop=cu;tichTac()}
-function hetThi(){const P=V;clearInterval(gio);imAu();thiNghe=false;P.bo.forEach(chamBo);const dem=f=>{let d=0,t=0;for(const b of P.bo)if(f(b.p))for(const q of b.qs){t++;if(dungCau(q))d++}return[d,t]};const[dl,tl]=dem(p=>p<5),[dr,tr]=dem(p=>p>4),lc=quy(QL,dl/tl*100),rc=quy(QR,dr/tr*100);
+function hetThi(){const P=V;clearInterval(gio);setTimeout(()=>{if(V?.loai!='thi'||!thiNghe)amCanh.cam(false)},400);imAu();thiNghe=false;P.bo.forEach(chamBo);const dem=f=>{let d=0,t=0;for(const b of P.bo)if(f(b.p))for(const q of b.qs){t++;if(dungCau(q))d++}return[d,t]};const[dl,tl]=dem(p=>p<5),[dr,tr]=dem(p=>p>4),lc=quy(QL,dl/tl*100),rc=quy(QR,dr/tr*100);
   K.kho.d.thi.push({t:Date.now(),lc,rc,dl,tl,dr,tr,ten:'Đề ngắn'});K.luu();P.loai='kq';P.r={lc,rc,ph:day(7).map(i=>[i+1,...dem(p=>p==i+1)])};sk?.vui();tieng.xong();veKQ()}
 function veKQ(){const P=V,r=P.r,yeu=[...r.ph].sort((a,b)=>a[1]/a[2]-b[1]/b[2])[0],sai=P.bo.map((b,i)=>[b,i]).filter(([b])=>b.qs.some(q=>!dungCau(q)));
   const lo5={};P.bo.filter(b=>b.p==5&&!dungCau(b.qs[0])).forEach(b=>lo5[b.d.loai]=(lo5[b.d.loai]||0)+1);const l5=Object.entries(lo5).sort((a,b)=>b[1]-a[1]);
@@ -231,13 +241,14 @@ async function veHanh(){const t=tongThuoc(),ch=K.chuoi(),hp=[['Mới học',1,1]
 
 /* ---------- điều hướng ---------- */
 const di=h=>{if(location.hash=='#'+h)duong();else location.hash=h};
-function duong(){const r=(location.hash.slice(1)||'ga'),P=V;if(P?.loai=='thi'&&!r.startsWith('thi-dang')){clearInterval(gio);thiNghe=false}imAu();V=null;let x;const goc=/^(hoc|on)/.test(r)?'tu':/^p[1-4]-/.test(r)?'nghe':/^p[5-7]/.test(r)?'doc':/^(phong|thi)/.test(r)?'thi':r;nav(goc);if(r!='ga')khongGian(false);
+function duong(){const r=(location.hash.slice(1)||'ga'),P=V;if(P?.loai=='thi'&&!r.startsWith('thi-dang')){clearInterval(gio);thiNghe=false}imAu();V=null;let x;const goc=/^(hoc|on)/.test(r)?'tu':/^p[1-4]-/.test(r)?'nghe':/^p[5-7]/.test(r)?'doc':/^(phong|thi)/.test(r)?'thi':r;nav(goc);$('#cai').hidden=true;$('#amnut').setAttribute('aria-expanded',false);amCanh.cam(r=='phong-thi'&&K.kho.d.drive?.pha=='nghe');
   if(x=r.match(/^hoc-(\d+)$/)){const b=+x[1];if(b>=1&&b<=TU.length){xem=gaCua(b);return hocBai(b)}}
   if(x=r.match(/^p([1-467])-(\d+)$/))return moBai(+x[1],x[2]-1);
   {const g={nghe:3,doc:4,thi:6,'phong-thi':6,so:5,'hanh-trinh':5}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
   ({tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh}[r]||(()=>{nav('ga');canh(xem);veGa()}))()}
 const HD={
-  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},nhac:()=>{nhac=!nhac;khongGian(nhac);$('.am').setAttribute('aria-pressed',nhac)},
+  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},cai:()=>{const c=$('#cai'),m=c.hidden;c.hidden=!m;$('#amnut').setAttribute('aria-expanded',m);if(m){veCai();$('button',c)?.focus({preventScroll:true})}},
+  batam:()=>{const c=K.kho.d.cd;c.am=c.am===0?1:0;K.luu();amCanh.dat({bat:c.am});veCai()},batdan:()=>{const c=K.kho.d.cd;c.dan=c.dan===0?1:0;K.luu();amCanh.dat({dan:c.dan});veCai()},hinh:n=>{K.kho.d.cd.hinh=+n.dataset.i;K.luu();location.reload()},taihet:taiHet,
   doc:n=>doc(+n.dataset.b,+n.dataset.i,+n.dataset.k,n),doan:async n=>{au.pause();$$('.keu').forEach(x=>x.classList.remove('keu'));n.classList.add('keu');await phat(n.dataset.id,+n.dataset.k,n.dataset.c);n.classList.remove('keu')},
   sao:n=>{const s=K.sao(+n.dataset.b,+n.dataset.i);n.setAttribute('aria-pressed',s);bao(s?'Đã đánh dấu, xem lại trong Sổ từ':'Đã bỏ đánh dấu')},
   chon:n=>{const s=V.hang[V.n],y=s.o[+n.dataset.i],dg=y.en==w(s.b,s.i).en;traLoi(dg,{i:+n.dataset.i,chon:dg?null:y})},chuabiet:()=>traLoi(false,{bo:1}),ghep:ghepCham,tiep:()=>{V.n++;veBuoc()},
@@ -259,20 +270,23 @@ const HD={
 document.addEventListener('click',ev=>{const n=ev.target.closest('[data-a]');if(n&&!n.disabled){if(n.closest('summary'))ev.preventDefault();HD[n.dataset.a]?.(n)}});
 // đưa chuột tới hoặc vừa chạm vào một ga là dựng sẵn cảnh đó
 for(const s of['pointerover','pointerdown','focusin'])document.addEventListener(s,ev=>{const n=ev.target.closest?.('.tuyen [data-a=ga]');if(n)sk?.moi(+n.dataset.i)},{passive:true});
-document.addEventListener('click',moKhoa,true);// điện thoại chỉ cho phát tiếng sau một lần chạm
+// trình duyệt chỉ cho phát tiếng sau một lần chạm hoặc gõ phím
+for(const s of['click','keydown','touchend'])document.addEventListener(s,()=>{moKhoa();setTimeout(amCanh.xet,60);setTimeout(amCanh.xet,500)},true);
+document.addEventListener('pointerdown',ev=>{const c=$('#cai');if(!c.hidden&&!ev.target.closest('#cai,#amnut')){c.hidden=true;$('#amnut').setAttribute('aria-expanded',false)}});
 let thoat=0;document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a)return;if(V?.loai=='thi'&&Date.now()-thoat>6000){ev.preventDefault();thoat=Date.now();return bao('Đang thi. Bấm lần nữa để thoát, bài làm sẽ mất.')}if(a.getAttribute('href')==(location.hash||'#ga')){ev.preventDefault();duong()}});
 document.addEventListener('click',ev=>{if(ev.target.matches('.ga,.duoi'))sk?.vui()});// chạm vào cảnh thì rồng phun lửa
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f=='go'){const v=chuan($('#nhap').value);if(!v)return $('#nhap').focus();const s=V.hang[V.n];traLoi(v==chuan(w(s.b,s.i).en),{go:v})}});
-document.addEventListener('input',ev=>{if(ev.target.id=='tim'){loc.s=ev.target.value;dsSo()}});
+document.addEventListener('input',ev=>{if(ev.target.id=='to'){K.kho.d.cd.to=+ev.target.value;amCanh.dat({to:ev.target.value/100});clearTimeout(ev.target.h);ev.target.h=setTimeout(K.luu,300)}if(ev.target.id=='tim'){loc.s=ev.target.value;dsSo()}});
 document.addEventListener('change',ev=>{const o=dr();if(ev.target.id=='bode'){o.bo=+ev.target.value;$('#modrive').href='https://drive.google.com/drive/folders/'+DR[o.bo][1];K.luu()}if(ev.target.id=='sode'){o.de=+ev.target.value;K.luu()}});
 document.addEventListener('toggle',ev=>{const n=ev.target;if(n.matches?.('details.w')&&n.open&&!$('.am3',n)){const[b,i]=n.dataset.w.split('.').map(Number),x=w(b,i);n.insertAdjacentHTML('beforeend',`<div class="tudau"><p class="loai">${loaiVi(x.pos)}, chủ đề ${e(TU[b-1].vi)}</p>${nutSao(b,i)}</div>${chiTiet(x)}`)}},true);
 document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,select')||ev.ctrlKey||ev.metaKey||ev.altKey)return;const k=ev.key;
+  if(k=='Escape'&&!$('#cai').hidden){$('#cai').hidden=true;$('#amnut').setAttribute('aria-expanded',false);$('#amnut').focus();return}
   if(/^[1-4]$/.test(k)&&(V?.loai=='hoc'||V?.loai=='on')){$$('.lc button')[k-1]?.click();return}
   if(k==' '&&(V?.loai=='hoc'||V?.loai=='on')&&!ev.target.matches('button,a')){ev.preventDefault();$('.loa')?.click()}
   if((k=='ArrowRight'||k=='ArrowLeft')&&$('.ga')){xem=(xem+(k=='ArrowRight'?1:GA.length-1))%GA.length;canh(xem);veGa()}});
 {let x0=null,y0=0;m.addEventListener('touchstart',t=>{x0=$('.ga')?t.touches[0].clientX:null;y0=t.touches[0].clientY},{passive:true});m.addEventListener('touchend',t=>{if(x0==null)return;const d=t.changedTouches[0].clientX-x0;if(Math.abs(d)>60&&Math.abs(t.changedTouches[0].clientY-y0)<60&&$('.ga')){xem=(xem+(d<0?1:GA.length-1))%GA.length;canh(xem);veGa()}x0=null},{passive:true})}
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&nhac)khongGian(false);else if(nhac&&$('.ga'))khongGian(true)});
 
 (async()=>{try{const lay=async f=>{const r=await fetch('data/'+f+'.json');if(!r.ok)throw Error(f);return r.json()};const[a,b,c,d]=await Promise.all(['tu','nghe','doc','moc'].map(lay));TU=a;NG=b;DO=c;Object.assign(MOC,d)}
   catch(x){$('.cho h1').textContent='Tàu chưa vào ga được';$('#cho').textContent='Không tải được dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.';return}
-  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b))}catch(x){sk=null}addEventListener('hashchange',duong);duong()})();
+  {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,dan:c.dan??1})}window.__am=()=>amCanh.tinh;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
+  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);duong()})();

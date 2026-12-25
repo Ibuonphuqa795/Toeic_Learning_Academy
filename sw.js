@@ -1,0 +1,12 @@
+// Bộ nhớ ngoại tuyến. Trang, mã và dữ liệu: ưu tiên bản mới trên mạng, mất mạng thì dùng bản đã lưu.
+// Âm thanh, ảnh, phông: ưu tiên bản đã lưu. Hai mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
+const LOI='loi-9024b249c9',KHO='kho-b31bf4bdf0';
+const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil((async()=>{const c=await caches.open(LOI),t=await(await fetch('data/tep.json',{cache:'no-cache'})).json();await Promise.all(t.loi.map(async f=>{const o=nang('/'+f)?await caches.open(KHO):c;if(o!=c&&await o.match(f))return;const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f);await o.put(f,r)}))})())});
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(/^(loi|kho)-/.test(k)&&k!=LOI&&k!=KHO)await caches.delete(k);await clients.claim()})()));
+// trình phát của Safari hỏi từng đoạn tệp nên phải cắt đúng đoạn từ bản đã lưu
+const cat=async(r,h)=>{const m=/bytes=(\d*)-(\d*)/.exec(h);if(!m||r.status!=200)return r;const b=await r.arrayBuffer(),n=b.byteLength;let a=m[1]?+m[1]:n-+m[2],z=m[1]&&m[2]?+m[2]:n-1;z=Math.min(z,n-1);if(a>z||a<0)return new Response('',{status:416,headers:{'content-range':'bytes */'+n}});return new Response(b.slice(a,z+1),{status:206,headers:{'content-type':r.headers.get('content-type')||'application/octet-stream','content-length':String(z-a+1),'content-range':`bytes ${a}-${z}/${n}`,'accept-ranges':'bytes'}})};
+self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin||!u.href.startsWith(registration.scope))return;const khoa=u.origin+u.pathname,h=q.headers.get('range');
+  if(nang(u.pathname))e.respondWith((async()=>{const c=await caches.open(KHO);let r=await c.match(khoa);if(!r){r=await fetch(khoa);if(r.status==200)e.waitUntil(c.put(khoa,r.clone()).catch(()=>{}))}return h?cat(r,h):r})());
+  else e.respondWith((async()=>{const c=await caches.open(LOI),k=q.mode=='navigate'?registration.scope+'index.html':khoa;const mang=fetch(q.mode=='navigate'?q:new Request(khoa,{cache:'no-cache'})).then(r=>{if(r.status==200)e.waitUntil(c.put(k,r.clone()).catch(()=>{}));return r});
+    try{return await Promise.race([mang,new Promise((x,z)=>setTimeout(()=>z(1),4000))])}catch(x){return await c.match(k)||mang}})())});

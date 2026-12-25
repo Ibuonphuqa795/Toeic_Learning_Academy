@@ -24,11 +24,13 @@ export class HauKy{
       if(cuoi>.5)c+=(h21(gl_FragCoord.xy+fract(uT)*91.)-.5)*.022*hat;gl_FragColor=vec4(c,1.);}`)}
   co(w,h){if(this.A.width==w&&this.A.height==h)return;this.w=w;this.h=h;this.A.setSize(w,h);this.cu.setSize(w,h);let a=w,b=h;for(let i=0;i<5;i++){a=Math.max(2,a>>1);b=Math.max(2,b>>1);this.b[i].setSize(a,b);if(i<4)this.c[i].setSize(a,b)}}
   tamve(m,dich){this.tam.material=m;this.r.setRenderTarget(dich);this.r.render(this.sc,this.cam)}
+  // chuyển sang bản nhẹ khi máy không kham nổi: bớt khử răng cưa, bỏ tia nắng
+  haNhe(){this.it=true;for(const a of[this.A,this.am]){a.samples=2;a.dispose()}}
   // sac: bảng màu của cảnh; nang: vị trí mặt trời trên màn hình 0..1 và độ thấy
   ve(sc,cam,sac,nang,ch=1){const r=this.r,x=this.xuong.uniforms,l=this.len.uniforms,g=this.gh.uniforms;r.setRenderTarget(this.A);r.render(sc,cam);
     let t=this.A;for(let i=0;i<5;i++){x.t.value=t.texture;x.px.value.set(1/t.width,1/t.height);x.ng.value=i?0:sac.nguong??.78;this.tamve(this.xuong,this.b[i]);t=this.b[i]}
     for(let i=3;i>=0;i--){l.t.value=t.texture;l.t2.value=this.b[i].texture;l.px.value.set(1/t.width,1/t.height);l.k.value=.86;this.tamve(this.len,this.c[i]);t=this.c[i]}
-    g.tA.value=this.A.texture;g.tB.value=t.texture;g.tN.value=this.b[1].texture;g.tCu.value=this.cu.texture;g.kb.value=sac.no??.34;g.kr.value=(sac.tia??0)*nang.z;g.nang.value.set(nang.x,nang.y);g.mN.value.copy(U.fb.value);g.toi.value.set(...(sac.toi||[0,0,0]));g.am.value.set(...(sac.am||[1,1,1]));g.bh.value=sac.bh??1.06;g.tp.value=sac.tp??1.05;g.vi.value=sac.vi??.32;g.ti.value=this.w/this.h;g.ch.value=ch;g.cuoi.value=1;this.tamve(this.gh,null)}
+    g.tA.value=this.A.texture;g.tB.value=t.texture;g.tN.value=this.b[1].texture;g.tCu.value=this.cu.texture;g.kb.value=sac.no??.34;g.kr.value=this.it?0:(sac.tia??0)*nang.z;g.nang.value.set(nang.x,nang.y);g.mN.value.copy(U.fb.value);g.toi.value.set(...(sac.toi||[0,0,0]));g.am.value.set(...(sac.am||[1,1,1]));g.bh.value=sac.bh??1.06;g.tp.value=sac.tp??1.05;g.vi.value=sac.vi??.32;g.ti.value=this.w/this.h;g.ch.value=ch;g.cuoi.value=1;this.tamve(this.gh,null)}
   // giữ lại khung hình cuối của cảnh cũ để tan dần sang cảnh mới
   chup(){const g=this.gh.uniforms,k=g.ch.value;g.ch.value=1;g.cuoi.value=0;g.tCu.value=null;this.tamve(this.gh,this.cu);g.ch.value=k;this.r.setRenderTarget(null)}
 }

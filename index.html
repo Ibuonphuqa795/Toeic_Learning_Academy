@@ -7,6 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2a1240">
 <meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon/192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon/180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tàu Quỳnh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="font/font.css">
 <link rel="stylesheet" href="css/app.css">
 </head>
@@ -16,7 +23,9 @@
 <div id="bong" aria-hidden="true"></div>
 <header id="dau">
   <a class="ten" href="#ga">Chuyến tàu của Quỳnh</a>
+  <button id="amnut" data-a="cai" aria-expanded="false" aria-controls="cai" aria-label="Âm thanh nền và hình ảnh"></button>
 </header>
+<section id="cai" aria-label="Âm thanh và hình ảnh" hidden></section>
 <nav id="nav" aria-label="Các phần học"></nav>
 <main id="m" tabindex="-1">
   <section class="cho"><h1>Tàu sắp vào ga</h1><p id="cho">Đang chuẩn bị 420 từ vựng và 168 câu luyện tập.</p></section>
@@ -24,5 +33,6 @@
 <div id="bao" role="status" aria-live="polite"></div>
 <noscript><p class="khongjs">Trang này cần bật JavaScript để chạy.</p></noscript>
 <script type="module" src="js/app.js"></script>
+<script type="module" src="js/ngoai-mang.js"></script>
 </body>
 </html>

@@ -1,4 +1,5 @@
 // Vỏ ứng dụng cho macOS và Windows: mở đúng trang web đã đóng gói sẵn bên trong, không cần mạng.
+const {performance}=require('perf_hooks');
 const {app,BrowserWindow,Menu,protocol,shell,session,screen}=require('electron');
 const fs=require('fs'),path=require('path');
 const GOC=path.join(__dirname,'web'),TEN='Chuyến tàu của Quỳnh';
@@ -12,12 +13,12 @@ app.commandLine.appendSwitch('ignore-gpu-blocklist');
 if(CHUP)app.commandLine.appendSwitch('enable-unsafe-swiftshader');
 if(!CHUP&&!app.requestSingleInstanceLock())app.quit();
 
-let cua=null;const nho=()=>path.join(app.getPath('userData'),'cua-so.json');
+const VET=[];let cua=null;const nho=()=>path.join(app.getPath('userData'),'cua-so.json');
 const docNho=()=>{try{const o=JSON.parse(fs.readFileSync(nho(),'utf8')),b=screen.getDisplayMatching(o).workArea;return o.width>=700&&o.height>=500&&o.x<b.x+b.width-80&&o.x+o.width>b.x+80&&o.y>=b.y-10&&o.y<b.y+b.height-80?o:null}catch(e){return null}};
 const ngoai=u=>{if(/^https:\/\//.test(u))shell.openExternal(u)};
 function mo(){
   const o=docNho(),v=screen.getPrimaryDisplay().workAreaSize;
-  cua=new BrowserWindow({title:TEN,width:Math.min(1360,v.width),height:Math.min(860,v.height),...(o?{x:o.x,y:o.y,width:o.width,height:o.height}:{}),minWidth:420,minHeight:560,backgroundColor:'#2a1240',show:false,autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,nodeIntegration:false,spellcheck:false}});
+  cua=new BrowserWindow({title:TEN,width:Math.min(1360,v.width),height:Math.min(860,v.height),...(o?{x:o.x,y:o.y,width:o.width,height:o.height}:{}),minWidth:420,minHeight:560,backgroundColor:'#2a1240',show:false,autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,nodeIntegration:false,spellcheck:false,backgroundThrottling:!CHUP}});
   if(o?.max)cua.maximize();
   cua.once('ready-to-show',()=>cua.show());
   cua.on('close',()=>{try{fs.writeFileSync(nho(),JSON.stringify({...cua.getNormalBounds(),max:cua.isMaximized()}))}catch(e){}});
@@ -30,19 +31,20 @@ function mo(){
 }
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
 async function thu(c){
-  const l=[];c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
-  const js=s=>c.webContents.executeJavaScript(s,true),ngu=ms=>new Promise(x=>setTimeout(x,ms));let ma=0,kq={};
+  const l=[];setTimeout(()=>{console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,hong:'quá 200 giây',vet:VET.slice(0,60),loi:l}));app.exit(3)},200000);c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
+  const js=s=>Promise.race([c.webContents.executeJavaScript(s,true),new Promise((x,z)=>setTimeout(()=>z(Error('trang không trả lời: '+s.slice(0,60))),45000))]),ngu=ms=>new Promise(x=>setTimeout(x,ms));let ma=0,kq={};
   try{
     await new Promise(x=>c.webContents.once('did-finish-load',x));
     const cho=async(s,ms)=>{const t=Date.now();while(Date.now()-t<ms){if(await js(s))return Date.now()-t;await ngu(250)}return -1};
-    kq.len=await cho(`!!document.querySelector('.tuyen')`,30000);
+    kq.len=await cho(`!!document.querySelector('.tuyen')`,30000);if(kq.len<0)throw Error('không vào được màn hình ga');
     kq.canh=await cho(`!document.querySelector('#anhnen').classList.contains('hien')`,90000);
     await ngu(2500);fs.writeFileSync(CHUP,(await c.webContents.capturePage()).toPNG());
     await js(`document.querySelector('.tuyen [data-i="4"]').click()`);await ngu(300);kq.doi=await cho(`!document.body.classList.contains('dungcanh')`,90000);await ngu(3500);
     fs.writeFileSync(CHUP.replace(/\.png$/,'-2.png'),(await c.webContents.capturePage()).toPNG());
-    Object.assign(kq,await js(`(async()=>{const g=document.createElement('canvas').getContext('webgl2'),d=g&&g.getExtension('WEBGL_debug_renderer_info');let n=0;const t=performance.now();await new Promise(x=>{const v=()=>{n++;performance.now()-t<2000?requestAnimationFrame(v):x()};requestAnimationFrame(v)});return{gl:g?(d?g.getParameter(d.UNMASKED_RENDERER_WEBGL):'webgl2'):'không có WebGL',khungGiay:Math.round(n/2),tieu:document.querySelector('.tua h1').textContent,am:window.__am?window.__am():null,giong:speechSynthesis.getVoices().filter(v=>/^en/.test(v.lang)).length,luu:!!localStorage}})()`));
+    Object.assign(kq,await js(`(async()=>{const g=document.createElement('canvas').getContext('webgl2'),d=g&&g.getExtension('WEBGL_debug_renderer_info');let n=0;const t=performance.now();await new Promise(x=>{setTimeout(x,2000);const v=()=>{n++;if(performance.now()-t<1990)requestAnimationFrame(v)};requestAnimationFrame(v)});return{gl:g?(d?g.getParameter(d.UNMASKED_RENDERER_WEBGL):'webgl2'):'không có WebGL',khungGiay:Math.round(n/2),tieu:document.querySelector('.tua h1').textContent,giong:speechSynthesis.getVoices().filter(v=>/^en/.test(v.lang)).length,luu:!!localStorage}})()`));
+    kq.am=await js(`(async()=>{for(let i=0;i<40&&!(window.__am&&window.__am().nguon);i++)await new Promise(x=>setTimeout(x,200));return window.__am&&window.__am()})()`);
   }catch(e){kq.hong=String(e.stack||e);ma=1}
-  if(kq.len<0||kq.canh<0||l.length){ma=1;try{kq.soi=await js(`(async()=>{const o={chu:document.body.innerText.slice(0,300),tai:performance.getEntriesByType('resource').map(r=>r.name.split('/').pop()+':'+Math.round(r.duration)+':'+r.decodedBodySize).join(' ')};for(const f of['data/tu.json','data/nghe.json','js/app.js','js/tho.js'])try{const r=await fetch(f);o[f]=r.status+' '+(await r.text()).length}catch(e){o[f]=String(e)}return o})()`)}catch(e){kq.soi=String(e)}}
+  if(kq.len<0||kq.canh<0||l.length){ma=1;try{kq.soi=await js(`(async()=>{const o={chu:document.body.innerText.slice(0,300),tai:performance.getEntriesByType('resource').map(r=>r.name.split('/').pop()+':'+Math.round(r.duration)+':'+r.decodedBodySize).join(' ')};for(const f of['data/tu.json','data/nghe.json','js/app.js','js/tho.js'])try{o[f]=await Promise.race([fetch(f).then(async r=>r.status+' '+(await r.text()).length),new Promise(x=>setTimeout(()=>x('treo'),4000))])}catch(e){o[f]=String(e)}return o})()`);kq.vet=VET.slice(0,60)}catch(e){kq.soi=String(e)}}
   console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,chrome:process.versions.chrome,may:process.platform+'-'+process.arch,...kq,loi:l}));
   app.exit(ma)}
 
@@ -53,9 +55,17 @@ const thucDon=()=>{const mac=process.platform==='darwin';Menu.setApplicationMenu
   {label:'Cửa sổ',submenu:[{role:'minimize',label:'Thu xuống'},{role:'close',label:'Đóng'}]}]))};
 
 app.whenReady().then(()=>{
-  protocol.handle('tau',async rq=>{const u=new URL(rq.url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
-    if(u.host!=='app'||!f.startsWith(GOC+path.sep))return new Response('Không được phép',{status:403});
-    try{const b=await fs.promises.readFile(f);return new Response(b,{headers:{'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-length':String(b.length),'content-security-policy':CSP,'cache-control':'no-cache'}})}catch(e){return new Response('Không có tệp',{status:404})}});
+  // trả tệp trong gói cho trang; hiểu cả yêu cầu từng đoạn để tua được bài nghe
+  const lay=(url,doan)=>{const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
+    if(u.host!=='app'||!f.startsWith(GOC+path.sep))return{ma:403,b:Buffer.from('')};
+    let b;try{b=fs.readFileSync(f)}catch(e){return{ma:404,b:Buffer.from('')}}
+    const h={'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-security-policy':CSP,'cache-control':'no-cache','accept-ranges':'bytes'},m=/bytes=(\d*)-(\d*)/.exec(doan||''),n=b.length;let ma=200;
+    if(m&&(m[1]||m[2])){const a=m[1]?+m[1]:Math.max(0,n-+m[2]),z=Math.min(n-1,m[1]&&m[2]?+m[2]:n-1);if(a>z)return{ma:416,b:Buffer.from(''),h:{'content-range':'bytes */'+n}};b=b.subarray(a,z+1);ma=206;h['content-range']=`bytes ${a}-${z}/${n}`}
+    h['content-length']=String(b.length);return{ma,b,h}};
+  const vet=(u,k)=>{if(CHUP)VET.push([Math.round(performance.now()),k.ma,k.b.length,u.slice(10)].join(' '));return k},doanCua=h=>{for(const k in h||{})if(k.toLowerCase()==='range')return h[k]};
+  // Electron đời cũ (bản cho Mac Intel) có lỗi treo với protocol.handle nên dùng cách nạp trước đây
+  if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',(q,x)=>{const k=vet(q.url,lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
+  else protocol.handle('tau',q=>{const k=vet(q.url,lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
   session.defaultSession.setPermissionRequestHandler((w,q,x)=>x(q==='clipboard-sanitized-write'||q==='fullscreen'));
   thucDon();mo();
   app.on('activate',()=>{if(!cua)mo()})});
