@@ -137,7 +137,7 @@ const VR=78,VX=62,VZ=-46,VG0=2.02,VG1=4.12,VL=VR*(VG1-VG0),VW=2.6,timV=u=>{const
 const khachVang=()=>xepDoan(23,15,VL,{lan:1.7});
 export function cauVang(q){
   const sc=new T.Scene(),R=ngau(11),tim=timV,hu=huV,RR=VR,CX=VX,CZ=VZ,W=VW,L=VL;
-  const mt={sun:V(-.50,.150,-.86).normalize(),fa:srgb('#e9b9b4'),fb:srgb('#ffb47c'),fd:.0021,fh:.55,fy:-34,sac:{no:.30,nguong:.94,tia:.30,toi:[.016,.004,.018],am:[1.05,1.0,.93],bh:1.14,tp:1.08,vi:.2}};
+  const mt={sun:V(-.50,.150,-.86).normalize(),fa:srgb('#e9b9b4'),fb:srgb('#ffb47c'),fd:.0021,fh:.55,fy:-34,sac:{no:.30,nguong:.94,xa:150,tia:.30,toi:[.016,.004,.018],am:[1.05,1.0,.93],bh:1.14,tp:1.08,vi:.2}};
   sc.add(troi({dinh:'#4f7fd8',giua:'#a9b2ea',may:'#fff0d6',mayToi:'#d99bb4',doMay:.53,matTroi:.00055,mauMatTroi:'#fff3cc',mayCao:1.1}));
   sc.add(nang({troi:'#c9d8ff',dat:'#9a7a52',kt:1.45,nang:'#ffdca8',kn:2.9,tu:[-36,52,52],den:[0,0,-22],bong:78,xa:230,net:q.net,nb:.12,phu:{mau:'#ffb060',k:1.9,tu:[-50,20,-86],den:[0,0,0]}}));
   const cau=new Khoi(),go=new Khoi(),hoa=new Khoi(),tru=new Khoi(),hl=layLa(hoa),N=q.nhe?90:150;

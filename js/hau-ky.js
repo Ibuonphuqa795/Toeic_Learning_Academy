@@ -30,15 +30,16 @@ export class HauKy{
       if(cuoi>.5)c+=(h21(gl_FragCoord.xy+fract(uT)*91.)-.5)*.022*hat;gl_FragColor=vec4(c,1.);}`)}
   co(w,h){if(this.A.width==w&&this.A.height==h)return;this.w=w;this.h=h;this.A.setSize(w,h);this.cu.setSize(w,h);let a=w,b=h;for(let i=0;i<5;i++){a=Math.max(2,a>>1);b=Math.max(2,b>>1);this.b[i].setSize(a,b);if(i<4)this.c[i].setSize(a,b)}}
   // bóng tiếp xúc: chỗ vật chạm nhau, khe mái, gốc cây tối đi đúng như ngoài đời. Tính ở nửa độ nét rồi làm mịn theo chiều sâu
-  veAO(cam){if(!this.mO){const v={tD:{value:this.A.depthTexture},px:{value:new T.Vector2()},P:{value:new T.Vector4()},nf:{value:new T.Vector2(.3,4000)},uFd:U.fd},Z='uniform sampler2D tD;uniform vec2 px,nf;uniform vec4 P;uniform float uFd;float zz(vec2 q){float d=texture2D(tD,q).r;return nf.x*nf.y/(nf.y-d*(nf.y-nf.x));}',sm=(u,f)=>new T.ShaderMaterial({uniforms:u,vertexShader:DINH,fragmentShader:'precision highp float;varying vec2 u;'+Z+f,depthTest:false,depthWrite:false}),rt=()=>new T.WebGLRenderTarget(8,8,{depthBuffer:false});this.uO=v;this.o1=rt();this.o2=rt();
+  // xa: quá khoảng cách này thì thôi, để núi xa sau lớp mây không hiện thành sọc
+  veAO(cam,xa=700){if(!this.mO){const v={tD:{value:this.A.depthTexture},px:{value:new T.Vector2()},P:{value:new T.Vector4()},nf:{value:new T.Vector2(.3,4000)},uFd:U.fd,xa:{value:900}},Z='uniform sampler2D tD;uniform vec2 px,nf;uniform vec4 P;uniform float uFd,xa;float zz(vec2 q){float d=texture2D(tD,q).r;return nf.x*nf.y/(nf.y-d*(nf.y-nf.x));}',sm=(u,f)=>new T.ShaderMaterial({uniforms:u,vertexShader:DINH,fragmentShader:'precision highp float;varying vec2 u;'+Z+f,depthTest:false,depthWrite:false}),rt=()=>new T.WebGLRenderTarget(8,8,{depthBuffer:false});this.uO=v;this.o1=rt();this.o2=rt();
       this.mO=sm(v,`vec3 vt(vec2 q){float z=zz(q);return vec3((q*2.-1.+P.zw)/P.xy*z,-z);}
-        void main(){vec3 p=vt(u);float z=-p.z;if(z>900.){gl_FragColor=vec4(1.);return;}
+        void main(){vec3 p=vt(u);float z=-p.z;if(z>xa){gl_FragColor=vec4(1.);return;}
         vec3 a=vt(u+vec2(px.x,0.))-p,b=p-vt(u-vec2(px.x,0.)),c=vt(u+vec2(0.,px.y))-p,d=p-vt(u-vec2(0.,px.y));vec3 n=normalize(cross(abs(a.z)<abs(b.z)?a:b,abs(c.z)<abs(d.z)?c:d));
         float R=clamp(z*.034,.3,7.),rs=R*P.y*.5/z,g=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2832,s=0.,R2=R*R;vec2 tl=vec2(px.x/px.y,1.);
         for(int i=0;i<14;i++){float t=(float(i)+.6)/14.,q=g+float(i)*2.39996;vec3 v=vt(u+vec2(cos(q),sin(q))*tl*rs*t)-p;float vv=dot(v,v),vn=dot(v,n)-.012*z*.12-.01;float f=max(R2-vv,0.)/R2;s+=f*f*f*max(vn/(sqrt(vv)+.02),0.);}
-        float o=max(0.,1.-s*.58);o=mix(1.,o*o*(1.5-.5*o),exp(-pow(z*uFd,1.35)*1.4));gl_FragColor=vec4(o,0.,0.,1.);}`);
+        float o=max(0.,1.-s*.58);o=mix(1.,o*o*(1.5-.5*o),exp(-pow(z*uFd,1.35)*1.4)*(1.-smoothstep(xa*.55,xa,z)));gl_FragColor=vec4(o,0.,0.,1.);}`);
       this.mM=sm({...v,t:{value:null},h:{value:new T.Vector2()}},`uniform sampler2D t;uniform vec2 h;void main(){float z=zz(u),s=texture2D(t,u).r*1.,w=1.;for(int i=1;i<5;i++)for(int j=-1;j<2;j+=2){vec2 q=u+h*float(i*j);float k=exp(-float(i*i)*.09)*max(0.,1.-abs(zz(q)-z)/(z*.03+.05));s+=texture2D(t,q).r*k;w+=k;}gl_FragColor=vec4(s/w,0.,0.,1.);}`)}
-    const w=Math.max(2,this.A.width>>1),h=Math.max(2,this.A.height>>1),v=this.uO,m=this.mM.uniforms;if(this.o1.width!=w||this.o1.height!=h){this.o1.setSize(w,h);this.o2.setSize(w,h)}v.px.value.set(1/w,1/h);if(cam){const e=cam.projectionMatrix.elements;v.P.value.set(e[0],e[5],e[8],e[9]);v.nf.value.set(cam.near,cam.far)}
+    const w=Math.max(2,this.A.width>>1),h=Math.max(2,this.A.height>>1),v=this.uO,m=this.mM.uniforms;if(this.o1.width!=w||this.o1.height!=h){this.o1.setSize(w,h);this.o2.setSize(w,h)}v.px.value.set(1/w,1/h);v.xa.value=xa;if(cam){const e=cam.projectionMatrix.elements;v.P.value.set(e[0],e[5],e[8],e[9]);v.nf.value.set(cam.near,cam.far)}
     this.tamve(this.mO,this.o1);m.t.value=this.o1.texture;m.h.value.set(1/w,0);this.tamve(this.mM,this.o2);m.t.value=this.o2.texture;m.h.value.set(0,1/h);this.tamve(this.mM,this.o1);this.gh.uniforms.tO.value=this.o1.texture;if(!cam)this.r.setRenderTarget(null)}
   tamve(m,dich){this.tam.material=m;this.r.setRenderTarget(dich);this.r.render(this.sc,this.cam)}
   // các bước hậu kỳ chạy thử sẵn, để khung hình đầu tiên không phải chờ biên dịch
@@ -47,7 +48,7 @@ export class HauKy{
   tatAO(){this.ao=false;this.gh.uniforms.kO.value=0}
   haNhe(){this.tatAO();this.it=true;for(const a of[this.A,this.am]){a.samples=2;a.dispose()}}
   // sac: bảng màu của cảnh; nang: vị trí mặt trời trên màn hình 0..1 và độ thấy
-  ve(sc,cam,sac,nang,ch=1){const r=this.r,x=this.xuong.uniforms,l=this.len.uniforms,g=this.gh.uniforms;r.setRenderTarget(this.A);r.render(sc,cam);if(this.ao)this.veAO(cam);
+  ve(sc,cam,sac,nang,ch=1){const r=this.r,x=this.xuong.uniforms,l=this.len.uniforms,g=this.gh.uniforms;r.setRenderTarget(this.A);r.render(sc,cam);if(this.ao)this.veAO(cam,sac.xa);
     let t=this.A;for(let i=0;i<5;i++){x.t.value=t.texture;x.px.value.set(1/t.width,1/t.height);x.ng.value=i?0:sac.nguong??.78;this.tamve(this.xuong,this.b[i]);t=this.b[i]}
     for(let i=3;i>=0;i--){l.t.value=t.texture;l.t2.value=this.b[i].texture;l.px.value.set(1/t.width,1/t.height);l.k.value=.86;this.tamve(this.len,this.c[i]);t=this.c[i]}
     g.tA.value=this.A.texture;g.tB.value=t.texture;g.tN.value=this.b[1].texture;g.tCu.value=this.cu.texture;g.kb.value=sac.no??.34;g.kr.value=this.it?0:(sac.tia??0)*nang.z;g.nang.value.set(nang.x,nang.y);g.mN.value.copy(U.fb.value);g.toi.value.set(...(sac.toi||[0,0,0]));g.am.value.set(...(sac.am||[1,1,1]));g.bh.value=sac.bh??1.06;g.tp.value=sac.tp??1.05;g.vi.value=sac.vi??.32;g.ti.value=this.w/this.h;g.px.value.set(1/this.w,1/this.h);g.kO.value=this.ao?sac.ao??.9:0;g.ch.value=ch;g.cuoi.value=1;this.tamve(this.gh,null)}

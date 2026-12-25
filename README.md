@@ -34,8 +34,11 @@ Lần đầu mở, Mac và Windows sẽ hỏi lại vì ứng dụng chưa có c
 |---|---|
 | **Từ vựng** | 28 chủ đề, 420 từ. Mỗi từ có phiên âm và giọng Mỹ, Anh, cách đọc gần giống, nghĩa, ví dụ có dịch, cách dùng |
 | **Nghe** | Part 1 đến Part 4, 68 câu, có lời thoại, bản dịch, nghe lại từng câu |
-| **Đọc** | Part 5 đến Part 7, 100 câu, có bản dịch và quy tắc làm nhanh |
-| **Thi thử** | Đề ngắn khoảng 32 phút, và phiếu trả lời 200 câu có đồng hồ để làm đề gốc |
+| **Đọc** | Part 5 đến Part 7, 232 câu, có bản dịch và quy tắc làm nhanh |
+| **Việc hôm nay** | Đặt ngày thi, điểm mong muốn và số phút mỗi ngày; ứng dụng chia sẵn việc cần làm |
+| **Sổ câu sai** | Mọi câu làm sai tự vào sổ, hỏi lại sau 1, 3 rồi 7 ngày |
+| **Chép chính tả** | Nghe từng câu, điền từ thiếu hoặc gõ cả câu, chỉ rõ từ nghe sót |
+| **Thi thử** | Đề ngắn 27 phút, đề nửa 50 phút, luyện tốc độ Part 5 và phần Đọc, phiếu trả lời 200 câu để làm đề gốc |
 
 Mỗi câu Nghe và Đọc đều có lý do chọn đáp án đúng **và** lý do loại từng đáp án sai. Từ đã học tự quay lại sau 1, 2, 4, 8, 16 rồi 32 ngày.
 
@@ -45,8 +48,12 @@ Mỗi câu Nghe và Đọc đều có lý do chọn đáp án đúng **và** lý
 <td width="50%"><img src="docs/anh/giai-doc.webp" alt="Câu Part 5 đã chấm, có lý do đúng, lý do loại và quy tắc nhanh"><br><sub>Part 5: vì sao đúng, vì sao loại, quy tắc nhanh</sub></td>
 </tr>
 <tr>
-<td><img src="docs/anh/giai-nghe.webp" alt="Câu Part 1 với ảnh thuyền rồng trên sông Hương và lời giải từng đáp án"><br><sub>Part 1: nghe lại từng đáp án kèm bản dịch</sub></td>
-<td><img src="docs/anh/thi-thu.webp" alt="Trang thi thử với đề ngắn và phòng thi 200 câu"><br><sub>Thi thử: đề ngắn hoặc đủ 200 câu</sub></td>
+<td><img src="docs/anh/hom-nay.webp" alt="Trang Hôm nay với số ngày tới ngày thi, điểm mục tiêu và danh sách việc"><br><sub>Hôm nay: việc nào trước, còn bao nhiêu phút</sub></td>
+<td><img src="docs/anh/doc-hai-cot.webp" alt="Bài đọc Part 7 bên trái, câu hỏi bên phải"><br><sub>Màn hình rộng: bài đọc một bên, câu hỏi một bên</sub></td>
+</tr>
+<tr>
+<td><img src="docs/anh/chep-chinh-ta.webp" alt="Câu chép chính tả đã chấm, từ nghe sót gạch chân đỏ"><br><sub>Chép chính tả: thấy ngay từ nào nghe sót</sub></td>
+<td><img src="docs/anh/thi-thu.webp" alt="Trang thi thử với đề ngắn, đề nửa và luyện tốc độ"><br><sub>Thi thử: đề ngắn, đề nửa, luyện tốc độ</sub></td>
 </tr>
 </table>
 

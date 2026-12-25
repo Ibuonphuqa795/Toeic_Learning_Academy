@@ -26,20 +26,29 @@ node tools/tep.mjs
 |---|---|
 | `js/app.js` | Giao diện và các dạng bài |
 | `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này |
-| `js/kho.js` | Lưu tiến độ, lịch ôn, mã chuyển máy |
+| `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy |
+| `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
 | `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js` | Bảy cảnh 3D |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
 | `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
 | `js/vat-lieu.js`, `js/hau-ky.js` | Vật liệu, nước, trời, sương; ánh sáng nở và chuyển cảnh |
-| `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, tự chuyển bản nhẹ |
+| `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, chọn bậc hình (nhẹ, thường, cao) và tự hạ khi máy chậm |
 | `sw.js`, `js/ngoai-mang.js` | Học không cần mạng |
 | `data/` | Dữ liệu đã gộp, trang web đọc trực tiếp |
 | `tools/` | Văn bản gốc và công cụ tạo dữ liệu, giọng đọc, âm thanh nền |
 | `img/nen-*.webp` | Ảnh dùng khi máy không chạy được 3D; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |
 | `may-tinh/` | Vỏ Electron cho Mac và Windows |
 | `docs/` | Tài liệu, không nằm trong ứng dụng |
+
+Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Rồi gộp lại:
+
+```bash
+node tools/gop.mjs
+```
+
+Xem bậc hình cao nhất trên máy bất kỳ: thêm `?cao=1` vào địa chỉ. Trang thử cảnh cũng nhận `&cao=1`, `&ko=1` (tắt bóng ở kẽ), `&p3=1`.
 
 Tạo lại âm thanh nền (cần numpy, scipy, ffmpeg):
 
@@ -68,7 +77,7 @@ Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được tr�
 [`ung-dung.yml`](../.github/workflows/ung-dung.yml) chạy mỗi khi trang hoặc vỏ ứng dụng thay đổi:
 
 1. Đóng gói trên máy macOS Intel, macOS chip M và Windows của GitHub.
-2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có.
+2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có. Trên máy chip M còn đo số hình mỗi giây ở độ nét Retina.
 3. Riêng nhánh `main`: đưa ba tệp cùng `SHA256.txt` lên trang phát hành, kèm ghi chú trong `may-tinh/PHAT-HANH.md`.
 
 Để ra bản mới, đổi `version` trong `may-tinh/package.json` và viết lại `may-tinh/PHAT-HANH.md`, rồi đẩy lên `main`. Nếu giữ nguyên `version`, các tệp của bản đó được thay bằng tệp mới.

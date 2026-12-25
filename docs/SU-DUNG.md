@@ -3,9 +3,12 @@
 [Về trang chính](../README.md) · [Cài đặt](CAI-DAT.md)
 
 - [Một buổi học](#một-buổi-học)
+- [Hôm nay](#hôm-nay)
 - [Ga tàu](#ga-tàu)
 - [Từ vựng](#từ-vựng)
 - [Nghe và Đọc](#nghe-và-đọc)
+- [Chép chính tả](#chép-chính-tả)
+- [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
 - [Hành trình](#hành-trình)
 - [Âm thanh và hình ảnh](#âm-thanh-và-hình-ảnh)
@@ -14,18 +17,32 @@
 
 ## Một buổi học
 
-1. **Ôn trước.** Trên vé ở Ga tàu có số *từ cần ôn hôm nay*. Nếu khác 0, bấm **Ôn ngay**.
-2. **Học 5 từ mới.** Bấm **Lên tàu, học 5 từ**.
-3. **Làm một bài Nghe và một nhóm Part 5.** Đọc kỹ phần *Vì sao loại* ở câu sai.
-4. **Khi muốn đo sức**, làm **Đề ngắn** trong Thi thử. Kết quả chỉ ra phần nên luyện trước.
+1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
+2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
+3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Kết quả chỉ ra phần nên luyện trước.
 
-Ôn trước, học sau: từ đến hạn mà bỏ qua thì dễ quên nhất.
+## Hôm nay
+
+<img src="anh/hom-nay.webp" alt="Trang Hôm nay với số ngày tới ngày thi, điểm mục tiêu và danh sách việc" width="760">
+
+Đặt ba thứ ở mục **Mục tiêu**: ngày thi, điểm mong muốn, và mỗi ngày học được 20, 40 hay 60 phút. Ứng dụng xếp việc theo thứ tự nên làm:
+
+| Việc | Vì sao đứng ở đó |
+|---|---|
+| Ôn từ đến hạn | Bỏ qua thì quên, nên luôn làm đầu tiên |
+| Học từ mới | Số toa mỗi ngày được chia để xong trước ngày thi một tuần. Ba ngày cuối chỉ ôn |
+| Làm lại câu sai | Đúng những câu đã sai, vào đúng ngày cần nhớ lại |
+| Nghe, Part 5, đọc đoạn văn | Ưu tiên phần đang đúng ít nhất và bài chưa làm |
+| Chép chính tả | Luyện tai với từng câu ngắn |
+
+Trên iPhone và iPad cầm dọc, mở trang này từ vé ở Ga tàu.
 
 ## Ga tàu
 
 <img src="anh/trang-ga.webp" alt="Màn hình ga với vé học, bảy ga và thanh điều hướng" width="760">
 
-- **Vé** cho biết chủ đề đang học, toa đang dở và số từ cần ôn.
+- **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
 - **Hoa đăng** là số từ đã học. Mỗi ga có 4 chủ đề, 60 từ.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
@@ -60,20 +77,42 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 | Part 2, hỏi đáp | 24 | |
 | Part 3, đoạn hội thoại | 18 | 6 đoạn, mỗi đoạn 3 câu |
 | Part 4, bài nói ngắn | 18 | 6 bài, mỗi bài 3 câu |
-| Part 5, hoàn thành câu | 60 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
-| Part 6, hoàn thành đoạn | 16 | 4 đoạn |
-| Part 7, đọc hiểu | 24 | 7 bài |
+| Part 5, hoàn thành câu | 154 | Chia theo từ loại, thì và thể, giới từ, từ nối, đại từ, so sánh, từ vựng |
+| Part 6, hoàn thành đoạn | 32 | 8 đoạn |
+| Part 7, đọc hiểu | 46 | 13 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
+- Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
 - Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
+
+## Chép chính tả
+
+<img src="anh/chep-chinh-ta.webp" alt="Câu chép chính tả đã chấm, từ nghe sót gạch chân đỏ" width="760">
+
+Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 4 và câu ví dụ của từ đã học.
+
+- **Điền từ thiếu** hợp lúc mới bắt đầu, **Chép cả câu** khó hơn.
+- Bấm **Nghe chậm** khi có chỗ không bắt được. Giọng chậm lại nhưng không trầm đi.
+- Từ gạch chân đỏ là từ nghe sót. Nghe lại đúng chỗ đó rồi đọc to theo một lần.
+
+## Sổ câu sai
+
+Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi được hỏi lại **sau 1, 3 rồi 7 ngày**. Đúng đủ ba lần thì câu rời sổ; sai lại thì đếm lại từ đầu. Mở từ trang **Hôm nay** hoặc **Đọc**.
 
 ## Thi thử
 
 <img src="anh/thi-thu.webp" alt="Trang thi thử" width="760">
 
-**Đề ngắn, khoảng 32 phút.** 23 câu Nghe trong 12 phút và khoảng 28 câu Đọc trong 20 phút, đủ bảy phần. Trong lúc thi không báo đúng sai, mỗi đoạn nghe chỉ phát một lần. Nộp bài xong có điểm ước tính, tỉ lệ đúng từng phần và danh sách câu sai để xem lại.
+| Đề | Số câu | Thời gian | Dùng khi |
+|---|---|---|---|
+| **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
+| **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
+| **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |
+| **Part 6 và 7** | 6 bài | 18 phút | Tập đọc nhanh |
+
+Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc thi không báo đúng sai. Nộp bài xong có điểm ước tính, tỉ lệ đúng từng phần và danh sách câu sai để xem lại. Đường điểm qua các lần thi nằm ở trang Thi thử và Hành trình.
 
 **Phòng thi 200 câu, 2 giờ.** Dùng để làm đề gốc trong thư mục Drive:
 
@@ -86,7 +125,7 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
 ## Hành trình
 
-Bấm **Hành trình** trên vé để xem số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai. Đây cũng là nơi chọn **giọng đọc chính** (Mỹ hoặc Anh) và chép mã tiến độ.
+Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai. Đây cũng là nơi chọn **giọng đọc chính** (Mỹ hoặc Anh) và chép mã tiến độ.
 
 ## Âm thanh và hình ảnh
 
@@ -96,7 +135,15 @@ Bấm **nút loa** cạnh tên ứng dụng:
 
 - **Âm thanh của ga**: tiếng nước, gió, chim, chuông của từng nơi. Bật, tắt và chỉnh âm lượng.
 - **Tiếng đàn, sáo**: tắt riêng nếu chỉ muốn nghe tiếng thiên nhiên.
-- **Hình ảnh**: *Tự chọn* hợp với đa số máy. Chọn *Nhẹ máy* nếu máy đời cũ chạy chậm hoặc nóng.
+- **Hình ảnh**: *Tự chọn* hợp với đa số máy.
+
+  | Máy | Ứng dụng tự chọn |
+  |---|---|
+  | Mac chip M, card rời đời mới | Bậc cao nhất: vẽ đủ điểm ảnh Retina, lá và nước chi tiết hơn, có bóng ở kẽ và góc, dải màu P3 |
+  | iPad, máy tính phổ thông | Bậc thường, tự tăng giảm độ nét theo sức máy |
+  | MacBook Air 2016, card đời cũ, điện thoại | Bậc nhẹ, chạy chậm nhịp hơn cho mát máy |
+
+  Chọn *Nhẹ máy* nếu máy chạy chậm hoặc nóng.
 
 Âm thanh nền tự nhỏ lại khi đọc từ, và im hẳn khi nghe bài hoặc đang thi.
 
@@ -105,9 +152,13 @@ Bấm **nút loa** cạnh tên ứng dụng:
 | Phím | Tác dụng |
 |---|---|
 | `←` `→` | Đổi ga ở màn hình Ga tàu |
-| `1` `2` `3` `4` | Chọn đáp án khi học hoặc ôn từ |
-| `Dấu cách` | Nghe lại từ |
-| `Enter` | Gửi từ vừa gõ |
+| `1` `2` `3` `4` | Chọn đáp án, ở cả phần từ vựng, Nghe, Đọc và Thi thử |
+| `A` `B` `C` `D` | Chọn đáp án ở phần Nghe, Đọc và Thi thử |
+| `Enter` | Gửi từ vừa gõ, kiểm tra, sang câu tiếp |
+| `Dấu cách` | Nghe lại từ; phát hoặc dừng bài nghe |
+| `←` khi đang nghe bài | Lùi 5 giây |
+| `↓` `↑` khi chép chính tả | Nghe lại, nghe chậm |
+| `⌘1` đến `⌘7` (ứng dụng Mac), `Ctrl+1` đến `Ctrl+7` (ứng dụng Windows) | Sang từng trang |
 | `Esc` | Đóng bảng âm thanh và hình ảnh |
 
 ## Chuyển tiến độ sang máy khác
