@@ -28,7 +28,7 @@ body.ban #bong{opacity:.35}
 #nav a:hover{background:#ffffff1f}#nav a[aria-current]{background:var(--vang);color:var(--timd)}
 #nav svg{display:none}
 main{position:fixed;inset:0;z-index:2}
-.cho{position:absolute;left:max(28px,env(safe-area-inset-left));top:22vh;color:#fff;max-width:560px;text-shadow:0 2px 20px #1b0a2e}.cho h1{font:400 clamp(44px,8vw,96px)/1.05 var(--tua)}.cho p{margin-top:14px;font-size:18px}
+.cho{position:absolute;left:max(28px,env(safe-area-inset-left));right:max(24px,env(safe-area-inset-right));top:22vh;color:#fff;max-width:560px;text-shadow:0 2px 20px #1b0a2e}.cho h1{font:400 clamp(44px,8vw,96px)/1.05 var(--tua)}.cho p{margin-top:14px;font-size:18px}
 /* ga */
 .ga{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:max(clamp(84px,13vh,130px),var(--dau) + 20px) max(28px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left));color:#fff}
 .tua{max-width:min(760px,70vw);text-shadow:0 2px 24px #1b0a2eb3}
@@ -189,6 +189,10 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
   .lam .bang{top:max(clamp(74px,11vh,120px),var(--dau) + 10px)}
   .than{padding:18px 18px 24px}.chan{padding:12px 18px}.bdau{padding:10px 12px}
 }
+/* điện thoại, iPad dọc: ảnh Part 1 trong phòng thi cũng nhường chỗ cho bốn nút */
+@media(max-width:900px){.dangnghe~.than .anhp img{width:auto;height:min(66.6vw - 24px,max(120px,100dvh - 494px))}}
+@media(max-width:900px) and (max-height:680px){.dangnghe~.than .hoi.cau2{display:none}.dangnghe~.than .anhp img{height:min(66.6vw - 24px,max(100px,100dvh - 447px))}}
+@media(max-width:374px) and (max-height:680px){.dangnghe~.than .anhp img{height:max(100px,100dvh - 490px)}}
 @media(max-width:900px){.hangve{flex-direction:column;align-items:stretch;gap:10px}.hangve .ve{flex:none}.lathu{order:-1;align-self:flex-start;min-height:52px;padding:6px 16px 6px 10px}.bi.nho{--r:46px}.thu{inset:calc(var(--dau) + 4px) 0 var(--tab);padding-inline:12px}}
 @media(max-width:560px){.giay{--d:33px;font-size:17px;padding-inline:20px}.giay h1{font-size:23px;margin-top:calc(var(--d)*3)}.giay .to{font-size:21px}.giay figure{width:52%;margin-right:-8px;margin-left:16px}.lathu small{display:none}.thunut .nut{flex:1 1 100%}}
 @media(min-width:680px) and (max-width:900px){.tuyen{align-items:start;grid-template-columns:repeat(7,minmax(0,1fr))}.tuyen button.g{font-size:13px;line-height:1.25;padding:36px 8px 2px 0}.nhom figure img{max-height:200px}}
@@ -235,3 +239,12 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 #cai h3:first-child{border-top:0;margin-top:0;padding-top:4px}
 .cn{border-bottom:1px solid var(--ke)}.cn summary{display:flex;align-items:center;min-height:52px;font-weight:500;cursor:pointer;list-style:none}.cn summary::-webkit-details-marker{display:none}.cn summary::after{content:"";margin-left:auto;width:9px;height:9px;margin-right:6px;border-right:2.4px solid var(--tim);border-bottom:2.4px solid var(--tim);transform:rotate(45deg);transition:transform .2s}.cn[open] summary::after{transform:rotate(-135deg)}.cn[open] summary{color:var(--tim)}.cn>div{padding:0 0 18px}.cn ul{margin:8px 0 12px;padding-left:20px}.cn li{margin:5px 0;line-height:1.5}.cn .cvd{margin:10px 0}.cn .cvd small{display:block;color:var(--phu);font-size:15px}.cach{margin-top:28px}
 @media(min-width:901px){.rong #bao{bottom:104px}}
+/* điện thoại xoay ngang: chừa tai thỏ ở hai bên */
+@media(max-width:900px){:root{--ti:env(safe-area-inset-left,0px);--ph:env(safe-area-inset-right,0px)}
+  #dau{padding-left:max(20px,var(--ti));padding-right:max(20px,var(--ph))}.bdau,.ddmay{padding-left:max(12px,var(--ti));padding-right:max(12px,var(--ph))}.than,.chan{padding-left:max(18px,var(--ti));padding-right:max(18px,var(--ph))}
+  .dangnghe{padding-left:max(18px,var(--ti));padding-right:max(18px,var(--ph))}.dd .than{padding:0 var(--ph) 0 var(--ti)}.thu{padding-left:max(12px,var(--ti));padding-right:max(12px,var(--ph))}.phieuthi{padding-right:var(--ph)}}
+/* màn hình quá thấp thì lúc làm bài cất thanh trên và thanh mục, nếu không câu hỏi chỉ còn một khe; nút quay lại vẫn còn */
+@media(max-width:1000px) and (max-height:480px){body:has(.lam .bdau a.tron) :is(#dau,#nav){display:none}.lam:has(.bdau a.tron) .bang{top:0;bottom:0;border-radius:0}
+  .lam .bdau{padding-block:3px}.lam .bdau h1 small{display:inline;margin-left:10px}.lam .than{padding-block:10px}.lam .chan{padding-top:6px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+  .dangnghe{min-height:46px;padding-block:1px}.dangnghe small{display:inline;margin-left:8px}
+  .dangnghe~.than:has(.anhp){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 18px}.dangnghe~.than .anhp{margin:0}.dangnghe~.than .hoi.cau2{display:none}.dangnghe~.than .anhp img{height:min(30vw,max(96px,100dvh - 186px))}}
