@@ -1,0 +1,128 @@
+# 17|Nhà máy và sản xuất|Manufacturing
+manufacture|v, n|me-niu-PHÉK-chờ|sản xuất (công nghiệp)|They manufacture furniture for hotels.|Họ sản xuất nội thất cho khách sạn.|manufacturer (nhà sản xuất), hay gặp trong Part 5
+facility|n|phờ-SÍ-lờ-ti|cơ sở, nhà máy|The new facility will create three hundred jobs.|Cơ sở mới sẽ tạo ra ba trăm việc làm.|production facility (cơ sở sản xuất); sports facilities
+equipment|n|i-KUÍP-mần(t)|thiết bị|Please turn off all equipment before leaving.|Vui lòng tắt mọi thiết bị trước khi về.|không đếm được, không có equipments; be equipped with
+assemble|v|ờ-SÉM-bồ|lắp ráp; tập hợp|It takes ten minutes to assemble the shelf.|Mất mười phút để lắp chiếc kệ.|assembly line (dây chuyền lắp ráp)
+efficient|adj|i-PHÍ-shần(t)|hiệu quả, năng suất|The new system is faster and more efficient.|Hệ thống mới nhanh hơn và hiệu quả hơn.|efficiently (adv), efficiency (n). Khác sufficient (đủ)
+defective|adj|đi-PHÉK-tịv|bị lỗi|We will replace any defective item for free.|Chúng tôi sẽ đổi miễn phí mọi món hàng bị lỗi.|defect (n) lỗi; đồng nghĩa: faulty
+inspect|v|in-SPÉK(T)|kiểm tra kỹ|Workers inspect every product before it is shipped.|Công nhân kiểm tra mọi sản phẩm trước khi gửi đi.|inspection (n), inspector (thanh tra viên)
+machinery|n|mờ-SHÍ-nờ-ri|máy móc (nói chung)|Heavy machinery is used on the site.|Máy móc hạng nặng được dùng tại công trường.|không đếm được; machine thì đếm được
+capacity|n|kờ-PÉ-sờ-ti|công suất, sức chứa|The factory is running at full capacity.|Nhà máy đang chạy hết công suất.|seating capacity (số chỗ ngồi); at full capacity
+process|n, v|PRÓ-ses|quy trình; xử lý|The hiring process takes about three weeks.|Quy trình tuyển dụng mất khoảng ba tuần.|process an order (xử lý đơn hàng); in the process of
+standard|n, adj|STÉN-đợ(d)|tiêu chuẩn|All products meet the national safety standard.|Mọi sản phẩm đều đạt tiêu chuẩn an toàn quốc gia.|meet the standards (đạt chuẩn); standard room
+material|n|mờ-TÍA-ri-ồ|nguyên vật liệu|The cost of raw material went up again.|Giá nguyên liệu thô lại tăng.|raw materials (nguyên liệu thô); training materials (tài liệu)
+component|n|kầm-PÂU-nần(t)|bộ phận, linh kiện|Every component is tested twice.|Mỗi linh kiện được kiểm tra hai lần.|đồng nghĩa: part, element
+precaution|n|pri-KÓ-shần|biện pháp phòng ngừa|Wear gloves as a safety precaution.|Hãy đeo găng tay như một biện pháp an toàn.|take precautions (có biện pháp phòng ngừa)
+durable|adj|ĐIÚ-rờ-bồ|bền|The bag is made of durable fabric.|Chiếc túi làm từ vải bền.|durability (độ bền); đồng nghĩa: long-lasting
+# 18|Công nghệ|Technology
+device|n|đi-VAIS|thiết bị (nhỏ)|This device turns off automatically.|Thiết bị này tự động tắt.|đếm được, khác equipment; electronic device
+install|v|in-STÓL|lắp đặt, cài đặt|A technician will install the software today.|Kỹ thuật viên sẽ cài phần mềm hôm nay.|installation (n); installment (kỳ trả góp)
+update|v, n|ấp-ĐÂY(T)|cập nhật|Please update your contact information.|Vui lòng cập nhật thông tin liên hệ.|Danh từ nhấn âm 1; up-to-date (mới nhất)
+software|n|SÓP-wer|phần mềm|The software is easy to learn.|Phần mềm này dễ học.|không đếm được, không có softwares
+compatible|adj|kầm-PÉ-tờ-bồ|tương thích|The printer is compatible with most computers.|Máy in tương thích với hầu hết máy tính.|compatible WITH; trái nghĩa: incompatible
+technician|n|tek-NÍ-shần|kỹ thuật viên|The technician arrived within an hour.|Kỹ thuật viên đến trong vòng một giờ.|technical support (hỗ trợ kỹ thuật)
+malfunction|n, v|mel-PHẤNK-shần|sự cố, trục trặc|A malfunction in the sensor stopped the line.|Trục trặc ở cảm biến làm dừng dây chuyền.|đồng nghĩa: break down, be out of order
+repair|v, n|ri-PÉ|sửa chữa|It will cost forty dollars to repair the screen.|Sửa màn hình sẽ tốn bốn mươi đô.|under repair (đang sửa); đồng nghĩa: fix
+network|n|NÉT-wơk|mạng lưới, mạng|The network will be down tonight for repairs.|Mạng sẽ ngừng tối nay để sửa chữa.|networking event (sự kiện giao lưu)
+database|n|ĐÂY-tờ-bây(s)|cơ sở dữ liệu|Client names are saved in the database.|Tên khách hàng được lưu trong cơ sở dữ liệu.|enter data into the database (nhập dữ liệu)
+charge|v, n|chaj|sạc; tính phí; khoản phí|There is no charge for delivery.|Không tính phí giao hàng.|free of charge (miễn phí); in charge of (phụ trách)
+develop|v|đi-VÉ-lợp|phát triển|It took two years to develop the app.|Mất hai năm để phát triển ứng dụng này.|developer, development; developed / developing country
+innovative|adj|Í-nờ-vây-tịv|sáng tạo, đổi mới|The company is known for its innovative designs.|Công ty nổi tiếng với các thiết kế sáng tạo.|innovation (n); đồng nghĩa: creative
+manual|n, adj|MÉN-iu-ồ|sách hướng dẫn; thủ công|Read the manual before using the machine.|Hãy đọc hướng dẫn trước khi dùng máy.|user manual / instruction manual; manually (bằng tay)
+upgrade|v, n|ấp-GRÂY(D)|nâng cấp|We plan to upgrade our computers next year.|Chúng tôi dự định nâng cấp máy tính vào năm sau.|upgrade TO; a free upgrade (nâng hạng miễn phí)
+# 19|Nhà đất và xây dựng|Property
+property|n|PRÓ-pờ-ti|bất động sản, tài sản|The property includes a large garden.|Bất động sản này có một khu vườn lớn.|property manager (quản lý tòa nhà)
+tenant|n|TÉ-nần(t)|người thuê nhà|The new tenant will move in on Sunday.|Người thuê mới sẽ dọn vào Chủ nhật.|tenant (người thuê), landlord (chủ nhà)
+lease|n, v|lis|hợp đồng thuê; cho thuê|The lease ends in December.|Hợp đồng thuê kết thúc vào tháng Mười Hai.|sign a lease (ký hợp đồng thuê), thời hạn dài hơn rent
+construction|n|kần-STRỚK-shần|việc xây dựng|Construction of the bridge took four years.|Việc xây cầu mất bốn năm.|under construction (đang xây); construction site
+architect|n|Á-ki-tek(t)|kiến trúc sư|The architect showed us three designs.|Kiến trúc sư cho chúng tôi xem ba thiết kế.|ch đọc là k; architecture (kiến trúc)
+landlord|n|LÉN(D)-lo(d)|chủ nhà cho thuê|The landlord agreed to paint the walls.|Chủ nhà đồng ý sơn lại tường.|Hội thoại Part 3 thường là tenant gọi landlord
+utility|n|iu-TÍ-lờ-ti|dịch vụ điện nước|The utility bill arrives every month.|Hóa đơn điện nước đến mỗi tháng.|utilities included (đã gồm điện nước)
+blueprint|n|BLÚ-prin(t)|bản vẽ thiết kế|The workers are looking at a blueprint.|Các công nhân đang xem bản vẽ.|Hay gặp ở Part 1, cảnh công trường
+residential|adj|re-zi-ĐÉN-shồ|thuộc khu dân cư|This is a quiet residential area.|Đây là khu dân cư yên tĩnh.|resident (cư dân), residence (nơi ở); commercial (thương mại)
+furnished|adj|PHƠ-nịsh(t)|có sẵn nội thất|We are looking for a furnished apartment.|Chúng tôi đang tìm căn hộ có sẵn nội thất.|furniture (nội thất, không đếm được)
+contractor|n|KÓN-trek-tờ|nhà thầu|The contractor will finish the kitchen by Friday.|Nhà thầu sẽ làm xong bếp trước thứ Sáu.|subcontractor (thầu phụ)
+remodel|v|ri-MÓ-đồ|tu sửa, thiết kế lại|They closed the store to remodel it.|Họ đóng cửa hàng để tu sửa.|đồng nghĩa: renovate
+location|n|lâu-KÂY-shần|vị trí, địa điểm|The cafe has a perfect location by the beach.|Quán cà phê có vị trí tuyệt vời cạnh biển.|be conveniently located (có vị trí thuận tiện)
+adjacent|adj|ờ-JÂY-sần(t)|liền kề|The parking area is adjacent to the museum.|Bãi đỗ xe nằm liền kề bảo tàng.|adjacent TO (= next to), hay thi giới từ
+permit|n, v|PƠ-mịt|giấy phép; cho phép|You need a permit to build here.|Bạn cần giấy phép để xây ở đây.|Danh từ nhấn âm 1, động từ nhấn âm 2; building permit
+# 20|Nghiên cứu và môi trường|Research
+environment|n|in-VAI-rần-mần(t)|môi trường|Plastic bags are bad for the environment.|Túi ni lông có hại cho môi trường.|environmentally friendly (thân thiện môi trường); work environment
+recycle|v|ri-SAI-kồ|tái chế|Please recycle your paper cups.|Vui lòng tái chế ly giấy của bạn.|recycling bin (thùng rác tái chế)
+conserve|v|kần-SƠV|bảo tồn, tiết kiệm|Turn off the lights to conserve energy.|Hãy tắt đèn để tiết kiệm năng lượng.|conservation (n); đừng nhầm converse (trò chuyện)
+resource|n|RÍ-so(s)|nguồn lực, tài nguyên|Water is a precious resource.|Nước là tài nguyên quý giá.|natural resources; human resources (nhân sự)
+sustainable|adj|sợs-TÂY-nờ-bồ|bền vững|The hotel uses sustainable building methods.|Khách sạn dùng phương pháp xây dựng bền vững.|sustain (duy trì), sustainability (n)
+waste|n, v|wây(st)|chất thải; lãng phí|The program aims to cut food waste.|Chương trình nhằm giảm lãng phí thực phẩm.|waste time ON; đọc giống waist (vòng eo)
+emission|n|i-MÍ-shần|khí thải|New buses will lower the emission of harmful gas.|Xe buýt mới sẽ giảm lượng khí thải độc hại.|emit (v): thải ra; carbon emissions
+research|n, v|RÍ-sơch|nghiên cứu|The research shows that sleep improves memory.|Nghiên cứu cho thấy giấc ngủ cải thiện trí nhớ.|không đếm được; conduct research (tiến hành nghiên cứu)
+analysis|n|ờ-NÉ-lờ-sịs|sự phân tích|The analysis will be ready by Thursday.|Bản phân tích sẽ xong trước thứ Năm.|số nhiều: analyses; analyze (v), analyst (nhà phân tích)
+outcome|n|AUT-kầm|kết quả|We are pleased with the outcome of the talks.|Chúng tôi hài lòng với kết quả đàm phán.|đồng nghĩa: result
+solar|adj|SÂU-lờ|thuộc mặt trời|The roof is covered with solar panels.|Mái nhà được phủ tấm pin mặt trời.|solar power / energy (điện mặt trời)
+consumption|n|kần-SẤMP-shần|sự tiêu thụ|Water consumption goes up in summer.|Lượng nước tiêu thụ tăng vào mùa hè.|energy consumption; consume (v)
+pollution|n|pờ-LÚ-shần|sự ô nhiễm|Air pollution is a serious problem in large cities.|Ô nhiễm không khí là vấn đề nghiêm trọng ở thành phố lớn.|pollute (v), pollutant (chất ô nhiễm)
+laboratory|n|LÉ-brờ-to-ri|phòng thí nghiệm|Samples are sent to the laboratory every morning.|Mẫu được gửi đến phòng thí nghiệm mỗi sáng.|viết tắt: lab; Anh-Anh đọc lờ-BÓ-rờ-tri
+experiment|n, v|ik-SPÉ-ri-mần(t)|thí nghiệm|The experiment was repeated three times.|Thí nghiệm được lặp lại ba lần.|experimental (adj). Đừng nhầm experience
+# 21|Sức khỏe|Health
+appointment|n|ờ-POIN(T)-mần(t)|cuộc hẹn|I have a dental appointment at three.|Tôi có hẹn nha sĩ lúc ba giờ.|make / cancel / reschedule an appointment
+physician|n|phi-ZÍ-shần|bác sĩ|Ask your physician before taking this medicine.|Hãy hỏi bác sĩ trước khi uống thuốc này.|= doctor. physicist mới là nhà vật lý
+prescription|n|pri-SKRÍP-shần|đơn thuốc|The pharmacist filled my prescription quickly.|Dược sĩ lấy thuốc theo đơn cho tôi rất nhanh.|fill a prescription (lấy thuốc theo đơn); prescribe (v)
+symptom|n|SÍM(P)-tầm|triệu chứng|A sore throat is a common symptom of a cold.|Đau họng là triệu chứng thường gặp của cảm lạnh.|cold symptoms (triệu chứng cảm)
+patient|n, adj|PÂY-shần(t)|bệnh nhân; kiên nhẫn|The patient was seen right away.|Bệnh nhân được khám ngay.|Hai nghĩa: bệnh nhân, kiên nhẫn; patience (sự kiên nhẫn)
+treatment|n|TRÍT-mần(t)|sự điều trị|The treatment lasts about six weeks.|Đợt điều trị kéo dài khoảng sáu tuần.|treat (v): điều trị, chiêu đãi
+insurance|n|in-SHÚA-rần(s)|bảo hiểm|Does your insurance cover eye exams?|Bảo hiểm của bạn có chi trả khám mắt không?|insurance coverage (phạm vi bảo hiểm); insure (v)
+pharmacy|n|PHÁ-mờ-si|nhà thuốc|The pharmacy closes at nine.|Nhà thuốc đóng cửa lúc chín giờ.|pharmacist (dược sĩ); = drugstore
+examine|v|ig-ZÉ-mịn|khám, xem xét kỹ|The doctor will examine your knee.|Bác sĩ sẽ khám đầu gối của bạn.|Part 1: examining a document (đang xem kỹ tài liệu)
+medication|n|me-đi-KÂY-shần|thuốc|Take this medication with food.|Uống thuốc này khi ăn.|= medicine; be on medication (đang dùng thuốc)
+recover|v|ri-KỚ-vờ|hồi phục|It took him a month to recover from surgery.|Anh ấy mất một tháng để hồi phục sau phẫu thuật.|recover FROM; recovery (n)
+clinic|n|KLÍ-nịk|phòng khám|The clinic is open until eight on weekdays.|Phòng khám mở đến tám giờ vào ngày thường.|dental clinic (phòng khám nha khoa)
+diagnose|v|đai-ợg-NÂU(S)|chẩn đoán|Doctors use this machine to diagnose heart problems.|Bác sĩ dùng máy này để chẩn đoán bệnh tim.|diagnosis (n), số nhiều diagnoses
+nutrition|n|niu-TRÍ-shần|dinh dưỡng|Good nutrition is important for children.|Dinh dưỡng tốt quan trọng với trẻ em.|nutritious (bổ dưỡng), nutritionist (chuyên gia dinh dưỡng)
+emergency|n|i-MƠ-jần-si|trường hợp khẩn cấp|In an emergency, use the stairs.|Khi khẩn cấp, hãy dùng cầu thang bộ.|emergency exit (lối thoát hiểm)
+# 22|Văn hóa và giải trí|Arts and media
+exhibition|n|ek-si-BÍ-shần|triển lãm|The exhibition features paintings of old Hue.|Triển lãm trưng bày tranh về Huế xưa.|exhibit (v, n) đọc ig-ZÍ-bịt; = exhibit, show
+gallery|n|GÉ-lờ-ri|phòng tranh|The gallery is free on the first Sunday of the month.|Phòng tranh miễn phí vào Chủ nhật đầu tháng.|art gallery (phòng trưng bày nghệ thuật)
+audience|n|Ó-đi-ần(s)|khán giả|The audience clapped for five minutes.|Khán giả vỗ tay suốt năm phút.|danh từ tập hợp; Part 4 hay hỏi intended audience
+admission|n|ợt-MÍ-shần|vé vào cửa, sự nhận vào|Admission is free for students.|Sinh viên được vào cửa miễn phí.|admission fee (phí vào cửa); admit (v)
+author|n|Ó-thờ|tác giả|The author will sign books after the talk.|Tác giả sẽ ký tặng sách sau buổi nói chuyện.|co-author (đồng tác giả). Đừng nhầm authority
+publish|v|PỚ-blịsh|xuất bản|We publish a new issue every month.|Chúng tôi phát hành số mới mỗi tháng.|publisher (nhà xuất bản), publication (ấn phẩm)
+review|n, v|ri-VIÚ|bài đánh giá; xem lại|The film received an excellent review.|Bộ phim nhận được bài đánh giá xuất sắc.|review the contract (xem lại hợp đồng)
+subscribe|v|sợb-SKRAIB|đăng ký (báo, dịch vụ)|You can subscribe to our newsletter for free.|Bạn có thể đăng ký bản tin của chúng tôi miễn phí.|subscribe TO; subscriber, subscription
+article|n|Á-ti-kồ|bài báo|I read an article about the new train.|Tôi đọc một bài báo về chuyến tàu mới.|Dạng bài đọc quen thuộc ở Part 7
+donate|v|ĐÂU-nây(t)|quyên góp|Many visitors donate money to the museum.|Nhiều khách tham quan quyên tiền cho bảo tàng.|donate A TO B; donation (n), donor (người tặng)
+volunteer|n, v|vo-lần-TÍA|tình nguyện viên; tình nguyện|Each volunteer will receive a T-shirt.|Mỗi tình nguyện viên sẽ nhận một áo thun.|volunteer TO do; nhấn âm cuối
+award|n, v|ờ-WÓ(D)|giải thưởng; trao tặng|She won an award for best design.|Cô ấy giành giải thiết kế đẹp nhất.|award-winning (đoạt giải); awards ceremony (lễ trao giải)
+register|v|RÉ-jịs-tờ|đăng ký|You must register for the class by Monday.|Bạn phải đăng ký lớp học trước thứ Hai.|register FOR = sign up for; registration (n)
+renowned|adj|ri-NAUN(D)|nổi tiếng|The city is renowned for its food.|Thành phố nổi tiếng về ẩm thực.|renowned FOR = famous for, well known for
+collection|n|kờ-LÉK-shần|bộ sưu tập|The museum has a large collection of Cham art.|Bảo tàng có bộ sưu tập lớn về nghệ thuật Chăm.|collect (v), collector (nhà sưu tập)
+# 23|Trạng từ hay gặp ở Part 5|Key adverbs
+recently|adv|RÍ-sần(t)-li|gần đây|She recently moved to Da Nang.|Gần đây cô ấy chuyển đến Đà Nẵng.|Đi với quá khứ đơn hoặc hiện tại hoàn thành
+previously|adv|PRÍ-vi-ợs-li|trước đây|He previously worked for a bank.|Trước đây anh ấy làm cho một ngân hàng.|previous (adj); previously owned (đã qua sử dụng)
+currently|adv|KƠ-rần(t)-li|hiện tại|The website is currently unavailable.|Trang web hiện không truy cập được.|Đi với hiện tại đơn, hiện tại tiếp diễn; current (adj)
+approximately|adv|ờ-PRÓK-si-mợt-li|khoảng, xấp xỉ|The flight takes approximately two hours.|Chuyến bay mất khoảng hai giờ.|Đứng trước con số; = about, around, roughly
+immediately|adv|i-MÍ-đi-ợt-li|ngay lập tức|Please report any problem immediately.|Vui lòng báo ngay khi có sự cố.|immediately after (ngay sau khi); immediate (adj)
+frequently|adv|PHRÍ-kuần(t)-li|thường xuyên|He frequently travels to Hue for work.|Anh ấy thường xuyên đi Huế công tác.|frequent (adj); FAQ = frequently asked questions
+gradually|adv|GRÉ-ju-ồ-li|dần dần|The weather will gradually improve this week.|Thời tiết sẽ dần tốt lên trong tuần này.|Đi với động từ thay đổi: increase, improve, decline
+thoroughly|adv|THƠ-rờ-li|kỹ lưỡng|Please read the instructions thoroughly.|Vui lòng đọc kỹ hướng dẫn.|thorough (adj). Đừng nhầm through, though
+temporarily|adv|tem-pờ-RÉ-rờ-li|tạm thời|The museum is temporarily closed for repairs.|Bảo tàng tạm đóng cửa để sửa chữa.|trái nghĩa: permanently (vĩnh viễn)
+directly|adv|đi-RÉK(T)-li|trực tiếp|You can order directly from the factory.|Bạn có thể đặt hàng trực tiếp từ nhà máy.|report directly to (báo cáo trực tiếp cho)
+relatively|adv|RÉ-lờ-tịv-li|tương đối|The test was relatively easy.|Bài kiểm tra tương đối dễ.|Đứng trước tính từ; relative (họ hàng; tương đối)
+highly|adv|HAI-li|rất, ở mức cao|This hotel is highly recommended.|Khách sạn này rất được khuyên chọn.|highly qualified / recommended / effective; high là độ cao thật
+exactly|adv|ig-ZÉK(T)-li|chính xác|The train left at exactly nine o'clock.|Tàu rời ga đúng chín giờ.|exact (adj); đứng trước con số, thời điểm
+eventually|adv|i-VÉN-chu-ồ-li|cuối cùng (sau một thời gian)|They eventually found a buyer for the house.|Cuối cùng họ cũng tìm được người mua nhà.|= in the end. Không có nghĩa là "có thể"
+accordingly|adv|ờ-KÓ-đing-li|theo đó, cho phù hợp|Check the weather and dress accordingly.|Hãy xem thời tiết và mặc đồ cho phù hợp.|Thường đứng cuối câu; according to (theo như)
+# 24|Từ nối và giới từ|Connectors
+although|conj|ol-ĐÂU|mặc dù (+ mệnh đề)|Although it was raining, the tour continued.|Mặc dù trời mưa, chuyến tham quan vẫn tiếp tục.|although + S + V. Không dùng but ở vế sau
+despite|prep|đi-SPAIT|mặc dù (+ danh từ)|Despite the rain, the tour continued.|Mặc dù có mưa, chuyến tham quan vẫn tiếp tục.|despite + N / V-ing = in spite of. Không có of sau despite
+however|adv|hau-É-vờ|tuy nhiên|The room is small; however, it has a lovely view.|Phòng nhỏ; tuy nhiên, nó có tầm nhìn rất đẹp.|Trạng từ nối: đứng sau dấu chấm hoặc chấm phẩy, trước dấu phẩy
+therefore|adv|ĐÉ-pho|vì vậy|The road is closed; therefore, we must take a detour.|Đường bị đóng; vì vậy, chúng ta phải đi đường vòng.|= as a result, consequently. Hay thi ở Part 6
+unless|conj|ần-LÉS|trừ khi, nếu không|You cannot enter unless you have a ticket.|Bạn không thể vào trừ khi có vé.|unless = if not, vế sau không phủ định nữa
+because of|prep|bi-KÓZ ợv|bởi vì (+ danh từ)|The game was canceled because of the storm.|Trận đấu bị hủy vì cơn bão.|because of + N = due to; because + S + V
+instead of|prep|in-STÉT ợv|thay vì|We took the train instead of the bus.|Chúng tôi đi tàu thay vì xe buýt.|instead of + N / V-ing; instead đứng một mình là trạng từ
+regardless of|prep|ri-GÁT-lịs ợv|bất kể|Everyone is welcome, regardless of age.|Ai cũng được chào đón, bất kể tuổi tác.|regardless of + N (bất kể điều gì)
+whereas|conj|wer-ÉZ|trong khi, còn (đối lập)|The old model is heavy, whereas the new one is light.|Mẫu cũ nặng, còn mẫu mới thì nhẹ.|= while khi so sánh hai vế trái ngược
+throughout|prep|thru-AUT|suốt, khắp|The cafe is busy throughout the summer.|Quán cà phê đông khách suốt mùa hè.|throughout the day (suốt ngày), throughout the country (khắp nước)
+according to|prep|ờ-KÓ-đing tu|theo như|According to the notice, the pool closes at nine.|Theo thông báo, hồ bơi đóng cửa lúc chín giờ.|Part 7 dùng rất nhiều: According to the article, ...
+in addition|adv|in ờ-ĐÍ-shần|ngoài ra|In addition, all guests receive a free city map.|Ngoài ra, mọi khách đều nhận bản đồ thành phố miễn phí.|in addition TO + N (bên cạnh); = furthermore, moreover
+prior to|prep|PRAI-ờ tu|trước khi|Arrive fifteen minutes prior to the interview.|Hãy đến trước buổi phỏng vấn mười lăm phút.|prior to + N / V-ing = before
+otherwise|adv|Ớ-đờ-waiz|nếu không thì; khác đi|Book early; otherwise, you may not get a seat.|Hãy đặt sớm, nếu không bạn có thể hết chỗ.|unless otherwise noted (trừ khi có ghi chú khác)
+except|prep|ik-SÉP(T)|ngoại trừ|The shop is open every day except Monday.|Cửa hàng mở mọi ngày trừ thứ Hai.|except for; exception (ngoại lệ)

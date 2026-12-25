@@ -1,0 +1,128 @@
+# 9|Sân bay|At the airport
+departure|n|đi-PÁ-chờ|sự khởi hành|Please arrive two hours before your departure.|Vui lòng đến trước giờ khởi hành hai tiếng.|depart FROM (khởi hành từ); departure time (giờ đi)
+arrival|n|ờ-RAI-vồ|sự đến nơi|Our estimated arrival time is 6 p.m.|Giờ đến dự kiến của chúng ta là 6 giờ chiều.|upon arrival (ngay khi đến); arrive AT / IN
+luggage|n|LỚ-ghịj|hành lý|Your luggage must weigh less than 23 kilograms.|Hành lý của bạn phải nhẹ hơn 23 kg.|= baggage, không đếm được: a piece of luggage
+customs|n|KỚS-tầm(z)|hải quan|It took an hour to go through customs.|Mất một giờ để qua hải quan.|Luôn có s khi nghĩa là hải quan. custom: phong tục
+delay|n, v|đi-LÂY|sự chậm trễ; làm trễ|The delay was caused by heavy fog.|Sự chậm trễ là do sương mù dày.|be delayed (bị trễ), không dùng be late cho chuyến bay
+itinerary|n|ai-TÍ-nờ-re-ri|lịch trình chuyến đi|The travel agent sent us a detailed itinerary.|Đại lý du lịch gửi chúng tôi lịch trình chi tiết.|= travel plan. Từ khó đọc, nhấn âm TÍ
+destination|n|đes-ti-NÂY-shần|điểm đến|Hue is a popular destination for history lovers.|Huế là điểm đến được người yêu lịch sử ưa thích.|tourist destination (điểm du lịch)
+passenger|n|PÉ-sần-jờ|hành khách|Each passenger may bring one small bag.|Mỗi hành khách được mang một túi nhỏ.|Attention, passengers... mở đầu thông báo ở Part 4
+aisle|n|ai-ồ|lối đi giữa các hàng ghế|Would you prefer a window or an aisle seat?|Bạn thích ghế cạnh cửa sổ hay cạnh lối đi?|Chữ s câm. aisle seat (ghế cạnh lối đi)
+connection|n|kờ-NÉK-shần|chuyến nối; kết nối|I missed my connection in Singapore.|Tôi lỡ chuyến nối ở Singapore.|connecting flight (chuyến bay nối)
+board|v, n|bo(d)|lên tàu, máy bay; hội đồng|Passengers may now board the train at platform two.|Hành khách bây giờ có thể lên tàu ở ke số hai.|board of directors (hội đồng quản trị); on board (trên tàu)
+claim|v, n|klâym|nhận lại; yêu cầu bồi thường|You can claim your bags on the lower level.|Bạn có thể nhận hành lý ở tầng dưới.|baggage claim (khu nhận hành lý); insurance claim (yêu cầu bảo hiểm)
+overhead|adj|ÂU-vờ-hét|ở phía trên đầu|Put your bag in the overhead compartment.|Hãy để túi vào ngăn phía trên đầu.|overhead bin (ngăn hành lý trên cao); overhead costs (chi phí chung)
+valid|adj|VÉ-lịt|còn hiệu lực|This ticket is valid for one month.|Vé này có hiệu lực trong một tháng.|trái nghĩa: invalid, expired; valid ID (giấy tờ còn hạn)
+fare|n|phe-ờ|giá vé, tiền xe|The train fare is lower on weekdays.|Giá vé tàu thấp hơn vào ngày thường.|fare: vé tàu xe; fee: phí dịch vụ; toll: phí cầu đường
+# 10|Khách sạn|Hotels
+accommodation|n|ờ-ko-mờ-ĐÂY-shần|chỗ ở|The price includes accommodation and breakfast.|Giá đã bao gồm chỗ ở và bữa sáng.|Hai chữ c, hai chữ m; accommodate (đủ chỗ cho)
+reserve|v|ri-ZƠV|đặt trước|I would like to reserve a double room.|Tôi muốn đặt một phòng đôi.|= book; reserve the right to (có quyền)
+amenities|n|ờ-MÉ-nờ-tiz|tiện nghi|Hotel amenities include a pool and a gym.|Tiện nghi khách sạn gồm hồ bơi và phòng gym.|Thường ở số nhiều; hay hỏi trong bài quảng cáo Part 7
+occupied|adj|Ó-kiu-pai(d)|có người sử dụng|All of the seats are occupied.|Tất cả ghế đều có người ngồi.|Part 1: occupied (có người), unoccupied (trống)
+housekeeping|n|HAUS-ki-ping|bộ phận dọn phòng|Call housekeeping if you need extra towels.|Hãy gọi bộ phận dọn phòng nếu cần thêm khăn.|housekeeper (nhân viên dọn phòng)
+lobby|n|LÓ-bi|sảnh|The tour guide will meet us in the lobby.|Hướng dẫn viên sẽ gặp chúng ta ở sảnh.|hotel lobby (sảnh khách sạn)
+concierge|n|kon-si-ÉRZH|nhân viên hỗ trợ khách|The concierge recommended a boat tour on the river.|Nhân viên hỗ trợ giới thiệu tour thuyền trên sông.|Từ gốc Pháp, đuôi đọc như "zh"
+suite|n|suýt|phòng hạng sang; dãy phòng|We upgraded your room to a suite.|Chúng tôi đã nâng hạng phòng của bạn lên phòng suite.|Đọc y như sweet. Suite 200 (phòng số 200 trong tòa nhà)
+spacious|adj|SPÂY-shợs|rộng rãi|The room is spacious and has a sea view.|Phòng rộng rãi và nhìn ra biển.|đồng nghĩa: roomy; space (không gian)
+scenic|adj|SÍ-nik|có phong cảnh đẹp|The train takes a scenic route along the coast.|Tàu đi theo cung đường đẹp dọc bờ biển.|scenic view (cảnh đẹp); scenery (phong cảnh, không đếm được)
+rate|n, v|rây(t)|mức giá, tỉ lệ; đánh giá|The hotel offers a special rate for groups.|Khách sạn có mức giá đặc biệt cho đoàn.|room rate (giá phòng); interest rate (lãi suất)
+nearby|adj, adv|nia-BAI|gần đó|We had dinner at a nearby restaurant.|Chúng tôi ăn tối ở một nhà hàng gần đó.|Đứng trước hoặc sau danh từ đều được; near là giới từ
+shuttle|n|SHỚ-tồ|xe đưa đón|A free shuttle runs between the hotel and the airport.|Xe đưa đón miễn phí chạy giữa khách sạn và sân bay.|shuttle bus, shuttle service
+renovate|v|RÉ-nờ-vây(t)|cải tạo, sửa sang|The owners plan to renovate the lobby this summer.|Chủ khách sạn dự định sửa sang sảnh hè này.|renovation (n); under renovation (đang sửa chữa)
+deposit|n, v|đi-PÓ-zịt|tiền đặt cọc; gửi tiền|A deposit is required to hold your room.|Cần đặt cọc để giữ phòng cho bạn.|make a deposit (đặt cọc; gửi tiền vào tài khoản)
+# 11|Giao thông|Getting around
+traffic|n|TRÉ-phịk|giao thông, xe cộ|Traffic is heavy on the bridge this morning.|Sáng nay xe cộ trên cầu rất đông.|heavy traffic (đông xe), không nói crowded traffic
+route|n|rut|tuyến đường|This bus route passes the train station.|Tuyến xe buýt này đi qua ga tàu.|en route (trên đường đi); alternate route (đường khác)
+detour|n|ĐÍ-tua|đường vòng|Drivers must take a detour because of the roadwork.|Tài xế phải đi đường vòng vì đang sửa đường.|take a detour, đáp án quen của bài tin giao thông Part 4
+vehicle|n|VÍ-ơ-kồ|xe cộ, phương tiện|Do not leave your vehicle in front of the gate.|Đừng để xe của bạn trước cổng.|Chữ h câm. Part 1 dùng vehicle thay cho car, truck
+commute|v, n|kờ-MIÚT|đi làm hằng ngày|I commute by train every day.|Tôi đi làm bằng tàu mỗi ngày.|commuter (người đi làm xa)
+parking|n|PÁ-king|chỗ đỗ xe, việc đỗ xe|Free parking is available behind the building.|Có chỗ đỗ xe miễn phí phía sau tòa nhà.|parking lot / garage (bãi đỗ xe)
+pedestrian|n|pờ-ĐÉS-tri-ần|người đi bộ|The new pedestrian bridge opens tomorrow.|Cầu đi bộ mới mở cửa vào ngày mai.|crosswalk (vạch qua đường), sidewalk (vỉa hè)
+intersection|n|IN-tờ-sek-shần|giao lộ, ngã tư|Turn left at the next intersection.|Rẽ trái ở giao lộ kế tiếp.|intersect (giao nhau)
+transit|n|TRÉN-zịt|sự vận chuyển, quá cảnh|The package was damaged in transit.|Gói hàng bị hỏng trong lúc vận chuyển.|public transit (giao thông công cộng); in transit (đang vận chuyển)
+congestion|n|kần-JÉS-chần|sự tắc nghẽn|The new road will reduce traffic congestion.|Con đường mới sẽ giảm tắc nghẽn giao thông.|= traffic jam; congested (adj)
+fuel|n|PHIÚ-ồ|nhiên liệu|Small cars use less fuel.|Xe nhỏ tốn ít nhiên liệu hơn.|fuel-efficient (tiết kiệm nhiên liệu)
+license|n|LAI-sần(s)|giấy phép, bằng lái|You must show your driver's license.|Bạn phải xuất trình bằng lái xe.|licensed (có giấy phép); Anh-Anh viết licence cho danh từ
+maintenance|n|MÂYN-tờ-nần(s)|bảo trì|The elevator is closed for maintenance.|Thang máy đóng để bảo trì.|maintain (v); routine maintenance (bảo trì định kỳ)
+toll|n|tâu-ồ|phí cầu đường|Drivers pay a toll to use the tunnel.|Tài xế trả phí để đi qua hầm.|toll-free number (số gọi miễn phí)
+platform|n|PLÉT-phom|sân ga, ke ga|Passengers are waiting on the platform.|Hành khách đang đợi trên sân ga.|Part 1: standing on the platform; còn nghĩa nền tảng số
+# 12|Vận chuyển và kho|Shipping
+shipment|n|SHÍP-mần(t)|lô hàng|The shipment left the port on Tuesday.|Lô hàng đã rời cảng hôm thứ Ba.|shipping (việc vận chuyển); shipping charge (phí gửi hàng)
+deliver|v|đi-LÍ-vờ|giao hàng|We deliver to all parts of the city.|Chúng tôi giao hàng khắp thành phố.|delivery (n); deliver a speech (đọc bài phát biểu)
+warehouse|n|WÉR-haus|nhà kho|The boxes are stored in a warehouse near the port.|Các thùng hàng được cất trong nhà kho gần cảng.|warehouse supervisor (quản lý kho)
+package|n, v|PÉ-kịj|gói hàng; đóng gói|A package arrived for you this morning.|Sáng nay có một gói hàng gửi đến cho bạn.|packaging (bao bì); benefits package (gói phúc lợi)
+fragile|adj|FRÉ-jồ|dễ vỡ|These glasses are fragile, so please handle them with care.|Những chiếc ly này dễ vỡ, hãy cầm cẩn thận.|handle with care (nhẹ tay). Anh-Anh đọc FRÉ-jai-ồ
+carrier|n|KÉ-ri-ờ|hãng vận chuyển|Which carrier did you use to send the documents?|Bạn dùng hãng vận chuyển nào để gửi tài liệu?|carry (v); mail carrier (người đưa thư)
+cargo|n|KÁ-gâu|hàng hóa chở trên tàu, máy bay|Workers are loading cargo onto the ship.|Công nhân đang chất hàng lên tàu.|cargo ship (tàu hàng), hay gặp ở Part 1
+load|v, n|lâu(d)|chất hàng; lượng hàng|It took two hours to load the truck.|Mất hai giờ để chất hàng lên xe tải.|load A onto B; trái nghĩa: unload (dỡ hàng)
+track|v, n|trek|theo dõi; đường ray|You can track your order on our website.|Bạn có thể theo dõi đơn hàng trên trang web của chúng tôi.|tracking number (mã vận đơn); keep track of (theo dõi)
+container|n|kần-TÂY-nờ|thùng chứa, công-ten-nơ|Keep the food in a sealed container.|Hãy giữ thức ăn trong hộp kín.|contain (v): chứa
+courier|n|KÚ-ri-ờ|người, hãng chuyển phát nhanh|A courier will pick up the contract at noon.|Nhân viên chuyển phát sẽ đến lấy hợp đồng lúc trưa.|by courier (qua chuyển phát nhanh)
+distribute|v|đi-STRÍ-biut|phân phát, phân phối|Volunteers will distribute maps to visitors.|Tình nguyện viên sẽ phát bản đồ cho du khách.|distribute A to B; distributor (nhà phân phối)
+expedite|v|ÉK-spờ-đai(t)|đẩy nhanh, làm gấp|Can you expedite the order for an extra fee?|Bạn có thể làm gấp đơn hàng nếu tôi trả thêm phí không?|expedited shipping (giao hàng nhanh)
+storage|n|STÓ-rịj|sự lưu trữ, kho chứa|We need more storage space for these files.|Chúng ta cần thêm chỗ chứa cho các hồ sơ này.|store (v): cất giữ; storage room (phòng kho)
+freight|n|frây(t)|hàng hóa vận chuyển|Freight costs rose sharply last year.|Chi phí vận chuyển hàng tăng mạnh năm ngoái.|Chữ gh câm. freight train (tàu hàng)
+# 13|Ngân hàng|Banking
+account|n|ờ-KAUN(T)|tài khoản|I would like to open a savings account.|Tôi muốn mở tài khoản tiết kiệm.|accountant (kế toán viên); account for (chiếm; giải thích)
+balance|n, v|BÉ-lần(s)|số dư; cân bằng|Your account balance is shown on the screen.|Số dư tài khoản hiển thị trên màn hình.|outstanding balance (số tiền còn nợ)
+loan|n|lâun|khoản vay|They applied for a loan to buy a house.|Họ nộp đơn vay tiền để mua nhà.|take out a loan (vay tiền); lend (cho vay), borrow (đi vay)
+interest|n|ÍN-trịs(t)|tiền lãi; sự quan tâm|The bank pays four percent interest per year.|Ngân hàng trả lãi bốn phần trăm một năm.|interest rate (lãi suất); interested IN (quan tâm đến)
+transaction|n|tren-ZÉK-shần|giao dịch|Each transaction is recorded by the bank.|Mỗi giao dịch đều được ngân hàng ghi lại.|complete a transaction (hoàn tất giao dịch)
+withdraw|v|wiđ-ĐRÓ|rút tiền; rút lui|You can withdraw cash at any branch.|Bạn có thể rút tiền mặt ở bất cứ chi nhánh nào.|withdrawal (n); trái nghĩa: deposit
+invest|v|in-VÉS(T)|đầu tư|The firm will invest two million dollars in research.|Công ty sẽ đầu tư hai triệu đô vào nghiên cứu.|invest IN; investor (nhà đầu tư), investment (khoản đầu tư)
+payment|n|PÂY-mần(t)|khoản thanh toán|The first payment is due on May 1.|Khoản thanh toán đầu tiên đến hạn ngày 1 tháng 5.|make a payment (thanh toán); method of payment (cách trả tiền)
+currency|n|KƠ-rần-si|tiền tệ|You can exchange foreign currency at the airport.|Bạn có thể đổi ngoại tệ ở sân bay.|foreign currency (ngoại tệ); đừng nhầm currently (hiện tại)
+mortgage|n|MÓ-ghịj|vay thế chấp mua nhà|Their mortgage will be paid off in ten years.|Khoản vay mua nhà của họ sẽ trả xong trong mười năm.|Chữ t câm
+credit|n, v|KRÉ-địt|tín dụng; ghi có|We accept cash and credit cards.|Chúng tôi nhận tiền mặt và thẻ tín dụng.|store credit (tiền giữ lại để mua hàng lần sau)
+debt|n|đet|món nợ|The company paid off its debt last year.|Công ty đã trả hết nợ năm ngoái.|Chữ b câm. in debt (đang nợ)
+statement|n|STÂYT-mần(t)|bản sao kê; lời tuyên bố|Check your bank statement every month.|Hãy kiểm tra sao kê ngân hàng mỗi tháng.|financial statement (báo cáo tài chính)
+fund|n, v|phân(d)|quỹ; cấp vốn|The city will fund the new library.|Thành phố sẽ cấp vốn cho thư viện mới.|raise funds (gây quỹ); fundraiser (sự kiện gây quỹ)
+branch|n|bren(ch)|chi nhánh; cành cây|Our newest branch is on Bach Dang Street.|Chi nhánh mới nhất của chúng tôi ở đường Bạch Đằng.|branch office (văn phòng chi nhánh), headquarters (trụ sở chính)
+# 14|Kế toán và ngân sách|Accounting
+budget|n|BỚ-jịt|ngân sách|The project finished under budget.|Dự án hoàn thành với chi phí thấp hơn ngân sách.|within budget (trong ngân sách), over budget (vượt ngân sách)
+expense|n|ik-SPÉN(S)|chi phí|Travel is our largest expense this quarter.|Đi lại là khoản chi lớn nhất của chúng ta quý này.|expense report (báo cáo chi phí); expensive (đắt)
+invoice|n|ÍN-voi(s)|hóa đơn yêu cầu thanh toán|The invoice must be paid within thirty days.|Hóa đơn phải được thanh toán trong ba mươi ngày.|invoice: yêu cầu trả tiền; receipt: đã trả tiền
+revenue|n|RÉ-vờ-niu|doanh thu|Ticket sales are the museum's main source of revenue.|Tiền bán vé là nguồn doanh thu chính của bảo tàng.|revenue (doanh thu) trừ expense (chi phí) = profit (lợi nhuận)
+profit|n|PRÓ-phịt|lợi nhuận|The store made a small profit in its first year.|Cửa hàng có chút lợi nhuận trong năm đầu.|profitable (có lãi); make a profit (có lời)
+audit|n, v|Ó-địt|kiểm toán|An outside firm will conduct the audit.|Một công ty bên ngoài sẽ tiến hành kiểm toán.|auditor (kiểm toán viên); conduct an audit
+reimburse|v|ri-im-BƠS|hoàn trả chi phí|The company will reimburse you for the taxi.|Công ty sẽ hoàn lại tiền taxi cho bạn.|reimburse người FOR khoản tiền; reimbursement (n)
+estimate|n, v|ÉS-ti-mợt|bản báo giá; ước tính|The contractor gave us a free estimate.|Nhà thầu gửi chúng tôi bản báo giá miễn phí.|Danh từ đuôi -mợt, động từ đuôi -mây(t); cost estimate
+due|adj|điu|đến hạn|The rent is due on the first of the month.|Tiền thuê nhà đến hạn vào ngày đầu tháng.|due date (ngày đến hạn); due TO (vì, do)
+overdue|adj|âu-vờ-ĐIÚ|quá hạn|Your library books are two weeks overdue.|Sách thư viện của bạn quá hạn hai tuần.|overdue payment (khoản thanh toán quá hạn)
+tax|n|teks|thuế|The price does not include tax.|Giá này chưa bao gồm thuế.|sales tax (thuế bán hàng); tax-free (miễn thuế)
+reduce|v|ri-ĐIÚS|giảm|We must reduce our energy costs.|Chúng ta phải giảm chi phí năng lượng.|reduce BY 10% (giảm bớt 10%), TO 10% (còn 10%); reduction (n)
+annual|adj|ÉN-iu-ồ|hằng năm|The annual report will be published in April.|Báo cáo thường niên sẽ phát hành vào tháng Tư.|= yearly; annually (adv); biannual (hai lần một năm)
+quarter|n|KUÓ-tờ|quý (ba tháng); một phần tư|Sales rose in the third quarter.|Doanh số tăng trong quý ba.|quarterly report (báo cáo quý)
+figure|n, v|PHÍ-ghiờ|con số, số liệu; hiểu ra|Please check the sales figure in the last column.|Vui lòng kiểm tra con số doanh thu ở cột cuối.|sales figures (số liệu bán hàng); figure out (tìm ra)
+# 15|Hợp đồng và pháp lý|Contracts
+contract|n|KÓN-trek(t)|hợp đồng|Both sides signed the contract yesterday.|Hai bên đã ký hợp đồng hôm qua.|sign / renew / terminate a contract; contractor (nhà thầu)
+agreement|n|ờ-GRÍ-mần(t)|thỏa thuận|The two companies reached an agreement.|Hai công ty đã đạt được thỏa thuận.|reach an agreement (đạt thỏa thuận); agree WITH người, ON việc
+negotiate|v|ni-GÂU-shi-ây(t)|đàm phán|She knows how to negotiate a better price.|Cô ấy biết cách đàm phán giá tốt hơn.|negotiation (n); negotiate with (đàm phán với)
+term|n|tơm|điều khoản; kỳ hạn|The lease has a term of two years.|Hợp đồng thuê có kỳ hạn hai năm.|terms and conditions (điều khoản và điều kiện); long-term
+signature|n|SÍG-nờ-chờ|chữ ký|The form is not complete without your signature.|Mẫu đơn chưa hoàn tất nếu thiếu chữ ký của bạn.|sign (v) chữ g câm, nhưng signature đọc rõ g
+expire|v|ik-SPAI-ờ|hết hạn|Your membership will expire next week.|Thẻ thành viên của bạn sẽ hết hạn tuần tới.|expiration date (ngày hết hạn); trái nghĩa: valid
+renew|v|ri-NIÚ|gia hạn|You can renew your subscription online.|Bạn có thể gia hạn đăng ký trực tuyến.|renewal (n); renewable energy (năng lượng tái tạo)
+obligation|n|ob-li-GÂY-shần|nghĩa vụ|You may cancel at any time without obligation.|Bạn có thể hủy bất cứ lúc nào mà không bị ràng buộc.|be obligated to V (có nghĩa vụ phải)
+comply|v|kầm-PLAI|tuân thủ|All drivers must comply with the new rules.|Mọi tài xế phải tuân thủ quy định mới.|comply WITH, bẫy giới từ kinh điển; compliance (n)
+regulation|n|re-ghiu-LÂY-shần|quy định|Each safety regulation is explained in the handbook.|Mỗi quy định an toàn được giải thích trong sổ tay.|safety regulations (quy định an toàn); đồng nghĩa: rule
+policy|n|PÓ-li-si|chính sách|Our return policy is printed on the receipt.|Chính sách đổi trả được in trên hóa đơn.|company policy; insurance policy (hợp đồng bảo hiểm)
+authorize|v|Ó-thờ-raiz|cho phép, ủy quyền|Only the director can authorize this payment.|Chỉ giám đốc mới được phê duyệt khoản chi này.|authorized dealer (đại lý ủy quyền); authorization (n)
+confidential|adj|kon-phi-ĐÉN-shồ|bảo mật|This information is strictly confidential.|Thông tin này tuyệt đối bảo mật.|Khác confident (tự tin); confidentiality (n)
+terminate|v|TƠ-mi-nây(t)|chấm dứt|Either party may terminate the agreement.|Mỗi bên đều có thể chấm dứt thỏa thuận.|đồng nghĩa: end; termination (n); terminal (nhà ga)
+party|n|PÁ-ti|bên (trong hợp đồng); bữa tiệc|Each party will receive a signed copy.|Mỗi bên sẽ nhận một bản đã ký.|a party of four (nhóm bốn người ở nhà hàng)
+# 16|Doanh nghiệp|Business
+merger|n|MƠ-jờ|sự sáp nhập|The merger will create the largest bank in the region.|Vụ sáp nhập sẽ tạo ra ngân hàng lớn nhất khu vực.|merge WITH (v); mergers and acquisitions (M&A)
+acquire|v|ờ-KUAI-ờ|mua lại, có được|The firm plans to acquire a smaller rival.|Công ty dự định mua lại một đối thủ nhỏ hơn.|acquisition (n); đồng nghĩa: obtain, purchase
+headquarters|n|HÉT-kuo-tờz|trụ sở chính|Our headquarters is located in Da Nang.|Trụ sở chính của chúng tôi đặt tại Đà Nẵng.|Luôn có s, dùng được với động từ số ít hoặc số nhiều
+expand|v|ik-SPÉN(D)|mở rộng|The bakery hopes to expand into new markets.|Tiệm bánh hy vọng mở rộng sang thị trường mới.|expansion (n); expand INTO (mở rộng sang)
+establish|v|i-STÉ-blịsh|thành lập|They want to establish a branch in Hue.|Họ muốn thành lập chi nhánh ở Huế.|established in 1990 (thành lập năm 1990); = found
+executive|n, adj|ig-ZÉ-kiu-tịv|giám đốc điều hành, cấp cao|A senior executive will speak at the event.|Một lãnh đạo cấp cao sẽ phát biểu tại sự kiện.|chief executive officer (CEO)
+founder|n|PHAUN-đờ|người sáng lập|The founder still visits the factory every week.|Người sáng lập vẫn đến nhà máy mỗi tuần.|found, founded, founded (thành lập), khác find, found
+partnership|n|PÁT-nờ-shịp|quan hệ đối tác|The partnership has helped both companies grow.|Quan hệ đối tác giúp cả hai công ty phát triển.|in partnership with (hợp tác với)
+industry|n|ÍN-đợs-tri|ngành công nghiệp|Tourism is an important industry in central Vietnam.|Du lịch là ngành quan trọng ở miền Trung Việt Nam.|industrial (thuộc công nghiệp); nhấn âm 1
+corporate|adj|KÓ-pờ-rợt|thuộc công ty|The corporate office is closed on Sundays.|Văn phòng công ty đóng cửa Chủ nhật.|corporation (tập đoàn); corporate event
+shareholder|n|SHÉ-hâul-đờ|cổ đông|Each shareholder has one vote.|Mỗi cổ đông có một phiếu bầu.|= stockholder; share (cổ phần)
+relocate|v|ri-LÂU-kây(t)|chuyển địa điểm|The office will relocate to a larger building.|Văn phòng sẽ chuyển đến tòa nhà lớn hơn.|relocate TO; relocation (n), hay thấy trong đáp án diễn đạt lại
+operate|v|Ó-pờ-rây(t)|vận hành, hoạt động|You need training to operate this machine.|Bạn cần được đào tạo để vận hành máy này.|operating hours / hours of operation (giờ mở cửa)
+decline|v, n|đi-KLAIN|giảm; từ chối|Sales usually decline after the holidays.|Doanh số thường giảm sau dịp lễ.|decline an invitation (từ chối lời mời); a decline IN
+significant|adj|sig-NÍ-phi-kần(t)|đáng kể|There was a significant increase in visitors.|Lượng khách tăng đáng kể.|significantly (adv), hay đi với increase, reduce
