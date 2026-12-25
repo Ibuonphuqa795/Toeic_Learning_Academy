@@ -27,13 +27,13 @@ export function ngheTu(c){const{$,e,ic,K,bang,bao,tron,day,w,giong,nutSao,loaiVi
   const giuSang=async()=>{try{if(!khoa&&navigator.wakeLock){const k=await navigator.wakeLock.request('screen');if(!P()?.chay){k.release();return}khoa=k;k.addEventListener('release',()=>{if(khoa==k)khoa=null})}}catch(x){}},nhaSang=()=>{khoa?.release().catch(()=>{});khoa=null};
   const cho=s=>new Promise(x=>setTimeout(x,s*1000));
   // máy bị ngắt tiếng giữa chừng có khi không báo lại, nên câu nào cũng có hạn chờ
-  const coHan=(p,s)=>{let h;return Promise.race([p.catch(()=>false),new Promise(x=>{h=setTimeout(()=>{dung();x(false)},s*1000)})]).finally(()=>clearTimeout(h))};
+  const coHan=(p,s)=>{let h;const t=performance.now();return Promise.race([p.then(x=>x&&performance.now()-t>90/* trang bị che thì trình duyệt báo xong ngay mà chưa đọc gì */,()=>false),new Promise(x=>{h=setTimeout(()=>{dung();x(false)},s*1000)})]).finally(()=>clearTimeout(h))};
   const docTu=(x,k,g)=>coHan(phat('t'+x.b,x.i*4+k,k==3?x.cau:x.en,g==1),k==3?20:9);
   const docViet=t=>{const v=giongViet();if(!v)return Promise.resolve(true);dung();noi(true);return coHan(new Promise(x=>{const u=new SpeechSynthesisUtterance(t.replace(/\s*\([^)]*\)/g,'').replace(/;/g,','));u.lang=v.lang;u.voice=v;u.onend=()=>x(true);u.onerror=()=>x(false);docViet.u=u;S().speak(u)}),12).finally(()=>noi(false))};
   function batDau(ds){if(!ds.length)return;c.dat({loai:'ngt',ds,n:0,hien:0,chay:false,hong:0,vong:1,da:new Set()});chay()}
   async function chay(){const p=P();if(!p)return;const m=++luot,con=()=>m==luot&&P()==p&&p.chay,o={...cd()};p.chay=true;giuSang();
     // đọc hỏng ba lần liền thì dừng, kẻo chạy vụt qua cả lượt mà không ra tiếng
-    const doc=async f=>{const ok=await f();if(!con())return false;p.hong=ok?0:p.hong+1;if(p.hong>=3){ngung();bao('Máy đang không phát được tiếng. Kiểm tra âm lượng rồi bấm nghe lại.');return false}return true};
+    const doc=async f=>{const ok=await f();if(!con())return false;p.hong=ok?0:p.hong+1;if(!ok&&document.hidden){ngung();return false}if(p.hong>=3){ngung();bao('Máy đang không phát được tiếng. Kiểm tra âm lượng rồi bấm nghe lại.');return false}return true};
     while(con()){const x=w(...p.ds[p.n]),g=giong();p.hien=0;ve();
       if(!await doc(()=>docTu(x,g,g)))return;await cho(o.nghi);if(!con())return;
       p.hien=1;ve();if(o.vi&&giongViet()){if(!await doc(()=>docViet(x.vi)))return;await cho(.35);if(!con())return}
