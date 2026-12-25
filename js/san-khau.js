@@ -16,9 +16,12 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   const nho=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700,Q={net:2048,nhe:0};let nhe=nho,GIU=4,DIEM=2.7e6;const datMuc=()=>{Q.net=nhe?1024:2048;Q.nhe=nhe?1:0;GIU=nhe?2:4;DIEM=nhe?1.15e6:2.7e6};
   let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0;
   const nang=V(),tam=V();
-  const hong=()=>{try{r?.forceContextLoss?.()}catch(e){}r=null;c=null;cv.hidden=true;anh.classList.add('hien')};
+  let matCard=false;const moLai=()=>{let n=0;try{n=+sessionStorage.getItem('molai')||0;sessionStorage.setItem('molai',n+1)}catch(e){n=9}if(n<3)location.reload()};
+  const hong=giu=>{if(!giu)try{r?.forceContextLoss?.()}catch(e){}r=null;c=null;cv.hidden=true;anh.classList.add('hien')};
   try{r=new T.WebGLRenderer({canvas:cv,antialias:false,depth:false,alpha:false,powerPreference:'high-performance'});r.debug.checkShaderErrors=false;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;r.setPixelRatio(1);cam=new T.PerspectiveCamera(45,1,.3,4000);cam.layers.enable(1);if(!chonHinh&&!/[?&]ve=1/.test(location.search)&&veBangCPU(r.getContext()))throw Error('Không có card đồ họa, dùng ảnh tĩnh');let nhoMay=false;try{nhoMay=localStorage.getItem(NHO_MAY)=='1'}catch(e){}nhe=chonHinh==2||chonHinh!=1&&(nho||nhoMay||cardYeu(r.getContext()));datMuc();hk=new HauKy(r,nhe)}catch(e){hong()}
-  if(r)cv.addEventListener('webglcontextlost',e=>{e.preventDefault();hong()});
+  if(r){cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(r){if(dang>=0)anh.src='img/nen-'+THU_TU[dang][1]+'.webp';hong(true)}});
+    // iPad hay thu hồi card khi ứng dụng nằm nền lâu: tạm dùng ảnh, về màn hình ga thì mở lại cảnh 3D
+    cv.addEventListener('webglcontextrestored',()=>{if(!cv.hidden)return;matCard=true;if(!ban)moLai()})}
   const co=()=>{W=innerWidth;H=innerHeight;if(!r)return;const m=Math.min(devicePixelRatio||1,2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?m:Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));if(cv.width!=w||cv.height!=h)r.setSize(w,h,false);hk.co(w,h);dat();veLai=true};
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm
   const dat=()=>{if(!c||!cam)return;const K=c.khung,doc=W/H<.95,hep=W<=900,k=doc?K.doc:K.cam,troi=giam.matches?0:1;cam.fov=!doc&&W/H<1.45?k.f*1.45/(W/H)*.82+k.f*.18:k.f;cam.aspect=W/H;
@@ -35,8 +38,11 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     let w=tho.find(w=>!w.ban);if(!w&&tho.length<(nhe?1:2)){try{const k=new Worker(new URL('./tho.js',import.meta.url),{type:'module'});w={k,ban:0,hong:0};k.onmessage=({data})=>{w.ban--;const f=cho.get(data.id);cho.delete(data.id);data.loi?f?.z(Error(data.loi)):f?.x(data.k)};k.onerror=e=>{e.preventDefault?.();w.hong=1;for(const[a,f]of cho)if(f.w==w){cho.delete(a);w.ban--;f.tay()}};tho.push(w)}catch(e){}}
     w??=tho.reduce((a,b)=>!a||b.ban<a.ban?b:a,null);if(!w||w.hong)return tay();w.ban++;cho.set(id,{x,z,w,tay});w.k.postMessage({id,ten,q:Q})})};
   // việc nặng trên GPU được chia nhỏ, mỗi khung hình chỉ làm trong vài phần nghìn giây
-  const lam=ms=>{const t0=performance.now();while(viec.length&&performance.now()-t0<ms)viec.shift()()};
+  // và chỉ giao đợt mới khi card báo đã xong đợt trước, nếu không hàng đợi đầy sẽ làm cả trang đứng lại
+  let rao=null,raoLuc=0,dot=3;const xongDot=()=>{if(!rao)return true;const g=r.getContext(),tre=performance.now()-raoLuc;if(g.getSyncParameter(rao,g.SYNC_STATUS)!=g.SIGNALED&&tre<15000)return false;g.deleteSync(rao);rao=null;dot=tre>70?1:tre>38?Math.max(1,dot>>1):Math.min(24,dot*2);return true};
+  const lam=ms=>{if(!viec.length||!r||!xongDot())return;const t0=performance.now();let n=0;while(viec.length&&n<dot&&performance.now()-t0<ms){viec.shift()();n++}if(r){const g=r.getContext();rao=g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE,0);raoLuc=performance.now();g.flush()}};
   const xep=(f,gap)=>new Promise((x,z)=>viec[gap?'unshift':'push'](()=>{try{x(f())}catch(e){z(e)}}));
+  let nongHK=false;const ca2=s=>{const c=new T.PerspectiveCamera(s.khung.cam.f,1.6,.3,4000);c.layers.enable(1);c.position.set(...s.khung.cam.o);c.lookAt(new T.Vector3(...s.khung.cam.n));c.updateMatrixWorld();return c};
   const lay=i=>{let k=kho.get(i);if(k){kho.delete(i);kho.set(i,k);return k.hua}
     k={i,bo:false};kho.set(i,k);k.hua=(async()=>{const g=await goiTho(i);if(k.bo||!r)return null;
       const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
@@ -45,6 +51,9 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
       // làm nóng từng vật một: nạp hình lên card, nối shader cho ảnh chính, ảnh phản chiếu và bóng đổ
       const ds=[];s.sc.traverse(o=>{if(o.isMesh||o.isPoints)ds.push(o)});const am=(o,rt,bong)=>()=>{if(k.bo||!r)return;const m=o.layers.mask,f=o.frustumCulled,n=r.shadowMap.needsUpdate;o.layers.set(31);o.frustumCulled=false;r.shadowMap.needsUpdate=bong;r.setRenderTarget(rt);r.render(s.sc,ca);r.setRenderTarget(null);r.shadowMap.needsUpdate=n;o.layers.mask=m;o.frustumCulled=f};
       await Promise.all(ds.flatMap(o=>[xep(am(o,hk.am2,false)),xep(am(o,hk.am,!!o.castShadow))]));
+      if(!nongHK){nongHK=true;await Promise.all(hk.nong().map(f=>xep(f)))}
+      // vẽ thử trọn khung đầu tiên từng phần: bóng đổ, ảnh phản chiếu, ảnh chính
+      await xep(()=>{if(r&&!k.bo&&s.nuoc){const cu=cam.layers.mask;s.nuoc.ve(r,s.sc,ca2(s),256,256);cam.layers.mask=cu}});
       return k.bo?null:s})();k.hua.catch(e=>{console.error(e);kho.delete(i)});return k.hua};
   const bo=k=>{k.bo=true;kho.delete(k.i);const s=k.c;if(!s)return;s.sc.traverse(o=>{o.geometry?.dispose();if(o.isInstancedMesh)o.dispose();o.shadow?.map?.dispose();o.don?.();const m=o.material;if(m?.isShaderMaterial)m.dispose()})};
   const donKho=()=>{for(const k of[...kho.values()]){if(kho.size<=GIU)break;if(k.i!=dang&&k.c!=c)bo(k)}};
@@ -71,5 +80,5 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     if(++dem>=45){const tb=tong/dem;tong=dem=0;const dich=nhe&&!nho?.042:.026;if(!ban&&tb>.034&&pp<=.72&&!nhe){if(++thap_>1)haBac()}else thap_=0;if(!ban&&tb>dich&&pp>.6){pp=Math.max(.6,pp*(tb>.045?.7:.84));cham=0;co()}else if(!ban&&tb<(nhe&&!nho?.0345:.0175)&&pp<ppMax&&++cham>16){cham=0;pp=Math.min(ppMax,pp*1.12);co()}}};
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
   co();requestAnimationFrame(vong);
-  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true},get co3d(){return!!r},get nhe(){return nhe&&!nho},get so_(){return{viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get so_(){return{viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

@@ -24,6 +24,8 @@ export class HauKy{
       if(cuoi>.5)c+=(h21(gl_FragCoord.xy+fract(uT)*91.)-.5)*.022*hat;gl_FragColor=vec4(c,1.);}`)}
   co(w,h){if(this.A.width==w&&this.A.height==h)return;this.w=w;this.h=h;this.A.setSize(w,h);this.cu.setSize(w,h);let a=w,b=h;for(let i=0;i<5;i++){a=Math.max(2,a>>1);b=Math.max(2,b>>1);this.b[i].setSize(a,b);if(i<4)this.c[i].setSize(a,b)}}
   tamve(m,dich){this.tam.material=m;this.r.setRenderTarget(dich);this.r.render(this.sc,this.cam)}
+  // các bước hậu kỳ chạy thử sẵn, để khung hình đầu tiên không phải chờ biên dịch
+  nong(){const x=this.xuong.uniforms,l=this.len.uniforms,g=this.gh.uniforms,r=this.r,ve=(m,d)=>{this.tamve(m,d);r.setRenderTarget(null)};return[()=>{x.t.value=this.am2.texture;ve(this.xuong,this.b[1])},()=>{l.t.value=this.b[1].texture;l.t2.value=this.b[2].texture;ve(this.len,this.c[1])},()=>{g.tA.value=this.am2.texture;g.tB.value=this.c[1].texture;g.tN.value=this.b[1].texture;g.tCu.value=null;ve(this.gh,this.cu)}]}
   // chuyển sang bản nhẹ khi máy không kham nổi: bớt khử răng cưa, bỏ tia nắng
   haNhe(){this.it=true;for(const a of[this.A,this.am]){a.samples=2;a.dispose()}}
   // sac: bảng màu của cảnh; nang: vị trí mặt trời trên màn hình 0..1 và độ thấy

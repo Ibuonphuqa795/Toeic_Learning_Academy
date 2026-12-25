@@ -5,6 +5,7 @@ export const U={t:{value:0},sun:{value:V(0,.2,-1).normalize()},fa:{value:V(.8,.8
 export const NOISE=`float h21(vec2 p){p=fract(p*vec2(234.34,435.345));p+=dot(p,p+34.23);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*vn(p);p=p*2.03+vec2(7.1,3.7);a*=.5;}return s;}
+float vk(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);vec2 a=i.xy+i.z*vec2(37.,17.),b=a+vec2(37.,17.);vec2 e=vec2(1.,0.);return mix(mix(mix(h21(a),h21(a+e),f.x),mix(h21(a+e.yx),h21(a+e.xx),f.x),f.y),mix(mix(h21(b),h21(b+e),f.x),mix(h21(b+e.yx),h21(b+e.xx),f.x),f.y),f.z);}
 float fb3(vec2 p){return vn(p)*.55+vn(p*2.1+5.)*.3+vn(p*4.3+9.)*.15;}`;
 const KHAI=`varying vec3 vWs;uniform vec3 uSun,uFa,uFb;uniform float uFd,uFh,uFy,uT,uDen;`;
 const SUONG=`vec3 dS=vWs-cameraPosition;float lS=length(dS);vec3 vS=dS/lS;float fS=1.-exp(-pow(lS*uFd,1.35));
@@ -21,6 +22,9 @@ const HT={
   go:`${GAN}float q1=vn(vec2(qU.x*17.,qU.y*1.3)),q2=fb3(qU*.9);diffuseColor.rgb*=.68+.3*q2+.34*q1*gX;`,
   vay:`vec2 pv=vWs.xy*vec2(1.7,2.1);float hg=floor(pv.y);pv.x+=mod(hg,2.)*.5;vec2 fv=fract(pv)-vec2(.5,.08);float dv=length(fv*vec2(1.,.86));diffuseColor.rgb*=.62+.62*smoothstep(.62,.2,dv)*(.75+.25*sin(vWs.x*.2+uT*1.4));`,
   ngoi:`${GAN}float q1=fb3(vWs.xz*.8),q2=vn(vWs.xz*6.);diffuseColor.rgb*=.72+.42*q1+.18*q2*gX;`,
+  tay:`${GAN}float a1=vk(vWs*.34+3.)*.6+vk(vWs*.83+9.)*.4,a2=vk(vWs*1.9+7.)*.6+vk(vWs*4.3)*.4,a3=vn(vWs.xy*7.+vWs.z*5.3);float dm=a1*.6+a2*.34+a3*.06;float re=smoothstep(.535,.565,dm),vi=smoothstep(.49,.535,dm)*(1.-re);
+    vec3 sg=mix(vec3(.55,.60,.64),vec3(.95,.94,.90),smoothstep(.28,.66,vk(vWs*.62+20.)*.6+a2*.4));vec3 rt=mix(vec3(.25,.23,.18),vec3(.42,.40,.27),vk(vWs*2.7+1.));float nu=smoothstep(.02,.0,abs(vk(vWs*.55+a2*.5+11.)-.5))*gX;
+    diffuseColor.rgb*=mix(mix(sg,vec3(.60,.52,.40),vi*.6),rt,re*.8)*(1.-nu*.4)*(.9+.2*a3);`,
   lat:`${GAN}vec2 bq=vWs.xz/.62;vec2 fb=fract(bq);float ma=smoothstep(.0,.05,min(min(fb.x,1.-fb.x),min(fb.y,1.-fb.y)));float rb=h21(floor(bq));diffuseColor.rgb*=(.72+.46*fb3(vWs.xz*.35))*(abs(vNw.y)>.7?mix(1.,mix(.7,.86+.24*rb,ma),gX):1.);`};
 const GO={// gồ ghề: đẩy pháp tuyến theo độ dốc của nhiễu
   co:'.9,2.6',da:'.7,3.4',vua:'.28,4.'};
@@ -31,6 +35,12 @@ function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
     v=`varying vec3 vWs;uniform float uT,uGio;${ho?'varying vec3 vNw;':''}${la?'attribute vec2 uvl;attribute vec3 g;varying vec2 vUl;':''}${ct.ld?'attribute vec4 ld;varying vec3 vLd;':''}\n`+v
       .replace('#include <color_vertex>','#include <color_vertex>\nvColor.rgb*=vColor.rgb;'+(ct.ld?'vLd=ld.rgb*ld.rgb*4.;':''))
       .replace('#include <fog_vertex>','vWs=(vec4(mvPosition.xyz,0.)*viewMatrix).xyz+cameraPosition;'+(ho?'vNw=(vec4(transformedNormal,0.)*viewMatrix).xyz;':''));
+    // người bước đi: bc = (pha bước, mức đi 0..1). Chân và tà áo đánh ngược hai bên, tay vung đối chân; đứng yên thì chỉ thở nhẹ
+    if(ct.di)v='attribute vec2 bc;\n'+v.replace('#include <begin_vertex>',`#include <begin_vertex>
+      {float y0=position.y,sd=clamp(position.x*15.,-1.,1.),cn=1.-smoothstep(.5,.96,y0),nh=sin(bc.x);
+      transformed.z+=nh*sd*bc.y*.36*(.98-y0)*cn;transformed.y+=max(0.,cos(bc.x)*sd)*bc.y*.09*(1.-smoothstep(.05,.5,y0));
+      float tay=smoothstep(.155,.2,abs(position.x))*smoothstep(.7,.8,y0)*(1.-smoothstep(1.2,1.34,y0));transformed.z-=nh*sign(position.x)*bc.y*.42*(1.34-y0)*tay;
+      transformed.y+=(abs(cos(bc.x))-.6)*.03*bc.y;transformed.x+=nh*.014*bc.y*y0;transformed.z+=.03*bc.y*y0*y0*.5+(1.-bc.y)*sin(uT*.9+bc.x*3.)*.008*y0;}`);
     if(ct.v)v=v.replace('#include <begin_vertex>','#include <begin_vertex>\n'+ct.v);
     if(la)v=v.replace('#include <project_vertex>',`vUl=uvl;vec4 mvPosition=vec4(transformed,1.);float sI=1.;
       #ifdef USE_INSTANCING
@@ -168,6 +178,15 @@ XUONG.botSong=ds=>{const g=new T.BufferGeometry(),p=[],uv=[],ix=[];ds.forEach(([
 XUONG.khoi=(ds,o={})=>{const g=new T.BufferGeometry(),p=[],r=[],n=26,R=ngau(4);for(const[x,y,z,s]of ds)for(let i=0;i<n;i++){p.push(x,y,z);r.push(i/n,R(),R(),s)}g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('r',new T.Float32BufferAttribute(r,4));
   const m=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uT:U.t,h:{value:800},tx:{value:tronMo()},c:{value:srgb(o.mau||'#ffffff')},k:{value:o.k??.16}},vertexShader:'attribute vec4 r;uniform float uT,h;varying float a;void main(){float l=fract(r.x+uT*.05);vec3 p=position+vec3(sin(l*6.+r.y*3.)*.5*l+l*l*2.4,l*7.,(r.z-.5)*l)*r.w;vec4 w=modelViewMatrix*vec4(p,1.);a=smoothstep(0.,.12,l)*(1.-l);gl_Position=projectionMatrix*w;gl_PointSize=(.5+l*3.4)*r.w*1.6*h*projectionMatrix[1][1]/-w.z;}',fragmentShader:'uniform sampler2D tx;uniform vec3 c;uniform float k;varying float a;void main(){gl_FragColor=vec4(c,texture2D(tx,gl_PointCoord).a*a*k);}'});const x=new T.Points(g,m);x.frustumCulled=false;x.renderOrder=5;x.layers.set(1);return caoAnh(m,x)};
 
+// Vệt đèn loang dài trên mặt nước, chạy từ chân đèn về phía người xem đúng như ảnh gương của ngọn đèn. ds = [[x,z,độ cao đèn,rộng,màu,độ sáng]]
+XUONG.vet=(ds,o={})=>{const p=[],g=[],c=[],ix=[];ds.forEach(([x,z,h,r,m_,k=1],i)=>{const m=srgb(m_);for(const[u,v]of[[-1,0],[1,0],[1,1],[-1,1]]){p.push(x,o.y??.06,z);g.push(u,v,h*1.35,r);c.push(m.x*k,m.y*k,m.z*k)}ix.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3)});const h=new T.BufferGeometry();h.setAttribute('position',new T.Float32BufferAttribute(p,3));h.setAttribute('g',new T.Float32BufferAttribute(g,4));h.setAttribute('c',new T.Float32BufferAttribute(c,3));h.setIndex(ix);
+  const m=new T.Mesh(h,new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,uniforms:{uT:U.t,uFd:U.fd,k:{value:o.k??.5}},vertexShader:`attribute vec4 g;attribute vec3 c;varying vec2 w,b,q;varying vec3 vc;uniform float uFd;void main(){vec2 d=cameraPosition.xz-position.xz;float D=length(d),hc=max(cameraPosition.y,1.);d/=D;float s=mix(D,D*hc/(hc+g.z),g.y);w=position.xz+d*(D-s)+vec2(-d.y,d.x)*g.x*g.w*1.8*s/D;b=position.xz;q=g.zw;vc=c*exp(-pow(D*uFd,1.35));gl_Position=projectionMatrix*viewMatrix*vec4(w.x,position.y,w.y,1.);}`,
+  fragmentShader:`varying vec2 w,b,q;varying vec3 vc;uniform float uT,k;${NOISE}void main(){vec2 d=cameraPosition.xz-b;float D=length(d),hc=max(cameraPosition.y,1.);d/=D;vec2 r=cameraPosition.xz-w;float s=length(r),v=(hc*D/s-hc)/q.x,a=hc/s*230.,x=dot(w-b,vec2(-d.y,d.x))*D/(s*q.y);
+  x+=(vn(vec2(a*.55,uT*.8+b.x))-.5)*1.1*v;float n=vn(vec2(x*.7+b.x,a*1.1-uT*1.3))*.6+vn(vec2(x*1.6+b.y,a*2.6+uT*1.1))*.4;float l=exp(-x*x*2.2)*smoothstep(0.,.05,v)*smoothstep(1.,.35,v)*(.22+1.2*smoothstep(.36,.7,n));gl_FragColor=vec4(vc*l*k,1.);}`}));m.frustumCulled=false;m.renderOrder=1;m.layers.set(1);return m};
+// Bóng mềm dưới chân người, kéo dài về phía khuất nắng. o.huong: [x,z] hướng bóng ngả, o.dai: độ dài, o.k: độ đậm
+XUONG.bongChan=(n,o={})=>{const g=new T.PlaneGeometry(2,2),h=o.huong||[0,0],l=hypot(...h)||1,m=new T.ShaderMaterial({transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,uniforms:{d:{value:new T.Vector2(h[0]/l,h[1]/l)},L:{value:hypot(...h)?o.dai??1.1:.0},k:{value:o.k??.42},c:{value:srgb(o.mau||'#1a1428')}},
+  vertexShader:'uniform vec2 d;uniform float L;varying vec2 u;void main(){u=position.xy;vec4 w=modelMatrix*instanceMatrix*vec4(0.,0.,0.,1.);float s=length(instanceMatrix[0].xyz);vec2 e=vec2(-d.y,d.x);vec2 q=d*(position.y*.5+.5)*(L*1.7+.16)-d*.16+e*position.x*mix(.2,.34,uv.y);if(L<.01)q=position.xy*.34;w.xz+=q*s;w.y+=.025*s;gl_Position=projectionMatrix*viewMatrix*w;}',
+  fragmentShader:'varying vec2 u;uniform float k,L;uniform vec3 c;void main(){float a=smoothstep(1.,.1,length(u));a*=a;if(L>.01){float v=u.y*.5+.5;a=(smoothstep(1.,.25,abs(u.x))*smoothstep(0.,.07,v)*smoothstep(1.,.72,v)*mix(1.,.5,v));}gl_FragColor=vec4(c,a*k);}'});const x=new T.InstancedMesh(g,m,n);x.frustumCulled=false;x.renderOrder=1;x.layers.set(1);return x};
 /* ---------- mở gói: dữ liệu từ luồng dựng thành vật thể three.js ---------- */
 export function moGoi({goc,hinh}){const hh=hinh.map(h=>{const g=new T.BufferGeometry();for(const[k,[a,n,c]]of Object.entries(h.at))g.setAttribute(k,new T.BufferAttribute(a,n,c));if(h.ix)g.setIndex(new T.BufferAttribute(h.ix,1));g.boundingSphere=new T.Sphere(V(...h.cau.slice(0,3)),h.cau[3]);return g});
   const n=r=>{let o;if(r.tao)o=XUONG[r.tao[0]](...r.tao[1]);else if(r.vl){const v=vatLieu(r.vl,r.im);if(r.im){o=new T.InstancedMesh(hh[r.g],v,0);o.instanceMatrix=new T.InstancedBufferAttribute(r.im,16);o.count=r.im.length/16;o.frustumCulled=false}else{o=new T.Mesh(hh[r.g],v);o.frustumCulled=r.fc}o.castShadow=r.b;o.receiveShadow=r.nh}else o=new T.Group();

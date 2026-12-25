@@ -16,7 +16,7 @@ Tiến độ lưu riêng trên từng máy. Muốn mang sang máy khác: vào H�
 - **Nghe**: Part 1 đến Part 4, 68 câu, có lời thoại, bản dịch và lý do đúng sai.
 - **Đọc**: Part 5 đến Part 7, 100 câu, có bản dịch và lý do loại từng đáp án.
 - **Thi thử**: đề ngắn tính giờ, và phiếu trả lời 200 câu để làm đề gốc trong thư mục Drive.
-- **Bảy cảnh 3D**: phố cổ Hội An, Cầu Rồng, Cầu Vàng, đèo Hải Vân, Ngọ Môn, cầu Trường Tiền, chùa Thiên Mụ. Mỗi ga có một câu ca dao, mỗi từ đã học thắp một hoa đăng.
+- **Bảy cảnh 3D**: phố cổ Hội An, Cầu Rồng, Cầu Vàng, đèo Hải Vân, Ngọ Môn, cầu Trường Tiền, chùa Thiên Mụ. Du khách đi dạo, xe chạy, thuyền trôi trong từng cảnh. Mỗi ga có một câu ca dao, mỗi từ đã học thắp một hoa đăng.
 - **Âm thanh từng nơi**: nước sông Hoài và dế đêm, sóng ghềnh đá và tàu qua đèo, chuông Thiên Mụ, sáo diều sân Ngọ Môn, cùng đàn tranh, đàn bầu, đàn nguyệt, sáo trúc chơi thưa. Tự nhỏ lại khi đọc từ, im hẳn khi nghe bài và khi thi. Tất cả được tổng hợp bằng máy tính, không phải thu tại chỗ.
 
 Toàn bộ câu hỏi trong ứng dụng là câu soạn mới, không chép từ sách. Điểm quy đổi là ước tính.
@@ -33,6 +33,7 @@ Rồi mở `http://localhost:8000`. Không cần cài gì thêm.
 
 - `js/app.js` giao diện và các dạng bài; `js/kho.js` lưu tiến độ; `js/am.js` giọng đọc và tiếng báo; `js/am-canh.js` âm thanh nền
 - `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js` bảy cảnh; `js/canh.js` mục lục cảnh
+- `js/nguoi.js` du khách đi dạo: mẫu người, chia đoàn, lối đi và dáng bước
 - `js/nen3d.js` bộ dựng hình, chỉ tính toán nên chạy được ở luồng riêng; `js/tho.js` luồng riêng dựng cảnh
 - `js/vat-lieu.js` vật liệu, nước, trời, sương; `js/hau-ky.js` ánh sáng nở và màn sương khi đổi cảnh
 - `js/san-khau.js` quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa để đổi ga không khựng, tự chuyển bản nhẹ trên card đời cũ

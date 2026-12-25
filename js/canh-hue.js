@@ -1,7 +1,11 @@
 // Ba cảnh Huế: Ngọ Môn, cầu Trường Tiền, chùa Thiên Mụ. 1 đơn vị = 1 m.
 import {T,PI,sin,cos,abs,min,max,sqrt,pow,floor,hypot,atan2,exp,clamp,mix,smooth,ngau,nhieu,fbm,V,mau,srgb,tron2,M,MM,Khoi,loang,mo,bong,sang,troi,nuoc,quang,nang,hoaDang,dat as dv,ten,aoDai,xeDap,tangDa,cay,phuong,thong,tre,dua,bui,layLa,rai,O,mai,hoaSen,laSen,HAI_MAT} from './nen3d.js';
+import {xepDoan,dungDoan,diDao,loi} from './nguoi.js';
 
 const HV='#f0b22a',HV2='#a8600f',TL='#3f9a5e',TL2='#1d4f38',SON='#a3291d',VT='#e8c26a';
+// lối đi của du khách trong ba cảnh
+const LN=[loi([-13,-.18,66],[-7,-.18,34],[-1,-.18,3]),loi([13,-.18,64],[9,-.18,34],[-15,-.18,10]),loi([-16,-.18,44],[16,-.18,24])],khachNgo=()=>xepDoan(47,17,LN.map(l=>l.dai),{lan:1.1,loai:[0,1,5,3,6,2,1,4,7,0]}),
+  LM=[loi([-56,1.62,32.6],[56,1.62,32.6]),loi([2.3,1.62,31.5],[2.3,1.62,29.4],[1.9,9.22,14.7],[1.6,9.32,11],[-9,9.32,8.6]),loi([-2.4,1.62,31.5],[-2.4,1.62,29.4],[-2,9.22,14.7],[-1.4,9.32,10.5],[9.5,9.32,8])],khachMu=()=>xepDoan(29,18,LM.map(l=>l.dai),{lan:.7,loai:[1,0,5,3,1,6,2,4]});
 /* ---------- Ngọ Môn: nền chữ U rộng gần 58 m, năm lối đi, lầu Ngũ Phụng chín bộ mái, mái giữa lợp ngói vàng ---------- */
 export function ngoMon(q){
   const sc=new T.Scene(),R=ngau(31);
@@ -70,7 +74,8 @@ export function ngoMon(q){
   for(let i=0;i<(q.nhe?150:300);i++){const x=21.3+pow(R(),.8)*17,z=30+R()*37,cao=R()<.4?.25+R()*.5:.03;L.push(M(x,-.75+cao,z,(R()-.5)*.35,R()*6,(R()-.5)*.35,.5+R()*.6));if(R()<.3)Ho.push(M(x+.4,.15+R()*.55,z,(R()-.5)*.3,R()*6,0,.8+R()*.5))}
   {const cg=new Khoi();cg.gop(hoaSen(),M());cg.tru(0,-1.1,0,.035,.03,1.1,'#5f8a45',5);const nu=new Khoi();nu.gop(hoaSen('#e84f93','#ffb3d2',.32),M(0,0,0,0,0,0,.8,1.1,.8));nu.tru(0,-1.1,0,.035,.03,1.1,'#5f8a45',5);rai(sc,laSen(),L,{vl:mo({side:HAI_MAT})});rai(sc,cg,Ho.filter((_,i)=>i%3),{vl:mo({side:HAI_MAT,emissive:'#33101c'})});rai(sc,nu,Ho.filter((_,i)=>i%3==0),{vl:mo({side:HAI_MAT,emissive:'#33101c'})})}
   // người dạo sân
-  [['#7b3fb0',true,-1.4,31,.35,'non'],['#f6f2f8',true,.1,30.4,.3],['#d8506f',true,6.6,19,-2.4],['#5aa0c8',true,8,18.4,-2.2,'non'],['#f0c14a',false,-6,14,2.8],['#8f5ad0',true,12.6,41,.5,'non'],['#fbf6ff',true,13.8,40.2,.2]].forEach(([m,n,x,z,r,tay])=>{const k=aoDai(m,n,{tay}).luoi(mo({side:HAI_MAT}));k.position.set(x,-.2,z);k.rotation.y=r;sc.add(k)});for(const[m,x,z,ry]of[['#fbf7ff',2.5,45,2.5],['#f4eefb',4.6,46.4,2.45]]){const k=xeDap(m).luoi(mo({side:HAI_MAT}));k.position.set(x,-.2,z);k.rotation.y=ry;sc.add(k)}
+  dungDoan(sc,khachNgo(),{bong:{huong:[84,-96],dai:2.1,k:.42,mau:'#4a2f2a'}});
+  [['#8f5ad0',true,13.6,46,.5,'non'],['#fbf6ff',true,14.8,45.2,.2]].forEach(([m,n,x,z,r,tay])=>{const k=aoDai(m,n,{tay}).luoi(mo({side:HAI_MAT}));k.position.set(x,-.2,z);k.rotation.y=r;sc.add(k)});['#fbf7ff','#f4eefb'].forEach((m,i)=>sc.add(ten(xeDap(m).luoi(mo({side:HAI_MAT}),{bong:false}),'xedap'+i)));sc.add(ten(dv('bongChan',2,{huong:[84,-96],dai:2.1,k:.42,mau:'#4a2f2a'}),'xedapb'));
   sc.add(nuoc({y:-.8,sau:'#263f36',nong:'#5a6b46',song:.4,guong:.4,lapLanh:'#ffe2a6',nang:.5,keo:.8}));
   const vt=[],K=ngau(4);for(let i=0;i<60;i++){vt.push(V(21.2+pow(K(),.8)*24,-.74,32+K()*40))}vt.sort((a,b)=>b.z-a.z);sc.add(hoaDang(vt,.85));
   return{sc,mt,khung:{cam:{o:[25.5,3.6,72],n:[-6.5,9.6,-2],f:38},doc:{o:[22,3.6,74],n:[3,11,0],f:58},ga:[-.09,-.06],gd:.02,lech:.2}}
@@ -92,7 +97,7 @@ export function truongTien(q){
     qs.push([B+1,D+1.2,za+S/2,9,AN[i]])}
   const tru=loang('#a394a8',.14,.5,'#7d7088');for(let i=0;i<=n;i++){const z=Z0+i*S;be.hop(0,D/2-1.6,z,10.5,D+1.6,2.9,tru);for(const s of[-1,1])be.tru(s*5.2,-2.6,z,1.45,1.45,D+1.6,tru,14);be.hop(0,D-.9,z,13.6,.6,3.8,'#b8aac0');be.hop(0,.1,z,13,1.1,4.6,tru)}
   // người đi trên cầu: nữ sinh áo dài
-  const ng=nguoiCau();for(const[ten_,k]of[['nguoi',aoDai('#8a4fc8',true)],['xe',xeDap('#f8f3ff')]]){const nm=new T.InstancedMesh(k.hinh(),mo({side:HAI_MAT}),ng[ten_].length);nm.frustumCulled=false;sc.add(ten(nm,ten_))}
+  dungDoan(sc,khachTT(),{bong:{k:.4}});const ng=nguoiCau();for(const[ten_,k]of[['xe',xeDap('#f8f3ff')]]){const nm=new T.InstancedMesh(k.hinh(),mo({side:HAI_MAT}),ng[ten_].length);nm.frustumCulled=false;sc.add(ten(nm,ten_))}
   th.nuong(dl);be.nuong(dl);sc.add(th.luoi(bong({specular:'#fff',shininess:50,emissive:'#241a40'},{ld:1})),be.luoi(mo({},{c:'da',ld:1})),ds.luoi(sang({},{sang:1.6}),{bong:false}));
   // hai bờ
   const bo=new Khoi(),nha=new Khoi(),cs=new Khoi(),cy=new Khoi();
@@ -118,8 +123,8 @@ export function truongTien(q){
   return{sc,mt,khung:{cam:{o:[66,4.6,84],n:[8,8.8,28],f:45},doc:{o:[58,5,86],n:[10,9,40],f:62},ga:[-.04,-.05],gd:.05,lech:.1,bongDong:6}}
 }
 // nữ sinh áo dài tím đi bộ và đạp xe trên cầu
-const S1=67.1,ZC=-S1*4.35,nguoiCau=()=>{const R=ngau(141),o={nguoi:[],xe:[]};for(let i=0;i<9;i++)o.nguoi.push({z:ZC+S1*4+R()*S1*1.8,v:(R()<.5?-1:1)*(.6+R()*.4),x:3.4+1.5+R()*.6});for(let i=0;i<7;i++)o.xe.push({z:ZC+S1*3.4+R()*S1*2.4,v:(R()<.5?-1:1)*(2.4+R()*1.2),x:1.2+R()*1.3});return o};
-function dongTruongTien(tim){const o=nguoiCau(),D=7.6,b=[0,1,2,3].map(i=>tim('thuyen'+i)),m={nguoi:tim('nguoi'),xe:tim('xe')},g0=b.map(g=>({x:g.position.x,z:g.position.z}));return{chay(t,dt){b.forEach((g,i)=>{g.position.y=sin(t*.8+i)*.06;g.rotation.z=sin(t*.6+i)*.012;const u=sin(t*.02+i*1.7)*4;g.position.x=g0[i].x+sin(g.rotation.y)*u;g.position.z=g0[i].z+cos(g.rotation.y)*u});for(const k of['nguoi','xe']){o[k].forEach((p,i)=>{p.z+=p.v*dt;if(p.z>ZC+S1*5.9)p.v=-abs(p.v);if(p.z<ZC+S1*3)p.v=abs(p.v);m[k].setMatrixAt(i,M(p.v>0?p.x:k=='xe'?-p.x+2.6:p.x,D-.06+(k=='xe'?0:abs(sin(t*2+i))*.03),p.z,0,p.v>0?0:PI,0,1.08))});m[k].instanceMatrix.needsUpdate=true}}}}
+const S1=67.1,ZC=-S1*4.35,LT=loi([5.2,7.56,ZC+S1*3],[5.2,7.56,ZC+S1*5.9]),khachTT=()=>xepDoan(141,20,LT.dai,{lan:.16,co:1.08,loai:[0,1,0,3,0,1,6,5]}),nguoiCau=()=>{const R=ngau(141),o={xe:[]};for(let i=0;i<7;i++)o.xe.push({z:ZC+S1*3.4+R()*S1*2.4,v:(R()<.5?-1:1)*(2.4+R()*1.2),x:1.2+R()*1.3});return o};
+function dongTruongTien(tim){const kh=diDao(tim,khachTT(),LT.di),o=nguoiCau(),D=7.6,b=[0,1,2,3].map(i=>tim('thuyen'+i)),m={xe:tim('xe')},g0=b.map(g=>({x:g.position.x,z:g.position.z}));return{chay(t,dt){kh(t,dt);b.forEach((g,i)=>{g.position.y=sin(t*.8+i)*.06;g.rotation.z=sin(t*.6+i)*.012;const u=sin(t*.02+i*1.7)*4;g.position.x=g0[i].x+sin(g.rotation.y)*u;g.position.z=g0[i].z+cos(g.rotation.y)*u});for(const k of['xe']){o[k].forEach((p,i)=>{p.z+=p.v*dt;if(p.z>ZC+S1*5.9)p.v=-abs(p.v);if(p.z<ZC+S1*3)p.v=abs(p.v);m[k].setMatrixAt(i,M(p.v>0?p.x:k=='xe'?-p.x+2.6:p.x,D-.06+(k=='xe'?0:abs(sin(t*2+i))*.03),p.z,0,p.v>0?0:PI,0,1.08))});m[k].instanceMatrix.needsUpdate=true}}}}
 export function thuyenRong(){const k=new Khoi(),s=new Khoi(),n=14,w=z=>1.55*pow(max(0,1-pow(abs(z)/8.2,3)),.6)+.12,yk=z=>-.35+pow(abs(z)/8,3)*1.1,yt=z=>.75+pow(abs(z)/8,3)*.8;
   for(let i=0;i<n;i++){const a=-8+i/n*16,b=-8+(i+1)/n*16;for(const e of[-1,1]){const A=[e*w(a),yt(a),a],B=[e*w(b),yt(b),b],C=[e*w(b)*.55,yk(b),b],Dd=[e*w(a)*.55,yk(a),a];e>0?k.tam(A,Dd,C,B,'#2f8a5f'):k.tam(B,C,Dd,A,'#2f8a5f');const A2=[e*w(a)*1.03,yt(a)+.16,a],B2=[e*w(b)*1.03,yt(b)+.16,b];e>0?k.tam(A2,A,B,B2,'#f0b62e'):k.tam(B2,B,A,A2,'#f0b62e')}k.tam([-w(a),yt(a)-.06,a],[-w(b),yt(b)-.06,b],[w(b),yt(b)-.06,b],[w(a),yt(a)-.06,a],'#9a6a45')}
   for(let i=0;i<6;i++)for(const e of[-1,1])k.tru(e*1.25,.7,-5.6+i*1.85,.07,.07,2.05,'#c23a28',6);
@@ -180,11 +185,12 @@ export function thienMu(q){
   sc.add(dv('canhRoi',{n:q.nhe?40:90,tam:[-6,7,46],rong:[50,14,34],mau:['#fff6e0','#ffe0f0','#ffd98a'],co:.13,gio:[.6,-.3,.2]}));
   sc.add(nuoc({sau:'#2f6a68',nong:'#86b49a',song:.55,guong:.42,lapLanh:'#fff0c0',nang:.7,keo:1}));
   const vt=[],K=ngau(6);for(let i=0;i<60;i++)vt.push(V(-24+K()*50,.05,44.5+pow(K(),1.3)*22));vt.sort((a,b)=>b.z-a.z);sc.add(hoaDang(vt,.9));
+  dungDoan(sc,khachMu(),{bong:{huong:[-84,-62],dai:1.8,k:.4,mau:'#33402c'}});
   return{sc,mt,khung:{cam:{o:[-13.5,3,80],n:[-7,12.2,0],f:36},doc:{o:[-4,3.6,78],n:[0,17,0],f:47},ga:[-.1,-.03],gd:-.03,lech:.2}}
 }
 // đò nhỏ sông Hương: cô lái đò áo dài tím đứng chèo
 function doNho(){const k=new Khoi(),n=16,L=6.4,w=t=>.58*pow(max(0,1-pow(abs(t),2.4)),.6)+.03,y0=t=>-.14+.5*pow(abs(t),3.2),y1=t=>.3+.5*pow(abs(t),2.6),go=loang('#6a4a34',.25,1.4);for(let i=0;i<n;i++){const a=i/n*2-1,b=(i+1)/n*2-1;for(const e of[-1,1]){const A=[e*w(a),y1(a),a*L/2],B=[e*w(b),y1(b),b*L/2],C=[e*w(b)*.5,y0(b),b*L/2],D=[e*w(a)*.5,y0(a),a*L/2];e>0?k.tam(D,C,B,A,go):k.tam(A,B,C,D,go)}k.tam([-w(a)*.9,y1(a)-.14,a*L/2],[-w(b)*.9,y1(b)-.14,b*L/2],[w(b)*.9,y1(b)-.14,b*L/2],[w(a)*.9,y1(a)-.14,a*L/2],'#a07a52')}
   for(let i=0;i<8;i++){const a=PI*i/8,b=PI*(i+1)/8,f=(t,z)=>[cos(t)*.6,.32+sin(t)*.72,z];k.tam(f(b,-.7),f(b,1.3),f(a,1.3),f(a,-.7),i%2?'#c9a468':'#b78f55')}
   k.gop(aoDai('#7d3fc0',true),M(0,.2,-1.9,0,.1,0,1));k.thanh(V(.28,1.25,-1.6),V(1.15,-.3,-2.5),.024,'#a5744a',5);k.hop(1.2,-.36,-2.55,.05,.4,.16,'#a5744a',.5);return k}
-export const DONG={ngoMon:t_=>{const d=[0,1,2].map(i=>t_('dieu'+i)),g=d.map(x=>x.position.clone());return{chay(t){d.forEach((x,i)=>{x.position.set(g[i].x+sin(t*.27+i*2)*2.4,g[i].y+sin(t*.41+i)*1.1,g[i].z);x.rotation.set(-.25+sin(t*.7+i)*.08,sin(t*.33+i)*.25,sin(t*.52+i*1.3)*.16)})}}},truongTien:dongTruongTien,
-  thienMu:t_=>{const b=[0,1,2,3].map(i=>t_('thuyen'+i)),d=t_('do');return{chay(t){b.forEach((g,i)=>{g.position.y=sin(t*.8+i)*.05});d.position.set(-3.5+sin(t*.03)*5,.02+sin(t*.9)*.03,53+cos(t*.03)*1.6);d.rotation.z=sin(t*.9)*.02;d.rotation.y=-1.15+sin(t*.05)*.12}}}};
+export const DONG={ngoMon:t_=>{const kh=diDao(t_,khachNgo(),(u,r,i)=>LN[i].di(u,r)),xd=[0,1].map(i=>t_('xedap'+i)),xb=t_('xedapb');const d=[0,1,2].map(i=>t_('dieu'+i)),g=d.map(x=>x.position.clone());return{chay(t,dt){kh(t,dt);xd.forEach((x,i)=>{if(!x)return;const a=2.2-t*.155-i*.17,rx=10.5-i*1.3,rz=13.5-i*1.3,hx=sin(a)*rx,hz=-cos(a)*rz;x.position.set(cos(a)*rx,-.2,38+sin(a)*rz);x.rotation.set(0,atan2(hx,hz),-.05);x.updateMatrix();xb?.setMatrixAt(i,x.matrix)});if(xb)xb.instanceMatrix.needsUpdate=true;d.forEach((x,i)=>{x.position.set(g[i].x+sin(t*.27+i*2)*2.4,g[i].y+sin(t*.41+i)*1.1,g[i].z);x.rotation.set(-.25+sin(t*.7+i)*.08,sin(t*.33+i)*.25,sin(t*.52+i*1.3)*.16)})}}},truongTien:dongTruongTien,
+  thienMu:t_=>{const kh=diDao(t_,khachMu(),(u,r,i)=>LM[i].di(u,r));const b=[0,1,2,3].map(i=>t_('thuyen'+i)),d=t_('do');return{chay(t,dt){kh(t,dt);b.forEach((g,i)=>{g.position.y=sin(t*.8+i)*.05});d.position.set(-3.5+sin(t*.03)*5,.02+sin(t*.9)*.03,53+cos(t*.03)*1.6);d.rotation.z=sin(t*.9)*.02;d.rotation.y=-1.15+sin(t*.05)*.12}}}};
