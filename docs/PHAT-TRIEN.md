@@ -1,0 +1,75 @@
+# Dành cho người sửa mã
+
+[Về trang chính](../README.md)
+
+Trang web tĩnh, viết bằng JavaScript thuần (ES modules) và three.js 0.180 kèm sẵn trong `vendor/`. Không có bước build.
+
+## Chạy thử
+
+```bash
+python3 -m http.server 8000
+```
+
+Rồi mở `http://localhost:8000`. Trang thử từng cảnh 3D: `http://localhost:8000/js/thu.html?c=hoiAn`.
+
+## Sau khi sửa
+
+Sửa bất kỳ tệp nào của trang (`index.html`, `js/`, `css/`, `data/`, `img/`, `audio/`, `am/`, `font/`, `icon/`, `vendor/`) thì chạy lại lệnh dưới đây trước khi commit. Lệnh ghi danh sách tệp và đổi mã phiên bản trong `sw.js`; nếu quên, người dùng có thể vẫn thấy tệp cũ.
+
+```bash
+node tools/tep.mjs
+```
+
+## Cấu trúc
+
+| Đường dẫn | Vai trò |
+|---|---|
+| `js/app.js` | Giao diện và các dạng bài |
+| `js/kho.js` | Lưu tiến độ, lịch ôn, mã chuyển máy |
+| `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; âm thanh nền |
+| `js/canh.js` | Mục lục cảnh |
+| `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js` | Bảy cảnh 3D |
+| `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
+| `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
+| `js/vat-lieu.js`, `js/hau-ky.js` | Vật liệu, nước, trời, sương; ánh sáng nở và chuyển cảnh |
+| `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, tự chuyển bản nhẹ |
+| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng |
+| `data/` | Dữ liệu đã gộp, trang web đọc trực tiếp |
+| `tools/` | Văn bản gốc và công cụ tạo dữ liệu, giọng đọc, âm thanh nền |
+| `img/nen-*.webp` | Ảnh dùng khi máy không chạy được 3D; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |
+| `may-tinh/` | Vỏ Electron cho Mac và Windows |
+| `docs/` | Tài liệu, không nằm trong ứng dụng |
+
+Tạo lại âm thanh nền (cần numpy, scipy, ffmpeg):
+
+```bash
+python3 tools/am-canh.py
+```
+
+## Đóng gói cho máy tính
+
+Chạy trong thư mục `may-tinh/`, trên đúng hệ điều hành của bản cần tạo:
+
+```bash
+npm install
+```
+
+| Lệnh | Tạo ra |
+|---|---|
+| `npm run intel` | `ra/ChuyenTauCuaQuynh-Mac-Intel.dmg` |
+| `npm run chipm` | `ra/ChuyenTauCuaQuynh-Mac-ChipM.dmg` |
+| `npm run win` | `ra/ChuyenTauCuaQuynh-Windows.exe` |
+
+Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được trên macOS 10.13 và 10.14. Hai bản còn lại dùng Electron mới hơn. Ứng dụng chỉ nạp tệp có sẵn trong gói; liên kết ngoài mở bằng trình duyệt của máy.
+
+## Phát hành
+
+[`ung-dung.yml`](../.github/workflows/ung-dung.yml) chạy mỗi khi trang hoặc vỏ ứng dụng thay đổi:
+
+1. Đóng gói trên máy macOS Intel, macOS chip M và Windows của GitHub.
+2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có.
+3. Riêng nhánh `main`: đưa ba tệp cùng `SHA256.txt` lên trang phát hành, kèm ghi chú trong `may-tinh/PHAT-HANH.md`.
+
+Để ra bản mới, đổi `version` trong `may-tinh/package.json` và viết lại `may-tinh/PHAT-HANH.md`, rồi đẩy lên `main`. Nếu giữ nguyên `version`, các tệp của bản đó được thay bằng tệp mới.
+
+Trang web do GitHub Pages phục vụ từ nhánh `main`.

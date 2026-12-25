@@ -1,0 +1,121 @@
+# Cài đặt
+
+[Về trang chính](../README.md) · [Cách học](SU-DUNG.md)
+
+- [iPad và iPhone](#ipad-và-iphone)
+- [Mac](#mac)
+- [Windows](#windows)
+- [Học khi không có mạng](#học-khi-không-có-mạng)
+- [Cập nhật](#cập-nhật)
+- [Gỡ ứng dụng](#gỡ-ứng-dụng)
+- [Xử lý sự cố](#xử-lý-sự-cố)
+- [Kiểm tra tệp tải về](#kiểm-tra-tệp-tải-về)
+
+## iPad và iPhone
+
+iPad và iPhone không mở được tệp dmg hay exe. Bản web thêm vào Màn hình chính chạy toàn màn hình như một ứng dụng.
+
+1. Mở <https://ibuonphuqa795.github.io/Toeic_Learning_Academy/> bằng **Safari**.
+2. Bấm nút **Chia sẻ** (hình vuông có mũi tên lên). Nếu chưa thấy mục ở bước 3, bấm **Xem thêm**.
+3. Chọn **Thêm vào Màn hình chính** (Add to Home Screen). Nếu có công tắc **Open as Web App** thì bật lên.
+4. Bấm **Thêm**, rồi mở ứng dụng từ biểu tượng mới.
+5. Trong ứng dụng, bấm **nút loa** cạnh tên, chọn **Tải hết về máy (32 MB)** để học được cả khi mất mạng.
+
+> [!IMPORTANT]
+> Hãy luôn học từ biểu tượng trên Màn hình chính. Tiến độ trong biểu tượng và trong Safari được lưu tách nhau.
+
+## Mac
+
+### Chọn đúng bản
+
+Bấm biểu tượng Apple ở góc trái trên, chọn **Giới thiệu về máy Mac này**.
+
+| Máy ghi | Tải tệp | Cần |
+|---|---|---|
+| **Bộ xử lý: Intel** (gồm MacBook Air 2016) | [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) | macOS 10.13 trở lên |
+| **Chip: Apple M1, M2, M3...** | [`ChuyenTauCuaQuynh-Mac-ChipM.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) | macOS 13 trở lên |
+
+### Cài
+
+1. Mở tệp dmg vừa tải.
+2. Kéo biểu tượng ứng dụng vào thư mục **Applications**.
+3. Mở **Applications** và làm theo phần dưới.
+
+### Mở lần đầu
+
+macOS sẽ chặn vì ứng dụng chưa có chữ ký trả phí của Apple. Chỉ bỏ qua cảnh báo này khi bạn tải tệp từ đúng trang phát hành của dự án.
+
+**macOS 14 trở về trước** (MacBook Air 2016 thuộc nhóm này)
+
+1. Giữ phím **Control** và bấm vào ứng dụng, hoặc bấm chuột phải.
+2. Chọn **Mở** (Open), rồi bấm **Mở** lần nữa.
+
+**macOS 15 trở lên**
+
+1. Bấm đúp vào ứng dụng, rồi đóng hộp thoại cảnh báo.
+2. Mở **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống mục **Bảo mật**.
+3. Bấm **Vẫn mở** (Open Anyway) và nhập mật khẩu máy. Nút này chỉ hiện trong khoảng một giờ sau bước 1; nếu không thấy, làm lại bước 1.
+
+Từ lần sau, bấm đúp là mở. Xem thêm [hướng dẫn của Apple](https://support.apple.com/en-us/102445).
+
+## Windows
+
+Cần Windows 10 hoặc 11 bản 64-bit.
+
+1. Tải [`ChuyenTauCuaQuynh-Windows.exe`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) và mở tệp.
+2. Nếu hiện bảng xanh **Windows protected your PC**, bấm **More info**, rồi **Run anyway**. Bảng này hiện vì tệp chưa có chữ ký số.
+3. Ứng dụng tự cài rồi tạo biểu tượng **Chuyến tàu của Quỳnh** ngoài màn hình nền. Không cần quyền quản trị.
+
+## Học khi không có mạng
+
+| Bản | Cần làm |
+|---|---|
+| **Mac, Windows** | Không cần làm gì, bài học đã nằm sẵn trong ứng dụng |
+| **Web, iPad, iPhone** | Bấm nút loa, chọn **Tải hết về máy (32 MB)** một lần khi có mạng |
+
+Thư mục đề gốc cho phòng thi 200 câu nằm trên Google Drive nên phần đó vẫn cần mạng.
+
+## Cập nhật
+
+- **Web, iPad, iPhone**: mở khi có mạng là nhận bản mới. Nếu vẫn thấy bản cũ, đóng hẳn rồi mở lại.
+- **Mac, Windows**: ứng dụng không tự cập nhật. Tải tệp mới ở [trang phát hành](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest) và cài đè lên. Tiến độ được giữ nguyên.
+
+## Gỡ ứng dụng
+
+| Máy | Gỡ ứng dụng | Xóa luôn tiến độ |
+|---|---|---|
+| **Mac** | Kéo ứng dụng từ Applications vào Thùng rác | Xóa thư mục `~/Library/Application Support/ChuyenTauCuaQuynh` |
+| **Windows** | Cài đặt > Ứng dụng, chọn ứng dụng, bấm Gỡ cài đặt | Xóa thư mục `%APPDATA%\ChuyenTauCuaQuynh` |
+| **iPad, iPhone** | Giữ biểu tượng, chọn Xóa | Tiến độ mất cùng biểu tượng |
+
+Muốn giữ tiến độ trước khi gỡ, hãy [chép mã tiến độ](SU-DUNG.md#chuyển-tiến-độ-sang-máy-khác).
+
+## Xử lý sự cố
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| **Cảnh 3D chạy chậm, máy nóng** | Bấm nút loa, ở mục **Hình ảnh** chọn **Nhẹ máy** |
+| **Chỉ thấy ảnh tĩnh, không chuyển động** | Card đồ họa không chạy nổi cảnh 3D nên ứng dụng chuyển sang ảnh. Mọi bài học vẫn dùng bình thường |
+| **iPhone, iPad không có tiếng** | Tắt chế độ im lặng, tăng âm lượng, rồi mở lại ứng dụng |
+| **Từ ở ga Hội An đọc giọng lạ hoặc không đọc** | 60 từ này dùng giọng của máy. Vào cài đặt giọng nói của máy và tải thêm giọng tiếng Anh |
+| **Mất tiến độ** | Kiểm tra xem có đang mở đúng nơi đã học không: ứng dụng, Safari và Chrome lưu riêng. Xóa dữ liệu trình duyệt cũng xóa tiến độ |
+| **Mac không có nút Vẫn mở** | Bấm đúp mở ứng dụng lại một lần, rồi quay lại Quyền riêng tư & Bảo mật |
+| **Mac Intel báo ứng dụng không hỗ trợ** | Bạn đã tải nhầm bản ChipM. Tải lại bản **Mac-Intel** |
+
+Vẫn chưa được thì [báo lỗi ở đây](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/issues), ghi rõ tên máy, phiên bản hệ điều hành và ảnh chụp màn hình.
+
+## Kiểm tra tệp tải về
+
+Trang phát hành có tệp `SHA256.txt`. Mã của tệp bạn tải phải trùng với mã trong đó.
+
+Trên Mac, mở Terminal:
+
+```bash
+shasum -a 256 ~/Downloads/ChuyenTauCuaQuynh-Mac-Intel.dmg
+```
+
+Trên Windows, mở PowerShell:
+
+```powershell
+Get-FileHash "$HOME\Downloads\ChuyenTauCuaQuynh-Windows.exe"
+```

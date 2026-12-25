@@ -86,4 +86,4 @@ jobs:
           V=v$(node -p "require('./may-tinh/package.json').version")
           mkdir -p ra && find tai -name '*.dmg' -o -name '*.exe' | xargs -I{} mv {} ra/
           (cd ra && sha256sum * > SHA256.txt && cat SHA256.txt)
-          if gh release view "$V" >/dev/null 2>&1; then gh release upload "$V" ra/* --clobber; else gh release create "$V" ra/* --target "$GITHUB_SHA" --title "Chuyến tàu của Quỳnh $V" --notes-file may-tinh/HUONG-DAN.md; fi
+          if gh release view "$V" >/dev/null 2>&1; then gh release upload "$V" ra/* --clobber && gh release edit "$V" --notes-file may-tinh/PHAT-HANH.md; else gh release create "$V" ra/* --target "$GITHUB_SHA" --title "Chuyến tàu của Quỳnh $V" --notes-file may-tinh/PHAT-HANH.md; fi
