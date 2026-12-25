@@ -288,6 +288,8 @@ export function haiVan(q){
   sc.add(dv('suong',[[74,78,-122,150,30,.86],[118,96,-104,120,26,.74],[30,62,-196,190,42,.8],[96,112,-236,230,46,.72],[150,116,-88,150,26,.62],[58,50,-96,90,13,.42],[-10,18,-300,260,34,.6],[180,92,-40,130,26,.5],[14,30,-128,120,20,.46]],{sang:'#fffaf2',troi:.014}));
   sc.add(dv('chim',[[-34,27,-8,18,.3,1.5],[-30,30,-14,21,.3,1.35],[-38,25,-4,15,.32,1.4],[-46,34,-40,26,-.24,1.7],[-50,37,-46,28,-.24,1.5],[-26,28,-20,19,.3,1.3]],{mau:'#ffffff'}));
   sc.add(nuoc({sau:'#0b6488',nong:'#36bfc0',song:1.35,guong:.2,lapLanh:'#fff0c4',nang:.9,coSong:.8,keo:.7}));
+  // hoa đăng (mỗi từ thuộc một ngọn) trôi trong vũng nước lặng sát ghềnh
+  const vt=[],L=ngau(9);while(vt.length<60){const z=44-L()*62,x=bo(z)-5.5-pow(L(),1.3)*17;if([[-31,18],[-37,8],[-28,-8]].some(([a,b])=>hypot(a-x,b-z)<3)||vt.some(p=>hypot(p.x-x,p.z-z)<1.7))continue;vt.push(V(x,.08,z))}vt.sort((a,b)=>hypot(a.x+21,a.z-13)-hypot(b.x+21,b.z-13));sc.add(hoaDang(vt,1.15));
   return{sc,mt,khung:{cam:{o:[-66,19,62],n:[14,27,-40],f:46},doc:{o:[-58,20,70],n:[22,33,-40],f:62},ga:[-.17,-.02],gd:.07,lech:.12,bongDong:5}}}
 function dongHaiVan(tim){const doan=[0,1,2,3,4,5,6].map(i=>tim('toa'+i)),tn=[0,1,2,3,4,5,6].map(i=>tim('thuyen'+i));let s=2;const dv=()=>doan.forEach((m,i)=>{const z=s-i*14.2-(i?.6:0),x=duong(z),a=duong(z+4.6),b=duong(z-4.6);m.position.set((a+b)/2,RAY+.2,z);m.rotation.y=atan2(a-b,9.2);m.visible=z<95&&z>-164});dv();
   // xe trên đèo: đi đúng mặt đường, chậm lại ở khúc cua, giữ bên phải
