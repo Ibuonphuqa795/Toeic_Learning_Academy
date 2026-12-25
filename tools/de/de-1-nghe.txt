@@ -1,0 +1,372 @@
+# Đề 1, phần Nghe. Tự soạn theo cấu trúc đề TOEIC.
+# @2 đáp án | dòng 1 câu hỏi, 3 dòng sau là ba câu trả lời: tiếng Anh|nghĩa|vì sao
+@1 1-1 C
+She's repairing a printer.|Cô ấy đang sửa máy in.|Không có dụng cụ sửa, cô chỉ đặt giấy lên máy.
+She's arranging binders on a shelf.|Cô ấy đang xếp bìa hồ sơ lên kệ.|Bìa hồ sơ ở phía sau, cô không chạm vào. Bẫy vật có trong ảnh.
+She's using some office equipment.|Cô ấy đang dùng thiết bị văn phòng.|Máy photocopy được nói bằng từ chung office equipment.
+She's watering a plant.|Cô ấy đang tưới cây.|Có cây trong phòng nhưng cô không tưới.
+@1 1-2 A
+Some boxes are being loaded into a vehicle.|Vài thùng hàng đang được chất lên xe.|Đúng: hai người đang chuyển thùng vào xe tải nhỏ, being loaded vì hành động đang diễn ra.
+The men are carrying a sofa.|Hai người đàn ông đang khiêng ghế sofa.|Họ khiêng thùng giấy.
+A truck is being washed.|Chiếc xe đang được rửa.|Không có nước hay khăn.
+Both of the men are standing on the pavement.|Cả hai người đều đứng trên vỉa hè.|Một người đứng trong thùng xe. Cẩn thận với chữ both.
+@1 1-3 D
+Customers are waiting in line.|Khách đang xếp hàng.|Khách đang ngồi ở bàn.
+The umbrellas have been closed.|Những chiếc dù đã được gấp lại.|Dù đang mở.
+A waiter is wiping a table.|Người phục vụ đang lau bàn.|Người phục vụ đang bưng khay, không lau bàn.
+Some people are seated outdoors.|Vài người đang ngồi ngoài trời.|Đúng: khách ngồi quanh bàn ở sân. Outdoors tả nơi chốn.
+@1 1-4 B
+A man is planting a tree in a yard.|Người đàn ông đang trồng cây trong sân.|Cây trong chậu, ở nhà kính, và anh không trồng.
+A man is watering some plants.|Người đàn ông đang tưới cây.|Đúng: anh cầm vòi tưới các chậu cây.
+A man is rolling up a hose.|Người đàn ông đang cuộn vòi nước.|Có vòi nước nhưng anh đang dùng, không cuộn. Bẫy động từ.
+A man is cleaning the glass.|Người đàn ông đang lau kính.|Kính là tường nhà kính, không ai lau.
+@1 1-5 A
+Some bicycles have been left next to a wall.|Vài chiếc xe đạp được để cạnh bức tường.|Đúng: have been left tả trạng thái, hợp với ảnh không có người.
+Cyclists are riding down the street.|Người đi xe đạp đang chạy trên đường.|Không có người trong ảnh.
+Flowers are being planted under a window.|Hoa đang được trồng dưới cửa sổ.|being planted cần thấy người đang trồng.
+The windows have been left open.|Các cửa sổ được để mở.|Cửa sổ đang đóng.
+@1 1-6 C
+The people are shaking hands.|Mọi người đang bắt tay.|Không ai bắt tay.
+They're moving some chairs.|Họ đang dời ghế.|Họ đang ngồi trên ghế.
+A woman is pointing at a chart.|Một người phụ nữ đang chỉ vào biểu đồ.|Đúng: cô đứng cạnh bảng và chỉ vào biểu đồ.
+The table is covered with a cloth.|Bàn được phủ khăn.|Mặt bàn để trần.
+@2 B
+Where should I put these brochures?|Tôi nên để mấy tờ giới thiệu này ở đâu?
+They were printed last week.|Chúng được in tuần trước.|Trả lời cho When.
+On the counter by the entrance.|Trên quầy cạnh lối vào.|Where cần nơi chốn.
+Yes, I read them.|Vâng, tôi đọc rồi.|Wh- không trả lời Yes. Bẫy nghĩa: brochures và read.
+@2 C
+Who is going to pick up the clients from the airport?|Ai sẽ đón khách ở sân bay?
+At gate fourteen.|Ở cửa mười bốn.|Trả lời cho Where, bẫy vì liên quan sân bay.
+The flight was delayed.|Chuyến bay bị trễ.|Cùng chủ đề nhưng không trả lời Who.
+I think Hiroshi volunteered.|Tôi nghĩ Hiroshi đã nhận việc này.|Who cần tên người, volunteered là tự nguyện nhận.
+@2 A
+When does the pharmacy close on Sundays?|Chủ nhật hiệu thuốc đóng cửa lúc mấy giờ?
+It isn't open on weekends.|Cuối tuần họ không mở cửa.|Không nêu giờ nhưng trả lời đúng ý: Chủ nhật không mở.
+It's quite close to here.|Nó khá gần đây.|Bẫy một từ hai nghĩa: close là đóng cửa, close là gần.
+Two tablets after each meal.|Hai viên sau mỗi bữa ăn.|Bẫy chủ đề thuốc.
+@2 B
+Would you like to have lunch outside or in the cafeteria?|Bạn muốn ăn trưa ngoài trời hay trong căng tin?
+The sandwiches are delicious.|Bánh mì kẹp ngon lắm.|Nói về món ăn, không chọn chỗ.
+It looks like it's about to rain.|Trông trời sắp mưa.|Trả lời gián tiếp: sắp mưa nên ăn trong căng tin.
+Yes, I would.|Vâng, tôi muốn.|Câu hỏi chọn or không trả lời Yes, No.
+@2 A
+How long will the renovation take?|Việc sửa chữa sẽ mất bao lâu?
+About six weeks, I'm told.|Khoảng sáu tuần, tôi nghe nói vậy.|How long cần khoảng thời gian.
+It's twelve meters long.|Nó dài mười hai mét.|Bẫy long là chiều dài.
+A local construction company.|Một công ty xây dựng ở địa phương.|Trả lời cho Who.
+@2 C
+Didn't you submit the expense report yesterday?|Hôm qua bạn chưa nộp báo cáo chi phí à?
+It was very expensive.|Nó rất đắt.|Bẫy âm: expense và expensive.
+A thirty-page report.|Một báo cáo ba mươi trang.|Lặp lại report, không trả lời đã nộp hay chưa.
+No, I'm still waiting for one receipt.|Chưa, tôi còn chờ một hóa đơn.|Nói rõ chưa nộp và nêu lý do.
+@2 B
+Why is the parking lot so crowded this morning?|Sao sáng nay bãi xe đông thế?
+Behind the main building.|Phía sau tòa nhà chính.|Trả lời cho Where.
+There's a job fair on the first floor.|Có hội chợ việc làm ở tầng một.|Nêu nguyên nhân, không cần Because.
+Around fifty spaces.|Khoảng năm mươi chỗ.|Trả lời cho How many.
+@2 C
+Could you review this contract before noon?|Bạn xem giúp tôi hợp đồng này trước trưa được không?
+The view is wonderful from here.|Từ đây nhìn ra đẹp lắm.|Bẫy âm: review và view.
+We signed it in person.|Chúng tôi ký trực tiếp.|Cùng chủ đề nhưng không trả lời lời nhờ.
+Sure, just leave it on my desk.|Được chứ, cứ để trên bàn tôi.|Sure là đồng ý lời nhờ.
+@2 A
+What did you think of the keynote speaker?|Bạn thấy diễn giả chính thế nào?
+I had to leave before her talk.|Tôi phải về trước khi cô ấy nói.|Trả lời gián tiếp: chưa nghe nên không nhận xét được.
+The speaker is on the shelf.|Cái loa ở trên kệ.|Bẫy một từ hai nghĩa: speaker là loa.
+At the convention center.|Ở trung tâm hội nghị.|Trả lời cho Where.
+@2 B
+The new coffee machine is easy to use, isn't it?|Máy pha cà phê mới dễ dùng, phải không?
+With milk, please.|Cho tôi thêm sữa.|Bẫy chủ đề cà phê.
+Actually, I haven't tried it yet.|Thật ra tôi chưa dùng thử.|Câu hỏi đuôi trả lời như câu Yes, No, ở đây là chưa biết.
+No, I usually walk.|Không, tôi thường đi bộ.|Không liên quan.
+@2 A
+Which of these jackets is on sale?|Cái áo khoác nào đang giảm giá?
+All of them, until Friday.|Tất cả, đến thứ Sáu.|Which cần chọn trong nhóm, all of them là đáp án hợp lệ.
+A larger size, please.|Cho tôi cỡ lớn hơn.|Câu của khách, không trả lời Which.
+I bought it last year.|Tôi mua nó năm ngoái.|Trả lời cho When.
+@2 C
+Has the maintenance crew fixed the elevator?|Đội bảo trì đã sửa thang máy chưa?
+On the ninth floor.|Ở tầng chín.|Trả lời cho Where.
+They're a talented crew.|Họ là một đội giỏi.|Lặp lại từ crew.
+I just rode it up here.|Tôi vừa đi thang máy lên đây.|Gián tiếp: đi được tức là đã sửa xong.
+@2 B
+How often do you update the customer database?|Bao lâu bạn cập nhật dữ liệu khách hàng một lần?
+Since two years ago.|Từ hai năm trước.|Trả lời cho Since when.
+Every Friday afternoon.|Mỗi chiều thứ Sáu.|How often cần tần suất.
+The latest version.|Phiên bản mới nhất.|Bẫy nghĩa gần với update.
+@2 C
+I can't find the key to the supply closet.|Tôi không tìm thấy chìa khóa tủ vật tư.
+That's a key point.|Đó là điểm mấu chốt.|Bẫy: key là chìa khóa, key là then chốt.
+We ordered more supplies.|Chúng tôi đã đặt thêm vật tư.|Lặp lại từ supply.
+Check with the front desk.|Bạn hỏi quầy lễ tân xem.|Câu kể nêu vấn đề, đáp án đưa cách giải quyết.
+@2 A
+Are you going to the retirement party tonight?|Tối nay bạn có đi tiệc chia tay về hưu không?
+I wouldn't miss it.|Tôi không thể bỏ lỡ được.|Nghĩa là chắc chắn đi, cách nói rất hay gặp.
+He worked here for thirty years.|Ông ấy làm ở đây ba mươi năm.|Cùng chủ đề nhưng không trả lời có đi hay không.
+The tires need replacing.|Lốp xe cần thay.|Bẫy âm: retirement và tires.
+@2 B
+Where did you learn to speak Korean so well?|Bạn học nói tiếng Hàn giỏi thế ở đâu?
+For about three years.|Khoảng ba năm.|Trả lời cho How long.
+I grew up in Seoul.|Tôi lớn lên ở Seoul.|Nêu nơi chốn, đúng câu hỏi Where.
+Yes, he speaks quickly.|Vâng, anh ấy nói nhanh.|Wh- không trả lời Yes.
+@2 C
+Why don't we invite the interns to the workshop?|Sao mình không mời các thực tập sinh dự hội thảo nhỉ?
+Because it was too long.|Vì nó quá dài.|Bẫy: Why don't we là lời đề nghị, không hỏi lý do.
+Some new shopping bags.|Vài túi mua sắm mới.|Bẫy âm: workshop và shopping.
+That's a great idea.|Ý hay đấy.|Đồng ý với lời đề nghị.
+@2 A
+Do you have the revised budget, or does Elena?|Bạn giữ bản ngân sách đã sửa hay Elena giữ?
+She was working on it this morning.|Sáng nay cô ấy đang làm nó.|Chọn Elena một cách gián tiếp.
+It's over our budget.|Nó vượt ngân sách của mình.|Lặp lại từ budget.
+Yes, I'd like some.|Vâng, tôi muốn một ít.|Câu hỏi chọn or không trả lời Yes.
+@2 B
+When will the results of the survey be available?|Khi nào có kết quả khảo sát?
+More than five hundred people.|Hơn năm trăm người.|Trả lời cho How many.
+Not until next month.|Phải đến tháng sau.|Not until cộng thời gian trả lời cho When.
+On the company website.|Trên trang web công ty.|Trả lời cho Where.
+@2 C
+Shouldn't we call a taxi?|Mình có nên gọi taxi không?
+She called me yesterday.|Hôm qua cô ấy gọi tôi.|Lặp lại từ call.
+The tax form is online.|Mẫu khai thuế ở trên mạng.|Bẫy âm: taxi và tax.
+The restaurant is just around the corner.|Nhà hàng ở ngay góc đường.|Gián tiếp: gần nên không cần taxi.
+@2 A
+How did the interview with the magazine go?|Buổi phỏng vấn với tạp chí thế nào?
+Better than I expected.|Tốt hơn tôi mong đợi.|How did it go hỏi về kết quả, diễn biến.
+By subway, I think.|Tôi nghĩ là bằng tàu điện ngầm.|Bẫy: How hỏi phương tiện.
+It comes out monthly.|Nó ra hằng tháng.|Nói về tạp chí, không phải buổi phỏng vấn.
+@2 B
+Isn't this store supposed to open at eight?|Cửa hàng này đáng lẽ mở lúc tám giờ chứ?
+It's a shoe store.|Đó là tiệm giày.|Lặp lại từ store.
+The sign says nine on holidays.|Bảng ghi ngày lễ mở lúc chín giờ.|Giải thích vì sao chưa mở.
+Yes, I'd suppose so.|Vâng, tôi cho là vậy.|Bẫy âm suppose, không khớp tình huống cửa đang đóng.
+@2 C
+Who approved this change to the floor plan?|Ai duyệt thay đổi này trong bản vẽ mặt bằng?
+On the third floor.|Ở tầng ba.|Lặp lại từ floor.
+I don't have any change.|Tôi không có tiền lẻ.|Bẫy: change là thay đổi, change là tiền lẻ.
+You'd better ask the architect.|Bạn nên hỏi kiến trúc sư.|Who có thể trả lời là không biết, hãy hỏi người khác.
+@2 A
+We're running low on printer paper.|Giấy in của mình sắp hết rồi.
+I'll place an order today.|Hôm nay tôi sẽ đặt mua.|Câu kể nêu vấn đề, đáp án đề nghị giúp.
+I run every morning.|Sáng nào tôi cũng chạy bộ.|Bẫy một từ hai nghĩa: run.
+The paper was interesting.|Bài báo khá hay.|Bẫy: paper là bài viết.
+@2 B
+What's the fastest way to the convention center from here?|Từ đây đến trung tâm hội nghị đi đường nào nhanh nhất?
+A three-day convention.|Một hội nghị ba ngày.|Lặp lại từ convention.
+I'd take the riverside road.|Tôi thì đi đường ven sông.|Chỉ đường đi, đúng câu hỏi.
+It moves too fast.|Nó chuyển động quá nhanh.|Bẫy âm: fastest và fast.
+# Part 3. @3 tên | giọng ; dòng hội thoại W: M: W2: M2: ; + là bảng ; ? câu hỏi|đúng|sai|sai|sai|giải thích
+@3 Sửa máy tính xách tay | W:us M:uk
+W: Hi, I dropped off my laptop on Monday because the battery wouldn't charge. I'm calling to see if it's ready.|Chào anh, thứ Hai tôi có gửi máy tính xách tay vì pin không sạc được. Tôi gọi để hỏi máy xong chưa.
+M: Let me look that up. OK, we've ordered a new battery, but the supplier says it won't arrive until Thursday.|Để tôi xem. Chúng tôi đã đặt pin mới, nhưng nhà cung cấp nói thứ Năm mới tới.
+W: Thursday? I'm leaving on a business trip on Wednesday, and I really need a computer for my presentation.|Thứ Năm à? Thứ Tư tôi đi công tác rồi, mà tôi rất cần máy tính cho bài thuyết trình.
+M: In that case, we can lend you one of our laptops at no charge. Just bring your receipt when you come in.|Vậy thì chúng tôi cho chị mượn một máy miễn phí. Khi tới chị nhớ mang theo biên nhận nhé.
+? Why is the woman calling?|To check on a repair|To order a battery|To report a lost item|To change an appointment|I'm calling to see if it's ready: hỏi máy sửa xong chưa. Pin là do cửa hàng đặt, không phải cô ấy.
+? What will the woman do on Wednesday?|Leave on a trip|Give the man a refund|Pick up her laptop|Meet with a supplier|I'm leaving on a business trip on Wednesday. Pin tới thứ Năm nên thứ Tư chưa lấy máy được.
+? What does the man offer to do?|Lend the woman a computer|Deliver a product|Reduce a fee|Call a different supplier|We can lend you one of our laptops: cho mượn máy. At no charge là miễn phí, không phải giảm phí.
+@3 Thực đơn tiệc công ty | M:us W:uk
+M: Sofia, have you finished the menu for the company anniversary dinner? The caterer needs it by five today.|Sofia, chị làm xong thực đơn cho tiệc kỷ niệm công ty chưa? Bên nấu tiệc cần trước năm giờ hôm nay.
+W: Almost. I'm just worried that there aren't enough vegetarian dishes. Fourteen guests asked for them.|Gần xong rồi. Tôi chỉ lo không đủ món chay. Có mười bốn khách yêu cầu.
+M: Why don't we replace the beef soup with the pumpkin soup? Everyone can eat that.|Hay mình đổi súp bò thành súp bí đỏ? Món đó ai cũng ăn được.
+W: Good thinking. I'll make the change and e-mail the final version to the caterer right away.|Ý hay đấy. Tôi sẽ đổi rồi gửi ngay bản cuối cho bên nấu tiệc.
+? What are the speakers discussing?|Food for an event|A restaurant review|A guest speaker|A delivery address|The menu for the company anniversary dinner: món ăn cho một sự kiện.
+? What is the woman concerned about?|The number of vegetarian dishes|The cost of a meal|The size of a room|The arrival time of the guests|I'm just worried that there aren't enough vegetarian dishes. Nghe worried thì đáp án nằm ngay sau đó.
+? What will the woman do next?|Send an e-mail|Taste a soup|Call some guests|Print invitations|I'll make the change and e-mail the final version right away. Câu do next nằm ở lượt cuối.
+@3 Phỏng vấn thuê văn phòng | W:uk M:us
+W: Thanks for showing me the office, Mr. Lopez. It's bright, and the rent fits our budget. When could we move in?|Cảm ơn anh Lopez đã dẫn tôi xem văn phòng. Phòng sáng, tiền thuê hợp ngân sách. Khi nào chúng tôi dọn vào được?
+M: As early as April first. The current tenant is leaving in two weeks, and we'll repaint the walls after that.|Sớm nhất là ngày một tháng Tư. Người thuê hiện tại hai tuần nữa dọn đi, sau đó chúng tôi sơn lại tường.
+W: That works. One question though: most of my staff drive to work. Is there parking?|Được đấy. Tôi có một câu hỏi: đa số nhân viên của tôi lái xe đi làm. Có chỗ đậu xe không?
+M: Each office gets five spaces for free. Additional ones cost sixty dollars a month. I can send you the rental agreement this afternoon.|Mỗi văn phòng được năm chỗ miễn phí. Thêm chỗ thì sáu mươi đô một tháng. Chiều nay tôi có thể gửi chị hợp đồng thuê.
+? Who most likely is the man?|A property manager|A painter|A parking attendant|A bank employee|Anh dẫn xem văn phòng, nói về người thuê và gửi hợp đồng thuê: người quản lý cho thuê bất động sản.
+? What does the woman ask about?|Parking spaces|Moving costs|Public transportation|Wall colors|Is there parking? Cô hỏi về chỗ đậu xe cho nhân viên.
+? What does the man say he can do this afternoon?|Send a document|Repaint an office|Show another property|Collect a payment|I can send you the rental agreement this afternoon. Agreement được nói lại bằng từ chung document.
+@3 Đổi ca làm | M:uk W:us
+M: Priya, could you do me a favor? I'm scheduled to work at the reception desk on Saturday, but my sister is getting married that day.|Priya, giúp tôi một việc được không? Thứ Bảy tôi có ca ở quầy lễ tân, mà hôm đó em gái tôi cưới.
+W: Congratulations! I'm free on Saturday. I could cover your shift if you take mine on Tuesday evening.|Chúc mừng nhé! Thứ Bảy tôi rảnh. Tôi làm thay ca của anh, nếu anh nhận ca tối thứ Ba của tôi.
+M: Tuesday evening is perfect. Do we need to tell Mr. Grant?|Tối thứ Ba thì tốt quá. Mình có cần báo ông Grant không?
+W: Yes, all changes have to be entered in the online schedule, and he has to approve them by Thursday.|Có, mọi thay đổi phải nhập vào lịch trên mạng, và ông ấy phải duyệt trước thứ Năm.
+? What does the man ask the woman to do?|Work in his place|Attend a wedding|Train a receptionist|Call his sister|I'm scheduled to work on Saturday, but... rồi cô đáp I could cover your shift: làm thay ca.
+? When will the man most likely work?|On Tuesday|On Thursday|On Friday|On Saturday|Anh đổi sang ca tối thứ Ba của cô: Tuesday evening is perfect. Thứ Bảy là ca anh muốn nhờ, bẫy.
+? What does the woman say about schedule changes?|They need a manager's approval|They must be made on paper|They are not allowed on weekends|They cost extra money|He has to approve them by Thursday: cần ông Grant duyệt. Online schedule nên không phải trên giấy.
+@3 Đơn hàng thiếu ghế | W:us M:us2
+W: Hello, this is Dana from the Lakeside Hotel. We received our furniture order this morning, but there are only thirty chairs. We ordered forty.|Xin chào, tôi là Dana ở khách sạn Lakeside. Sáng nay chúng tôi nhận đơn đồ nội thất, nhưng chỉ có ba mươi cái ghế. Chúng tôi đặt bốn mươi.
+M: I'm sorry about that. It seems the last ten were left in our warehouse. We can ship them tomorrow.|Tôi xin lỗi về việc này. Có vẻ mười cái cuối bị để lại trong kho. Mai chúng tôi gửi đi được.
+W: I'm afraid that's too late. We have a wedding reception here tonight.|Tôi e là quá muộn. Tối nay ở đây có tiệc cưới.
+M: I understand. I'll put them in my own truck and bring them over myself. I can be there by three.|Tôi hiểu. Tôi sẽ chất lên xe tải của tôi và tự chở tới. Tôi tới được trước ba giờ.
+? What is the problem?|Some items are missing|A bill is incorrect|Some chairs are damaged|A truck has broken down|Đặt bốn mươi mà chỉ nhận ba mươi: thiếu hàng. Không ai nói ghế hỏng.
+? What does the woman say will happen tonight?|A wedding event will take place|A new hotel will open|A shipment will arrive|A warehouse will close|We have a wedding reception here tonight.
+? What does the man say he will do?|Make a delivery himself|Offer a discount|Send a replacement tomorrow|Check a warehouse|Bring them over myself: tự mang tới. Gửi ngày mai là đề nghị lúc đầu đã bị từ chối.
+@3 Khách quen trong hiệu sách | W:uk M:us
+W: Excuse me, do you have the new novel by Clara Voss? I couldn't find it on the shelves.|Anh ơi, tiệm có tiểu thuyết mới của Clara Voss không? Tôi tìm trên kệ không thấy.
+M: It sold out over the weekend. She was here on Saturday to sign copies, and we had a line out the door.|Cuối tuần bán hết rồi. Thứ Bảy cô ấy tới đây ký tặng sách, khách xếp hàng ra tận cửa.
+W: Oh, I wish I'd known! I would have come.|Ôi, giá mà tôi biết! Tôi đã tới rồi.
+M: We announce all our events in our newsletter. If you write your e-mail address here, you'll get it every month.|Mọi sự kiện đều có trong bản tin của tiệm. Chị viết địa chỉ email vào đây thì tháng nào cũng nhận được.
+? Where most likely are the speakers?|In a bookstore|In a library|At a post office|At a theater|New novel, sold out, sign copies: tiệm sách. Thư viện thì không bán hết sách.
+? What happened on Saturday?|An author visited|A store was closed|A shipment was lost|A new employee started|She was here on Saturday to sign copies: tác giả tới ký tặng.
+? Why does the man ask for the woman's e-mail address?|To send her a newsletter|To confirm an order|To mail her a receipt|To invite her to an interview|If you write your e-mail address here, you'll get it every month: it là newsletter.
+@3 Ba người bàn về ứng dụng | W:us M:uk W2:uk
+W: Tom, Aisha, thanks for testing our new delivery application. What did you think?|Tom, Aisha, cảm ơn hai bạn đã dùng thử ứng dụng giao hàng mới. Hai bạn thấy sao?
+M: I liked the map. I could see exactly where the driver was. But the text on the payment page is tiny.|Tôi thích bản đồ. Tôi thấy rõ tài xế đang ở đâu. Nhưng chữ ở trang thanh toán nhỏ xíu.
+W2: I agree. My father tried it too, and he couldn't read the total without his glasses.|Tôi đồng ý. Bố tôi dùng thử cũng không đọc được tổng tiền nếu không đeo kính.
+W: That's useful. I'll ask the design team to make the letters larger before we launch in June.|Góp ý hay lắm. Tôi sẽ nhờ nhóm thiết kế làm chữ to hơn trước khi ra mắt vào tháng Sáu.
+? What are the speakers mainly discussing?|Feedback on an application|A new delivery route|Directions to an office|Prices of some eyeglasses|Testing our new delivery application, what did you think: góp ý về ứng dụng.
+? What do the man and Aisha agree about?|Some text is too small|A map is confusing|A payment failed|Drivers are often late|The text is tiny, rồi Aisha nói I agree. Bản đồ là thứ anh khen.
+? What will most likely happen in June?|A product will be released|A design team will be hired|A survey will be sent out|An office will be moved|Before we launch in June: launch nghĩa là ra mắt, được nói lại là be released.
+@3 Lịch bảo trì phòng tập | M:us W:uk
+M: Good morning, Riverside Fitness. How can I help you?|Chào buổi sáng, phòng tập Riverside nghe đây. Tôi giúp gì được ạ?
+W: Hi, I'd like to swim after work today. Is the pool open?|Chào anh, chiều nay tan làm tôi muốn bơi. Hồ bơi có mở không?
+M: I'm afraid it's being cleaned until Friday. But our members can use the pool at our Hill Street location for free this week.|Tiếc là hồ đang được vệ sinh tới thứ Sáu. Nhưng tuần này hội viên được dùng miễn phí hồ ở chi nhánh Hill Street.
+W: Oh, that's on my way home. Do I need to bring anything?|Ồ, chỗ đó trên đường tôi về nhà. Tôi có cần mang gì không?
+M: Just your membership card. And you may want to go before six. It gets busy after that.|Chỉ cần thẻ hội viên. Và chị nên đi trước sáu giờ. Sau đó đông lắm.
+? What does the woman want to do?|Go swimming|Cancel a membership|Apply for a job|Join a class|I'd like to swim after work today.
+? What does the man say about the Hill Street location?|Members may use its pool|It is closed for cleaning|It offers cheaper memberships|It opened last Friday|Our members can use the pool at our Hill Street location for free. Nơi đang vệ sinh là chi nhánh này.
+? What does the man recommend?|Arriving before a certain time|Bringing a towel|Taking a different road|Calling in advance|You may want to go before six: khuyên tới trước sáu giờ.
+@3 Kế hoạch quảng cáo | W:us M:uk
+W: Martin, sales of our green tea dropped again this month. I think our advertisements aren't reaching younger customers.|Martin, doanh số trà xanh tháng này lại giảm. Tôi nghĩ quảng cáo của mình không tới được khách trẻ.
+M: You may be right. Most of our budget still goes to newspapers.|Chị nói có lý. Phần lớn ngân sách vẫn dành cho báo giấy.
+W: What if we worked with someone popular on social media? My cousin runs a food channel with two hundred thousand followers.|Hay mình hợp tác với người nổi tiếng trên mạng xã hội? Em họ tôi có kênh ẩm thực hai trăm nghìn người theo dõi.
+M: Now that's an idea. Could you put together some figures? I'd need to show the director how much it would cost.|Ý đó được đấy. Chị tổng hợp vài con số nhé? Tôi cần cho giám đốc thấy chi phí bao nhiêu.
+? What problem does the woman mention?|Decreasing sales|A late advertisement|Rising tea prices|A shortage of staff|Sales dropped again this month: doanh số giảm.
+? What does the man mean when he says, "Now that's an idea"?|He likes a suggestion|He has a different plan|He does not understand the woman|He thinks the idea is old|Nói ngay sau đề nghị của cô rồi nhờ chuẩn bị số liệu: anh thích ý đó.
+? What does the man ask the woman to do?|Prepare some cost information|Contact a newspaper|Introduce her cousin|Record a video|Could you put together some figures, how much it would cost: số liệu chi phí.
+@3 Chọn phòng họp | W:uk M:us2
+W: We need a meeting room for the sales training next Wednesday. How many people are coming now?|Mình cần phòng họp cho buổi đào tạo bán hàng thứ Tư tới. Giờ có bao nhiêu người dự?
+M: Twenty-four. The Chicago team decided to join us in person.|Hai mươi bốn. Nhóm Chicago quyết định tới dự trực tiếp.
+W: OK, so the smallest rooms won't work. And we'll need a screen for the videos.|Vậy phòng nhỏ không được rồi. Với lại mình cần màn hình để chiếu video.
+M: Then there's only one choice. I'll reserve it now. Can you order the coffee?|Vậy chỉ còn một lựa chọn. Tôi đặt ngay đây. Chị đặt cà phê được không?
+W: Already done. It'll be delivered at eight thirty.|Tôi đặt rồi. Tám giờ rưỡi họ giao tới.
++ Meeting Rooms
++ Room|Seats|Screen
++ Maple|12|Yes
++ Oak|20|Yes
++ Pine|30|No
++ Cedar|40|Yes
+? What will take place next Wednesday?|A training session|A job interview|A product launch|A video conference|The sales training next Wednesday. Nhóm Chicago tới trực tiếp nên không phải họp qua video.
+? Look at the graphic. Which room will the man reserve?|Cedar|Maple|Oak|Pine|Cần hơn 24 chỗ nên loại Maple (12), Oak (20). Cần màn hình nên loại Pine. Còn Cedar.
+? What has the woman already done?|Ordered some coffee|Reserved a hotel|Sent an invitation|Set up a screen|Can you order the coffee? Already done.
+@3 Chỉ đường tới xưởng | M:us W:us
+M: Hi, I'm on my way to install the new air conditioner at your workshop, but I'm at the gas station and I can't see Mill Road.|Chào chị, tôi đang trên đường tới lắp máy lạnh cho xưởng, nhưng tôi ở trạm xăng mà không thấy đường Mill.
+W: You're very close. Turn left after the gas station. We're the third building, next to the bakery.|Anh sắp tới rồi. Qua trạm xăng thì rẽ trái. Chúng tôi là tòa nhà thứ ba, cạnh tiệm bánh.
+M: Got it. I've got a big truck, though. Is there somewhere to park?|Tôi hiểu rồi. Nhưng xe tôi là xe tải lớn. Có chỗ đậu không?
+W: Use the loading area behind the building. I'll come down and open the gate for you.|Anh dùng khu bốc hàng phía sau tòa nhà. Tôi sẽ xuống mở cổng cho anh.
++ Mill Road
++ Building|Business
++ 10|Print shop
++ 12|Bakery
++ 14|Workshop
++ 16|Flower shop
+? Why is the man visiting the workshop?|To install some equipment|To buy a cake|To inspect a truck|To deliver some fuel|I'm on my way to install the new air conditioner.
+? Look at the graphic. Which building is the man going to?|14|10|12|16|Next to the bakery và là workshop: số 14. Số 12 là tiệm bánh, chỉ là mốc chỉ đường.
+? What will the woman most likely do next?|Open a gate|Move her car|Call a gas station|Turn on a light|I'll come down and open the gate for you.
+@3 Sự cố đặt vé máy bay | W:uk M:uk
+W: Travel desk, this is Helen.|Bộ phận đặt vé, Helen nghe đây.
+M: Hi Helen, it's Victor from legal. I just got my itinerary for the Berlin conference, and it says I'm coming back on the fifteenth. The conference ends on the sixteenth.|Chào Helen, tôi là Victor bên pháp lý. Tôi vừa nhận lịch trình đi hội nghị Berlin, ghi tôi về ngày mười lăm. Hội nghị đến ngày mười sáu mới xong.
+W: Oh no, that was my mistake. Let me see what's available. There's a flight at seven in the evening on the sixteenth, but it has a stop in Paris.|Ôi, lỗi của tôi. Để tôi xem còn chuyến nào. Có chuyến bảy giờ tối ngày mười sáu, nhưng dừng ở Paris.
+M: A stop is fine, as long as I get home that night.|Dừng cũng được, miễn tối đó tôi về tới nhà.
+W: You will. I'll send you the corrected itinerary in a few minutes.|Anh sẽ về kịp. Vài phút nữa tôi gửi lịch trình đã sửa.
+? What is the man calling about?|An error in his travel plans|A change of conference location|A missing passport|A legal document|Ngày về ghi mười lăm trong khi hội nghị xong ngày mười sáu: lịch trình bị sai.
+? What does the woman say about the flight on the sixteenth?|It is not direct|It is fully booked|It leaves in the morning|It costs less|It has a stop in Paris: có điểm dừng nên không bay thẳng.
+? What does the man say is important?|Returning on the same day|Sitting near a window|Visiting Paris|Avoiding extra fees|As long as I get home that night: miễn về nhà trong tối đó.
+@3 Nhân viên mới ở phòng thí nghiệm | M:us W:uk M2:uk
+M: Welcome to Norwood Labs, Ingrid. This is Paul. He'll be showing you around on your first day.|Chào mừng Ingrid tới phòng thí nghiệm Norwood. Đây là Paul. Anh ấy sẽ dẫn chị đi một vòng trong ngày đầu.
+W: Nice to meet you, Paul. I'm excited to get started.|Rất vui được gặp anh, Paul. Tôi háo hức muốn bắt đầu lắm.
+M2: Same here. Before we go into the lab, you'll need a security badge. The office on the first floor will take your photo.|Tôi cũng vậy. Trước khi vào phòng thí nghiệm, chị cần thẻ an ninh. Văn phòng tầng một sẽ chụp ảnh cho chị.
+W: Sure. Should I bring my identification?|Vâng. Tôi có cần mang giấy tờ tùy thân không?
+M: Yes, please. And let's all have lunch together at noon so you can meet the rest of the team.|Có nhé. Trưa nay mình ăn cùng nhau để chị gặp những người còn lại trong nhóm.
+? Who most likely is Ingrid?|A new employee|A photographer|A security guard|A tour guide|Welcome, your first day: nhân viên mới.
+? What does Paul say Ingrid needs?|A security badge|A laboratory coat|A parking permit|A signed contract|You'll need a security badge.
+? What are the speakers planning to do at noon?|Eat together|Take a photo|Clean a laboratory|Watch a presentation|Let's all have lunch together at noon.
+# Part 4. giống Part 3, chỉ một người nói; sau tên là loại bài để đọc lời dẫn
+@4 Tin nhắn từ nha khoa | telephone message | W:us
+W: Hello, Mr. Tanaka. This is Rebecca from Bright Smile Dental.|Chào ông Tanaka. Tôi là Rebecca ở nha khoa Bright Smile.
+W: I'm calling about your cleaning on Friday at ten. Unfortunately, Dr. Patel has to attend a conference that day, so we need to move your appointment.|Tôi gọi về lịch làm sạch răng của ông lúc mười giờ thứ Sáu. Tiếc là hôm đó bác sĩ Patel phải dự hội nghị nên chúng tôi cần dời lịch.
+W: We have openings on Monday and Tuesday mornings next week.|Tuần sau chúng tôi còn trống sáng thứ Hai và sáng thứ Ba.
+W: Please call us back at 555-0142 to let us know which day you prefer. And because of the inconvenience, we'll give you a free electric toothbrush at your visit.|Xin gọi lại số 555-0142 cho biết ông muốn ngày nào. Vì sự bất tiện này, chúng tôi sẽ tặng ông một bàn chải điện khi tới khám.
+? Why is the speaker calling?|To reschedule an appointment|To confirm a payment|To introduce a new dentist|To invite the listener to a conference|We need to move your appointment: dời lịch hẹn.
+? What is the listener asked to do?|Return a phone call|Fill out a form|Arrive early|Send an e-mail|Please call us back: gọi lại.
+? What will the listener receive?|A free gift|A discount coupon|A revised bill|A magazine|A free electric toothbrush: quà miễn phí. Đáp án thay vật cụ thể bằng từ chung gift.
+@4 Thông báo ở ga | announcement | M:uk
+M: Attention, passengers waiting for the 3:15 express to Riverton.|Hành khách chờ tàu nhanh 3 giờ 15 đi Riverton xin chú ý.
+M: Due to heavy rain, there is water on the tracks, and this train will be delayed by about forty minutes.|Do mưa lớn, đường ray bị ngập nước, chuyến tàu này sẽ trễ khoảng bốn mươi phút.
+M: If you need to be in Riverton sooner, buses are leaving from the north exit every fifteen minutes. Simply show your train ticket to the driver.|Nếu quý khách cần tới Riverton sớm hơn, xe buýt chạy từ cửa phía bắc cứ mười lăm phút một chuyến. Chỉ cần đưa vé tàu cho tài xế.
+M: Passengers who prefer to wait may enjoy a free hot drink at the station café. We apologize for the inconvenience.|Hành khách muốn chờ được uống miễn phí một ly nước nóng ở quán cà phê của ga. Chúng tôi xin lỗi vì sự bất tiện.
+? What has caused a delay?|Bad weather|A mechanical problem|A holiday schedule|A missing driver|Due to heavy rain: mưa lớn, nói lại là bad weather.
+? What are passengers told to show the bus driver?|A train ticket|A credit card|A photo ID|A receipt from the café|Simply show your train ticket to the driver.
+? What is being offered to passengers who wait?|A free beverage|A partial refund|A seat upgrade|A printed map|A free hot drink: drink được nói lại là beverage.
+@4 Quảng cáo dịch vụ dọn nhà | advertisement | W:uk
+W: Is moving day giving you a headache? Let Swift Movers do the heavy lifting.|Ngày dọn nhà làm bạn đau đầu? Hãy để Swift Movers lo phần nặng nhọc.
+W: For twenty years, families in this city have trusted us with their furniture. And now we also pack your boxes for you, so you don't have to do a thing.|Suốt hai mươi năm, các gia đình trong thành phố đã tin giao đồ đạc cho chúng tôi. Giờ chúng tôi còn đóng thùng giúp, bạn không phải làm gì cả.
+W: Book before the end of March and save fifteen percent on any weekday move.|Đặt trước cuối tháng Ba để được giảm mười lăm phần trăm cho mọi lần dọn vào ngày thường.
+W: Visit our website and answer five short questions to get a price in seconds.|Vào trang web, trả lời năm câu ngắn để có báo giá trong vài giây.
+? What is being advertised?|A moving company|A furniture store|A cleaning service|A medical clinic|Swift Movers, moving day. Headache chỉ là cách nói, không phải phòng khám.
+? What does the speaker say is new?|A packing service|A larger truck|A second office|A mobile application|And now we also pack your boxes. Nghe and now thì chú ý, thường là điểm mới.
+? Why should listeners visit a website?|To get a price estimate|To read customer reviews|To apply for a job|To print a coupon|Answer five short questions to get a price in seconds: nhận báo giá.
+@4 Buổi họp nhân viên cửa hàng | excerpt from a meeting | M:us
+M: Good morning, everyone. Before we open, I have some good news. Last month our store had the highest customer satisfaction score in the whole region.|Chào buổi sáng mọi người. Trước khi mở cửa, tôi có tin vui. Tháng trước cửa hàng mình có điểm hài lòng của khách cao nhất cả vùng.
+M: Many shoppers wrote that our staff helped them find exactly what they needed. That's because of you.|Nhiều khách viết rằng nhân viên đã giúp họ tìm đúng thứ họ cần. Đó là nhờ các bạn.
+M: To celebrate, the head office is buying us lunch on Friday. There's a list in the break room. Please write down what you'd like to eat by the end of the day.|Để ăn mừng, trụ sở chính sẽ đãi bữa trưa thứ Sáu. Có một danh sách ở phòng nghỉ. Mọi người ghi món mình muốn ăn trước cuối ngày nhé.
+M: Now, let's talk about the window display for summer.|Giờ mình bàn về cách trưng bày cửa kính cho mùa hè.
+? What good news does the speaker share?|The store received a high rating|The store will get a new manager|Sales prices were lowered|A new branch is opening|The highest customer satisfaction score: được đánh giá cao.
+? What are listeners asked to do today?|Choose a meal|Decorate a break room|Complete a survey|Call customers|Write down what you'd like to eat by the end of the day: chọn món.
+? What will the speaker discuss next?|A window display|A holiday schedule|A training video|A sales report|Now, let's talk about the window display for summer. Dấu hiệu chuyển ý: now, let's.
+@4 Hướng dẫn tham quan nhà máy | talk | W:us
+W: Welcome to the Golden Leaf tea factory. My name is Mai, and I'll be your guide this morning.|Chào mừng tới nhà máy trà Golden Leaf. Tôi tên Mai, hướng dẫn viên của quý vị sáng nay.
+W: We'll start in the garden, where the leaves are picked by hand. Then we'll see how they're dried and packed.|Mình bắt đầu ở vườn, nơi lá trà được hái bằng tay. Sau đó mình xem cách sấy và đóng gói.
+W: The packing area is quite noisy, so please wear the ear protection that I'm about to hand out.|Khu đóng gói khá ồn, nên xin quý vị đeo đồ bảo vệ tai mà tôi sắp phát.
+W: At the end, you'll be able to taste four different teas. If you find one you love, our gift shop is offering ten percent off to all visitors today.|Cuối cùng quý vị sẽ được nếm bốn loại trà. Nếu thích loại nào, hôm nay cửa hàng quà tặng giảm mười phần trăm cho mọi khách tham quan.
+? Where is the talk most likely taking place?|At a tea factory|At a restaurant|At a flower market|At a museum|Welcome to the Golden Leaf tea factory.
+? What will the speaker give the listeners?|Ear protection|A map|A name tag|A bag of tea|The ear protection that I'm about to hand out. Hand out nghĩa là phát.
+? What can visitors do at the end of the tour?|Sample some products|Pick some leaves|Meet the owner|Watch a film|You'll be able to taste four different teas: taste được nói lại là sample.
+@4 Bản tin giao thông | broadcast | M:us
+M: This is Leo Grant with your WXR traffic report.|Đây là Leo Grant với bản tin giao thông của đài WXR.
+M: The Harbor Bridge is finally open again after three months of repairs, and drivers are already enjoying two extra lanes.|Cầu Harbor cuối cùng đã thông trở lại sau ba tháng sửa chữa, tài xế đã được đi thêm hai làn mới.
+M: It's a different story downtown. Tomorrow's marathon will close Center Street from six in the morning until two in the afternoon.|Trung tâm thành phố thì khác. Cuộc chạy marathon ngày mai sẽ làm đóng đường Center từ sáu giờ sáng tới hai giờ chiều.
+M: City officials suggest leaving your car at home and taking the subway, which will run every five minutes.|Thành phố khuyên bạn để xe ở nhà và đi tàu điện ngầm, cứ năm phút một chuyến.
+M: Coming up next, Sandra has your weekend weather.|Tiếp theo, Sandra sẽ báo thời tiết cuối tuần.
+? What does the speaker say about the Harbor Bridge?|It has reopened|It will be closed tomorrow|It is only for buses|It needs more repairs|Finally open again after three months of repairs.
+? What is taking place tomorrow?|A sports event|A street market|A parade|A concert|Tomorrow's marathon: chạy marathon là sự kiện thể thao.
+? What are listeners encouraged to do?|Use public transportation|Work from home|Leave later than usual|Listen to a weather report|Leaving your car at home and taking the subway.
+@4 Tin nhắn về bản thiết kế | telephone message | M:uk
+M: Hi Laura, it's Daniel. I've just looked at the three logo designs you sent for the bakery.|Chào Laura, Daniel đây. Tôi vừa xem ba mẫu logo cô gửi cho tiệm bánh.
+M: The first two are nice, but the one with the little oven? I showed it to the owner, and she couldn't stop smiling.|Hai mẫu đầu đẹp, nhưng mẫu có cái lò nướng nhỏ thì sao nhỉ? Tôi cho chủ tiệm xem, cô ấy cười mãi không thôi.
+M: She only has one request. She'd like the background to be blue instead of gray, to match her shop.|Cô ấy chỉ có một yêu cầu. Cô muốn nền màu xanh dương thay vì xám, cho hợp với tiệm.
+M: The sign maker needs the file by Wednesday, so could you send me the new version tomorrow? Thanks a lot.|Thợ làm bảng hiệu cần tệp trước thứ Tư, nên mai cô gửi tôi bản mới được không? Cảm ơn nhiều.
+? Who most likely is the listener?|A graphic designer|A baker|A sign maker|A shop owner|The three logo designs you sent: người nghe gửi mẫu logo nên là nhà thiết kế.
+? What does the speaker imply when he says, "she couldn't stop smiling"?|The owner liked a design|The owner made a joke|A photo was funny|A shop was busy|Nói ngay sau khi cho chủ tiệm xem mẫu có lò nướng: cô ấy rất thích mẫu đó.
+? What does the speaker ask the listener to change?|A color|A price|A shop name|A delivery address|Blue instead of gray: đổi màu nền.
+@4 Lịch hội thảo | announcement | W:uk
+W: Good morning, and welcome to the second day of the Small Business Conference.|Chào buổi sáng, chào mừng tới ngày thứ hai của Hội nghị Doanh nghiệp nhỏ.
+W: I have one change to today's program. Mr. Ortega's flight was canceled, so he can't give his talk. In that time slot, Ms. Lindqvist will answer your questions about online payments.|Tôi có một thay đổi trong chương trình hôm nay. Chuyến bay của ông Ortega bị hủy nên ông không nói chuyện được. Khung giờ đó cô Lindqvist sẽ trả lời câu hỏi của quý vị về thanh toán trực tuyến.
+W: Also, lunch will be served on the terrace, not in the dining hall, because the weather is so lovely.|Ngoài ra, bữa trưa được phục vụ ở sân thượng, không phải phòng ăn, vì thời tiết quá đẹp.
+W: Please don't forget to return your headsets at the registration desk before you leave.|Xin đừng quên trả tai nghe ở bàn đăng ký trước khi ra về.
++ Conference Program, Day 2
++ Time|Speaker|Topic
++ 9:00|B. Okafor|Finding Investors
++ 10:30|M. Ortega|Hiring Your First Employee
++ 1:00|S. Chen|Designing a Website
++ 2:30|R. Dubois|Shipping Overseas
+? Look at the graphic. When will Ms. Lindqvist speak?|At 10:30|At 9:00|At 1:00|At 2:30|Cô thay khung giờ của ông Ortega: bảng ghi 10:30.
+? Why was the location of lunch changed?|The weather is nice|The dining hall is being cleaned|Too many people registered|The food arrived late|Because the weather is so lovely.
+? What are listeners reminded to do?|Return some equipment|Sign a guest book|Wear a name badge|Pay a registration fee|Return your headsets: headsets được nói lại là equipment.
+@4 Giới thiệu người nhận giải | speech | M:us
+M: Thank you all for coming to our awards dinner. It's my pleasure to present the Employee of the Year award.|Cảm ơn mọi người đã tới dự tiệc trao giải. Tôi vinh dự trao giải Nhân viên của năm.
+M: Our winner joined the company only eighteen months ago as a sales assistant. Since then, she has built a training program that every new employee now takes.|Người thắng giải mới vào công ty mười tám tháng trước ở vị trí trợ lý bán hàng. Từ đó, cô đã xây dựng một chương trình đào tạo mà mọi nhân viên mới hiện đều học.
+M: Next month she'll be moving to our Toronto office to do the same thing there.|Tháng sau cô sẽ chuyển tới văn phòng Toronto để làm điều tương tự.
+M: Before she comes up, let's watch a short video that her teammates made for her.|Trước khi cô lên sân khấu, mời mọi người xem một đoạn video ngắn đồng nghiệp làm tặng cô.
+? What is the purpose of the speech?|To present an award|To announce a retirement|To thank some customers|To open a new office|It's my pleasure to present the Employee of the Year award.
+? What did the woman create?|A training program|A sales website|A company video|A new product|She has built a training program. Video là do đồng nghiệp làm, bẫy.
+? What will the listeners do next?|Watch a video|Eat dessert|Take a photo|Vote for a winner|Let's watch a short video.
+@4 Lịch sửa thang máy tòa nhà | recorded message | W:us
+W: You have reached the management office of Park Tower. Our office is closed for the national holiday and will reopen on Monday at eight.|Quý vị đang gọi tới văn phòng quản lý Park Tower. Văn phòng nghỉ lễ và sẽ mở lại tám giờ sáng thứ Hai.
+W: Please note that one of the elevators will be out of service this weekend, March eleventh and twelfth. To avoid long waits, residents on the lower floors are asked to use the stairs.|Xin lưu ý cuối tuần này, ngày mười một và mười hai tháng Ba, một thang máy sẽ ngừng hoạt động. Để tránh phải chờ lâu, cư dân các tầng thấp xin dùng cầu thang bộ.
+W: If you have an emergency, such as a water leak, press one to speak with the technician on duty.|Nếu có việc khẩn cấp như rò nước, bấm phím một để gặp kỹ thuật viên trực.
+W: For all other matters, please leave a message after the tone.|Mọi việc khác xin để lại tin nhắn sau tiếng bíp.
++ Elevator Service
++ Elevator|Closed
++ North|March 4 to 5
++ South|March 11 to 12
++ East|March 18 to 19
++ West|March 25 to 26
+? Why is the office closed?|It is a holiday|It is being renovated|The staff is in training|There is a water leak|Closed for the national holiday.
+? Look at the graphic. Which elevator will be closed this weekend?|South|North|East|West|March eleventh and twelfth, đối chiếu bảng: thang South.
+? What should listeners do in an emergency?|Press a number|Visit the office|Leave a message|Use the stairs|Press one to speak with the technician. Để lại tin nhắn là cho việc không gấp.

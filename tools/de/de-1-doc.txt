@@ -1,0 +1,296 @@
+# Đề 1, phần Đọc. Tự soạn theo cấu trúc đề TOEIC. Đáp án đúng luôn viết đầu tiên, ứng dụng tự xáo.
+# Part 5: loại|câu|đúng|sai|sai|sai|dịch|vì sao đúng|vì sao loại
+Từ loại|Ms. Alvarez was hired because of her ___ in managing international projects.|experience|experienced|experiencing|experiential|Cô Alvarez được tuyển nhờ kinh nghiệm quản lý dự án quốc tế.|Sau tính từ sở hữu her cần danh từ. Kinh nghiệm nói chung là danh từ không đếm được: experience.|experienced và experiential là tính từ; experiencing là V-ing, không đứng sau her ở đây.
+Thì và thể|The revised safety manual ___ to all factory employees by next Friday.|will be distributed|distributes|has distributed|distributing|Sổ tay an toàn đã sửa sẽ được phát cho toàn bộ nhân viên nhà máy trước thứ Sáu tới.|by next Friday là tương lai; sổ tay không tự phát nên dùng bị động: will be distributed.|distributes, has distributed là chủ động; distributing không làm động từ chính.
+Giới từ|Please return the rental car with a full tank ___ gasoline.|of|to|from|at|Vui lòng trả xe thuê với bình xăng đầy.|Cụm a tank of + chất lỏng.|to, from, at không đi với tank để chỉ thứ chứa bên trong.
+Từ nối|___ the restaurant is small, it attracts visitors from all over the country.|Although|Despite|However|Because|Dù nhà hàng nhỏ, nơi đây vẫn thu hút khách từ khắp cả nước.|Sau chỗ trống là chủ ngữ + động từ và hai vế trái ngược: Although.|Despite cần cụm danh từ; However không nối hai mệnh đề trong một câu; Because sai quan hệ nghĩa.
+Đại từ|Mr. Sato asked the assistants to introduce ___ before the tour began.|themselves|they|their|theirs|Ông Sato bảo các trợ lý tự giới thiệu trước khi chuyến tham quan bắt đầu.|Các trợ lý giới thiệu chính họ: đại từ phản thân themselves.|they là chủ ngữ; their cần danh từ theo sau; theirs là của họ.
+Từ vựng|Guests who wish to extend their ___ should contact the front desk before noon.|stay|place|period|length|Khách muốn ở thêm nên liên hệ lễ tân trước trưa.|Cụm cố định extend one's stay: ở thêm.|place là chỗ, period là giai đoạn, length là độ dài, đều không đi với extend theo nghĩa ở thêm.
+Từ loại|The marketing team worked ___ with the designers to finish the campaign on schedule.|closely|close|closing|closeness|Nhóm tiếp thị phối hợp chặt chẽ với bên thiết kế để hoàn thành chiến dịch đúng hạn.|Bổ nghĩa cho worked cần trạng từ closely: chặt chẽ.|close nghĩa là gần về khoảng cách; closing là V-ing; closeness là danh từ.
+So sánh|This printer is ___ quieter than the one we used before.|much|very|so|too|Máy in này êm hơn nhiều so với cái trước đây.|Nhấn mạnh so sánh hơn dùng much, far, even, a lot.|very, so, too chỉ đứng trước tính từ thường, không đứng trước quieter.
+Từ vựng|The museum is currently closed to the ___ while a new exhibit is being installed.|public|crowd|audience|population|Bảo tàng hiện không mở cửa cho công chúng trong lúc lắp triển lãm mới.|Cụm closed to the public, open to the public.|audience là khán giả một buổi diễn; crowd là đám đông; population là dân số.
+Thì và thể|By the time the technician arrived, the staff ___ the problem themselves.|had solved|has solved|solves|will solve|Khi kỹ thuật viên tới nơi, nhân viên đã tự giải quyết xong sự cố.|By the time + quá khứ đơn, việc xảy ra trước dùng quá khứ hoàn thành: had solved.|has solved và solves thuộc hiện tại; will solve là tương lai.
+Giới từ|The new parking garage is located directly ___ the street from city hall.|across|between|among|along with|Nhà để xe mới nằm ngay bên kia đường đối diện tòa thị chính.|Cụm across the street from: bên kia đường so với.|between cần hai vật; among cần nhóm; along with nghĩa là cùng với.
+Từ loại|Customers appreciate the ___ service provided by the hotel's evening staff.|attentive|attention|attentively|attend|Khách hàng quý sự phục vụ chu đáo của nhân viên ca tối.|Trước danh từ service cần tính từ: attentive.|attention là danh từ; attentively là trạng từ; attend là động từ.
+Từ nối|Employees may work from home on Fridays ___ they have their manager's permission.|as long as|as well as|in order to|due to|Nhân viên được làm ở nhà thứ Sáu miễn là có sự cho phép của quản lý.|Nêu điều kiện và theo sau là mệnh đề: as long as = miễn là.|as well as nối hai thứ ngang hàng; in order to + động từ; due to + danh từ.
+Từ vựng|Because of unexpected demand, the store has ___ out of the popular headphones.|run|gone|come|taken|Vì nhu cầu tăng bất ngờ, cửa hàng đã hết loại tai nghe được ưa chuộng.|run out of = hết sạch.|go out, come out, take out không đi với of theo nghĩa hết hàng.
+Đại từ|Anyone ___ would like to join the volunteer team should sign up by Tuesday.|who|which|whose|whom|Ai muốn tham gia nhóm tình nguyện nên đăng ký trước thứ Ba.|Thay cho người (anyone) và làm chủ ngữ của would like: who.|which chỉ vật; whose cần danh từ theo sau; whom làm tân ngữ.
+Thì và thể|If the weather ___ tomorrow, the outdoor concert will be moved to the auditorium.|worsens|will worsen|worsened|worsening|Nếu mai thời tiết xấu đi, buổi hòa nhạc ngoài trời sẽ dời vào hội trường.|Câu điều kiện loại 1: mệnh đề if dùng hiện tại đơn.|will không đứng trong mệnh đề if này; worsened là loại 2; worsening không phải động từ chính.
+Từ loại|The board gave its final ___ to the merger on Wednesday.|approval|approve|approving|approved|Hội đồng quản trị đã chấp thuận lần cuối việc sáp nhập hôm thứ Tư.|Sau tính từ final cần danh từ: approval.|approve là động từ; approved là tính từ hoặc quá khứ; approving không làm tân ngữ ở đây.
+Giới từ|All applications must be received ___ 5 P.M. on March 31.|by|until|since|within|Mọi đơn phải nhận được trước 5 giờ chiều ngày 31 tháng 3.|by + mốc là hạn chót.|until là kéo dài tới lúc đó; since đi với hoàn thành; within + khoảng thời gian.
+Từ vựng|The train company offers a ___ of ten percent to passengers over sixty.|discount|budget|payment|charge|Công ty tàu giảm mười phần trăm cho hành khách trên sáu mươi tuổi.|offer a discount of + phần trăm: giảm giá.|budget là ngân sách; payment là khoản thanh toán; charge là phí.
+Từ loại|Sales have risen ___ since the company launched its online store.|steadily|steady|steadiness|steadied|Doanh số tăng đều kể từ khi công ty mở cửa hàng trực tuyến.|Bổ nghĩa cho động từ have risen cần trạng từ: steadily.|steady là tính từ; steadiness là danh từ; steadied là động từ.
+Từ nối|The factory will be closed on Monday ___ the electrical system can be inspected.|so that|even if|as if|whereas|Nhà máy sẽ đóng cửa thứ Hai để hệ thống điện được kiểm tra.|Chỉ mục đích, theo sau là mệnh đề có can: so that = để mà.|even if = dù cho; as if = như thể; whereas = trong khi, để đối lập.
+Từ vựng|Ms. Greene will ___ as interim director until a permanent one is found.|serve|help|employ|perform|Cô Greene sẽ giữ vai trò giám đốc tạm thời đến khi tìm được người chính thức.|serve as + chức vụ: đảm nhiệm vai trò.|employ là thuê; perform cần tân ngữ hoặc nghĩa là biểu diễn; help as không đúng cụm.
+Từ loại|Before signing, make sure that you have read the terms and ___ of the agreement.|conditions|conditional|conditionally|conditioned|Trước khi ký, hãy chắc rằng bạn đã đọc các điều khoản và điều kiện của hợp đồng.|Song song với danh từ terms: terms and conditions là cụm cố định.|conditional là tính từ; conditionally là trạng từ; conditioned là quá khứ phân từ.
+Thì và thể|The paintings ___ by local artists will be sold to raise money for the school.|donated|donating|donate|donates|Những bức tranh do họa sĩ địa phương tặng sẽ được bán để gây quỹ cho trường.|Rút gọn mệnh đề bị động: which were donated thành donated. Có by là dấu hiệu bị động.|donating là chủ động; donate, donates tạo thêm một động từ chính, câu đã có will be sold.
+Từ vựng|Our technicians are trained to respond ___ to customer emergencies.|immediately|recently|previously|formerly|Kỹ thuật viên của chúng tôi được đào tạo để phản ứng ngay với sự cố khẩn cấp của khách.|respond immediately: phản ứng ngay lập tức.|recently là gần đây; previously và formerly là trước đây, đều không hợp với việc xử lý khẩn cấp.
+Đại từ|The two companies signed an agreement to share ___ research facilities.|their|its|them|theirs|Hai công ty ký thỏa thuận dùng chung cơ sở nghiên cứu của họ.|Trước danh từ facilities cần tính từ sở hữu; chủ ngữ số nhiều: their.|its là số ít; them là tân ngữ; theirs không đứng trước danh từ.
+So sánh|Of all the candidates, Mr. Bae has the ___ knowledge of the local market.|most extensive|more extensive|extensively|extensive as|Trong tất cả ứng viên, anh Bae hiểu thị trường địa phương sâu rộng nhất.|Of all + the: so sánh nhất: the most extensive.|more extensive cần than; extensively là trạng từ; extensive as sai cấu trúc.
+Giới từ|The seminar is free for members, but nonmembers must register ___ advance.|in|on|for|by|Hội thảo miễn phí cho hội viên, người ngoài phải đăng ký trước.|Cụm cố định in advance = trước.|on, for, by không đi với advance theo nghĩa này.
+Từ vựng|The city plans to ___ the old theater to its original condition.|restore|remind|resign|resemble|Thành phố dự định phục hồi nhà hát cũ về nguyên trạng.|restore something to its original condition: phục hồi về nguyên trạng.|remind là nhắc nhở; resign là từ chức; resemble là giống với.
+Từ nối|Neither the manager ___ the assistant was available to answer questions.|nor|or|and|but|Cả quản lý lẫn trợ lý đều không rảnh để trả lời câu hỏi.|Cặp cố định neither ... nor.|or đi với either; and đi với both; but đi với not only.
+# Part 6: @6 loại | tên ; K: V là phần đầu thư ; (1) là chỗ trống ; ? đúng|sai|sai|sai|vì sao đúng|vì sao loại
+@6 Thông báo | Sửa bãi đậu xe
+: To|All Employees
+: From|Facilities Office
+: Subject|Parking area repairs
+Work on the north parking area will begin on Monday, June 8. The area (1) for about ten days while the surface is replaced.|Việc sửa bãi đậu xe phía bắc sẽ bắt đầu vào thứ Hai, ngày 8 tháng 6. Khu này sẽ đóng cửa khoảng mười ngày để thay mặt nền.
+During this time, employees should use the public garage on Pine Street. (2). Simply keep your receipts and hand them to the accounting office at the end of the month.|Trong thời gian này, nhân viên nên dùng nhà để xe công cộng ở đường Pine. Công ty sẽ hoàn lại phí đậu xe cho bạn. Chỉ cần giữ biên lai và nộp cho phòng kế toán vào cuối tháng.
+We know that this will be (3) for some of you. If you have difficulty walking from the garage, please let us know so that we can make other (4).|Chúng tôi biết việc này sẽ bất tiện cho một số bạn. Nếu bạn khó đi bộ từ nhà để xe, xin cho chúng tôi biết để sắp xếp cách khác.
+? will be closed|was closed|has closed|closing|Lịch bắt đầu ngày 8 tháng 6, việc chưa xảy ra và khu vực bị đóng: will be closed.|was closed là quá khứ; has closed là chủ động đã xong; closing không làm động từ chính.
+? The company will pay you back for any parking fees|The garage was built last year|Bicycles are also very popular|The office opens at eight in the morning|Câu sau bảo giữ biên lai nộp kế toán, nên câu này phải nói về việc hoàn tiền.|Ba câu còn lại không liên quan tới biên lai.
+? inconvenient|inconvenience|inconveniently|convenience|Sau be cần tính từ, nghĩa là bất tiện: inconvenient.|inconvenience, convenience là danh từ; inconveniently là trạng từ.
+? arrangements|agreements|estimates|purchases|make arrangements = sắp xếp.|agreements là thỏa thuận; estimates là ước tính; purchases là việc mua, không hợp nghĩa.
+@6 Thư | Hồ sơ xin việc
+: To|Nadia Rahman
+: From|Greenfield Publishing
+: Subject|Your application
+Dear Ms. Rahman,|Kính gửi cô Rahman,
+Thank you for your interest in the position of assistant editor. We were impressed (1) your writing samples, and we would like to invite you to an interview.|Cảm ơn cô đã quan tâm vị trí trợ lý biên tập. Chúng tôi ấn tượng với các bài viết mẫu của cô và muốn mời cô tới phỏng vấn.
+The interview will take about one hour. (2), you will be asked to complete a short editing test. No preparation is necessary.|Buổi phỏng vấn kéo dài khoảng một giờ. Sau đó cô sẽ làm một bài kiểm tra biên tập ngắn. Không cần chuẩn bị gì.
+Please choose a time (3) the link below. (4). We look forward to meeting you.|Vui lòng chọn giờ qua đường dẫn bên dưới. Nếu không giờ nào phù hợp, hãy gọi văn phòng chúng tôi. Rất mong được gặp cô.
+? by|of|to|from|be impressed by hoặc with = ấn tượng với.|of, to, from không đi với impressed.
+? Afterward|Otherwise|For instance|In contrast|Sau buổi phỏng vấn mới làm bài kiểm tra: Afterward = sau đó.|Otherwise = nếu không; For instance = ví dụ; In contrast = ngược lại.
+? using|uses|used|to be used|Rút gọn cùng chủ ngữ: chọn giờ bằng cách dùng đường dẫn: using.|uses, used là động từ chia thì; to be used là bị động.
+? If none of the times suit you, please call our office|The position has already been filled|Your test results were excellent|We publish more than fifty books a year|Câu trước bảo chọn giờ, câu này nói phải làm gì nếu không giờ nào hợp.|Vị trí chưa có người nên mới mời phỏng vấn; bài kiểm tra chưa làm; câu cuối lạc chủ đề.
+@6 Bài báo | Tuyến xe đạp ven sông
+HILLVIEW (May 3) - The city has completed a new bicycle path along the Weston River. The path, (1) runs for eleven kilometers, connects the old harbor with Hillview University.|HILLVIEW (3 tháng 5) - Thành phố đã hoàn thành tuyến đường xe đạp mới dọc sông Weston. Tuyến đường dài mười một cây số, nối bến cảng cũ với Đại học Hillview.
+Mayor Ruth Collins said that the project (2) less than expected because much of the work was done by local volunteers. (3).|Thị trưởng Ruth Collins cho biết dự án tốn ít hơn dự kiến vì phần lớn công việc do tình nguyện viên địa phương làm. Họ đã trồng hơn sáu trăm cây dọc tuyến đường.
+The path is open every day from sunrise to sunset. Riders are (4) to wear helmets at all times.|Tuyến đường mở hằng ngày từ lúc mặt trời mọc đến khi lặn. Người đi xe được yêu cầu luôn đội mũ bảo hiểm.
+? which|that|where|it|Mệnh đề quan hệ có dấu phẩy, thay cho the path: which.|that không dùng sau dấu phẩy; where chỉ nơi chốn và không làm chủ ngữ; it tạo thêm câu mới.
+? cost|costs|costing|will cost|Tuyến đường đã hoàn thành nên dùng quá khứ: cost (V2 giống nguyên mẫu).|costs là hiện tại; will cost là tương lai; costing không làm động từ chính.
+? They planted more than six hundred trees along the route|The river is known for its fish|The university will close next summer|Tickets can be purchased online|They chỉ local volunteers ở câu trước.|Ba câu còn lại không nối với tình nguyện viên hay công việc họ làm.
+? required|requirement|requiring|requires|be required to = được yêu cầu phải.|requirement là danh từ; requiring là chủ động; requires không đứng sau are.
+@6 Quảng cáo | Lớp học làm gốm
+Clay Corner is offering evening pottery classes for beginners. Each class is limited to eight students, so everyone receives (1) attention from the instructor.|Clay Corner mở lớp gốm buổi tối cho người mới. Mỗi lớp giới hạn tám học viên nên ai cũng được thầy hướng dẫn riêng.
+All materials are included in the (2). You will take home at least three finished pieces by the end of the course.|Mọi vật liệu đã gồm trong học phí. Cuối khóa bạn sẽ mang về ít nhất ba món đã hoàn thành.
+(3). In the past, our classes have filled up within a week. To reserve a place, call us or stop by the studio (4) our regular business hours.|Hãy đăng ký sớm. Trước đây lớp của chúng tôi thường kín trong một tuần. Để giữ chỗ, xin gọi điện hoặc ghé xưởng trong giờ làm việc.
+? individual|individually|individuals|individuality|Trước danh từ attention cần tính từ: individual attention = kèm riêng.|individually là trạng từ; individuals là danh từ số nhiều; individuality là cá tính.
+? fee|fine|fare|wage|Tiền trả cho khóa học: fee.|fine là tiền phạt; fare là tiền vé xe; wage là tiền công.
+? We recommend signing up early|The instructor has retired|Our studio sells used furniture|Classes are canceled this month|Câu sau nói lớp kín trong một tuần, nên câu này khuyên đăng ký sớm.|Lớp đang tuyển nên không thể hủy; hai câu còn lại lạc chủ đề.
+? during|while|when|as|Trước cụm danh từ our regular business hours cần giới từ: during.|while, when, as theo sau là mệnh đề.
+# Part 7: @7 loại | tên ; == tiêu đề từng văn bản ; + là bảng ; ? câu hỏi|đúng|sai|sai|sai|giải thích
+@7 Tin nhắn | Trễ chuyến bay
+== Text message
+: From|Karen Liu
+: To|Omar Haddad
+: Time|Tuesday, 6:12 A.M.
+Hi Omar. My flight out of Osaka is delayed because of fog, so I won't land until 1:40 this afternoon. Could you start the client meeting without me at 2? The slides are in our shared folder. I'll go straight to the office and should be there for the last half hour.|Chào Omar. Chuyến bay của tôi từ Osaka bị trễ vì sương mù, nên tới 1 giờ 40 chiều nay tôi mới hạ cánh. Anh bắt đầu cuộc họp với khách lúc 2 giờ mà không có tôi được không? Slide ở trong thư mục chung. Tôi sẽ tới thẳng văn phòng và chắc kịp nửa tiếng cuối.
+? Why did Ms. Liu send the message?|To ask a colleague to begin a meeting|To request a new set of slides|To cancel a client visit|To book a different flight|Could you start the client meeting without me: nhờ đồng nghiệp bắt đầu trước.
+? What is suggested about Ms. Liu?|She expects to attend part of the meeting|She lives in Osaka|She has never met the clients|She will work from home|Should be there for the last half hour: dự được phần cuối cuộc họp.
+@7 Quảng cáo | Cho thuê phòng
+== Room for Rent
+Bright furnished room in a quiet house, ten minutes on foot from Marlow Station. $540 a month, including water, electricity, and Internet. Shared kitchen and garden. No pets, please.|Phòng sáng, có sẵn đồ đạc, trong nhà yên tĩnh, cách ga Marlow mười phút đi bộ. 540 đô một tháng, gồm nước, điện và Internet. Bếp và vườn dùng chung. Vui lòng không nuôi thú.
+The room is available from September 1. The owner is looking for a tenant who can stay for at least one year. Viewings are on weekends only. Call Mrs. Doyle at 555-0177.|Phòng trống từ ngày 1 tháng 9. Chủ nhà tìm người thuê ở ít nhất một năm. Chỉ cho xem phòng vào cuối tuần. Gọi bà Doyle theo số 555-0177.
+? What is included in the monthly rent?|Utilities|Parking|Cleaning|Meals|Water, electricity, and Internet: gọi chung là utilities.
+? What is indicated about the room?|It can be seen on Saturdays|It has a private kitchen|It is available for the summer only|It is next to a train station|Viewings are on weekends only: thứ Bảy xem được. Bếp dùng chung; ga cách mười phút đi bộ, không sát bên.
+@7 Hóa đơn | Đơn hàng văn phòng phẩm
+== Barton Office Supply - Order Confirmation
+: Order number|48213
+: Customer|Lydia Moss, Hartwell Law
+: Order date|October 2
+: Delivery|October 4, before noon
++ Item|Quantity|Price
++ Copy paper (box)|6|$168.00
++ Desk lamp|2|$59.00
++ Ink cartridge, black|4|$96.00
++ File folders (pack of 50)|3|$27.00
++ Total||$350.00
+Orders over $300 are delivered free of charge. Because this is your tenth order with us, a wireless mouse has been added as a gift. Desk lamps may be returned within 30 days if the box has not been opened.|Đơn trên 300 đô được giao miễn phí. Vì đây là đơn thứ mười của quý khách, chúng tôi tặng kèm một con chuột không dây. Đèn bàn được trả lại trong 30 ngày nếu chưa mở hộp.
+? What is indicated about Hartwell Law?|It has ordered from Barton Office Supply before|It paid an extra delivery fee|It is moving to a new office|It returned a desk lamp|Your tenth order with us: đã đặt chín lần trước đó. Đơn trên 300 đô nên giao miễn phí.
+? What will Ms. Moss receive for free?|A computer accessory|A desk lamp|A box of paper|A pack of folders|A wireless mouse: chuột là phụ kiện máy tính.
+@7 Trò chuyện nhóm | Chuẩn bị quay phim
+== Online chat discussion
+Gina Ferro (9:15 A.M.): Good morning. Is everything ready for the video shoot at the bakery tomorrow?|Gina Ferro (9:15): Chào buổi sáng. Mọi thứ sẵn sàng cho buổi quay ở tiệm bánh ngày mai chưa?
+Wes Tran (9:17 A.M.): Cameras are packed. But the forecast says rain, and we planned to film the front of the shop first.|Wes Tran (9:17): Máy quay đóng gói rồi. Nhưng dự báo có mưa, mà mình định quay mặt tiền tiệm trước.
+Gina Ferro (9:18 A.M.): Let's switch the order, then. We can do the kitchen scenes in the morning.|Gina Ferro (9:18): Vậy đổi thứ tự đi. Mình quay cảnh trong bếp vào buổi sáng.
+Holly Beck (9:20 A.M.): That could be a problem. The bakers are busiest before ten. The owner asked us to stay out of their way.|Holly Beck (9:20): Vậy có thể có vấn đề. Thợ bánh bận nhất trước mười giờ. Chủ tiệm nhờ mình đừng cản đường họ.
+Gina Ferro (9:22 A.M.): Good point. We'll start with the customer interviews at the tables and move to the kitchen at ten thirty.|Gina Ferro (9:22): Đúng đó. Mình bắt đầu bằng phỏng vấn khách ở bàn, mười rưỡi chuyển vào bếp.
+Wes Tran (9:23 A.M.): Works for me. I'll bring an extra light for the dining area.|Wes Tran (9:23): Được đó. Tôi sẽ mang thêm đèn cho khu bàn ăn.
+? Why is Mr. Tran concerned?|The weather may be bad|A camera is broken|The shop will be closed|A light is missing|The forecast says rain mà cảnh đầu lại quay ngoài trời.
+? At 9:22 A.M., what does Ms. Ferro mean when she writes, "Good point"?|She agrees that the kitchen should not be used early|She likes the bakery's location|She thinks the rain will stop|She wants to end the discussion|Ngay trước đó Holly nói thợ bánh bận trước mười giờ. Gina đồng ý và dời cảnh bếp tới 10:30.
+? What will the team most likely film first?|Conversations with customers|The front of the shop|The bakers at work|The delivery of bread|We'll start with the customer interviews at the tables.
+@7 Thông báo | Thư viện đổi giờ
+== Notice to Library Visitors
+Beginning July 1, the Eastgate Public Library will open one hour earlier on weekdays, at 8:00 A.M. - [1] -. We made this decision after more than four hundred visitors answered our spring survey.|Từ ngày 1 tháng 7, Thư viện Eastgate sẽ mở sớm hơn một giờ vào ngày thường, lúc 8 giờ sáng. - [1] -. Chúng tôi quyết định vậy sau khi hơn bốn trăm khách trả lời khảo sát mùa xuân.
+Many of you said that you would like to stop by before work. - [2] -. The self-service machines near the entrance will also be turned on at 8:00, so you can borrow and return books without waiting in line.|Nhiều người nói muốn ghé trước giờ làm. - [2] -. Máy tự phục vụ gần lối vào cũng bật lúc 8 giờ, nên quý vị mượn trả sách mà không cần xếp hàng.
+On the second floor, the reading room is being repainted. - [3] -. During this work, newspapers and magazines can be found next to the children's area.|Ở tầng hai, phòng đọc đang được sơn lại. - [3] -. Trong lúc đó, báo và tạp chí được đặt cạnh khu thiếu nhi.
+We thank you for your patience and look forward to seeing you soon. - [4] -.|Cảm ơn sự kiên nhẫn của quý vị và mong sớm gặp lại. - [4] -.
+? What is the purpose of the notice?|To announce new opening hours|To introduce a new librarian|To ask visitors to take a survey|To advertise a book sale|Beginning July 1, will open one hour earlier: báo giờ mở cửa mới. Khảo sát đã làm xong.
+? What is mentioned about the magazines?|They have been moved temporarily|They can no longer be borrowed|They are sold at the entrance|They were chosen by visitors|During this work, can be found next to the children's area: chuyển chỗ tạm thời.
+? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "It should be ready again by the middle of August."|[3]|[1]|[2]|[4]|It là the reading room đang sơn lại, nên câu này đứng ngay sau câu nói về phòng đọc: [3].
+@7 Email | Phản hồi của khách trọ
+== E-mail
+: To|Guest Services, Alder Inn
+: From|Thomas Reiner
+: Date|February 18
+: Subject|Recent stay
+To the manager,|Kính gửi quản lý,
+My wife and I stayed at the Alder Inn from February 12 to 15. We have been coming to your inn every winter for eight years, and as usual, the breakfast was wonderful and the staff could not have been kinder.|Vợ chồng tôi ở Alder Inn từ ngày 12 đến 15 tháng 2. Tám năm nay mùa đông nào chúng tôi cũng tới, và như mọi khi, bữa sáng tuyệt vời, nhân viên vô cùng tử tế.
+However, our room this year was above the new fitness center. The machines could be heard from five in the morning, and we did not sleep well. When I mentioned this to Mr. Boyd at the front desk, he immediately moved us to a room on the garden side, which was perfect.|Tuy nhiên, phòng năm nay nằm trên phòng tập mới. Tiếng máy vọng lên từ năm giờ sáng nên chúng tôi ngủ không ngon. Khi tôi nói với anh Boyd ở quầy lễ tân, anh lập tức chuyển chúng tôi sang phòng phía vườn, rất vừa ý.
+I am writing mainly so that Mr. Boyd's quick thinking does not go unnoticed. I would also suggest opening the fitness center a little later in the day.|Tôi viết thư chủ yếu để sự nhanh trí của anh Boyd được ghi nhận. Tôi cũng xin góp ý nên mở phòng tập muộn hơn một chút.
+Sincerely, Thomas Reiner|Trân trọng, Thomas Reiner
+? What is the main purpose of the e-mail?|To praise an employee|To request a refund|To reserve a room|To complain about a meal|I am writing mainly so that Mr. Boyd's quick thinking does not go unnoticed: khen nhân viên. Chữ mainly chỉ đúng mục đích chính.
+? What is suggested about Mr. Reiner?|He is a regular guest at the inn|He works in a fitness center|He traveled alone|He stayed for a week|Every winter for eight years: khách quen. Ở từ 12 đến 15 nên không phải một tuần.
+? What problem did Mr. Reiner experience?|Noise from below his room|A delay at check-in|A broken heater|An error on his bill|Phòng ở trên phòng tập, tiếng máy nghe từ năm giờ sáng: tiếng ồn từ bên dưới.
+@7 Bài báo | Hãng giày mở xưởng
+== Lindgren Shoes Returns to Its Roots
+KARLSUND (March 9) - Lindgren Shoes, known for its waterproof walking boots, will open a workshop in the center of Karlsund this June. The company was founded in the town in 1952 but moved its production abroad about twenty years ago.|KARLSUND (9 tháng 3) - Lindgren Shoes, nổi tiếng với giày đi bộ chống nước, sẽ mở một xưởng ở trung tâm Karlsund vào tháng 6 này. Công ty được lập ở thị trấn năm 1952 nhưng đã chuyển sản xuất ra nước ngoài khoảng hai mươi năm trước.
+The workshop will not make new shoes. Instead, a team of twelve will repair old ones. Customers can bring in boots of any age, or send them by mail, and get them back within ten days.|Xưởng sẽ không làm giày mới. Thay vào đó, một nhóm mười hai người sẽ sửa giày cũ. Khách có thể mang giày bất kể bao nhiêu tuổi tới, hoặc gửi qua bưu điện, và nhận lại trong mười ngày.
+"People told us that they loved their boots too much to throw them away," said chief executive Maja Lindgren, whose grandfather started the business. "Repairing a pair costs about a third of the price of a new one, and it is much better for the planet."|"Mọi người nói họ yêu đôi giày của mình tới mức không nỡ vứt," giám đốc điều hành Maja Lindgren, cháu của người sáng lập, cho biết. "Sửa một đôi tốn khoảng một phần ba giá đôi mới, và tốt hơn nhiều cho hành tinh."
+If the idea proves popular, the company hopes to open similar workshops in three other cities next year.|Nếu ý tưởng được ưa chuộng, công ty hy vọng năm sau mở xưởng tương tự ở ba thành phố khác.
+? What will the new workshop do?|Fix used footwear|Produce walking boots|Train shoe designers|Sell shoes from abroad|Will not make new shoes. Instead, repair old ones: sửa giày cũ.
+? What is indicated about Maja Lindgren?|She is related to the company's founder|She moved the factory abroad|She was born in 1952|She will manage the workshop|Whose grandfather started the business: cháu của người sáng lập.
+? What does the article say may happen next year?|More workshops may be opened|Prices may be lowered|A new kind of boot may be sold|The head office may move|Hopes to open similar workshops in three other cities next year.
+@7 Trang web | Chương trình đổi pin
+== Volta Bikes: Battery Exchange Program
+Is the battery on your electric bicycle getting weaker? With our exchange program, you can trade it for a new one and pay only half the regular price.|Pin xe đạp điện của bạn yếu dần? Với chương trình đổi pin, bạn đổi lấy pin mới và chỉ trả nửa giá thường.
+The program is open to anyone who bought a Volta bicycle at least three years ago. You do not need the original receipt. Our staff can find your purchase date from the number on the frame.|Chương trình dành cho ai mua xe Volta từ ít nhất ba năm trước. Bạn không cần hóa đơn gốc. Nhân viên tra được ngày mua từ số trên khung xe.
+To take part, bring your bicycle to any Volta shop. The exchange takes about fifteen minutes, and we will also check your brakes for free. Old batteries are sent to a recycling center in Dalton, where most of the materials are used again.|Để tham gia, mang xe tới bất kỳ cửa hàng Volta nào. Đổi pin mất khoảng mười lăm phút, chúng tôi còn kiểm tra phanh miễn phí. Pin cũ được chuyển tới trung tâm tái chế ở Dalton, nơi phần lớn vật liệu được dùng lại.
+Please note that batteries that have been opened or repaired by other companies cannot be accepted.|Xin lưu ý không nhận pin đã bị mở hoặc do nơi khác sửa.
+? Who can take part in the program?|People who have owned a Volta bicycle for several years|People who buy a new bicycle this month|People who still have their receipt|People who live near Dalton|Bought at least three years ago. Hóa đơn không cần; Dalton là nơi tái chế.
+? What will staff members do for free?|Inspect the brakes|Clean the bicycle|Paint the frame|Deliver the battery|We will also check your brakes for free: check được nói lại là inspect.
+? What batteries will NOT be accepted?|Those repaired by another company|Those older than three years|Those without a receipt|Those that are weak|Opened or repaired by other companies cannot be accepted. Câu NOT: tìm chỗ có cannot.
+@7 Thư | Mời hợp tác vườn cộng đồng
+== Letter
+: From|Beatriz Molina, Oakridge Community Garden
+: To|Mr. Alan Pryce, Pryce Hardware
+Dear Mr. Pryce,|Kính gửi ông Pryce,
+Five years ago, a group of neighbors turned an empty lot on Third Avenue into a garden. Today, sixty families grow vegetables there, and any extra food goes to the Oakridge soup kitchen. - [1] -.|Năm năm trước, một nhóm hàng xóm biến khu đất trống trên Đại lộ 3 thành khu vườn. Nay sáu mươi gia đình trồng rau ở đó, phần dư được gửi tới bếp ăn từ thiện Oakridge. - [1] -.
+This spring we plan to add a greenhouse so that we can grow food all year. - [2] -. The local high school has offered to build it as a class project, but we still need wood, glass panels, and tools. - [3] -.|Mùa xuân này chúng tôi định dựng thêm nhà kính để trồng quanh năm. - [2] -. Trường trung học địa phương đã nhận dựng nó như một bài tập của lớp, nhưng chúng tôi vẫn cần gỗ, tấm kính và dụng cụ. - [3] -.
+We wondered whether your store would be willing to supply some of these materials at a reduced price. In return, we would be glad to place your company's name on a sign at the garden entrance. - [4] -.|Chúng tôi mong cửa hàng ông có thể cung cấp một phần vật liệu với giá giảm. Đổi lại, chúng tôi xin đặt tên công ty ông trên bảng ở lối vào vườn. - [4] -.
+I have enclosed a list of what we need. I will stop by your store next Tuesday to answer any questions.|Tôi gửi kèm danh sách những thứ cần. Thứ Ba tới tôi sẽ ghé cửa hàng để trả lời mọi thắc mắc.
+Sincerely, Beatriz Molina|Trân trọng, Beatriz Molina
+? Why did Ms. Molina write the letter?|To ask for support from a business|To invite Mr. Pryce to a school|To apply for a job at a store|To complain about an empty lot|Willing to supply some materials at a reduced price: xin hỗ trợ.
+? What happens to extra vegetables from the garden?|They are given to a charity|They are sold to neighbors|They are used by the high school|They are sent to a hardware store|Any extra food goes to the soup kitchen: bếp ăn từ thiện.
+? What did Ms. Molina send with the letter?|A list of materials|A drawing of a sign|A photograph of a greenhouse|A bag of vegetables|I have enclosed a list of what we need.
+? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "At the moment, nothing can be planted between November and March."|[2]|[1]|[3]|[4]|Câu này giải thích vì sao cần nhà kính để trồng quanh năm, nên đứng sau câu nói về nhà kính: [2].
+@7 Bài báo | Nghề phục hồi đồng hồ
+== Keeping Time: A Visit with Clock Restorer Ines Duarte
+Ines Duarte's workshop is never silent. More than ninety clocks tick on its walls, and she can tell from the sound alone when one of them is running slow.|Xưởng của Ines Duarte không bao giờ im lặng. Hơn chín mươi chiếc đồng hồ kêu tích tắc trên tường, và chỉ nghe tiếng cô đã biết chiếc nào chạy chậm.
+Ms. Duarte did not plan to become a clock restorer. She studied mechanical engineering and spent six years designing parts for elevators. Then her aunt asked her to look at an old kitchen clock that three repair shops had refused to touch. "It took me five weekends," she recalls. "When it finally struck noon, my aunt cried. I handed in my resignation a month later."|Cô Duarte không định làm nghề phục hồi đồng hồ. Cô học kỹ thuật cơ khí và mất sáu năm thiết kế bộ phận thang máy. Rồi dì cô nhờ xem chiếc đồng hồ bếp cũ mà ba tiệm sửa đã từ chối. "Tôi mất năm ngày cuối tuần," cô nhớ lại. "Khi nó điểm mười hai giờ trưa, dì tôi khóc. Một tháng sau tôi nộp đơn nghỉ việc."
+Today, she receives clocks from museums as well as from families. Because many of the parts are no longer made, she produces them herself on a small machine in the back room. A single wheel can take a full day.|Nay cô nhận đồng hồ từ cả bảo tàng lẫn các gia đình. Vì nhiều bộ phận không còn sản xuất, cô tự làm bằng chiếc máy nhỏ ở phòng sau. Một bánh răng có khi mất cả ngày.
+Her advice to owners is simple: wind your clock on the same day each week, and keep it away from direct sunlight. "And please," she adds, "do not try to oil it yourself. Half of my work is undoing somebody's good intentions."|Lời khuyên của cô rất đơn giản: lên dây vào cùng một ngày mỗi tuần và tránh nắng trực tiếp. "Và làm ơn," cô nói thêm, "đừng tự tra dầu. Một nửa công việc của tôi là sửa lại hậu quả của lòng tốt."
+Starting this fall, Ms. Duarte will teach a ten-week evening course at the Tavira Technical College. It is already full, but a second course is planned for January.|Từ mùa thu này, cô Duarte sẽ dạy khóa buổi tối mười tuần ở trường Cao đẳng Kỹ thuật Tavira. Khóa đã kín chỗ, nhưng khóa thứ hai dự kiến mở vào tháng Giêng.
+? What is the article mainly about?|A person's unusual career|The history of a museum|How clocks are advertised|A new engineering company|Cả bài kể về nghề của cô Duarte và con đường tới nghề đó.
+? What caused Ms. Duarte to change jobs?|Repairing a relative's clock|Losing her position|Moving to another city|Winning a competition|Sửa chiếc đồng hồ của dì, rồi một tháng sau nộp đơn nghỉ.
+? What does Ms. Duarte do when a part cannot be bought?|She makes it herself|She orders it from a museum|She returns the clock|She uses a part from an elevator|Many of the parts are no longer made, she produces them herself.
+? What does Ms. Duarte suggest when she says, "Half of my work is undoing somebody's good intentions"?|Owners often damage clocks by trying to help|Customers rarely pay on time|She prefers to work alone|Her students make many mistakes|Nói ngay sau lời khuyên đừng tự tra dầu: người ta có ý tốt nhưng làm hỏng thêm.
+@7 Bài đọc đôi | Lịch lớp học và email
+== Harbor Cooking School: June Classes
++ Class|Date|Time|Teacher
++ Bread for Beginners|June 6|9:00 A.M.|P. Novak
++ Fresh Pasta|June 13|2:00 P.M.|L. Conti
++ Vietnamese Street Food|June 20|10:00 A.M.|H. Tran
++ Summer Desserts|June 27|3:00 P.M.|P. Novak
+Each class lasts three hours and costs $65. Classes are held at our school on Dock Street. Groups of five or more receive a 20 percent discount. Changes can be made up to seven days before a class.|Mỗi lớp kéo dài ba giờ, giá 65 đô. Lớp học tại trường trên đường Dock. Nhóm từ năm người được giảm 20 phần trăm. Có thể thay đổi chậm nhất bảy ngày trước buổi học.
+== E-mail
+: To|Harbor Cooking School
+: From|Rosa Whitman
+: Date|June 3
+: Subject|Group booking
+Hello,|Xin chào,
+Last week I reserved six places in your morning class on June 20 for my colleagues and me. We are really looking forward to it, especially since our company is about to open an office in Hanoi.|Tuần trước tôi đặt sáu chỗ ở lớp buổi sáng ngày 20 tháng 6 cho tôi và đồng nghiệp. Chúng tôi rất mong chờ, nhất là khi công ty sắp mở văn phòng ở Hà Nội.
+I have two requests. First, one of us cannot eat peanuts. Could Mr. Tran suggest something to use in their place? Second, two more people have asked to come along. Is there still room for them?|Tôi có hai yêu cầu. Thứ nhất, một người trong nhóm không ăn được đậu phộng. Thầy Tran có thể gợi ý món thay thế không? Thứ hai, có thêm hai người muốn đi cùng. Còn chỗ cho họ không?
+Thank you, Rosa Whitman|Cảm ơn, Rosa Whitman
+? What is indicated about Harbor Cooking School?|All of its classes are the same length|It offers classes every day|It has several locations|It sells kitchen equipment|Each class lasts three hours: lớp nào cũng ba giờ.
+? What class did Ms. Whitman reserve?|Vietnamese Street Food|Bread for Beginners|Fresh Pasta|Summer Desserts|Morning class on June 20, đối chiếu bảng là Vietnamese Street Food.
+? What is most likely true about Ms. Whitman's group?|It will pay a lower price per person|It has taken a class before|It will visit Hanoi in June|It must change its booking date|Sáu người, từ năm người trở lên được giảm 20 phần trăm. Phải ghép hai văn bản mới ra.
+? Why does Ms. Whitman mention peanuts?|A group member cannot eat them|She wants to buy some|They are out of season|They were served at her office|One of us cannot eat peanuts.
+? In the e-mail, the word "room" in paragraph 2 is closest in meaning to|space|kitchen|time|chance|Is there still room for them: còn chỗ cho họ không, room = space, không phải căn phòng.
+@7 Bài đọc đôi | Tin tuyển dụng và thư xin việc
+== Job Opening: Store Manager
+Fern & Co., a family-owned garden center in Brookdale, is looking for a store manager. The manager will supervise a team of fifteen, plan weekly schedules, and work with our plant suppliers.|Fern & Co., trung tâm cây cảnh gia đình ở Brookdale, cần tuyển quản lý cửa hàng. Người quản lý sẽ giám sát mười lăm nhân viên, xếp lịch hằng tuần và làm việc với nhà cung cấp cây.
+Applicants must have at least three years of experience in a retail store and a valid driver's license. Knowledge of plants is a plus, but we are happy to teach the right person. The position requires working two weekends a month.|Ứng viên cần ít nhất ba năm kinh nghiệm bán lẻ và bằng lái hợp lệ. Biết về cây cối là lợi thế, nhưng chúng tôi sẵn lòng dạy người phù hợp. Công việc cần làm hai cuối tuần mỗi tháng.
+Send your resume and the names of two references to jobs@fernco.example by April 15.|Gửi sơ yếu lý lịch và tên hai người giới thiệu tới jobs@fernco.example trước ngày 15 tháng 4.
+== E-mail
+: To|jobs@fernco.example
+: From|Jonah Weiss
+: Date|April 9
+: Subject|Store manager position
+Dear Hiring Team,|Kính gửi bộ phận tuyển dụng,
+I would like to apply for the position of store manager. For the past five years, I have worked at Dunmore Books, where I started as a cashier and now lead a team of nine.|Tôi muốn ứng tuyển vị trí quản lý cửa hàng. Năm năm qua tôi làm ở Dunmore Books, bắt đầu là thu ngân và nay dẫn dắt nhóm chín người.
+I must admit that I know little about plants beyond my own balcony. However, I learn quickly, and I have experience in negotiating with suppliers and in organizing busy holiday seasons.|Tôi thừa nhận mình biết rất ít về cây ngoài ban công nhà. Nhưng tôi học nhanh và có kinh nghiệm thương lượng với nhà cung cấp, tổ chức mùa lễ bận rộn.
+My resume is attached. One of my references, Ms. Farrow, will be traveling until April 20, so the best way to reach her is by e-mail.|Sơ yếu lý lịch đính kèm. Một trong hai người giới thiệu, cô Farrow, sẽ đi xa tới ngày 20 tháng 4, nên liên lạc qua email là tốt nhất.
+Sincerely, Jonah Weiss|Trân trọng, Jonah Weiss
+? What is a duty of the store manager?|Creating work schedules|Delivering plants|Designing gardens|Writing advertisements|Plan weekly schedules: lập lịch làm việc.
+? What requirement does Mr. Weiss clearly meet?|Experience in retail|Knowledge of plants|Skill in accounting|A university degree|Yêu cầu ba năm bán lẻ, anh có năm năm ở tiệm sách. Anh tự nhận biết ít về cây.
+? What is suggested about Fern & Co.?|It is willing to train new employees|It sells books|It has nine employees|It is closed on weekends|We are happy to teach the right person: sẵn lòng đào tạo. Nhóm chín người là ở tiệm sách.
+? In the e-mail, the word "lead" in paragraph 1 is closest in meaning to|manage|follow|begin|win|Lead a team of nine: dẫn dắt, quản lý nhóm.
+? Why should Ms. Farrow be contacted by e-mail?|She is away on a trip|She has changed jobs|She does not have a telephone|She prefers to write in English|Will be traveling until April 20.
+@7 Bài đọc ba | Tour, đánh giá và thư trả lời
+== Blue Heron Boat Tours
+See Lake Merrin from the water! Choose from three tours, all departing from Pier 2.|Ngắm hồ Merrin từ mặt nước! Chọn một trong ba tour, đều xuất phát từ Bến 2.
++ Tour|Length|Price|Includes
++ Morning Birds|2 hours|$35|Binoculars, coffee
++ Island Lunch|4 hours|$70|Lunch on Heron Island
++ Sunset Sail|90 minutes|$45|Live guitar music
+Tours are canceled only in strong wind. In that case, you may choose another date or receive a full refund.|Tour chỉ hủy khi gió mạnh. Khi đó bạn chọn ngày khác hoặc được hoàn tiền đủ.
+== Customer Review
+: Name|Colette Marsh
+: Date of tour|August 11
+My sister and I booked this tour for her birthday, and it was a day to remember. Our guide, Pete, knew every bird on the lake, and the grilled fish on the island was the best I have ever eaten.|Hai chị em tôi đặt tour này nhân sinh nhật em gái, và đó là một ngày đáng nhớ. Hướng dẫn viên Pete biết mọi loài chim trên hồ, còn món cá nướng trên đảo ngon nhất tôi từng ăn.
+There is one thing I would change. The boat has very little shade, and it was 34 degrees. By the time we returned, both of us were as red as tomatoes. A simple cover over the seats would make a big difference.|Có một điều tôi muốn thay đổi. Thuyền có rất ít bóng râm mà trời 34 độ. Lúc về, cả hai chúng tôi đỏ như cà chua. Chỉ một mái che đơn giản trên ghế sẽ khác hẳn.
+== Reply from Blue Heron Boat Tours
+Dear Ms. Marsh,|Kính gửi cô Marsh,
+Thank you for your kind words. Pete was delighted to read them. You are not the first person to mention the sun, and I am happy to say that a cover will be added to the boat next month. Until then, we will keep a supply of hats on board for our guests.|Cảm ơn những lời tử tế của cô. Pete rất vui khi đọc. Cô không phải người đầu tiên nhắc đến chuyện nắng, và tôi vui mừng báo rằng tháng sau thuyền sẽ có mái che. Từ giờ tới đó, chúng tôi sẽ để sẵn mũ trên thuyền cho khách.
+We would love to welcome you back. If you show this message at our ticket office, you and your sister can enjoy the tour with live music as our guests.|Chúng tôi rất mong được đón cô trở lại. Nếu cô đưa tin nhắn này ở quầy vé, cô và em gái sẽ được mời đi tour có nhạc sống.
+Warm regards, Neil Osei, Owner|Thân ái, Neil Osei, chủ công ty
+? According to the information, what may cause a tour to be canceled?|Windy conditions|Low ticket sales|Heavy rain|A holiday|Canceled only in strong wind. Chữ only loại hết lý do khác.
+? How much did Ms. Marsh most likely pay for her own ticket?|$70|$35|$45|$90|Cô ăn cá nướng trên đảo nên đi tour Island Lunch, giá 70 đô. Ghép văn bản 1 và 2.
+? What does Ms. Marsh suggest?|Adding protection from the sun|Hiring more guides|Serving different food|Shortening the tour|A simple cover over the seats: thêm mái che nắng.
+? What does Mr. Osei say about the boat?|It will be improved soon|It is too small|It has been sold|It was repaired last month|A cover will be added to the boat next month.
+? What tour does Mr. Osei offer Ms. Marsh for free?|Sunset Sail|Morning Birds|Island Lunch|A private tour|The tour with live music, bảng ghi Sunset Sail có live guitar music. Ghép văn bản 1 và 3.
+@7 Bài đọc ba | Hội nghị, vé tàu và tin nhắn
+== Northern Design Forum - Program for Friday, November 7
++ Time|Session|Room
++ 9:00|Opening Talk: Homes for Small Spaces|Main Hall
++ 10:30|Color in Hospitals|Room A
++ 1:00|Furniture from Recycled Plastic|Room B
++ 3:00|Lighting Workshop (registration required)|Room C
++ 4:30|Closing Reception|Garden Lobby
+All sessions will be recorded except the workshop. Recordings will be available to registered guests from November 14.|Mọi phiên đều được ghi hình, trừ buổi thực hành. Bản ghi dành cho khách đã đăng ký từ ngày 14 tháng 11.
+== Train Reservation
+: Passenger|Yusuf Demir
+: Date|Friday, November 7
+: Outbound|Leaves Ashby 7:20 A.M., arrives Northport 9:50 A.M.
+: Return|Leaves Northport 5:45 P.M., arrives Ashby 8:15 P.M.
+: Seat|Car 4, seat 12A (window)
+Tickets may be exchanged once without a fee. Please be on the platform ten minutes before departure.|Vé được đổi một lần không mất phí. Vui lòng có mặt ở sân ga trước giờ tàu chạy mười phút.
+== Text message
+: From|Yusuf Demir
+: To|Anneke Vos
+: Time|Friday, 11:52 A.M.
+Hi Anneke. The session on hospitals just ended, and it was excellent. The speaker used our Lakeview clinic as an example! I took notes for you. I'm having lunch now and will go to the plastic furniture session next. I got the last place in the workshop too, so I'll have to leave right after it to catch my train. Can you still pick me up at the station tonight?|Chào Anneke. Phiên về bệnh viện vừa xong, hay lắm. Diễn giả lấy phòng khám Lakeview của mình làm ví dụ! Tôi đã ghi chép cho cô. Giờ tôi ăn trưa rồi sẽ dự phiên về đồ nội thất nhựa. Tôi cũng giữ được chỗ cuối cùng ở buổi thực hành, nên xong là phải đi ngay cho kịp tàu. Tối nay cô vẫn đón tôi ở ga được chứ?
+? What is indicated about the lighting workshop?|It will not be recorded|It is held in the Main Hall|It costs extra|It takes place in the morning|All sessions will be recorded except the workshop.
+? What session did Mr. Demir miss at least part of?|The opening talk|The session on hospitals|The session on furniture|The workshop|Tàu tới Northport lúc 9:50, phiên mở đầu bắt đầu 9:00. Ghép bảng chương trình và vé tàu.
+? Where was Mr. Demir at 11:00 A.M.?|In Room A|In Room B|In the Garden Lobby|On a train|Phiên về bệnh viện lúc 10:30 ở Room A, anh vừa dự xong lúc 11:52.
+? What is suggested about Mr. Demir and Ms. Vos?|They worked on a clinic project|They will travel home together|They are both speakers|They met at the forum|Our Lakeview clinic: phòng khám của chúng ta, hai người cùng làm dự án đó.
+? What time will Mr. Demir most likely need to be picked up?|At about 8:15 P.M.|At about 5:45 P.M.|At about 4:30 P.M.|At about 9:50 P.M.|Chuyến về tới Ashby lúc 8:15 tối, đó là giờ cần đón ở ga.
+@7 Bài đọc ba | Căn hộ, email và danh sách việc
+== Maple Court Apartments: Moving-In Guide
+Welcome to Maple Court! Please read the following before your moving day.|Chào mừng tới Maple Court! Vui lòng đọc trước ngày chuyển vào.
+The service elevator must be reserved at least three days in advance by calling the office. It can be used for moving between 9 A.M. and 4 P.M., Monday to Saturday. Moving is not permitted on Sundays.|Thang máy chở đồ phải đặt trước ít nhất ba ngày bằng cách gọi văn phòng. Được dùng để chuyển đồ từ 9 giờ sáng đến 4 giờ chiều, thứ Hai đến thứ Bảy. Không được chuyển đồ vào Chủ nhật.
+Residents receive two keys and one parking card. Additional parking cards cost $25 each. Please flatten your boxes and leave them in the recycling room on the ground floor.|Cư dân nhận hai chìa khóa và một thẻ đậu xe. Mỗi thẻ thêm giá 25 đô. Xin gập phẳng thùng và để ở phòng tái chế tầng trệt.
+== E-mail
+: To|office@maplecourt.example
+: From|Dalia Karim
+: Date|Monday, May 11
+: Subject|Apartment 6B
+Hello,|Xin chào,
+I will be moving into apartment 6B this week. I called earlier today and reserved the service elevator for the morning of Thursday, May 14. My movers expect to finish by noon.|Tuần này tôi sẽ chuyển vào căn 6B. Sáng nay tôi đã gọi và đặt thang chở đồ cho sáng thứ Năm, 14 tháng 5. Bên chuyển nhà dự tính xong trước trưa.
+My husband and I each have a car, so we will need a second parking card. Also, when I visited last month, the kitchen window did not close completely. Has it been repaired?|Vợ chồng tôi mỗi người một xe, nên chúng tôi cần thẻ đậu xe thứ hai. Ngoài ra, tháng trước tôi tới xem thì cửa sổ bếp đóng không kín. Đã sửa chưa?
+Thank you, Dalia Karim|Cảm ơn, Dalia Karim
+== Maple Court Maintenance: Tasks for Wednesday, May 13
++ Apartment|Task|Worker
++ 2A|Replace bathroom light|Ruiz
++ 4D|Paint hallway|Osman
++ 6B|Repair window, test heater|Ruiz
++ 7C|Unblock sink|Lam
+Please leave a note for the resident when a task is complete.|Vui lòng để lại giấy báo cho cư dân khi làm xong.
+? What is true about the service elevator?|It must be booked by telephone|It is located next to the office|It can be used on Sundays|It is out of order|Reserved by calling the office: phải gọi điện đặt trước.
+? How much will Ms. Karim most likely pay for parking cards?|$25|$0|$50|$75|Được một thẻ miễn phí, thẻ thêm 25 đô, cô cần thẻ thứ hai. Ghép văn bản 1 và 2.
+? In the guide, the word "permitted" in paragraph 2 is closest in meaning to|allowed|licensed|required|planned|Not permitted on Sundays: không được phép.
+? Who will work in Ms. Karim's kitchen?|Ruiz|Osman|Lam|Ms. Karim's movers|Cửa sổ bếp căn 6B, bảng ghi 6B do Ruiz sửa. Ghép văn bản 2 và 3.
+? What is suggested about the window in apartment 6B?|It will be fixed before Ms. Karim moves in|It was broken by the movers|It will be replaced next month|It is too large|Sửa thứ Tư 13 tháng 5, cô chuyển vào thứ Năm 14 tháng 5.
