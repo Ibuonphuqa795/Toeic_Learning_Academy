@@ -1,5 +1,9 @@
 **Mới trong bản này**
 
+- **Đề thi 5**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có năm đề 200 câu.
+
+**Từ bản 1.6.0**
+
 - **1.260 từ và cụm từ**: thêm 28 chủ đề như sân bay, tài chính, hợp đồng, cụm động từ, động từ đi với danh từ, trạng từ Part 5. Tiến độ cũ giữ nguyên.
 - **Luyện đúng chỗ yếu**: ứng dụng đo 13 kỹ năng, tự ghép một lượt khoảng 10 phút từ phần yếu nhất.
 - **Sửa lỗi**: nghe xong câu 100 không còn nhảy ngược về câu 71.
