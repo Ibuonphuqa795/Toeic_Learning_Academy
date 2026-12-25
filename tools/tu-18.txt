@@ -1,0 +1,224 @@
+# 197|Bắt đầu, tạm dừng, chấm dứt|Starting, pausing and ending
+abandon|v|əˈbændən|əˈbændən|ờ-BEN-đần|bỏ dở, từ bỏ|The city had to abandon the bridge project.|Thành phố phải bỏ dở dự án cây cầu.|abandon a plan (bỏ kế hoạch)
+cease|v|siːs|siːs|xíx|ngừng hẳn (trang trọng)|The factory will cease production in May.|Nhà máy sẽ ngừng sản xuất vào tháng Năm.|cease operations (ngừng hoạt động); gần nghĩa: stop
+revive|v|rɪˈvaɪv|rɪˈvaɪv|ri-VAIV|làm sống lại, khôi phục|The new owner hopes to revive the old theater.|Chủ mới mong làm sống lại rạp hát cũ.|revive interest (khơi lại sự quan tâm)
+persist|v|pərˈsɪst|pəˈsɪst|pờ-XÍST|kéo dài mãi; kiên trì|If the problems persist, call a technician.|Nếu trục trặc cứ kéo dài thì gọi kỹ thuật viên.|persist in + V-ing (kiên trì làm gì)
+suspend|v|səˈspend|səˈspend|xờ-XPEN|tạm ngưng; treo lên|The airline will suspend flights during the storm.|Hãng bay sẽ tạm ngưng các chuyến trong lúc có bão.|suspend service (tạm ngưng dịch vụ)
+dissolve|v|dɪˈzɑːlv|dɪˈzɒlv|đi-ZOLV|hòa tan; giải thể|Dissolve the tablet in a glass of water.|Hòa tan viên thuốc trong một ly nước.|dissolve a partnership (giải thể quan hệ hợp tác)
+wind down|v|waɪnd ˈdaʊn|waɪnd ˈdaʊn|oai-ĐAO|giảm dần rồi kết thúc|The festival began to wind down around ten.|Khoảng mười giờ thì lễ hội bắt đầu vãn dần.|wind đọc là /waɪnd/, không phải /wɪnd/ (gió)
+phase out|v|ˌfeɪz ˈaʊt|ˌfeɪz ˈaʊt|phêiz-AO|loại bỏ dần|The store will phase out plastic bags this year.|Năm nay cửa hàng sẽ bỏ dần túi nhựa.|ngược nghĩa: phase in (đưa vào dần)
+carry on|v|ˌkæri ˈɑːn|ˌkæri ˈɒn|ke-ri-ON|làm tiếp|Please carry on with your work while we wait.|Mọi người cứ làm việc tiếp trong lúc chờ.|carry on with + N; carry-on (hành lý xách tay)
+break off|v|ˌbreɪk ˈɔːf|ˌbreɪk ˈɒf|brêik-OF|gãy rời ra; cắt ngang|The two firms decided to break off their talks.|Hai công ty quyết định cắt ngang cuộc đàm phán.|break off talks (ngừng đàm phán)
+kick off|v|ˌkɪk ˈɔːf|ˌkɪk ˈɒf|kích-OF|mở màn|Ms. Tran will kick off the meeting with a short speech.|Bà Trần sẽ mở màn cuộc họp bằng bài nói ngắn.|danh từ: kickoff (buổi mở màn)
+lapse|v, n|læps|læps|leps|hết hiệu lực; sơ suất nhỏ|Do not let your insurance lapse.|Đừng để bảo hiểm của bạn hết hiệu lực.|a lapse in service (gián đoạn dịch vụ)
+pause|v, n|pɔːz|pɔːz|poz|tạm dừng; khoảng nghỉ|Let's pause for a few minutes.|Mình tạm dừng vài phút đi.|pause for questions (dừng để hỏi đáp)
+reopen|v|ˌriːˈoʊpən|ˌriːˈəʊpən|ri-ÂU-pần|mở cửa lại|The museum will reopen after the repairs.|Bảo tàng sẽ mở cửa lại sau khi sửa.|re- nghĩa là làm lại lần nữa
+relaunch|v, n|ˌriːˈlɔːntʃ|ˌriːˈlɔːntʃ|ri-LONCH|tung ra lại|They plan to relaunch the magazine as a Web site.|Họ định tung lại tờ tạp chí dưới dạng trang web.|launch (tung ra) thêm re- (lại)
+# 198|Tăng, giảm, mạnh, yếu|Growing and shrinking
+diminish|v|dɪˈmɪnɪʃ|dɪˈmɪnɪʃ|đi-MI-nish|giảm bớt|Interest in the show has started to diminish.|Sự quan tâm tới chương trình đã bắt đầu giảm.|gần nghĩa: decrease, lessen
+soar|v|sɔːr|sɔː|xo|tăng vọt; bay vút lên|Hotel prices soar during the summer.|Giá khách sạn tăng vọt vào mùa hè.|soaring costs (chi phí tăng vọt)
+dominate|v|ˈdɑːmɪneɪt|ˈdɒmɪneɪt|ĐO-mi-nêit|chiếm ưu thế, thống lĩnh|Two brands dominate the coffee market.|Hai thương hiệu thống lĩnh thị trường cà phê.|dominate the market (thống lĩnh thị trường)
+maximize|v|ˈmæksɪmaɪz|ˈmæksɪmaɪz|MÉC-xi-maiz|tận dụng tối đa|Tall shelves maximize the storage space.|Kệ cao giúp tận dụng tối đa chỗ chứa.|ngược nghĩa: minimize
+stimulate|v|ˈstɪmjuleɪt|ˈstɪmjuleɪt|XTI-miu-lêit|kích thích, thúc đẩy|The tax cut is meant to stimulate spending.|Việc giảm thuế nhằm kích thích chi tiêu.|stimulate growth (thúc đẩy tăng trưởng)
+tighten|v|ˈtaɪtn|ˈtaɪtn|TAI-tần|siết chặt|Tighten the screws before you use the chair.|Siết chặt ốc trước khi dùng ghế.|tighten security (siết an ninh)
+weaken|v|ˈwiːkən|ˈwiːkən|QUY-cần|yếu đi, làm yếu|Heavy rain can weaken the road surface.|Mưa lớn có thể làm mặt đường yếu đi.|ngược nghĩa: strengthen
+plummet|v|ˈplʌmɪt|ˈplʌmɪt|PLA-mịt|rơi thẳng xuống, giảm mạnh|Sales plummet when the weather is bad.|Doanh số giảm mạnh khi thời tiết xấu.|mạnh hơn decrease nhiều
+stabilize|v|ˈsteɪbəlaɪz|ˈsteɪbəlaɪz|XTÊI-bờ-laiz|ổn định lại|Fuel prices should stabilize by spring.|Tới mùa xuân thì giá nhiên liệu sẽ ổn định lại.|tính từ: stable
+surge|n, v|sɜːrdʒ|sɜːdʒ|xơch|đợt tăng vọt; dâng mạnh|The airline saw a surge in bookings.|Hãng bay thấy lượng đặt vé tăng vọt.|a surge in demand (nhu cầu tăng vọt)
+plunge|v, n|plʌndʒ|plʌndʒ|plănch|lao xuống; sụt mạnh|The company's share price took a plunge.|Giá cổ phiếu công ty sụt mạnh.|take a plunge (sụt mạnh)
+dwindle|v|ˈdwɪndl|ˈdwɪndl|ĐUYN-đồ|cạn dần, ít dần|Our supply of paper is starting to dwindle.|Giấy của mình bắt đầu cạn dần.|dwindling supplies (hàng cạn dần)
+multiply|v|ˈmʌltɪplaɪ|ˈmʌltɪplaɪ|MÂU-ti-plai|nhân lên; tăng gấp nhiều lần|Multiply the price by the number of guests.|Lấy giá nhân với số khách.|multiply A by B (nhân A với B)
+intensify|v|ɪnˈtensɪfaɪ|ɪnˈtensɪfaɪ|in-TEN-xi-phai|tăng cường, trở nên dữ dội|The storm may intensify overnight.|Đêm nay bão có thể mạnh lên.|intensify efforts (tăng cường nỗ lực)
+lessen|v|ˈlesn|ˈlesn|LE-xần|làm giảm bớt|Trees lessen the noise from the highway.|Cây xanh làm giảm bớt tiếng ồn từ đường cao tốc.|đọc giống lesson (bài học)
+# 199|Cản trở và can thiệp|Getting in the way
+hinder|v|ˈhɪndər|ˈhɪndə|HIN-đờ|cản trở|Fog may hinder the search for the boat.|Sương mù có thể cản trở việc tìm chiếc thuyền.|hinder progress (cản trở tiến độ)
+impose|v|ɪmˈpoʊz|ɪmˈpəʊz|im-PÂUZ|áp đặt (thuế, luật)|The city will impose a fine for late payment.|Thành phố sẽ áp mức phạt nếu trả chậm.|impose a tax on + N (đánh thuế lên)
+intervene|v|ˌɪntərˈviːn|ˌɪntəˈviːn|in-tờ-VIN|can thiệp|The manager had to intervene in the argument.|Quản lý phải can thiệp vào cuộc cãi vã.|intervene in + N
+suppress|v|səˈpres|səˈpres|xờ-PRES|dập tắt, kìm nén|She could not suppress a smile.|Cô ấy không nén nổi nụ cười.|suppress a cough (nén cơn ho)
+withstand|v|wɪðˈstænd|wɪðˈstænd|quít-XTEN|chịu đựng được|These windows can withstand strong winds.|Cửa sổ này chịu được gió mạnh.|withstand heat (chịu nhiệt)
+refrain|v|rɪˈfreɪn|rɪˈfreɪn|ri-PHRÊIN|kiềm lại, tránh làm|Please refrain from using your phone during the show.|Vui lòng không dùng điện thoại trong buổi diễn.|refrain from + V-ing
+defer|v|dɪˈfɜːr|dɪˈfɜː|đi-PHƠ|hoãn lại|Students may defer payment until September.|Sinh viên được hoãn đóng tiền tới tháng Chín.|gần nghĩa: postpone, put off
+obstruct|v|əbˈstrʌkt|əbˈstrʌkt|ợp-XTRÁCT|chắn, làm tắc|Do not let boxes obstruct the exit.|Đừng để thùng hàng chắn lối ra.|obstruct the view (chắn tầm nhìn)
+disrupt|v|dɪsˈrʌpt|dɪsˈrʌpt|đít-RẮPT|làm gián đoạn, xáo trộn|The roadwork will disrupt bus service.|Việc sửa đường sẽ làm gián đoạn xe buýt.|danh từ: disruption
+restrain|v|rɪˈstreɪn|rɪˈstreɪn|ri-XTRÊIN|kìm giữ, kiềm chế|Owners must restrain their dogs in the park.|Chủ phải giữ chó của mình trong công viên.|restrain spending (kìm chi tiêu)
+deter|v|dɪˈtɜːr|dɪˈtɜː|đi-TƠ|làm nản lòng, ngăn chặn|Bright lights deter thieves.|Đèn sáng làm kẻ trộm chùn tay.|deter A from + V-ing (ngăn A làm gì)
+oppose|v|əˈpoʊz|əˈpəʊz|ờ-PÂUZ|phản đối|Many residents oppose the new parking rules.|Nhiều cư dân phản đối quy định đỗ xe mới.|be opposed to + V-ing/N
+resist|v|rɪˈzɪst|rɪˈzɪst|ri-ZÍST|chống lại; cưỡng lại|These boots resist water and dirt.|Đôi ủng này chống nước và bụi bẩn.|water-resistant (chống nước)
+interfere|v|ˌɪntərˈfɪr|ˌɪntəˈfɪə|in-tờ-PHIA|gây cản trở, xen vào|Loud music may interfere with your concentration.|Nhạc to có thể làm bạn mất tập trung.|interfere with + N
+forbid|v|fərˈbɪd|fəˈbɪd|phờ-BÍT|cấm|The rules forbid smoking in the building.|Quy định cấm hút thuốc trong tòa nhà.|quá khứ: forbade, forbidden
+# 200|Gây dựng và vươn lên|Building up and thriving
+foster|v|ˈfɔːstər|ˈfɒstə|PHOS-tờ|nuôi dưỡng, khuyến khích|Team lunches foster good relations.|Bữa trưa chung giúp gây dựng quan hệ tốt.|foster teamwork (khuyến khích làm việc nhóm)
+enrich|v|ɪnˈrɪtʃ|ɪnˈrɪtʃ|in-RÍCH|làm phong phú thêm|Travel can enrich your life.|Đi đây đi đó làm cuộc sống phong phú thêm.|rich (giàu) thêm en- (làm cho)
+embrace|v|ɪmˈbreɪs|ɪmˈbreɪs|im-BRÊIX|ôm; vui vẻ đón nhận|Older staff were quick to embrace the new system.|Nhân viên lớn tuổi nhanh chóng đón nhận hệ thống mới.|embrace change (đón nhận thay đổi)
+sustain|v|səˈsteɪn|səˈsteɪn|xờ-XTÊIN|duy trì lâu dài; chịu (thiệt hại)|It is hard to sustain such fast growth.|Khó mà duy trì mức tăng nhanh như vậy.|sustain damage (bị hư hại); tính từ: sustainable
+uphold|v|ʌpˈhoʊld|ʌpˈhəʊld|ắp-HÂU|giữ vững|We uphold the highest safety standards.|Chúng tôi giữ vững tiêu chuẩn an toàn cao nhất.|quá khứ: upheld
+cultivate|v|ˈkʌltɪveɪt|ˈkʌltɪveɪt|CÂU-ti-vêit|trồng trọt; vun đắp|Farmers here cultivate rice and tea.|Nông dân ở đây trồng lúa và chè.|cultivate relationships (vun đắp quan hệ)
+nurture|v|ˈnɜːrtʃər|ˈnɜːtʃə|NƠ-chờ|chăm bẵm, bồi dưỡng|The program helps to nurture young artists.|Chương trình giúp bồi dưỡng nghệ sĩ trẻ.|nurture talent (bồi dưỡng tài năng)
+constitute|v|ˈkɑːnstɪtuːt|ˈkɒnstɪtjuːt|CON-xti-tút|tạo thành, chiếm|Women constitute half of our staff.|Phụ nữ chiếm một nửa nhân viên của chúng tôi.|gần nghĩa: make up
+attain|v|əˈteɪn|əˈteɪn|ờ-TÊIN|đạt được (trang trọng)|She worked hard to attain her goal.|Cô ấy cố gắng nhiều để đạt mục tiêu.|gần nghĩa: achieve, reach
+strive|v|straɪv|straɪv|xtraiv|phấn đấu|We strive to answer every message within a day.|Chúng tôi phấn đấu trả lời mọi tin nhắn trong một ngày.|strive to + V; strive for + N
+thrive|v|θraɪv|θraɪv|thraiv|phát triển mạnh, tươi tốt|These plants thrive in direct sunlight.|Loại cây này tươi tốt khi có nắng trực tiếp.|a thriving business (việc làm ăn phát đạt)
+flourish|v|ˈflɜːrɪʃ|ˈflʌrɪʃ|PHLƠ-rish|hưng thịnh, nở rộ|Small shops flourish along the river.|Các cửa hàng nhỏ làm ăn phát đạt dọc bờ sông.|gần nghĩa: thrive
+excel|v|ɪkˈsel|ɪkˈsel|ích-XEO|giỏi vượt trội|Our guides excel at explaining local history.|Hướng dẫn viên của chúng tôi rất giỏi kể về lịch sử địa phương.|excel at/in + N; tính từ: excellent
+empower|v|ɪmˈpaʊər|ɪmˈpaʊə|im-PAO-ờ|trao quyền, giúp tự tin|The course will empower you to manage your own money.|Khóa học giúp bạn tự tin quản lý tiền của mình.|empower A to + V
+triumph|n, v|ˈtraɪʌmf|ˈtraɪʌmf|TRAI-ầmf|chiến thắng, thành công lớn|The opening night was a triumph for the young director.|Đêm mở màn là thành công lớn của đạo diễn trẻ.|triumph over + N (vượt qua)
+# 201|Lấy ra, bổ sung, làm rõ|Supplying and explaining
+extract|v, n|ɪkˈstrækt|ɪkˈstrækt|ích-XTRÉCT|chiết ra, rút ra|This machine can extract juice from any fruit.|Máy này ép lấy nước từ mọi loại quả.|danh từ nhấn đầu: EX-tract (đoạn trích, tinh chất)
+replenish|v|rɪˈplenɪʃ|rɪˈplenɪʃ|ri-PLE-nish|làm đầy lại, bổ sung|Workers replenish the shelves every night.|Tối nào nhân viên cũng xếp thêm hàng lên kệ.|replenish supplies (bổ sung vật tư)
+procure|v|prəˈkjʊr|prəˈkjʊə|prờ-KIUA|mua sắm, kiếm được|It took weeks to procure the parts.|Mất mấy tuần mới mua được linh kiện.|danh từ: procurement (việc mua sắm)
+supplement|n, v|ˈsʌplɪmənt|ˈsʌplɪmənt|XẮP-li-mần|phần thêm vào; bổ sung|He gives lessons to supplement his income.|Anh ấy dạy thêm để có thêm thu nhập.|vitamin supplement (vitamin uống thêm)
+incur|v|ɪnˈkɜːr|ɪnˈkɜː|in-KƠ|phải chịu (chi phí, phạt)|You will incur a fee if you cancel late.|Hủy muộn thì bạn phải chịu phí.|incur costs/expenses (phát sinh chi phí)
+deplete|v|dɪˈpliːt|dɪˈpliːt|đi-PLÍT|làm cạn kiệt|The long repair will deplete our savings.|Đợt sửa dài ngày sẽ làm cạn tiền tiết kiệm.|ngược nghĩa: replenish
+exhaust|v, n|ɪɡˈzɔːst|ɪɡˈzɔːst|ích-ZOST|dùng hết; làm kiệt sức; khí thải|We must not exhaust our budget by June.|Mình không được tiêu hết ngân sách trước tháng Sáu.|exhaust pipe (ống xả)
+append|v|əˈpend|əˈpend|ờ-PEN|thêm vào cuối|Please append your signature to the form.|Vui lòng thêm chữ ký vào cuối mẫu đơn.|danh từ: appendix (phụ lục)
+elaborate|v, adj|ɪˈlæbəreɪt|ɪˈlæbəreɪt|i-LE-bờ-rêit|nói kỹ hơn; công phu|Could you elaborate on your second point?|Bạn nói kỹ hơn về ý thứ hai được không?|elaborate on + N; tính từ đọc đuôi /ət/
+unveil|v|ˌʌnˈveɪl|ˌʌnˈveɪl|ăn-VÊIU|ra mắt, công bố|The carmaker will unveil a new model on Friday.|Hãng xe sẽ ra mắt mẫu mới vào thứ Sáu.|gần nghĩa: reveal, introduce
+render|v|ˈrendər|ˈrendə|REN-đờ|khiến cho trở nên; cung cấp (dịch vụ)|A flood could render the road unusable.|Lũ lụt có thể khiến con đường không dùng được.|services rendered (dịch vụ đã cung cấp)
+simulate|v|ˈsɪmjuleɪt|ˈsɪmjuleɪt|XI-miu-lêit|mô phỏng|The software can simulate a real emergency.|Phần mềm có thể mô phỏng tình huống khẩn cấp thật.|danh từ: simulation
+validate|v|ˈvælɪdeɪt|ˈvælɪdeɪt|VE-li-đêit|xác nhận là hợp lệ|The front desk will validate your parking ticket.|Lễ tân sẽ đóng dấu xác nhận vé gửi xe của bạn.|tính từ: valid (còn hiệu lực)
+mediate|v|ˈmiːdieɪt|ˈmiːdieɪt|MI-đi-êit|làm trung gian hòa giải|A lawyer was asked to mediate between the partners.|Một luật sư được nhờ hòa giải giữa các đối tác.|danh từ: mediator (người hòa giải)
+reassure|v|ˌriːəˈʃʊr|ˌriːəˈʃʊə|ri-ờ-SHUA|trấn an|The doctor tried to reassure the patient.|Bác sĩ cố trấn an bệnh nhân.|reassure A that + câu
+# 202|Tính từ: nhiều ít, đẹp bền|Degree and quality
+drastic|adj|ˈdræstɪk|ˈdræstɪk|ĐRÉS-tích|mạnh tay, quyết liệt|The company made drastic cuts to its budget.|Công ty cắt ngân sách rất mạnh tay.|drastic measures (biện pháp mạnh)
+immense|adj|ɪˈmens|ɪˈmens|i-MENS|vô cùng lớn|The hall has an immense glass ceiling.|Sảnh có trần kính vô cùng lớn.|trạng từ: immensely
+marginal|adj|ˈmɑːrdʒɪnl|ˈmɑːdʒɪnl|MA-chi-nồ|rất nhỏ, không đáng kể|There was only a marginal rise in profits.|Lợi nhuận chỉ tăng rất ít.|trạng từ: marginally
+negligible|adj|ˈneɡlɪdʒəbl|ˈneɡlɪdʒəbl|NÉC-li-chờ-bồ|nhỏ tới mức bỏ qua được|The difference in cost is negligible.|Mức chênh về chi phí không đáng kể.|gần nghĩa: very small
+extreme|adj|ɪkˈstriːm|ɪkˈstriːm|ích-XTRIM|cực độ, khắc nghiệt|The tires are tested in extreme cold.|Lốp xe được thử trong cái lạnh khắc nghiệt.|trạng từ: extremely (cực kỳ)
+ample|adj|ˈæmpl|ˈæmpl|EM-pồ|dư dả, rộng rãi|There is ample parking behind the store.|Sau cửa hàng có chỗ đỗ xe rộng rãi.|ample time (dư thời gian); gần nghĩa: plenty of
+abundant|adj|əˈbʌndənt|əˈbʌndənt|ờ-BĂN-đần|dồi dào|Fresh fruit is abundant in this region.|Vùng này trái cây tươi rất dồi dào.|danh từ: abundance
+minimal|adj|ˈmɪnɪməl|ˈmɪnɪməl|MI-ni-mồ|ít nhất có thể|The work can be done with minimal noise.|Việc này làm được mà gây rất ít tiếng ồn.|ngược nghĩa: maximal, maximum
+utmost|adj|ˈʌtmoʊst|ˈʌtməʊst|ẮT-mâust|hết mức, cao nhất|Your safety is of the utmost importance.|An toàn của bạn quan trọng hơn hết.|with the utmost care (hết sức cẩn thận)
+sheer|adj|ʃɪr|ʃɪə|shia|hoàn toàn là; dốc đứng; mỏng tang|We were surprised by the sheer size of the crowd.|Chỉ riêng độ đông của đám đông đã làm chúng tôi bất ngờ.|sheer luck (hoàn toàn nhờ may)
+sparse|adj|spɑːrs|spɑːs|xpax|thưa thớt|Attendance was sparse because of the rain.|Vì mưa nên người tới dự thưa thớt.|ngược nghĩa: dense (dày đặc)
+superb|adj|suːˈpɜːrb|suːˈpɜːb|xu-PƠP|tuyệt vời|The food was superb, and so was the service.|Đồ ăn tuyệt vời, phục vụ cũng vậy.|gần nghĩa: excellent, outstanding
+optimal|adj|ˈɑːptɪməl|ˈɒptɪməl|ÓP-ti-mồ|tối ưu, tốt nhất|Store the wine at the optimal temperature.|Hãy cất rượu ở nhiệt độ tốt nhất.|gần nghĩa: ideal, best
+sturdy|adj|ˈstɜːrdi|ˈstɜːdi|XTƠ-đi|chắc chắn, bền|Wear sturdy shoes for the factory tour.|Hãy đi giày chắc chắn khi tham quan nhà máy.|sturdy boxes (thùng cứng cáp)
+flawless|adj|ˈflɔːləs|ˈflɔːləs|PHLO-lợt|hoàn hảo, không tì vết|The pianist gave a flawless performance.|Nghệ sĩ dương cầm biểu diễn hoàn hảo.|flaw (lỗi) thêm -less (không có)
+# 203|Tính từ: tính cách con người|Describing people
+meticulous|adj|məˈtɪkjələs|məˈtɪkjələs|mờ-TÍCH-kiu-lợt|tỉ mỉ, kỹ từng chút|She keeps meticulous records of every sale.|Cô ấy ghi chép tỉ mỉ từng lần bán.|gần nghĩa: very careful
+resilient|adj|rɪˈzɪliənt|rɪˈzɪliənt|ri-ZI-li-ần|mau hồi phục, dẻo dai|Small businesses here are surprisingly resilient.|Doanh nghiệp nhỏ ở đây dẻo dai đến bất ngờ.|danh từ: resilience
+rational|adj|ˈræʃnəl|ˈræʃnəl|RE-shờ-nồ|có lý trí, hợp lẽ|Take a day to make a rational decision.|Hãy dành một ngày để quyết định cho hợp lẽ.|ngược nghĩa: irrational
+impartial|adj|ɪmˈpɑːrʃl|ɪmˈpɑːʃl|im-PA-shồ|công tâm, không thiên vị|The judges must remain impartial.|Giám khảo phải giữ công tâm.|impartial advice (lời khuyên khách quan)
+hospitable|adj|hɑːˈspɪtəbl|hɒˈspɪtəbl|hót-XPI-tờ-bồ|hiếu khách|The hotel staff were warm and hospitable.|Nhân viên khách sạn nồng hậu và hiếu khách.|danh từ: hospitality (sự hiếu khách, ngành dịch vụ)
+aggressive|adj|əˈɡresɪv|əˈɡresɪv|ờ-GRE-xịv|hung hăng; quyết liệt|The firm used an aggressive marketing campaign.|Công ty dùng chiến dịch tiếp thị quyết liệt.|trong kinh doanh thường mang nghĩa tốt
+credible|adj|ˈkredəbl|ˈkredəbl|CRE-đờ-bồ|đáng tin|The report uses only credible sources.|Báo cáo chỉ dùng nguồn đáng tin.|danh từ: credibility
+solitary|adj|ˈsɑːləteri|ˈsɒlətri|XO-lờ-te-ri|một mình, lẻ loi|Writing can be a solitary job.|Viết lách có thể là công việc lẻ loi.|a solitary tree (một cái cây lẻ loi)
+considerate|adj|kənˈsɪdərət|kənˈsɪdərət|cần-XI-đờ-rợt|chu đáo, biết nghĩ cho người khác|It was considerate of you to call first.|Bạn gọi trước như vậy thật chu đáo.|đừng nhầm considerable (đáng kể)
+diligent|adj|ˈdɪlɪdʒənt|ˈdɪlɪdʒənt|ĐI-li-chần|siêng năng|Diligent students review their notes every day.|Học sinh siêng năng xem lại ghi chép mỗi ngày.|gần nghĩa: hardworking
+competent|adj|ˈkɑːmpɪtənt|ˈkɒmpɪtənt|COM-pi-tần|có năng lực|We need a competent bookkeeper right away.|Chúng tôi cần ngay một kế toán có năng lực.|danh từ: competence
+sociable|adj|ˈsoʊʃəbl|ˈsəʊʃəbl|XÂU-shờ-bồ|hòa đồng|Our new neighbor is friendly and sociable.|Hàng xóm mới thân thiện và hòa đồng.|gần nghĩa: outgoing
+stubborn|adj|ˈstʌbərn|ˈstʌbən|XTA-bần|bướng; khó tẩy|Vinegar removes stubborn stains.|Giấm tẩy được vết bẩn cứng đầu.|a stubborn stain (vết khó tẩy)
+humble|adj|ˈhʌmbl|ˈhʌmbl|HĂM-bồ|khiêm tốn; giản dị|The chain grew from humble beginnings.|Chuỗi cửa hàng lớn lên từ khởi đầu khiêm tốn.|humble beginnings (khởi đầu khiêm tốn)
+skeptical|adj|ˈskeptɪkl|ˈskeptɪkl|XKÉP-ti-cồ|hoài nghi|Some investors are skeptical about the plan.|Vài nhà đầu tư còn hoài nghi về kế hoạch.|skeptical about/of + N; Anh viết: sceptical
+# 204|Tính từ: tình thế, sự việc|Describing situations
+imminent|adj|ˈɪmɪnənt|ˈɪmɪnənt|I-mi-nần|sắp xảy ra tới nơi|A decision on the merger is imminent.|Sắp có quyết định về vụ sáp nhập.|imminent danger (nguy hiểm cận kề)
+volatile|adj|ˈvɑːlətl|ˈvɒlətaɪl|VO-lờ-tồ|biến động thất thường|Oil prices have been volatile this year.|Năm nay giá dầu lên xuống thất thường.|a volatile market (thị trường biến động)
+vulnerable|adj|ˈvʌlnərəbl|ˈvʌlnərəbl|VÂU-nờ-rờ-bồ|dễ bị tổn hại|Old computers are vulnerable to attacks.|Máy tính cũ dễ bị tấn công.|vulnerable to + N
+spontaneous|adj|spɑːnˈteɪniəs|spɒnˈteɪniəs|xpon-TÊI-ni-ợt|tự phát, không tính trước|The crowd broke into spontaneous applause.|Đám đông bất chợt vỗ tay.|trạng từ: spontaneously
+simultaneous|adj|ˌsaɪmlˈteɪniəs|ˌsɪmlˈteɪniəs|xai-mồ-TÊI-ni-ợt|xảy ra cùng lúc|The talk has simultaneous translation into Korean.|Bài nói có dịch song song sang tiếng Hàn.|trạng từ: simultaneously (cùng lúc)
+successive|adj|səkˈsesɪv|səkˈsesɪv|xợc-XE-xịv|liên tiếp|Sales rose for three successive years.|Doanh số tăng ba năm liên tiếp.|đừng nhầm successful (thành công)
+widespread|adj|ˈwaɪdspred|ˈwaɪdspred|OAI-xpret|lan rộng, phổ biến|The storm caused widespread power failures.|Bão gây mất điện trên diện rộng.|widespread support (được nhiều người ủng hộ)
+prominent|adj|ˈprɑːmɪnənt|ˈprɒmɪnənt|PRO-mi-nần|nổi bật, có tiếng|She is a prominent lawyer in the city.|Bà ấy là luật sư có tiếng trong thành phố.|in a prominent place (ở chỗ dễ thấy)
+plausible|adj|ˈplɔːzəbl|ˈplɔːzəbl|PLO-zờ-bồ|nghe hợp lý|He gave a plausible reason for the delay.|Anh ấy đưa ra lý do nghe hợp lý cho việc chậm trễ.|a plausible explanation (lời giải thích hợp lý)
+explicit|adj|ɪkˈsplɪsɪt|ɪkˈsplɪsɪt|ích-XPLI-xịt|rõ ràng, nói thẳng ra|The contract gives explicit instructions.|Hợp đồng ghi chỉ dẫn rất rõ ràng.|trạng từ: explicitly
+tangible|adj|ˈtændʒəbl|ˈtændʒəbl|TEN-chờ-bồ|thấy được, cụ thể|The training has brought tangible results.|Khóa tập huấn đã đem lại kết quả thấy rõ.|tangible benefits (lợi ích cụ thể)
+irrelevant|adj|ɪˈreləvənt|ɪˈreləvənt|i-RE-lờ-vần|không liên quan|Please leave out any irrelevant details.|Vui lòng bỏ những chi tiết không liên quan.|irrelevant to + N; ngược nghĩa: relevant
+persistent|adj|pərˈsɪstənt|pəˈsɪstənt|pờ-XÍS-tần|dai dẳng; kiên trì|He went to the doctor about a persistent cough.|Anh ấy đi khám vì cơn ho dai dẳng.|động từ: persist
+sporadic|adj|spəˈrædɪk|spəˈrædɪk|xpờ-RE-địch|lác đác, thỉnh thoảng|Expect sporadic rain this afternoon.|Chiều nay có mưa lác đác.|gần nghĩa: occasional
+obsolete|adj|ˌɑːbsəˈliːt|ˈɒbsəliːt|óp-xờ-LÍT|lỗi thời, không còn dùng|The old printers are now obsolete.|Máy in cũ giờ đã lỗi thời.|become obsolete (trở nên lỗi thời)
+# 205|Tính từ: tả công việc|Describing work
+strenuous|adj|ˈstrenjuəs|ˈstrenjuəs|XTRE-niu-ợt|nặng nhọc, tốn sức|Avoid strenuous exercise for two weeks.|Tránh vận động nặng trong hai tuần.|strenuous work (việc nặng nhọc)
+tedious|adj|ˈtiːdiəs|ˈtiːdiəs|TI-đi-ợt|tẻ nhạt, dài dòng|Entering the data by hand is tedious.|Nhập dữ liệu bằng tay rất tẻ nhạt.|a tedious task (việc tẻ nhạt)
+straightforward|adj|ˌstreɪtˈfɔːrwərd|ˌstreɪtˈfɔːwəd|xtrêit-PHO-quợt|đơn giản, dễ hiểu; thẳng thắn|The instructions are clear and straightforward.|Hướng dẫn rõ ràng và dễ hiểu.|gần nghĩa: simple, easy
+rigorous|adj|ˈrɪɡərəs|ˈrɪɡərəs|RI-gờ-rợt|nghiêm ngặt, kỹ lưỡng|Every toy goes through rigorous testing.|Món đồ chơi nào cũng qua kiểm tra nghiêm ngặt.|rigorous standards (tiêu chuẩn nghiêm ngặt)
+vigorous|adj|ˈvɪɡərəs|ˈvɪɡərəs|VI-gờ-rợt|mạnh mẽ, sôi nổi|After a vigorous debate, the plan was approved.|Sau cuộc tranh luận sôi nổi, kế hoạch được duyệt.|vigorous exercise (vận động mạnh)
+sanitary|adj|ˈsænəteri|ˈsænətri|XE-nờ-te-ri|sạch sẽ, hợp vệ sinh|Food must be prepared in sanitary conditions.|Đồ ăn phải được làm trong điều kiện sạch sẽ.|danh từ: sanitation (vệ sinh)
+ultimate|adj|ˈʌltɪmət|ˈʌltɪmət|ÂU-ti-mợt|cuối cùng; tột bậc|Our ultimate goal is to open ten stores.|Mục tiêu cuối cùng của chúng tôi là mở mười cửa hàng.|trạng từ: ultimately (rốt cuộc)
+vivid|adj|ˈvɪvɪd|ˈvɪvɪd|VI-vịt|sống động, rực rỡ|The guide gave a vivid description of the old town.|Hướng dẫn viên tả phố cổ rất sống động.|vivid colors (màu rực rỡ)
+daunting|adj|ˈdɔːntɪŋ|ˈdɔːntɪŋ|ĐON-tinh|làm người ta ngại, đáng gờm|Speaking to a large crowd can be daunting.|Nói trước đám đông có thể rất đáng ngại.|a daunting task (việc khó nhằn)
+demanding|adj|dɪˈmændɪŋ|dɪˈmɑːndɪŋ|đi-MEN-đinh|đòi hỏi cao, vất vả|Nursing is a demanding but rewarding job.|Điều dưỡng là nghề vất vả nhưng đáng làm.|a demanding customer (khách khó tính)
+repetitive|adj|rɪˈpetətɪv|rɪˈpetətɪv|ri-PE-tờ-tịv|lặp đi lặp lại|Robots now do the most repetitive jobs.|Giờ robot làm những việc lặp đi lặp lại nhất.|động từ: repeat
+hectic|adj|ˈhektɪk|ˈhektɪk|HÉC-tích|bận tối mắt, dồn dập|December is always hectic at the post office.|Tháng Mười Hai ở bưu điện lúc nào cũng bận tối mắt.|a hectic schedule (lịch dày đặc)
+hands-on|adj|ˌhændz ˈɑːn|ˌhændz ˈɒn|hen-ZON|trực tiếp làm, thực hành|The workshop offers hands-on training.|Lớp học cho thực hành tận tay.|hands-on experience (kinh nghiệm thực tế)
+managerial|adj|ˌmænəˈdʒɪriəl|ˌmænəˈdʒɪəriəl|me-nờ-CHI-ri-ồ|thuộc về quản lý|The job requires managerial experience.|Công việc cần kinh nghiệm quản lý.|a managerial position (vị trí quản lý)
+clerical|adj|ˈklerɪkl|ˈklerɪkl|CLE-ri-cồ|thuộc việc văn phòng, giấy tờ|The wrong date was a clerical error.|Ghi sai ngày là lỗi giấy tờ.|clerical work (việc giấy tờ); người làm: clerk
+# 206|Trạng từ: cách làm|How something is done
+cautiously|adv|ˈkɔːʃəsli|ˈkɔːʃəsli|CO-shợt-li|một cách thận trọng|Drive cautiously on icy roads.|Hãy lái thận trọng trên đường đóng băng.|cautiously optimistic (lạc quan dè dặt)
+deliberately|adv|dɪˈlɪbərətli|dɪˈlɪbərətli|đi-LI-bờ-rợt-li|cố ý; thong thả|The price was deliberately kept low.|Giá được cố ý giữ ở mức thấp.|gần nghĩa: on purpose
+eagerly|adv|ˈiːɡərli|ˈiːɡəli|I-gờ-li|háo hức|Fans are eagerly waiting for her next book.|Người hâm mộ háo hức chờ cuốn tiếp theo của cô ấy.|eagerly awaited (được mong đợi)
+firmly|adv|ˈfɜːrmli|ˈfɜːmli|PHƠM-li|chắc, kiên quyết|Press the lid firmly until it clicks.|Ấn chắc nắp xuống tới khi nghe tiếng tách.|firmly believe (tin chắc)
+gently|adv|ˈdʒentli|ˈdʒentli|CHEN-li|nhẹ nhàng|Wash the glasses gently by hand.|Rửa ly nhẹ nhàng bằng tay.|tính từ: gentle
+neatly|adv|ˈniːtli|ˈniːtli|NÍT-li|gọn gàng|The shirts are neatly folded on the shelf.|Áo được gấp gọn gàng trên kệ.|neatly arranged (xếp gọn gàng), hay có trong Part 1
+politely|adv|pəˈlaɪtli|pəˈlaɪtli|pờ-LAI-li|lịch sự|She politely declined the invitation.|Cô ấy lịch sự từ chối lời mời.|ngược nghĩa: rudely
+quietly|adv|ˈkwaɪətli|ˈkwaɪətli|QUAI-ợt-li|khẽ, yên lặng|Please close the door quietly.|Vui lòng đóng cửa thật khẽ.|đừng nhầm quite (khá)
+rapidly|adv|ˈræpɪdli|ˈræpɪdli|RE-pịt-li|nhanh chóng|The town is growing rapidly.|Thị trấn đang phát triển nhanh chóng.|rapidly changing (thay đổi nhanh)
+securely|adv|sɪˈkjʊrli|sɪˈkjʊəli|xi-KIUA-li|chắc chắn, an toàn|Make sure the straps are securely fastened.|Nhớ kiểm tra dây đã cài chắc chắn.|securely fastened (cài chặt)
+smoothly|adv|ˈsmuːðli|ˈsmuːðli|XMU-đli|trôi chảy, êm|The move to the new office went smoothly.|Việc chuyển văn phòng mới diễn ra trôi chảy.|run/go smoothly (diễn ra trôi chảy)
+swiftly|adv|ˈswɪftli|ˈswɪftli|XUÝP-li|mau lẹ|The team responded swiftly to the complaint.|Nhóm phản hồi khiếu nại rất mau lẹ.|gần nghĩa: quickly, promptly
+tightly|adv|ˈtaɪtli|ˈtaɪtli|TAI-li|chặt, khít|Close the jar tightly after each use.|Đậy chặt lọ sau mỗi lần dùng.|a tightly packed room (phòng chật kín người)
+evenly|adv|ˈiːvnli|ˈiːvnli|I-vần-li|đều nhau|Spread the butter evenly over the bread.|Phết bơ đều lên bánh mì.|divide evenly (chia đều)
+loosely|adv|ˈluːsli|ˈluːsli|LU-xli|lỏng, không chặt|Tie the scarf loosely around your neck.|Quàng khăn lỏng quanh cổ.|loosely based on (dựa phỏng theo)
+# 207|Trạng từ: mức độ và thời gian|How much and how often
+entirely|adv|ɪnˈtaɪərli|ɪnˈtaɪəli|in-TAI-ờ-li|hoàn toàn|The bag is made entirely of recycled plastic.|Chiếc túi làm hoàn toàn bằng nhựa tái chế.|not entirely sure (không chắc lắm)
+exceptionally|adv|ɪkˈsepʃənəli|ɪkˈsepʃənəli|ích-XÉP-shờ-nờ-li|đặc biệt, khác thường|This has been an exceptionally busy week.|Tuần này bận khác thường.|đứng trước tính từ: exceptionally good
+greatly|adv|ˈɡreɪtli|ˈɡreɪtli|GRÊIT-li|rất nhiều|Your help is greatly appreciated.|Chúng tôi rất biết ơn sự giúp đỡ của bạn.|greatly improve (cải thiện nhiều)
+partially|adv|ˈpɑːrʃəli|ˈpɑːʃəli|PA-shờ-li|một phần|The road is partially closed for repairs.|Đường bị chặn một phần để sửa.|gần nghĩa: partly; ngược nghĩa: completely
+scarcely|adv|ˈskersli|ˈskeəsli|XKE-xli|hầu như không|There was scarcely enough food for everyone.|Đồ ăn hầu như không đủ cho mọi người.|đã mang nghĩa phủ định, không thêm not
+vastly|adv|ˈvæstli|ˈvɑːstli|VÉS-li|vô cùng, hơn hẳn|The new trains are vastly more comfortable.|Tàu mới thoải mái hơn hẳn.|vastly different (khác hẳn)
+virtually|adv|ˈvɜːrtʃuəli|ˈvɜːtʃuəli|VƠ-chu-ờ-li|gần như; qua mạng|The new engine is virtually silent.|Động cơ mới gần như không gây tiếng động.|virtually impossible (gần như không thể)
+annually|adv|ˈænjuəli|ˈænjuəli|E-niu-ờ-li|mỗi năm một lần|The fair is held annually in October.|Hội chợ được tổ chức mỗi năm vào tháng Mười.|gần nghĩa: every year, once a year
+briefly|adv|ˈbriːfli|ˈbriːfli|BRÍP-li|ngắn gọn; trong chốc lát|Please describe the problem briefly.|Vui lòng mô tả sự cố thật ngắn gọn.|speak briefly (nói ngắn gọn)
+constantly|adv|ˈkɑːnstəntli|ˈkɒnstəntli|CON-xtần-li|liên tục, luôn luôn|The menu is constantly changing.|Thực đơn thay đổi liên tục.|gần nghĩa: always, all the time
+continually|adv|kənˈtɪnjuəli|kənˈtɪnjuəli|cần-TI-niu-ờ-li|cứ lặp đi lặp lại|We continually look for ways to save energy.|Chúng tôi luôn tìm cách tiết kiệm năng lượng.|động từ: continue
+momentarily|adv|ˌmoʊmənˈterəli|ˈməʊməntrəli|mâu-mần-TE-rờ-li|trong giây lát; (Mỹ) ngay bây giờ|The doctor will be with you momentarily.|Bác sĩ sẽ gặp bạn ngay.|hay nghe ở phòng khám, trên máy bay
+presently|adv|ˈprezntli|ˈprezntli|PRE-zần-li|hiện nay; lát nữa|Ms. Ito is presently on leave.|Bà Ito hiện đang nghỉ phép.|gần nghĩa: currently
+seriously|adv|ˈsɪriəsli|ˈsɪəriəsli|XIA-ri-ợt-li|nghiêm túc; nặng, nghiêm trọng|We take every complaint seriously.|Chúng tôi xem trọng mọi lời phàn nàn.|take A seriously (xem trọng); seriously damaged (hư hại nặng)
+undoubtedly|adv|ʌnˈdaʊtɪdli|ʌnˈdaʊtɪdli|ăn-ĐAO-tịt-li|chắc chắn, không nghi ngờ gì|This is undoubtedly her best film.|Đây chắc chắn là phim hay nhất của cô ấy.|doubt (nghi ngờ), chữ b câm
+# 208|Trạng từ: mở đầu câu|Opening a sentence
+additionally|adv|əˈdɪʃənəli|əˈdɪʃənəli|ờ-ĐI-shờ-nờ-li|thêm vào đó|Additionally, all rooms have free Wi-Fi.|Thêm vào đó, phòng nào cũng có Wi-Fi miễn phí.|gần nghĩa: in addition, moreover, also
+admittedly|adv|ədˈmɪtɪdli|ədˈmɪtɪdli|ợt-MI-tịt-li|phải thừa nhận là|Admittedly, the first version had some problems.|Phải thừa nhận là bản đầu có vài trục trặc.|động từ: admit (thừa nhận)
+evidently|adv|ˈevɪdəntli|ˈevɪdəntli|E-vi-đần-li|rõ ràng là, xem ra|Evidently, no one had read the notice.|Rõ ràng là chưa ai đọc thông báo.|gần nghĩa: apparently, clearly
+fortunately|adv|ˈfɔːrtʃənətli|ˈfɔːtʃənətli|PHO-chờ-nợt-li|may thay|Fortunately, nobody was hurt.|May thay, không ai bị thương.|gần nghĩa: luckily
+unfortunately|adv|ʌnˈfɔːrtʃənətli|ʌnˈfɔːtʃənətli|ăn-PHO-chờ-nợt-li|tiếc là, không may|Unfortunately, the item is out of stock.|Tiếc là món này đã hết hàng.|sau từ này thường là tin xấu, hay hỏi ở Part 7
+frankly|adv|ˈfræŋkli|ˈfræŋkli|PHRENH-kli|nói thẳng ra|Frankly, I expected a better hotel.|Nói thẳng ra, tôi tưởng khách sạn phải tốt hơn.|frankly speaking (nói thẳng ra)
+hopefully|adv|ˈhoʊpfəli|ˈhəʊpfəli|HÂUP-phờ-li|hy vọng là|Hopefully, the rain will stop by noon.|Hy vọng là tới trưa thì tạnh mưa.|gần nghĩa: I hope
+ideally|adv|aɪˈdiːəli|aɪˈdɪəli|ai-ĐI-ờ-li|lý tưởng nhất là|Ideally, the desk should be near a window.|Lý tưởng nhất là bàn nằm gần cửa sổ.|ideally located (vị trí rất thuận tiện)
+interestingly|adv|ˈɪntrəstɪŋli|ˈɪntrəstɪŋli|IN-trợt-xtinh-li|điều thú vị là|Interestingly, most buyers were under thirty.|Điều thú vị là phần lớn người mua dưới ba mươi tuổi.|đứng đầu câu, có dấu phẩy
+namely|adv|ˈneɪmli|ˈneɪmli|NÊIM-li|cụ thể là|Two cities were chosen, namely Oslo and Lima.|Hai thành phố được chọn, cụ thể là Oslo và Lima.|dùng để kể tên ra
+regardless|adv|rɪˈɡɑːrdləs|rɪˈɡɑːdləs|ri-GA-đlợt|bất kể thế nào|The game will be played regardless of the weather.|Trận đấu vẫn diễn ra bất kể thời tiết.|regardless of + N
+similarly|adv|ˈsɪmələrli|ˈsɪmələli|XI-mờ-lờ-li|tương tự như vậy|Similarly, train fares will rise in June.|Tương tự, giá vé tàu sẽ tăng vào tháng Sáu.|gần nghĩa: likewise
+thankfully|adv|ˈθæŋkfəli|ˈθæŋkfəli|THENH-phờ-li|may mà, thật mừng là|Thankfully, the files had been saved.|May mà các tệp đã được lưu.|gần nghĩa: fortunately
+surprisingly|adv|sərˈpraɪzɪŋli|səˈpraɪzɪŋli|xờ-PRAI-zinh-li|thật bất ngờ là|Surprisingly, the smallest shop sold the most.|Thật bất ngờ, cửa hàng nhỏ nhất lại bán được nhiều nhất.|not surprisingly (không có gì lạ)
+obviously|adv|ˈɑːbviəsli|ˈɒbviəsli|ÓP-vi-ợt-li|hiển nhiên là|Obviously, we need more time.|Hiển nhiên là mình cần thêm thời gian.|gần nghĩa: clearly
+# 209|Tính từ và giới từ đi cùng nhau|Fixed prepositions
+accustomed to|adj|əˈkʌstəmd tə|əˈkʌstəmd tə|ờ-CẮS-tầm-tờ|quen với|He is accustomed to working at night.|Anh ấy quen làm việc ban đêm.|be accustomed to + V-ing/N
+comparable to|adj|ˈkɑːmpərəbl tə|ˈkɒmpərəbl tə|COM-pờ-rờ-bồ-tờ|ngang với, so được với|Our prices are comparable to those of other shops.|Giá của chúng tôi ngang với các cửa hàng khác.|gần nghĩa: similar to
+compatible with|adj|kəmˈpætəbl wɪð|kəmˈpætəbl wɪð|cầm-PE-tờ-bồ-quít|tương thích với|The cable is compatible with most phones.|Dây cáp này dùng được với hầu hết điện thoại.|ngược nghĩa: incompatible
+consistent with|adj|kənˈsɪstənt wɪð|kənˈsɪstənt wɪð|cần-XÍS-tần-quít|khớp với, nhất quán với|The results are consistent with last year's data.|Kết quả khớp với số liệu năm ngoái.|trạng từ: consistently
+dedicated to|adj|ˈdedɪkeɪtɪd tə|ˈdedɪkeɪtɪd tə|ĐE-đi-kêi-tịt-tờ|tận tâm với, dành riêng cho|The museum is dedicated to local history.|Bảo tàng dành riêng cho lịch sử địa phương.|be dedicated to + V-ing/N
+equivalent to|adj|ɪˈkwɪvələnt tə|ɪˈkwɪvələnt tə|i-QUY-vờ-lần-tờ|tương đương với|One mile is equivalent to about 1.6 kilometers.|Một dặm tương đương khoảng 1,6 ki lô mét.|danh từ: equivalent (thứ tương đương)
+exempt from|adj|ɪɡˈzempt frəm|ɪɡˈzempt frəm|ích-ZEM-phrầm|được miễn|Children under six are exempt from the fee.|Trẻ dưới sáu tuổi được miễn phí.|tax-exempt (miễn thuế)
+immune to|adj|ɪˈmjuːn tə|ɪˈmjuːn tə|i-MIUN-tờ|miễn nhiễm với|No company is immune to competition.|Không công ty nào miễn nhiễm với cạnh tranh.|danh từ: immunity
+prone to|adj|ˈproʊn tə|ˈprəʊn tə|PRÂUN-tờ|dễ bị, hay bị|This model is prone to overheating.|Mẫu này hay bị nóng quá mức.|be prone to + V-ing/N; accident-prone (hay gặp tai nạn)
+suitable for|adj|ˈsuːtəbl fər|ˈsuːtəbl fə|XU-tờ-bồ-phờ|phù hợp với|The trail is suitable for beginners.|Đường mòn này phù hợp với người mới.|ngược nghĩa: unsuitable for
+at random|adv|ət ˈrændəm|ət ˈrændəm|ợt-REN-đầm|ngẫu nhiên|Ten customers were chosen at random.|Mười khách được chọn ngẫu nhiên.|gần nghĩa: randomly
+in transit|adv|ɪn ˈtrænzɪt|ɪn ˈtrænzɪt|in-TREN-zịt|đang trên đường vận chuyển|The vase was broken in transit.|Chiếc bình bị vỡ khi đang vận chuyển.|damaged in transit (hỏng khi vận chuyển)
+upon request|adv|əˌpɑːn rɪˈkwest|əˌpɒn rɪˈkwest|ờ-pon-ri-QUÉST|khi có yêu cầu|References are available upon request.|Có thư giới thiệu khi được yêu cầu.|cũng viết: on request
+at once|adv|ət ˈwʌns|ət ˈwʌns|ợt-QUĂNS|ngay lập tức; cùng một lúc|Don't try to do everything at once.|Đừng cố làm mọi thứ cùng một lúc.|all at once (đột nhiên)
+in bulk|adv|ɪn ˈbʌlk|ɪn ˈbʌlk|in-BÂUK|với số lượng lớn|It is cheaper to buy rice in bulk.|Mua gạo số lượng lớn thì rẻ hơn.|buy in bulk (mua sỉ)
+# 210|Cụm động từ hằng ngày|Everyday phrasal verbs
+cut back|v|ˌkʌt ˈbæk|ˌkʌt ˈbæk|cắt-BÉC|cắt giảm|We need to cut back on travel costs.|Mình cần cắt giảm chi phí đi lại.|cut back on + N
+dress up|v|ˌdres ˈʌp|ˌdres ˈʌp|đrét-SẮP|ăn mặc chỉnh tề, hóa trang|You don't have to dress up for the dinner.|Đi ăn tối không cần ăn mặc trang trọng đâu.|ngược nghĩa: dress down
+eat out|v|ˌiːt ˈaʊt|ˌiːt ˈaʊt|ít-AO|ăn ngoài, ăn tiệm|They eat out about twice a week.|Họ đi ăn tiệm khoảng hai lần một tuần.|ngược nghĩa: eat in (ăn ở nhà)
+find out|v|ˌfaɪnd ˈaʊt|ˌfaɪnd ˈaʊt|phai-ĐAO|tìm ra, biết được|I'll call the store to find out the price.|Tôi sẽ gọi cửa hàng để hỏi giá.|find out about + N
+get along|v|ˌɡet əˈlɔːŋ|ˌɡet əˈlɒŋ|ghét-ờ-LONG|hòa thuận, hợp nhau|The two new clerks get along well.|Hai nhân viên mới rất hợp nhau.|get along with + người
+grow up|v|ˌɡroʊ ˈʌp|ˌɡrəʊ ˈʌp|grâu-ẮP|lớn lên|Did you grow up in this town?|Bạn lớn lên ở thị trấn này à?|grown-up (người lớn)
+hurry up|v|ˌhɜːri ˈʌp|ˌhʌri ˈʌp|hơ-ri-ẮP|nhanh lên|Hurry up, or we'll miss the train.|Nhanh lên, không thì lỡ tàu.|gần nghĩa: be quick
+put away|v|ˌpʊt əˈweɪ|ˌpʊt əˈweɪ|pút-ờ-QUÊI|cất vào chỗ cũ|Please put away your tools when you finish.|Làm xong nhớ cất đồ nghề nhé.|put the dishes away (cất bát đĩa)
+put on|v|ˌpʊt ˈɑːn|ˌpʊt ˈɒn|pút-ON|mặc vào, đeo vào|Put on your helmet before you go in.|Đội mũ bảo hộ trước khi vào.|Part 1: putting on (đang mặc vào) khác wearing (đang mặc sẵn)
+sit down|v|ˌsɪt ˈdaʊn|ˌsɪt ˈdaʊn|xít-ĐAO|ngồi xuống|Would you like to sit down?|Bạn có muốn ngồi xuống không?|ngược nghĩa: stand up
+stand up|v|ˌstænd ˈʌp|ˌstænd ˈʌp|xten-ĐẮP|đứng dậy|Everyone had to stand up on the bus.|Trên xe buýt ai cũng phải đứng.|stand up for (bênh vực)
+wake up|v|ˌweɪk ˈʌp|ˌweɪk ˈʌp|quêi-CẮP|thức dậy; đánh thức|I usually wake up at six.|Tôi thường thức dậy lúc sáu giờ.|wake-up call (cuộc gọi báo thức)
+get off|v|ˌɡet ˈɔːf|ˌɡet ˈɒf|ghét-OF|xuống (xe, tàu)|Get off the bus at the library.|Xuống xe buýt ở chỗ thư viện.|ngược nghĩa: get on (lên xe)
+go ahead|v|ˌɡoʊ əˈhed|ˌɡəʊ əˈhed|gâu-ờ-HÉT|cứ làm đi; tiến hành|Go ahead and order without me.|Cứ gọi món trước đi, không cần chờ tôi.|go ahead with + N (tiến hành)
+fill in|v|ˌfɪl ˈɪn|ˌfɪl ˈɪn|phi-LIN|điền vào; làm thay|Can you fill in for Dana on Friday?|Thứ Sáu bạn làm thay Dana được không?|fill in for + người (làm thay ai)

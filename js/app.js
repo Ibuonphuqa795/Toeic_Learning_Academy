@@ -143,7 +143,8 @@ function veBuoc(){dung();const P=V;if(P.n>=P.hang.length)return hetToa();const s
   if(s.k=='chep')h=`<h2>${DAUH.chep}</h2><button class="loa to" data-a="doc" data-b="${x.b}" data-i="${x.i}" data-k="${giong()}">${ic('loa')}Nghe lại</button><div class="nutnhom">${loa(x.b,x.i,giong()?0:1,giong()?'Giọng Mỹ':'Giọng Anh')}${loa(x.b,x.i,2,'Đọc chậm')}</div>`+onhap();
   khungBuoc(h);if(s.k!='go'&&s.k!='dien')doc(x.b,x.i,giong(),$('.loa'));const n=$('#nhap');n?n.focus({preventScroll:true}):$('.than').focus({preventScroll:true})}
 const onhap=()=>`<form data-f="go"><label class="an" for="nhap">Gõ từ tiếng Anh</label><input class="nhap" id="nhap" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ từ tiếng Anh"><div class="nutnhom"><button class="nut">Kiểm tra</button><button type="button" class="nut p" data-a="chuabiet">Không nhớ</button></div></form>`;
-const chuan=s=>s.trim().toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g,' ');
+// gõ entree cho entrée, best seller cho best-seller vẫn là đúng
+const chuan=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’`]/g,"'").replace(/[\s-]+/g,' ').trim();
 const lech=(a,b)=>{const d=day(b.length+1);for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]!=b[j-1]));p=t}}return d[b.length]};
 function traLoi(dungS,o={}){const P=V,s=P.hang[P.n],x=w(s.b,s.i);if(P.kq!=null)return;P.kq=dungS;
   if(s.k=='doan'){const D=$('.than');D.innerHTML=`<div class="tudau"><div><p class="tu${x.en.length>13?' dai':''}" lang="en">${e(x.en)}</p><p class="loai">${loaiVi(x.pos)}</p></div>${nutSao(x.b,x.i)}</div><p class="nghia">${e(x.vi)}</p>${chiTiet(x)}`;D.scrollTop=0;

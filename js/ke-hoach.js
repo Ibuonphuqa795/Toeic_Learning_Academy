@@ -13,7 +13,7 @@ export function keHoach({han=0,sai=0,conToa=0,viec={},con=null,phut=40}){
   return{ds,xong:ds.filter(x=>x.xong).length,tong:ds.length,ke:ds.find(x=>!x.xong)||null,phut:ds.reduce((s,x)=>s+x.phut,0)}}
 
 /* ---------- chép chính tả ---------- */
-export const chuanTu=s=>s.toLowerCase().replace(/[’`´]/g,"'").replace(/e-mail/g,'email').replace(/[^a-z0-9']+/g,' ').replace(/(^|\s)'+|'+(?=\s|$)/g,'$1').trim();
+export const chuanTu=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’`´]/g,"'").replace(/e-mail/g,'email').replace(/[^a-z0-9']+/g,' ').replace(/(^|\s)'+|'+(?=\s|$)/g,'$1').trim();
 // so câu gõ với câu gốc theo dãy con chung dài nhất: từ nào khớp đúng thứ tự thì tính đúng
 export function soCau(go,goc){const a=chuanTu(go).split(' ').filter(Boolean),tu=goc.split(/\s+/).filter(Boolean),b=[],cua=[];tu.forEach((t,i)=>chuanTu(t).split(' ').filter(Boolean).forEach(x=>{b.push(x);cua.push(i)}));
   const n=a.length,m=b.length,L=Array.from({length:n+1},()=>new Uint16Array(m+1));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=a[i]==b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
