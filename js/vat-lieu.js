@@ -96,9 +96,9 @@ XUONG.nang=o=>{const g=new T.Group();g.add(new T.HemisphereLight(o.troi,o.dat,o.
   // cảnh nào cũng đúng hai đèn hướng để mọi shader dùng lại được
   const p=o.phu||{},e=new T.DirectionalLight(p.mau||'#fff',p.k||0);e.position.copy(v(p.tu||[0,50,50]));e.target.position.copy(v(p.den||o.den||[0,0,0]));g.add(d,d.target,e,e.target);return g};
 // Bầu trời: ba tầng màu, quầng nắng, mây hai lớp, sao và trăng
-XUONG.troi=o=>{const tr=o.trang;const m=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{...chungU(),a:{value:srgb(o.dinh)},b:{value:srgb(o.giua)},m1:{value:srgb(o.may)},m2:{value:srgb(o.mayToi)},k:{value:o.doMay??.5},st:{value:o.sao||0},r:{value:o.matTroi??.0009},sc:{value:srgb(o.mauMatTroi||'#fff4d6')},uM:{value:tr?V(...tr.huong).normalize():V(0,-1,0)},rM:{value:tr?.co||0},cM:{value:srgb(tr?.mau||'#fff3d0')},cao:{value:o.mayCao??1}},
+XUONG.troi=o=>{const tr=o.trang;const m=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{...chungU(),a:{value:srgb(o.dinh)},b:{value:srgb(o.giua)},m1:{value:srgb(o.may)},m2:{value:srgb(o.mayToi)},k:{value:o.doMay??.5},st:{value:o.sao||0},r:{value:o.matTroi??.0009},sc:{value:srgb(o.mauMatTroi||'#fff4d6')},uM:{value:tr?V(...tr.huong).normalize():V(0,-1,0)},rM:{value:tr?.co||0},cM:{value:srgb(tr?.mau||'#fff3d0')},cao:{value:o.mayCao??1},tK:{value:o.tich?.k??0},tH:{value:o.tich?.cao??1},tS:{value:srgb(o.tich?.mau||'#fffaf0')},tT:{value:srgb(o.tich?.toi||'#a9b8d8')},tL:{value:o.tich?.lech??0}},
   vertexShader:'varying vec3 d;void main(){d=position;gl_Position=(projectionMatrix*vec4(mat3(viewMatrix)*position,1.)).xyww;}',
-  fragmentShader:`varying vec3 d;uniform vec3 uSun,uFa,uFb,a,b,m1,m2,sc,uM,cM;uniform float uT,k,st,r,rM,cao;${NOISE}
+  fragmentShader:`varying vec3 d;uniform vec3 uSun,uFa,uFb,a,b,m1,m2,sc,uM,cM;uniform float uT,k,st,r,rM,cao,tK,tH,tL;uniform vec3 tS,tT;${NOISE}${o.tich?'float fk(vec3 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*vk(p);p=p*2.11+vec3(5.1,2.3,7.7);a*=.5;}return s;}':''}
   void main(){vec3 v=normalize(d);float y=max(v.y,0.),s=max(dot(v,uSun),0.);vec3 hz=mix(uFa,uFb,pow(s,3.));
   vec3 c=mix(hz,b,smoothstep(0.,.26,y));c=mix(c,a,smoothstep(.16,.75,y));c+=(uFb-c)*pow(s,14.)*.55;
   vec2 q=v.xz/(y+.13);vec2 w=q*vec2(.55,.9)+vec2(uT*.006,0.);vec2 uo=vec2(fbm(w*.7+3.),fbm(w*.7+8.));float n=fbm(w+uo*1.1),n2=fbm(w+uSun.xz*.2+uo*1.1);
@@ -108,6 +108,8 @@ XUONG.troi=o=>{const tr=o.trang;const m=new T.ShaderMaterial({side:T.BackSide,de
     float da=smoothstep(.35,0.,abs(dot(v,normalize(vec3(.62,-.35,.5)))))*fbm(v.xz*5.+v.y*3.);c+=st*vec3(.16,.15,.26)*da*da*1.6*smoothstep(.1,.5,y);}
   if(rM>0.){float cm=dot(v,uM);float g=acos(clamp(cm,-1.,1.));dM=smoothstep(rM,rM*.955,g);vec3 tx=normalize(cross(uM,vec3(0.,1.,0.))),ty=cross(tx,uM);vec2 pm=vec2(dot(v,tx),dot(v,ty))/rM;float bien=smoothstep(.42,.7,fbm(pm*1.5+4.));vec3 mt=cM*(1.06-.24*bien)*(1.-.22*dot(pm,pm));
     c+=cM*(exp(-g*9.)*.34+exp(-max(g-rM,0.)*42.)*.5);c=mix(c,mt,dM);}
+  ${o.tich?`{vec2 hd=normalize(v.xz+vec2(1e-5));float to=(.07+.34*pow(vk(vec3(hd*2.3+tL,3.7)),1.4))*tH,yy=(y-.006)/to;if(yy<1.7){vec3 p=vec3(hd*7.+tL,y*9.5)+vec3(uT*.0025,0.,uT*.0015);float n=fk(p),n2=fk(p+vec3((uSun.xz-hd*dot(uSun.xz,hd))*.55,.42+uSun.y*.5));
+    float den=smoothstep(.0,.05,n-.23-.33*yy),li=clamp(.34+(n-n2)*3.4+.42*yy,0.,1.);vec3 mc=mix(mix(tT,hz,.3),tS+uFb*pow(s,5.)*.3,li);mc=mix(mc,hz,.62*exp(-y*17.));c=mix(c,mc,den*tK*smoothstep(.0,.03,y));}}`:''}
   c=mix(c,m1,ti*(1.-dM*.7));c=mix(c,mix(m2,m1,l)+uFb*pow(s,6.)*.25*(1.-e),e*.92*(1.-dM*.55));float dk=smoothstep(1.-r,1.-r*.72,s);c=mix(c,sc*1.7,dk*(1.-e*.6));
   gl_FragColor=vec4(c+(h21(gl_FragCoord.xy)-.5)/160.,1.);}`});
   const x=new T.Mesh(new T.SphereGeometry(1,48,24),m);x.frustumCulled=false;x.renderOrder=-10;return x};
