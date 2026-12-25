@@ -5,7 +5,7 @@ const pdf=ds('vendor/pdf').filter(f=>!/LICENSE/.test(f)),loi=['index.html','mani
 const nangMB=Math.round([...loi,...khoTep].reduce((s,f)=>s+statSync(join(G,f)).size,0)/1e6),fa=join(G,'js/app.js');writeFileSync(fa,readFileSync(fa,'utf8').replace(/const MB=\d+;/,`const MB=${nangMB};`));
 const ma=l=>{const h=createHash('sha1');for(const f of l)h.update(f).update(readFileSync(join(G,f)));return h.digest('hex').slice(0,10)},nang=f=>/^(audio|am|img|font|vendor|icon)\//.test(f);
 writeFileSync(join(G,'data/tep.json'),JSON.stringify({loi:[...loi,'data/tep.json'],kho:khoTep}));
-const s=join(G,'sw.js');writeFileSync(s,readFileSync(s,'utf8').replace(/const LOI='[^']*',KHO='[^']*';/,`const LOI='loi-${ma(loi.filter(f=>!nang(f)))}',KHO='kho-${ma([...loi,...khoTep].filter(nang))}';`));
+const s=join(G,'sw.js');writeFileSync(s,readFileSync(s,'utf8').replace(/const LOI='[^']*',KHO='[^']*'/,`const LOI='loi-${ma(loi.filter(f=>!nang(f)))}',KHO='kho-${ma([...loi,...khoTep].filter(nang))}'`));
 const n=l=>(l.reduce((s,f)=>s+statSync(join(G,f)).size,0)/1e6).toFixed(1)+' MB';console.log('lõi',loi.length,n(loi),'| kho',khoTep.length,n(khoTep));
 // data/ban.json cho bản máy tính; giờ chỉ đổi khi nội dung đổi, để biết bản nào mới hơn
-const fb=join(G,'data/ban.json');let cu={};try{cu=JSON.parse(readFileSync(fb,'utf8'))}catch{}const ban=lapBan(G,Math.floor(Date.now()/1000));if(ban.so!=cu.so)writeFileSync(fb,JSON.stringify(ban));console.log('bản',ban.so,ban.so==cu.so?'không đổi':'mới');
+const fb=join(G,'data/ban.json');let cu={};try{cu=JSON.parse(readFileSync(fb,'utf8'))}catch{}const ban=lapBan(G,Math.floor(Date.now()/1000));if(ban.so!=cu.so)writeFileSync(fb,JSON.stringify(ban));writeFileSync(s,readFileSync(s,'utf8').replace(/BAN='[^']*'/,`BAN='${ban.so}'`));console.log('bản',ban.so,ban.so==cu.so?'không đổi':'mới');

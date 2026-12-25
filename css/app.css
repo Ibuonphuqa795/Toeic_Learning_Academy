@@ -107,6 +107,8 @@ mark{background:#ffe3a1;color:inherit;border-radius:4px;padding:0 .12em}
 .may{display:flex;align-items:center;gap:12px;background:var(--timd);color:#fff;border-radius:14px;padding:12px 14px;margin:12px 0 16px}.may button{display:grid;place-items:center;min-width:44px;height:44px;border-radius:10px;font-weight:700;font-size:15px;padding:0 8px;color:#fff}.may button:hover{background:#ffffff24}.may .pl{width:54px;height:54px;border-radius:50%;background:var(--vang);color:var(--timd)}.may .pl:hover{background:#ffcb57}
 .may .vach{flex:1;height:8px;border-radius:4px;background:#ffffff38;overflow:hidden}.may .vach i{display:block;height:100%;width:0;background:var(--vang)}
 .anhp{border-radius:14px;overflow:hidden;width:fit-content;margin:0 auto 14px}.anhp img{width:auto;height:min(43vh,460px);max-width:100%;aspect-ratio:3/2;object-fit:cover;margin:auto}.anhp.be img{height:25vh}
+/* phòng thi có thêm thanh nghe nên ảnh Part 1 nhỏ lại, để nút A B C D không bị khuất trên màn hình thấp */
+@media(min-width:901px){.dangnghe~.than .anhp img{height:min(43vh,460px,max(170px,100vh - 468px))}}
 .loi li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--ke);align-items:flex-start}.loi li>div{flex:1}.loi small{display:block;color:var(--phu);font-size:15px}.loi li.d{background:linear-gradient(90deg,var(--dungn),transparent)}.loi .w{font-size:15px;margin-top:2px}
 .ch{padding:18px 0 4px;border-top:1px solid var(--ke);margin-top:18px}.ch legend,.ch .de{font-weight:700;font-size:17px;margin-bottom:10px;line-height:1.45}
 .gth{background:var(--giay2);border-radius:12px;padding:12px 16px;margin-top:10px}.gth.d{background:var(--dungn)}.gth.s{background:var(--sain)}.gth p+p{margin-top:6px}

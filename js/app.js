@@ -256,7 +256,7 @@ function xemLai(i){const P=V,B=P.bo[i];if(B.p<5)napAu(B.d.id);bang(`${PH[B.p].te
 
 /* ---------- phòng thi 200 câu với đề trong Drive ---------- */
 const PHAN=[['Part 1',1,6],['Part 2',7,31],['Part 3',32,70],['Part 4',71,100],['Part 5',101,130],['Part 6',131,146],['Part 7',147,200]];
-const dr=()=>{const o=K.kho.d.drive;o.tl??={};o.key??={};o.bo??=5;o.de??=1;return o};
+const dr=()=>{const o=K.kho.d.drive;o.tl??={};o.key??={};o.bo??=5;if(!DR[o.bo])o.bo=5;o.de??=1;return o};
 function vePhong(){const o=dr();V={loai:'phong',nhap:V?.loai=='phong'?V.nhap:false,het:o.het||0};clearInterval(gio);gio=setInterval(tichTac,500);const nk=Object.keys(o.key).length,na=Object.keys(o.tl).length,N=V.nhap,cham=o.cham&&!N,cot=o.pha?`<span class="dh" id="dh" role="timer"></span>`:'';
   const cu=$('.phieu')?$('.than').scrollTop:0;
   bang(`Phòng thi 200 câu<small>${o.pha=='nghe'?'Đang thi phần Nghe':o.pha=='doc'?'Đang thi phần Đọc':'Phiếu trả lời cho đề trong Drive'}</small>`,`
