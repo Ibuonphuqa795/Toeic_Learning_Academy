@@ -38,11 +38,12 @@ function mo(){
 let daNhac=false;
 async function moTrang(c){
   const nap=async()=>{if(CN.vuaDoi())await session.defaultSession.clearCodeCaches({}).catch(()=>{});if(!c.isDestroyed())c.loadURL('tau://app/index.html').catch(()=>{})};CN.chon();await nap();if(c.isDestroyed())return;
-  const len=()=>c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false);let giay=0,lui=false;
-  const h=setInterval(async()=>{if(c.isDestroyed())return clearInterval(h);giay++;
-    if(await len()){clearInterval(h);CN.on();if(KIEM)kiem(c,lui)}
-    else if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();nap()}
-    else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));clearInterval(h);app.exit(3)}},1000)}
+  // từng lượt một: máy chậm có thể mất vài giây mới trả lời; máy ngủ thì mỗi lượt chỉ tính tối đa 6 giây
+  const ngu=ms=>new Promise(x=>setTimeout(x,ms)),len=()=>Promise.race([c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false),ngu(5000)]);let giay=0,lui=false;
+  for(;;){const t=Date.now();await ngu(1000);if(c.isDestroyed())return;const roi=await len();if(c.isDestroyed())return;giay+=Math.min(6,(Date.now()-t)/1000);
+    if(roi===true){CN.on();if(KIEM)kiem(c,lui);return}
+    if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();await nap()}
+    else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));return app.exit(3)}}}
 async function xemMoi(){const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k}'}))`).catch(()=>{})}return k}
 async function kiem(c,lui){const k=await CN.xem();console.log('CAPNHAT '+JSON.stringify({ket:k,lui,dang:CN.dang()||null,trang:await c.webContents.executeJavaScript(`document.documentElement.dataset.thu||''`)}));app.exit(0)}
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
