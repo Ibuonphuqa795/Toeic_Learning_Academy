@@ -1,7 +1,33 @@
-**Mới trong bản này**
+<img src="https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/github/bia.webp" alt="Chuyến tàu của Quỳnh trên máy tính và điện thoại" width="100%">
+
+Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) là học được ngay. Muốn có ứng dụng trên máy thì chọn tệp trong bảng dưới. Đã cài bản cũ thì cài đè lên, tiến độ vẫn còn.
+
+## Tải bản nào
+
+| Máy của bạn | Tệp |
+|---|---|
+| **MacBook Air 2016 và các máy Mac chip Intel** (macOS 10.13 trở lên) | [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) |
+| **Mac chip M1 trở lên** (macOS 13 trở lên) | [`ChuyenTauCuaQuynh-Mac-ChipM.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) |
+| **Windows 10, 11** (64-bit) | [`ChuyenTauCuaQuynh-Windows.exe`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) |
+| **iPad, iPhone** | Không cần tải tệp. Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) bằng Safari, bấm Chia sẻ, chọn **Thêm vào Màn hình chính** |
+
+## Mở lần đầu
+
+- **macOS 14 trở về trước**: kéo ứng dụng vào Applications, bấm chuột phải, chọn **Mở**, rồi bấm **Mở** lần nữa.
+- **macOS 15 trở lên**: mở thử một lần, rồi vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
+- **Windows**: nếu hiện bảng xanh, bấm **More info**, rồi **Run anyway**.
+
+Máy hỏi như vậy vì ứng dụng chưa có chữ ký trả phí. Chỉ phải làm một lần.
+
+Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/CAI-DAT.md) · [Cách học](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/SU-DUNG.md)
+
+## Mới trong bản này
 
 - **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.
 - **Bộ cài cũ hơn 1.38.0 cần cài tay một lần cuối** để có phần tự cập nhật này.
+
+<details>
+<summary><b>Ba bản gần đây</b></summary>
 
 **Từ bản 1.37.0**
 
@@ -18,226 +44,9 @@
 - **Nút Đăng nhập ngay đầu trang**: đăng nhập rồi thì nút hiện tên em.
 - **Mục Cài đặt riêng**, mở bằng nút bánh răng: đồng bộ nhiều máy, giọng đọc, nhạc, tiếng phong cảnh, hình ảnh, số phút mỗi ngày, tải về máy và sao lưu tiến độ nằm chung một chỗ. Đang học vẫn mở được, đóng lại thì bài còn nguyên.
 
-**Từ bản 1.34.0**
+</details>
 
-- **Học trên máy này, mở máy kia thấy tiếp**: đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì tiến độ tự đồng bộ. Hai máy cùng học thì gộp cả hai. Bấm **Đăng nhập** ở đầu trang để bật.
-- **Bộ cài cũ hơn 1.34.0 cần cài lại một lần** để ứng dụng trên Mac và Windows đồng bộ được.
-
-**Từ bản 1.33.0**
-
-- **Lá thư đầu tiên**: lần đầu mở ứng dụng, phong bì tự hiện ra.
-- **Mac và Windows vào bản mới ngay, không cần mở lại**: tải xong thì ứng dụng tự chuyển, hoặc hiện nút *Dùng ngay* nếu em đang học. Bộ cài cũ cũng tự tải nội dung mới, nhưng phải đóng rồi mở lại mới thấy.
-- **Dễ bắt đầu hơn cho người mới**: trang Nghe và trang Trò chơi nói rõ phải bắt đầu từ đâu khi chưa học từ nào.
-
-**Từ bản 1.32.0**
-
-- **Khu trò chơi**: sáu trò ngắn với từ đã học (ghép đôi, nghe nối nghĩa, đúng hay sai, xếp chữ, vượt đèo năm tim, chuyện trên tàu), ba nhiệm vụ mỗi ngày, điểm, kỷ lục và vé giữ chuỗi ngày học.
-- **Mượt hơn, đỡ nóng máy**: card đồ họa chỉ còn làm khoảng một nửa việc cho mỗi khung hình mà cảnh vẫn như cũ. Màn hình 120 Hz chạy được 120 hình/giây.
-- **Không tự hạ hình oan** khi cửa sổ bị che hoặc máy đang tiết kiệm pin.
-- **Vào bản mới ngay**: tải xong thì ứng dụng tự chuyển sang bản mới, hoặc hiện nút *Dùng ngay* nếu em đang làm dở.
-
-**Từ bản 1.31.1**
-
-- **Hết chớp giật ở bán đảo Sơn Trà**: vệt đèn loang trên mặt vịnh không còn lúc hiện lúc mất.
-- **Hết tắt đen một thoáng** ở mọi ga mỗi khi ứng dụng tự chỉnh độ nét của cảnh.
-
-**Từ bản 1.31.0**
-
-- **Thêm 150 từ trong 10 chủ đề**, giờ có 5.325 từ trong 355 chủ đề: ngắm cảnh từ trên cao, thành phố về đêm, cầu và thuyền, bảo hiểm, tàu lửa, đám cưới, khóa và an ninh, tự sửa đồ, học việc, câu nói tự nhiên.
-- **iPhone, iPad: hết màn hình trắng lúc mở**. Biểu tượng thêm vào Màn hình chính từ bản này hiện ngay ảnh phố cổ Hội An. Biểu tượng cũ phải thêm lại mới có; xem cách giữ tiến độ trong hướng dẫn sử dụng trước khi làm.
-
-**Từ bản 1.30.0**
-
-- **Đề thi 15**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
-- **Sửa bộ cài cho Mac và Windows**: bản 1.29.0 không đóng được bộ cài, nên bản này gồm cả những thay đổi của bản đó.
-
-**Từ bản 1.29.0**
-
-- **Ga mới: Bán đảo Sơn Trà.** Đứng ở khúc cua trên núi ban đêm, nhìn qua vịnh thấy trọn thành phố Đà Nẵng: cầu Thuận Phước, cầu Sông Hàn, Cầu Rồng, cầu Trần Thị Lý, vòng quay Mặt Trời và cả rừng đèn phố. Tám ga, tám cảnh 3D.
-- **Mở ứng dụng là vào ngay.** Trước đây mỗi lần mở, bản web hỏi lại mạng từng tệp một. Giờ dùng ngay bản đã lưu trong máy, nội dung mới tải ngầm và dùng từ lần mở sau.
-- **Sửa lỗi trên điện thoại**: từ dài hơn 13 chữ cái như *representative*, *correspondence* và tên những ga dài trước đây không hiện ra.
-- **Ảnh chờ nét hơn trên điện thoại**, và hàng tên trên cùng không còn nằm trong vùng iPhone làm nhòe.
-
-**Từ bản 1.28.0**
-
-- **Nghe hiểu ý**, mở từ trang Nghe: nghe một câu, không nhìn chữ, rồi chọn nghĩa đúng trong bốn nghĩa. Có ba phần: câu hỏi Part 2, câu đơn, lời thoại Part 3 và 4. Câu sai được hỏi lại.
-- **Thêm 165 từ trong 11 chủ đề**, giờ có 5.175 từ trong 345 chủ đề: phần mềm và thiết bị, cụm động từ hằng ngày và trong kinh doanh, nghề ít gặp, xe cộ, đồ quanh nhà, sức khỏe, áo quần, số đếm, sân khấu và âm nhạc, câu nói thường ngày.
-- **Chạm tra từ chính xác hơn** với những cụm hay bị hiểu nhầm.
-
-**Từ bản 1.27.1**
-
-- **Cảnh trên iPhone và iPad không còn bị mờ, vỡ hạt**: trước đây ứng dụng tự giảm độ nét mỗi khi bạn chuyển sang ứng dụng khác rồi quay lại, và khi máy bật chế độ Tiết kiệm pin. Giờ cảnh giữ nguyên độ nét trong cả hai trường hợp, và nét hơn trước khi máy còn sức.
-
-**Từ bản 1.27.0**
-
-- **Đề thi 14**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
-- **Từ đi chung**, mở từ trang Đọc: 200 câu về những từ luôn đi với nhau như *make a decision*, *responsible for*, và những cặp dễ lẫn như *affect* với *effect*. Câu sai được hỏi lại.
-- **Thêm 180 từ trong 12 chủ đề**, giờ có 5.010 từ trong 334 chủ đề: con số, tháng và thứ, hình khối, nhạc cụ, động tác, con vật, hoa cây, tâm trạng, cụm động từ và câu nói thường ngày.
-- **Chạm tra từ chính xác hơn**: tên người như *Mr. Price, Ms. Bell* không còn bị hiểu là giá, chuông.
-- Sửa lỗi mất các lựa chọn của Nghe từ rảnh tay khi nạp mã tiến độ.
-
-**Từ bản 1.26.0**
-
-- **Đề thi 13**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
-- **Ghép câu**, mở từ trang Đọc: xếp các từ rời thành câu đúng trật tự, từ câu ngắn tới câu Part 5 kèm quy tắc ngữ pháp. Câu sai được hỏi lại.
-- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.830 từ trong 322 chủ đề: lái xe, đau ốm, cảm xúc, câu đáp ngắn Part 2, cụm như out of stock, behind schedule, công nghệ, đồ trong nhà, quần áo, cây cối, con số và hình khối.
-
-**Từ bản 1.25.0**
-
-- **Luyện tai**, mở từ trang Nghe. Phần *Số và giờ* tập nghe fifteen hay fifty, a quarter to nine, giá tiền, ngày tháng, số điện thoại; câu tự ghép nên làm hoài không hết. Phần *Từ nghe giống nhau* có 92 nhóm như walk và work, copy và coffee, kèm mẹo phân biệt.
-- **Nhắc giữ bản tiến độ**: hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ, và lấy lại được từ tệp đó.
-- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.620 từ trong 308 chủ đề: cụm động từ, tính cách, mùi vị, rau củ, trái cây, món ăn, dụng cụ bếp, cử động, con vật, điện thoại và những từ còn sót trong đề.
-
-**Từ bản 1.24.0**
-
-- **Đề thi 12**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc, có nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có 12 đề, tổng cộng 2.400 câu làm và chấm ngay trong ứng dụng.
-- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.410 từ trong 294 chủ đề. Phần lớn là từ gốc đề nào cũng gặp: động từ như *work, call, get, run*, tính từ, số thứ tự, cơ thể, quần áo, con vật, nơi làm việc và những từ nhỏ như *supposed to, in spite of*.
-- **Chạm tra từ hiểu dạng so sánh**: *larger, busiest, closest, earlier* giờ tra ra từ gốc, cùng *teeth, geese, ran, sat*.
-
-**Từ bản 1.23.0**
-
-- **Thêm 420 từ trong 28 chủ đề**, giờ có 4.200 từ trong 280 chủ đề. Gồm gần 200 từ cơ bản đề nào cũng gặp, cùng quán cà phê, bánh, gia đình và chi tiêu, môi trường, con vật, nghề thủ công, thể thao, phim ảnh, trạng từ Part 5, cụm động từ và động từ tả ảnh.
-- **Nhịp đọc**: luyện một bài Part 6 hoặc Part 7 xong là biết mình làm trong bao lâu so với nhịp phòng thi. Trang Đọc hiện nhịp trung bình mười bài gần nhất và ước tính hết bao nhiêu phút trong đề thật.
-- Chạm tra từ nhận thêm các dạng *stolen, frozen, swung, slid, rang, potatoes*.
-
-**Từ bản 1.22.0**
-
-- **Đề thi 11**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc. Câu nào cũng có giải thích vì sao đúng; Part 1, 2 và 5 có cả lý do loại các câu còn lại. Bài đọc và lời thoại đều có nghĩa tiếng Việt.
-- Giờ có 11 đề, tổng cộng 2.200 câu làm và chấm ngay trong ứng dụng.
-
-**Từ bản 1.21.0**
-
-- **Bẫy hay dính ở Part 2**: ứng dụng nhớ mỗi lần chọn sai là vì kiểu bẫy nào trong sáu kiểu, như từ nghe na ná, lặp lại từ, hay bỏ lỡ câu trả lời vòng. Xem kiểu nào hay dính nhất, cách tránh, rồi luyện 10 câu có đúng kiểu đó. Mở từ mục Part 2 ở trang Nghe.
-- **Thêm 420 từ trong 28 chủ đề**, giờ có 3.780 từ trong 252 chủ đề. Gồm gần 300 từ cơ bản có mặt liên tục trong đề, cùng lớp học, giặt giũ, may vá, tiệc mừng, mua quần áo, thời tiết và động từ tả ảnh.
-- **Chạm từ để tra** giờ nhận ra gần như mọi từ trong bài. Chỉ từ đáng học mới có gạch chấm, nên bài đọc vẫn dễ nhìn.
-
-**Từ bản 1.20.0**
-
-- **Đề thi 10**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có mười đề, tổng cộng 2.000 câu.
-
-**Từ bản 1.19.0**
-
-- **Thêm 420 từ trong 28 chủ đề**, giờ có 3.360 từ trong 224 chủ đề. Có động từ và tính từ hay gặp ở Part 5, 45 trạng từ, tính từ đi với giới từ, cụm động từ hằng ngày, đồ vật trong ảnh Part 1, pháp lý và bảo hiểm, xuất bản, xe cộ, nha khoa, điện trong nhà.
-- **Gõ từ và chép chính tả** không còn bắt lỗi dấu trên chữ mượn: gõ *cafe* cho *café*, *entree* cho *entrée* là đúng. Gõ *best seller* cho *best-seller* cũng được.
-
-**Từ bản 1.18.0**
-
-- **Từ trong câu sai**: thi xong hoặc mở Sổ câu sai, ứng dụng gom những từ chưa học nằm trong đúng các câu đã sai. Xem nghĩa, nghe đọc, rồi đưa 20 từ quan trọng nhất vào lịch ôn bằng một lần bấm.
-- **Báo nhịp giờ phần Đọc**: vào Part 6, Part 7 và nhóm bài đôi, bài ba thì báo đang nhanh hay chậm mấy phút. Phiếu trả lời cũng ghi nhịp hiện tại. Kết quả thi chỉ ra bài nào tốn nhiều giờ nhất.
-- **Điện thoại xoay ngang** có nhiều chỗ hơn cho nội dung. Điện thoại màn hình nhỏ hết bị lệch ngang ở trang Nghe, Đọc và Thi thử.
-
-**Từ bản 1.17.0**
-
-- **Thêm 420 từ trong 28 chủ đề**, giờ có 2.940 từ. Trong đó có những từ nền tảng gặp nhiều nhất trong đề, thêm chủ đề cơ thể, con vật, tiệm bánh, nơi chốn trong phố, địa hình, thể thao, nhạc cụ, màu sắc, và 60 động từ, tính từ cho Part 5.
-- **Chạm từ để tra** nhận ra từ đã đổi dạng: *bought* ra *buy*, *took off* ra *take off*, *looked after* ra *look after*. Cũng hết nhầm *won't* thành *won*.
-
-**Từ bản 1.16.0**
-
-- **Đề thi 9**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có chín đề, tổng cộng 1.800 câu.
-- **Chạm từ để tra** có thêm nghĩa cho chín từ như produce, primary, shelter, seal, drop.
-
-**Từ bản 1.15.0**
-
-- **Luyện Part 3, 4 và 7 theo loại câu hỏi**: ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, suy luận, từ gần nghĩa, chèn câu… Mỗi loại có cách làm riêng. Ứng dụng cho biết loại nào đang sai nhiều nhất và đưa ra bài có loại đó. Mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc.
-- **Kết quả đề thi** cho biết thêm loại câu hỏi nào sai nhiều nhất.
-- **Thêm 35 bài lẻ, 119 câu** Part 3, 4 và 7, có dịch và lý do. Luyện được ngay, không cần thi đề trước.
-
-**Từ bản 1.14.0**
-
-- **Đề thi 8**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có tám đề, tổng cộng 1.600 câu.
-- **Họ từ**: từ 83 lên 120 họ, từ 166 lên 240 câu luyện kiểu Part 5, thêm những họ hay gặp như improve, confidential, effective, protective. Tiến độ cũ giữ nguyên.
-- **Chạm từ để tra** hiểu đúng hơn vài cụm và vài nghĩa còn thiếu.
-
-**Từ bản 1.13.0**
-
-- **2.520 từ và cụm từ**: thêm 28 chủ đề, 420 từ. Phần lớn là từ có trong bảy đề mà kho từ trước đây còn thiếu, như động từ và tính từ cơ bản, câu hỏi suy luận, nhà cửa, thời tiết, chỉ đường, nghỉ phép, máy móc, bảo mật, triệu chứng, cảm xúc. Tiến độ cũ giữ nguyên.
-- **Lọc nhanh từ đã biết**: mỗi từ vài giây, chọn nghĩa hoặc bấm Không biết. Bài học bỏ qua từ đã biết, nên học thẳng vào từ mới. Mở từ trang Từ vựng.
-- **Chạm từ để tra đúng nghĩa hơn**, sửa cách đọc của hai từ và năm câu ví dụ bị trùng.
-
-**Từ bản 1.12.0**
-
-- **Luyện Part 2 theo loại câu hỏi**: chín loại như Who, When, Where, câu chọn A hay B, câu nhờ hoặc rủ, mỗi loại có quy tắc và bẫy riêng. Trang Nghe cho biết loại nào đang sai nhiều nhất.
-- **Thêm 123 câu Part 2**: từ 24 lên 147 câu lẻ, có bản dịch và lý do từng lựa chọn.
-- **Khó đoán mò hơn**: ở Part 1 và Part 2 của đề 4 đến 7, đáp án đúng hay là câu dài nhất. Hơn 50 lựa chọn sai đã được viết lại. Bốn câu trùng giữa các đề cũng được thay.
-
-**Từ bản 1.11.0**
-
-- **Đề thi 7**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có bảy đề, tổng cộng 1.400 câu.
-
-**Từ bản 1.10.0**
-
-- **2.100 từ và cụm từ**: thêm 28 chủ đề như biểu mẫu, món ăn, thể thao, ngân hàng, kế toán, tiếp thị trên mạng, trường học, hành động trong ảnh Part 1, từ hay gặp ở Part 5. Tiến độ cũ giữ nguyên.
-- **Họ từ**: 83 họ như decide, decision, decisive, decisively, có nghĩa từng dạng và 166 câu luyện kiểu Part 5 kèm lý do. Mở từ trang Đọc.
-
-**Từ bản 1.9.0**
-
-- **Đề thi 6**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có sáu đề, tổng cộng 1.200 câu.
-- **Khó đoán mò hơn**: ở cả sáu đề, đáp án đúng trước đây hay là câu dài nhất. Hơn 160 lựa chọn sai đã được viết lại để phải nghe, đọc thật mới chọn đúng. Đáp án và kết quả cũ không đổi.
-- **Thi riêng Nghe, riêng Đọc**: hai nửa giờ được ghép thành một kết quả có tổng điểm, nửa làm sau không còn xóa nửa làm trước. Mới thi phần Nghe thì câu Đọc của đề đó vẫn được giữ kín.
-
-**Từ bản 1.8.0**
-
-- **1.680 từ và cụm từ**: thêm 28 chủ đề như hội nghị, tuyển dụng, tính cách, điện thoại và ứng dụng, nấu nướng, môi trường, từ nối, giới từ, tính từ đuôi -ed và -ing. Tiến độ cũ giữ nguyên.
-- **Nghe từ rảnh tay**: máy đọc từ, chừa vài giây để tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn, từ hay sai, từ đánh dấu hoặc một chủ đề.
-- **Sửa lỗi mất tiến độ**: mở ứng dụng ở hai tab cùng lúc, tab đang thi dở không còn ghi đè phần vừa học ở tab kia.
-
-**Từ bản 1.7.0**
-
-- **Đề thi 5**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu.
-
-**Từ bản 1.6.0**
-
-- **1.260 từ và cụm từ**: thêm 28 chủ đề như sân bay, tài chính, hợp đồng, cụm động từ, động từ đi với danh từ, trạng từ Part 5. Tiến độ cũ giữ nguyên.
-- **Luyện đúng chỗ yếu**: ứng dụng đo 13 kỹ năng, tự ghép một lượt khoảng 10 phút từ phần yếu nhất.
-- **Sửa lỗi**: nghe xong câu 100 không còn nhảy ngược về câu 71.
-
-**Từ bản 1.5.0**
-
-- **Đề thi 4, thêm 200 câu mới**: đủ Part 1 đến Part 7, có dịch và lý do cho từng đáp án, làm được ngay trong ứng dụng.
-- **Bài nghe bằng giọng của máy**: đề mới được đọc bằng giọng Anh, Mỹ có sẵn trên máy, vẫn dừng, tua, nghe lại từng câu như thường.
-
-**Từ bản 1.4.0**
-
-- **840 từ vựng, gấp đôi trước**: thêm 28 chủ đề mở rộng như thời tiết, bếp núc, tả ảnh Part 1, pháp luật, y tế, nhà máy. Tiến độ cũ giữ nguyên.
-- **Chạm từ để tra**: chấm bài xong, chạm từ có gạch chấm trong bài đọc hay lời thoại để xem nghĩa và đưa vào lịch ôn.
-- **Cụm đồng nghĩa**: 120 cặp hay đổi cách nói ở Part 7, câu sai được hỏi lại.
-- **Thêm 100 câu Part 5** có giải thích, đủ 300 câu lẻ.
-- **Sửa lỗi**: phòng thi trên iPhone và iPad hiện đủ nút A B C D, học được khi mất mạng, nạp đề Drive ổn định hơn.
-
-**Từ bản 1.3.1**
-
-- **Tự cập nhật nội dung**: có mạng thì ứng dụng tự tải câu hỏi, nhạc và giao diện mới, dùng từ lần mở sau. Cài bản này xong, các lần sau không phải tải lại bộ cài.
-
-**Từ bản 1.3.0**
-
-- **3 đề thi 200 câu ngay trong ứng dụng**: câu hỏi hiện trực tiếp, audio tự phát, khoảng 36 phút Nghe rồi 75 phút Đọc, nộp là có điểm và lời giải từng câu.
-- **Nhạc êm khi học**: bảy bản nhạc không lời, mỗi ga một bản, tự im khi nghe bài hoặc đang thi.
-- **Cẩm nang**: 17 điểm ngữ pháp và mẹo từng phần, có nút luyện ngay.
-- **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
-- **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
-
-Ứng dụng gồm tám cảnh 3D từ Hội An đến Huế, 2.520 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
-
-![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
-
-## Tải bản nào
-
-| Máy của bạn | Tệp |
-|---|---|
-| **MacBook Air 2016 và các máy Mac chip Intel** (macOS 10.13 trở lên) | `ChuyenTauCuaQuynh-Mac-Intel.dmg` |
-| **Mac chip M1 trở lên** (macOS 13 trở lên) | `ChuyenTauCuaQuynh-Mac-ChipM.dmg` |
-| **Windows 10, 11** (64-bit) | `ChuyenTauCuaQuynh-Windows.exe` |
-| **iPad, iPhone** | Không cần tải tệp. Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) bằng Safari, bấm Chia sẻ, chọn **Thêm vào Màn hình chính** |
-
-## Mở lần đầu
-
-- **macOS 14 trở về trước**: kéo ứng dụng vào Applications, bấm chuột phải, chọn **Mở**, rồi bấm **Mở** lần nữa.
-- **macOS 15 trở lên**: mở thử một lần, rồi vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
-- **Windows**: nếu hiện bảng xanh, bấm **More info**, rồi **Run anyway**.
-
-Máy hỏi như vậy vì ứng dụng chưa có chữ ký trả phí. Chỉ phải làm một lần.
-
-Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/CAI-DAT.md) · [Cách học](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/SU-DUNG.md)
+Các bản cũ hơn: [Lịch sử phiên bản](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/LICH-SU.md)
 
 ## Cần biết
 

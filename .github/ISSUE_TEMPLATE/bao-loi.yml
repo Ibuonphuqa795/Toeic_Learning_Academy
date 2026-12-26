@@ -1,0 +1,23 @@
+name: Báo lỗi
+description: App chạy sai, không mở được hoặc câu hỏi có đáp án sai
+body:
+  - type: textarea
+    id: chuyen-gi
+    attributes:
+      label: Chuyện gì xảy ra?
+      description: Kể lại bạn đang làm gì thì gặp lỗi. Kéo ảnh chụp màn hình vào đây nếu có.
+    validations:
+      required: true
+  - type: dropdown
+    id: may
+    attributes:
+      label: Bạn đang dùng
+      options: [Trang web trên máy tính, iPhone, iPad, Điện thoại Android, Ứng dụng trên Mac, Ứng dụng trên Windows]
+    validations:
+      required: true
+  - type: input
+    id: ban
+    attributes:
+      label: Bản số mấy?
+      description: Bấm nút bánh răng, xem ở mục Hình ảnh.
+      placeholder: "1.38.0"

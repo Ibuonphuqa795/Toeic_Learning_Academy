@@ -52,7 +52,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 ## Ga tàu
 
-<img src="anh/trang-ga.webp" alt="Màn hình ga với vé học, bảy ga và thanh điều hướng" width="760">
+<img src="anh/trang-ga.webp" alt="Màn hình ga với vé học, tám ga và thanh điều hướng" width="760">
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là tám danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
@@ -141,6 +141,8 @@ Mở từ trang **Đọc**. Đọc nghĩa tiếng Việt, rồi chạm từng t�
 - Câu sai được hỏi lại ở cuối lượt và ở những lượt sau. Ứng dụng so với câu mẫu, nên thỉnh thoảng một cách xếp khác vẫn đúng ngữ pháp mà bị báo sai.
 
 ## Trò chơi
+
+<img src="anh/tro-choi.webp" alt="Khu trò chơi với ba nhiệm vụ hôm nay và danh sách trò" width="760">
 
 Bấm nút tay cầm ở góc trên (trên máy tính là nút **Chơi**). Trò nào cũng dùng những từ em đã học, chơi vài phút là xong một lượt.
 

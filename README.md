@@ -1,98 +1,188 @@
 <div align="center">
 
+<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/bia.webp" alt="Chuyến tàu của Quỳnh: ôn TOEIC Nghe và Đọc trên chuyến tàu đêm từ Hội An ra Huế" width="100%"></a>
+
 # Chuyến tàu của Quỳnh
 
-A TOEIC Listening and Reading trainer, set on a 3D train ride through Central Vietnam.<br>
-Free, no sign-up, works offline.
+Ứng dụng ôn **TOEIC Nghe và Đọc** bằng tiếng Việt.<br>
+Mỗi từ học xong thắp một chiếc hoa đăng trên đường tàu từ Hội An ra Huế.
 
-<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/open.png" alt="Open the app" width="300"></a>
+<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/mo-app.png" alt="Mở app và học ngay trên trình duyệt" width="340"></a>
 
-<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg"><img src="docs/anh/github/mac-intel.png" alt="Download for Mac with Intel, macOS 10.13 or later" width="225"></a>
-<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg"><img src="docs/anh/github/mac-apple.png" alt="Download for Mac with Apple silicon, macOS 13 or later" width="225"></a>
-<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe"><img src="docs/anh/github/windows.png" alt="Download for Windows 10 or 11" width="225"></a>
+<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg"><img src="docs/anh/github/tai-mac-m.png" alt="Tải cho Mac chip M" width="205"></a>
+<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg"><img src="docs/anh/github/tai-mac-intel.png" alt="Tải cho Mac Intel" width="205"></a>
+<a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe"><img src="docs/anh/github/tai-windows.png" alt="Tải cho Windows" width="205"></a>
+<a href="#iphone-và-ipad"><img src="docs/anh/github/iphone.png" alt="Cách dùng trên iPhone và iPad" width="205"></a>
 
-<a href="#install">On an iPad or iPhone?</a>
-
-<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/hero.webp" alt="Home screen: Hội An Ancient Town at night, today's study ticket and the stations" width="860"></a>
+[Dùng trên máy của bạn](#dùng-trên-máy-của-bạn) · [Có gì trong app](#có-gì-trong-app) · [Tám ga](#tám-ga-trên-đường-tàu) · [Hỏi nhanh](#hỏi-nhanh) · [English](README.en.md)
 
 </div>
 
-## Overview
+## Đây là gì
 
-| Full tests | Practice questions | Vocabulary | Grammar guide |
-| :---: | :---: | :---: | :---: |
-| **15 × 200 questions** | **688** | **5,325 words** | **17 topics** |
+Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở cho mọi người cùng dùng. Mở trang web là học được ngay, không cần tài khoản và không có quảng cáo. Mọi câu hỏi đều có lời giải tiếng Việt: vì sao đáp án đúng, vì sao các đáp án kia sai.
 
-- **Full tests** run like the real exam: audio plays by itself, then a 75-minute Reading section. The estimated score appears as soon as you submit.
-- **Every question is explained**: why the answer is right, and why each other option is wrong.
-- **Daily plan** built from your test date, target score and study time.
-- **Spaced repetition** brings back words and missed questions just before you forget them.
-- **Tap to look up**: after grading, tap a word in any passage or script to see its meaning and add it to your reviews.
-- **Part 7 paraphrases**: 120 pairs of phrases the test likes to swap.
-- **Part 2 by question type**: 147 practice questions sorted into nine types, each with its own rule and typical traps.
-- **Part 2 traps**: the app remembers which wrong answers you picked, tells you which of six trap types catches you most, and drills that type.
-- **Parts 3, 4 and 7 by question type**: gist, inference, graphics, implied meaning, sentence insertion. The app tells you which type you miss most and gives you sets that contain it.
-- **Reading pace**: each Part 6 and 7 passage is timed quietly and compared with the pace you need in the exam.
-- **Listening for meaning**: hear one sentence with no text on screen, then pick what it means.
-- **Ear training**: numbers, times, prices, dates, and 92 sets of words that sound alike (walk or work, copy or coffee).
-- **Progress backup**: a gentle reminder every two weeks to save a small file.
-- **Word partners**: 200 questions on words that go together, such as *make a decision* or *responsible for*, and on pairs that are easy to mix up.
-- **Sentence building**: put scattered words in the right order, from short example sentences to real Part 5 sentences.
-- **Dictation** shows exactly which words you missed.
-- **Your own tests**: load PDF and audio files once. The app reads the answer key, plays the audio and scores you. Files stay on your device.
+| 5.325 từ vựng | 15 đề 200 câu | 688 câu luyện | 17 mục ngữ pháp | 6 trò chơi |
+| :---: | :---: | :---: | :---: | :---: |
+| 355 chủ đề, có giọng Mỹ và Anh | Bài nghe tự phát như phòng thi | Đủ Part 1 đến Part 7 | Đọc quy tắc rồi luyện ngay | Chơi bằng từ đã học |
 
-The interface and explanations are in Vietnamese.
+## Dùng trên máy của bạn
+
+| Bạn dùng | Làm gì |
+| --- | --- |
+| **Bất kỳ máy nào** | [Mở trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) và học, không phải cài |
+| **iPhone, iPad** | [Thêm vào Màn hình chính](#iphone-và-ipad), dùng như một ứng dụng |
+| **Mac có chip M1, M2, M3, M4...** | [Tải bản Mac chip M](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) |
+| **Mac có chip Intel** | [Tải bản Mac Intel](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) |
+| **Windows 10, 11** | [Tải bản Windows](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) |
+
+> [!TIP]
+> Không rõ Mac của mình là chip nào? Bấm biểu tượng Apple ở góc trái trên, chọn **Giới thiệu về máy Mac này**. Dòng **Chip** ghi Apple M là chip M, dòng **Bộ xử lý** ghi Intel là chip Intel.
+
+### iPhone và iPad
+
+1. Mở [trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) bằng **Safari**.
+2. Bấm nút **Chia sẻ**, chọn **Thêm vào Màn hình chính**, rồi bấm **Thêm**.
+3. Từ đó luôn mở bằng biểu tượng mới trên màn hình, vì tiến độ trong biểu tượng và trong Safari lưu riêng.
+
+### Mac
+
+1. Mở tệp vừa tải, kéo ứng dụng vào **Applications**.
+2. Mở ứng dụng. Lần đầu macOS sẽ chặn, bạn cho phép một lần:
+   - **macOS 15 trở lên**: vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống bấm **Vẫn mở**.
+   - **macOS 14 trở về trước**: bấm chuột phải vào ứng dụng, chọn **Mở**, rồi **Mở** lần nữa.
+
+### Windows
+
+1. Mở tệp vừa tải. Nếu hiện bảng xanh, bấm **More info**, rồi **Run anyway**.
+2. Ứng dụng tự cài và tạo biểu tượng ngoài màn hình nền.
+
+> [!NOTE]
+> Máy hỏi như vậy vì ứng dụng chưa mua chữ ký số. Chỉ cho phép khi tệp được tải từ đúng trang này. Các bước chi tiết và cách xử lý khi gặp lỗi nằm ở [hướng dẫn cài đặt](docs/CAI-DAT.md).
+
+## Có gì trong app
 
 <table>
 <tr>
-<td width="50%"><img src="docs/anh/de-200.webp" alt="Part 1 of a full test, with a photo and four options"><br><sub><b>Full test</b>: questions on screen, audio plays automatically</sub></td>
-<td width="50%"><img src="docs/anh/hom-nay.webp" alt="Today page with days left, target score and task list"><br><sub><b>Daily plan</b>: what to do next and how long it takes</sub></td>
+<td width="50%" valign="top"><img src="docs/anh/hom-nay.webp" alt="Trang Hôm nay: 45 ngày nữa tới ngày thi, điểm ước tính và năm việc cần làm"><br><b>Hôm nay học gì</b><br>Nhập ngày thi, điểm mong muốn và số phút mỗi ngày. App xếp sẵn việc, bạn chỉ cần làm từ trên xuống.</td>
+<td width="50%" valign="top"><img src="docs/anh/hoc-tu.webp" alt="Thẻ từ shipment với hai giọng đọc, phiên âm, câu ví dụ và cách dùng"><br><b>Từ vựng nhớ lâu</b><br>Đoán nghĩa, nghe, đọc to, rồi gõ lại. Từ sắp quên tự quay lại đúng lúc.</td>
 </tr>
 <tr>
-<td><img src="docs/anh/giai-doc.webp" alt="A graded Part 5 question with explanations"><br><sub><b>Explanations</b>: why it is right, why the rest are wrong</sub></td>
-<td><img src="docs/anh/hoc-tu.webp" alt="Vocabulary card with two accents and an example"><br><sub><b>Vocabulary</b>: guess, listen, say it, then type it</sub></td>
+<td valign="top"><img src="docs/anh/de-200.webp" alt="Câu Part 1 trong đề 200 câu với ảnh và bốn lựa chọn"><br><b>Thi thử như thật</b><br>15 đề đủ bảy phần, bài nghe tự chạy, phần Đọc 75 phút. Nộp bài là có điểm ước tính.</td>
+<td valign="top"><img src="docs/anh/giai-doc.webp" alt="Câu Part 5 đã chấm, có lý do đúng và lý do loại từng đáp án"><br><b>Sai ở đâu, hiểu ở đó</b><br>Lời giải cho từng đáp án. App nhớ loại câu bạn hay sai và cho luyện lại đúng loại đó.</td>
+</tr>
+<tr>
+<td valign="top"><img src="docs/anh/chep-chinh-ta.webp" alt="Bài chép chính tả đã chấm, từ nghe sót được gạch chân"><br><b>Luyện tai</b><br>Chép chính tả, nghe hiểu ý không nhìn chữ, phân biệt số, giờ, giá và 92 nhóm từ nghe giống nhau.</td>
+<td valign="top"><img src="docs/anh/tro-choi.webp" alt="Khu trò chơi với nhiệm vụ hôm nay và danh sách trò"><br><b>Chơi mà vẫn học</b><br>Sáu trò vài phút bằng chính những từ đã học, ba nhiệm vụ mỗi ngày và vé giữ chuỗi ngày học.</td>
 </tr>
 </table>
 
-## The route
+<details>
+<summary><b>Xem đủ các phần luyện</b></summary>
 
-Eight landmarks from Hội An to Huế, each a live 3D scene with its own music. Every word learned lights a lantern at that station.
+- **Part 2 theo loại câu**: 147 câu chia chín loại, mỗi loại có quy tắc và bẫy hay gặp. App chỉ ra bẫy nào bạn mắc nhiều nhất.
+- **Part 3, 4, 7 theo loại câu**: ý chính, suy luận, biểu đồ, hàm ý, chèn câu.
+- **Nhịp đọc**: đo thời gian từng bài Part 6, 7 rồi so với tốc độ cần có khi thi.
+- **Cụm đồng nghĩa**: 120 cặp cách nói mà Part 7 hay đổi qua lại.
+- **Từ đi chung**: 200 câu về cụm cố định như *make a decision* và các cặp dễ lẫn.
+- **Ghép câu và họ từ**: xếp từ thành câu đúng, đổi từ loại cho khớp.
+- **Chạm tra từ**: chấm xong, chạm vào từ bất kỳ trong bài để xem nghĩa và cho vào lịch ôn.
+- **Đề của riêng bạn**: nạp tệp PDF và audio, app phát bài nghe và chấm điểm. Tệp chỉ nằm trên máy bạn.
 
-<img src="docs/anh/github/route.webp" alt="Seven of the eight stations: Hội An, Dragon Bridge, Golden Bridge, Hải Vân Pass, Ngọ Môn Gate, Trường Tiền Bridge and Thiên Mụ Pagoda" width="100%">
+</details>
 
-## Install
+### Học trên điện thoại
 
-| Device | Steps |
+<img src="docs/anh/github/dien-thoai.webp" alt="Bốn màn hình trên điện thoại: ga tàu, thẻ từ vựng, việc hôm nay và trò chơi" width="100%">
+
+Đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì học ở máy này, mở máy kia thấy tiếp. Không đăng nhập vẫn học đủ mọi phần.
+
+## Tám ga trên đường tàu
+
+Tám cảnh 3D có nhạc và âm thanh riêng. Học càng nhiều, hoa đăng ở mỗi ga càng sáng.
+
+<img src="docs/anh/github/tam-ga.webp" alt="Tám ga: Phố cổ Hội An, Cầu Rồng, Bán đảo Sơn Trà, Cầu Vàng, Đèo Hải Vân, Ngọ Môn, Cầu Trường Tiền, Chùa Thiên Mụ" width="100%">
+
+## Hỏi nhanh
+
+<details>
+<summary><b>Mất mạng có học được không?</b></summary>
+
+Được. Bản Mac và Windows có sẵn mọi bài. Trên web, iPhone và iPad, bấm nút bánh răng, chọn **Tải hết về máy** một lần khi có mạng.
+
+</details>
+
+<details>
+<summary><b>Có bản mới thì làm gì?</b></summary>
+
+Không phải canh. Có mạng là app tự lấy bài mới và hiện bảng cho biết có gì thay đổi. Trên Mac và Windows, từ bản 1.38.0, khi chính ứng dụng cần thay thì bạn bấm **Cập nhật ngay**, nó tự tải, thoát rồi mở lại.
+
+</details>
+
+<details>
+<summary><b>Tiến độ của tôi được lưu ở đâu?</b></summary>
+
+Trên máy của bạn. Nếu đăng nhập Google để đồng bộ, tiến độ còn được lưu trong một sổ riêng mà chỉ tài khoản đó mở được. Mỗi tài khoản một sổ nên hai người dùng chung máy không lẫn nhau. Chi tiết ở [cách đồng bộ hoạt động](docs/DONG-BO.md).
+
+</details>
+
+<details>
+<summary><b>Máy chạy chậm hoặc nóng?</b></summary>
+
+Bấm nút bánh răng, ở mục **Hình ảnh** chọn **Nhẹ máy**. Bài học không thay đổi.
+
+</details>
+
+<details>
+<summary><b>Đây có phải đề thi thật không?</b></summary>
+
+Không. Câu hỏi được soạn mới theo cấu trúc đề TOEIC, và điểm là ước tính.
+
+</details>
+
+Chưa thấy câu trả lời? Xem [cách xử lý sự cố](docs/CAI-DAT.md#xử-lý-sự-cố) hoặc [báo lỗi ở đây](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/issues/new/choose).
+
+## Tài liệu
+
+| Bạn muốn | Đọc |
 | --- | --- |
-| **iPad, iPhone** | Open [the website](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) in Safari, tap **Share**, then **Add to Home Screen** |
-| **macOS 15 or later** | Drag the app to Applications and open it once. Then go to **System Settings > Privacy & Security** and click **Open Anyway** |
-| **macOS 14 or earlier** | Drag the app to Applications, right-click it, then choose **Open** |
-| **Windows** | Run the installer. If a blue window appears, click **More info**, then **Run anyway** |
+| Cài đặt, cập nhật, sửa lỗi | [Hướng dẫn cài đặt](docs/CAI-DAT.md) |
+| Dùng hết các tính năng và phím tắt | [Cách học](docs/SU-DUNG.md) |
+| Biết mỗi phiên bản có gì mới | [Lịch sử phiên bản](docs/LICH-SU.md) |
+| Hiểu cách đồng bộ và quyền riêng tư | [Đồng bộ tiến độ](docs/DONG-BO.md) |
+| Sửa mã hoặc đóng gói | [Dành cho người sửa mã](docs/PHAT-TRIEN.md) |
 
-> [!NOTE]
-> The desktop apps are not signed with a paid certificate, so the system asks once on first launch. After that, new content downloads by itself and is used the next time you open the app.
+<details>
+<summary><b>Chạy thử mã nguồn</b></summary>
 
-## Documentation
-
-- [Installation and troubleshooting](docs/CAI-DAT.md) (Vietnamese)
-- [Study guide and shortcuts](docs/SU-DUNG.md) (Vietnamese)
-- [Developer notes](docs/PHAT-TRIEN.md) (Vietnamese)
-
-Plain JavaScript and three.js, no build step. To run it locally:
+Trang web viết bằng JavaScript thuần và three.js, không cần bước dựng:
 
 ```bash
+git clone https://github.com/Ibuonphuqa795/Toeic_Learning_Academy.git
+cd Toeic_Learning_Academy
 python3 -m http.server 8000
 ```
 
-## Notes
+Rồi mở <http://localhost:8000>.
 
-- All built-in questions are original and follow the TOEIC format. They are not taken from real tests, and scores are estimates.
-- Progress is stored only on your device.
-- TOEIC is a registered trademark of ETS. This project is not affiliated with or endorsed by ETS.
-
-<details>
-<summary>Open-source credits</summary>
-
-[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache 2.0), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, edited), voices by [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), instruments from MuseScore General (MIT), fonts Yeseva One, Be Vietnam Pro, Noto Sans and Mali (SIL OFL).
+| Thư mục | Bên trong |
+| --- | --- |
+| `index.html`, `js`, `css` | Giao diện, cảnh 3D và cách học |
+| `data` | Từ vựng, đề thi, lời giải |
+| `audio`, `am`, `img`, `font`, `icon` | Bài nghe, nhạc, hình, phông chữ |
+| `may-tinh` | Ứng dụng cho Mac và Windows |
+| `tools`, `vendor` | Công cụ dựng dữ liệu và thư viện dùng kèm |
+| `docs` | Tài liệu |
 
 </details>
+
+<details>
+<summary><b>Nguồn mở đã dùng</b></summary>
+
+[three.js](https://threejs.org) (MIT), [Electron](https://www.electronjs.org) (MIT), [PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache 2.0), [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT, có chỉnh), giọng đọc từ [Kokoro TTS](https://github.com/hexgrad/kokoro) (Apache 2.0), nhạc cụ từ MuseScore General (MIT), phông Yeseva One, Be Vietnam Pro, Noto Sans và Mali (SIL OFL).
+
+</details>
+
+<div align="center">
+<sub>TOEIC là nhãn hiệu của ETS. Dự án này không liên kết với ETS và không được ETS bảo trợ.</sub>
+</div>
