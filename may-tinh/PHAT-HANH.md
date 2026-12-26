@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Đề thi 15**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
+- **Sửa bộ cài cho Mac và Windows**: bản 1.29.0 không đóng được bộ cài, nên bản này gồm cả những thay đổi của bản đó.
+
+**Từ bản 1.29.0**
+
 - **Ga mới: Bán đảo Sơn Trà.** Đứng ở khúc cua trên núi ban đêm, nhìn qua vịnh thấy trọn thành phố Đà Nẵng: cầu Thuận Phước, cầu Sông Hàn, Cầu Rồng, cầu Trần Thị Lý, vòng quay Mặt Trời và cả rừng đèn phố. Tám ga, tám cảnh 3D.
 - **Mở ứng dụng là vào ngay.** Trước đây mỗi lần mở, bản web hỏi lại mạng từng tệp một. Giờ dùng ngay bản đã lưu trong máy, nội dung mới tải ngầm và dùng từ lần mở sau.
 - **Một lá thư mới**, thư cũ vẫn đọc lại được ở bên dưới.

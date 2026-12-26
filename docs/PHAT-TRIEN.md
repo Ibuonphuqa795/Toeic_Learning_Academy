@@ -25,6 +25,7 @@ node tools/tep.mjs
 | Đường dẫn | Vai trò |
 |---|---|
 | `js/app.js` | Giao diện và các dạng bài |
+| `js/mo-dau.js` | Chạy trước mọi mô-đun: ảnh chờ của ga lần trước, tự cứu khi tệp cũ lẫn tệp mới. Không viết mã thẳng trong `index.html`, vỏ máy tính sẽ chặn |
 | `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này. Thư mới thì tăng `so` để ứng dụng lại báo "Có thư cho em", thư cũ chuyển xuống `THU_CU` |
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
