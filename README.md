@@ -22,7 +22,7 @@ Mỗi từ học xong thắp một chiếc hoa đăng trên đường tàu từ 
 
 Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở cho mọi người cùng dùng. Mở trang web là học được ngay, không cần tài khoản và không có quảng cáo. Mọi câu hỏi đều có lời giải tiếng Việt: vì sao đáp án đúng, vì sao các đáp án kia sai.
 
-- **5.325 từ vựng** trong 355 chủ đề, có giọng Mỹ và giọng Anh
+- **6.300 từ vựng** trong 420 chủ đề, có giọng Mỹ và giọng Anh
 - **15 đề 200 câu**, bài nghe tự phát như phòng thi
 - **688 câu luyện** từ Part 1 đến Part 7, thêm 17 mục ngữ pháp
 - **6 trò chơi** dùng chính những từ bạn đã học
@@ -100,7 +100,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 
 ## Tám ga trên đường tàu
 
-Tám cảnh 3D có nhạc và âm thanh riêng. Học càng nhiều, hoa đăng ở mỗi ga càng sáng. Ga cuối **Vũng Tàu** sắp mở, đã vào ngắm cảnh được. Hai bé mèo Xám và Cam đi cùng, và sẽ giận nếu bỏ học.
+Tám cảnh 3D có nhạc và âm thanh riêng. Học càng nhiều, hoa đăng ở mỗi ga càng sáng. Ga cuối **Vũng Tàu** sắp mở, đã vào ngắm cảnh được. Hai bé mèo **Phộng** (xám) và **Mai** (vàng trắng) đi cùng, cổ vũ khi học và sẽ dỗi nếu bỏ học.
 
 <img src="docs/anh/github/tam-ga.webp" alt="Tám ga: Phố cổ Hội An, Cầu Rồng, Bán đảo Sơn Trà, Cầu Vàng, Đèo Hải Vân, Ngọ Môn, Cầu Trường Tiền, Chùa Thiên Mụ" width="100%">
 

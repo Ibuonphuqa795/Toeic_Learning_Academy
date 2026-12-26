@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.40.0',['Thêm 975 từ vựng mới trong 65 chủ đề, nâng tổng lên 6.300 từ trong 420 chủ đề.','Hai bé mèo có tên thật: Phộng (mèo xám) và Mai (mèo vàng trắng), đi cùng cổ vũ khi làm bài và có tiệm đổi cá khô cùng 6 món đồ mặc.','Thêm Chuyến tàu 2 phút (8 câu trộn từ vựng và Part 5), thanh mốc chuỗi ngày học 3 · 7 · 14 · 30 ngày ngay trên vé và đường chặng phát sáng ở từng ga.','Làm đẹp thêm chi tiết kiến trúc ở cả tám cảnh cũ, chụp lại ảnh chờ mới, và màn hình dọc ở Vũng Tàu đã thấy cả Phộng lẫn Mai 3D trên lan can.']],
 ['1.39.1',['Trăng ở phố cổ Hội An sáng lại, không còn bị mây che.','Hai bé mèo 3D ngồi trên lan can ngắm biển Vũng Tàu, xem trên máy tính và iPad ngang.']],
 ['1.39.0',['Ga cuối: Vũng Tàu, sắp mở. Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.','Hai bé mèo Xám và Cam ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.','Mây, nước và lá cây ở các cảnh cũ đẹp hơn.']],
 ['1.38.1',['Cài đặt gọn hơn: đăng nhập Google rồi thì phần sao lưu bằng tay thu lại thành một dòng.']],

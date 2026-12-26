@@ -22,8 +22,10 @@ export function cauRong(q){
     for(const y of[.35,.62])be.hop(10,D+y,s*9.4,x1-x0,.05,.05,'#cfd0e6');for(let x=x0;x<x1;x+=2)be.hop(x,D+.32,s*9.4,.06,.64,.06,'#cfd0e6');
     for(let x=-206;x<=230;x+=14.5){be.tru(x,D,s*8.8,.08,.05,4.7,'#b7b5cf',6);be.hop(x,D+4.7,s*8.2,.07,.07,1.3,'#b7b5cf');den.hop(x,D+4.62,s*7.7,.5,.09,.22,'#fff0c4');qs.push([x,D+4.5,s*7.7,3.2,'#ffc46e']);dl.push([x,D+4.3,s*7.5,11,'#ffb765',8])}
     for(let x=x0;x<x1;x+=2.6)den.hop(x,D-.36,s*9.63,1.3,.12,.05,'#ffe2a0')}
-  // trụ bê tông và cặp sừng cong nâng dầm, chân trụ rọi đèn cam tím
-  for(const x of TRU){const lon=abs(x)!=148;be.hop(x,2,0,lon?9:5,5.4,15,loang('#8b8398',.08,.2),0,{ch:1.6});be.hop(x,-.2,0,lon?12:7,1.4,18,loang('#6f6981',.08,.2),0,{ch:2});if(!lon){be.hop(x,4.9,0,3.4,3,12,bt);continue}
+  // trụ bê tông và cặp sừng cong nâng dầm, mũi rẽ nước vát nhọn hai đầu, chân trụ rọi đèn cam tím
+  for(const x of TRU){const lon=abs(x)!=148;be.hop(x,2,0,lon?9:5,5.4,15,loang('#8b8398',.08,.2),0,{ch:1.6});be.hop(x,-.2,0,lon?12:7,1.4,18,loang('#6f6981',.08,.2),0,{ch:2});
+    for(const z of[-1,1])be.them(new T.CylinderGeometry(lon?3.2:2.2,lon?3.8:2.6,5.2,3),loang('#7f7890',.08,.2),M(x,1.9,z*(lon?8.4:7.8),0,z>0?0:PI,0));
+    if(!lon){be.hop(x,4.9,0,3.4,3,12,bt);continue}
     for(const s of[-1,1])for(const z of[-3.4,3.4]){let p;for(let i=0;i<=9;i++){const t=i/9,a=V(x+s*(2+20*t),4.4+(D-6.6)*pow(t,.55)+.0,z);if(p)be.thanh(p,a,.95-.35*t,v=>{const k=exp(-abs(v.x-x)*.16);return[.16+.75*k,.13+.24*k,.26+.12*k]},9);p=a}}
     for(const z of[-8,8]){dl.push([x-6,1.4,z*1.25,13,'#ff6a2c',16],[x+6,1.4,z*1.25,13,'#ff5a4c',14],[x,2,z*1.5,12,'#8a5cff',12]);qs.push([x+5.4,2.6,z,5,'#ff8a3a'],[x-5.4,2.6,z,5,'#ff7a3a'])}}
   // thân rồng: năm ống thép uốn sóng, chui xuống dưới mặt cầu ở mỗi trụ
@@ -80,8 +82,20 @@ export function cauRong(q){
   // bến thuyền gỗ phía trước: lan can, đèn lồng, chậu hoa giấy, khách đứng ngắm cầu
   {const ben=new Khoi(),bl=new Khoi(),bs=new Khoi(),ld=[],n=26,P=i=>BEN.di(i/n*BEN.dai,0);for(let i=0;i<n;i++){const a=P(i),b=P(i+1),w=1.75,na=[cos(a[3]),-sin(a[3])],nb=[cos(b[3]),-sin(b[3])],A=s=>[a[0]+na[0]*s*w,1.1,a[2]+na[1]*s*w],B=s=>[b[0]+nb[0]*s*w,1.1,b[2]+nb[1]*s*w];for(let j=0;j<7;j++){const m=(x,y,k)=>x.map((v,t)=>mix(v,y[t],k)),A0=m(A(-1),B(-1),j/7),A1=m(A(1),B(1),j/7),B0=m(A(-1),B(-1),(j+.93)/7),B1=m(A(1),B(1),(j+.93)/7),g=mau('#a27a56').map(c=>c*(.82+R()*.34)),A2=m(A0,A1,.5),B2=m(B0,B1,.5);for(const[p,r,s,t]of[[A0,A2,B2,B0],[A2,A1,B1,B2]]){ben.tam(p,t,s,r,g);ben.tam(r,s,t,p,g)}}
       for(const s of[-1,1]){const u=A(s),v=B(s);ben.tam([u[0],.7,u[2]],[v[0],.7,v[2]],v,u,'#6b4630');ben.tam(u,v,[v[0],.7,v[2]],[u[0],.7,u[2]],'#6b4630');for(const y of[.28,.54])ben.thanh(V(u[0],1.1+y,u[2]),V(v[0],1.1+y,v[2]),y>.4?.035:.018,'#e9dcc4',5);ben.thanh(V(u[0],1.1,u[2]),V(u[0],1.66,u[2]),.03,'#e9dcc4',5);if(i%3==0)ben.tru(u[0],-2,u[2],.16,.16,3.1,'#5d4030',7);
-        if(i%5==2){const nx=(s>0?-1:1)*na[0]*.42,nz=(s>0?-1:1)*na[1]*.42;ben.thanh(V(u[0],1.1,u[2]),V(u[0],3.05,u[2]),.035,'#4a3428',5);ben.thanh(V(u[0],3.03,u[2]),V(u[0]+nx,3.03,u[2]+nz),.025,'#4a3428',4);u[0]+=nx;u[2]+=nz;const h=MAU_DEN[(i*3+(s>0?5:0))%MAU_DEN.length];denLong(i%5,h,bl,bs,M(u[0],3.02,u[2],0,0,0,.44));ld.push([u[0],2.7,u[2],4.4,h,2.6]);qs.push([u[0],2.72,u[2],1.3,h])}
+        if(i%5==2){const nx=(s>0?-1:1)*na[0]*.42,nz=(s>0?-1:1)*na[1]*.42;ben.thanh(V(u[0],1.1,u[2]),V(u[0],3.25,u[2]),.04,'#4a3428',5);
+          // cột đèn chùm trái tim đỏ đặc trưng của Cầu Tình Yêu bên bờ đông sông Hàn
+          if(s<0){for(const[dx,dy,dz,c]of[[-.34,-.28,.16,.19],[.34,-.24,-.16,.19],[0,.06,0,.22],[-.2,.18,.18,.16],[.22,.16,-.18,.16]]){
+            const tx=u[0]+dx,ty=3.22+dy,tz=u[2]+dz;ben.thanh(V(u[0],3.05,u[2]),V(tx,ty,tz),.016,'#5a3c32',4);
+            bs.them(new T.SphereGeometry(c,9,7),'#ff3b5c',M(tx,ty,tz,0,0,0,1.15,.95,.75));bs.them(new T.ConeGeometry(c*.95,c*1.15,8),'#ff3b5c',M(tx,ty-c*.65,tz,PI,0,0))}
+            ld.push([u[0],3.1,u[2],5.2,'#ff5474',3.2]);qs.push([u[0],3.2,u[2],2.2,'#ff4a6e'])}
+          else{ben.thanh(V(u[0],3.03,u[2]),V(u[0]+nx,3.03,u[2]+nz),.025,'#4a3428',4);u[0]+=nx;u[2]+=nz;const h=MAU_DEN[(i*3+5)%MAU_DEN.length];denLong(i%5,h,bl,bs,M(u[0],3.02,u[2],0,0,0,.44));ld.push([u[0],2.7,u[2],4.4,h,2.6]);qs.push([u[0],2.72,u[2],1.3,h])}}
         if(i%4==0&&s>0)bong_(ben,u[0],1.5,u[2],.34,{R,t1:mau('#2f5a2c'),t2:mau('#7fa345'),sl:15,co:.95,o:O.LATHUA,hoa:'#ff4fa0',hoa2:'#ff9ad0',tyHoa:.7,oHoa:O.GIAY,lay:.02,loi:false})}}
+   // tượng Cá Chép Hóa Rồng bằng đá trắng trên bến bờ đông cạnh Cầu Tình Yêu
+   {const cx=173,cz=128,daT=loang('#e9e6ee',.06,.4);ben.hop(cx,1.4,cz,5.4,3,5.4,'#8a8298');ben.hop(cx,3.1,cz,4.2,.5,4.2,'#b7b0c4');
+     const cp=new T.CatmullRomCurve3([V(cx,3.5,cz),V(cx-1,5.3,cz-.4),V(cx-.3,7.3,cz+.2),V(cx-1.4,9.1,cz-.2),V(cx-2.4,9.8,cz)]);
+     ben.them(new T.TubeGeometry(cp,16,.85,10),daT);ben.them(new T.SphereGeometry(1.1,12,9),daT,M(cx-2.5,10,cz,0,0,0,1.25,.95,.9));
+     ben.them(new T.ConeGeometry(1.4,2.4,6),daT,M(cx+.8,4.6,cz+.3,-.4,0,-.7));
+     ld.push([cx-2,7.5,cz+3,12,'#fff2d6',10]);qs.push([cx-2.2,9.8,cz,4.5,'#e6efff'])}
    ben.nuong(ld);sc.add(ben.luoi(mo({side:HAI_MAT},{c:'go',ld:1})),bl.luoi(mo(),{bong:false}),bs.luoi(sang({},{sang:1.6}),{bong:false,nhan:false}));dungDoan(sc,khachBen(),{vl:{emissive:'#2a1a18'},bong:{k:.5}})}
   sc.add(nha.luoi(mo({emissive:'#15112e'}),{bong:false}),cs.luoi(sang({side:HAI_MAT},{sang:1.3}),{bong:false,nhan:false}),dat.luoi(mo({},{c:'da'}),{bong:false}));
   sc.add(quang(qs,{k:.4}));

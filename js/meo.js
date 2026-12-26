@@ -1,5 +1,13 @@
-// meo.js: hai con mèo của Quỳnh, vẽ bằng SVG. xam = Xám (tròn, lười), cam = Cam (thon, hay dỗi).
+// meo.js: hai bé mèo của Quỳnh, vẽ bằng SVG. xam = Phộng (mèo xám, tròn, lười), cam = Mai (mèo vàng trắng, thon, hay dỗi).
 export const TAM = ['vui', 'mung', 'hoc', 'cho', 'buon', 'gian', 'doi', 'ngu', 'an', 'yeu'];
+export const DO_MEO = [
+  { id: 'no', ten: 'Nơ hồng', gia: 40, ta: 'chiếc nơ xinh cài cạnh tai' },
+  { id: 'hoa', ten: 'Hoa mai vàng', gia: 50, ta: 'bông hoa mai năm cánh cài tai' },
+  { id: 'mu', ten: 'Nón lá nhỏ', gia: 80, ta: 'chiếc nón lá xinh cho chuyến tàu' },
+  { id: 'kinh', ten: 'Kính râm biển', gia: 100, ta: 'kính mát sành điệu ngắm biển' },
+  { id: 'khan', ten: 'Khăn quàng tím', gia: 120, ta: 'khăn len tím ấm áp điểm sao vàng' },
+  { id: 'vuong', ten: 'Vương miện nhỏ', gia: 180, ta: 'vương miện vàng cho bé mèo ngoan nhất' }
+];
 
 const MAN = '#34163f'; // viền mận
 const r = n => { const s = (Math.round(n * 10) / 10).toString(); return s; };
@@ -216,8 +224,34 @@ function dau(c, h) {
     if (!h.koRia) c.cat(D, net1(ria, X ? '#fff' : MAN, .2, ` opacity="${X ? .8 : .35}"`));
     muiMieng(c, h, F);
     if (h.kinh) kinh(c, h, F, K, ex, ey);
+    if (c.do) phuKien(c, h, F, K, ex, ey);
     if (h.them) c.v(h.them(F));
   }));
+}
+
+function phuKien(c, h, F, K, ex, ey) {
+  const d = c.do, X = c.x;
+  if (d === 'no') {
+    const [x, y] = F(X ? 34 : 29, X ? -39 : -38);
+    c.v(`<g transform="translate(${p2(x, y)}) rotate(18)" stroke="${MAN}" stroke-width="2.6"><path d="M-2 0C-14 -13 -24 -7 -21 4C-18 14 -7 9 -2 3Z" fill="#ff73a5"/><path d="M2 0C14 -13 24 -7 21 4C18 14 7 9 2 3Z" fill="#ff73a5"/><circle cx="0" cy="1" r="5.5" fill="#ffd166"/></g>`);
+  } else if (d === 'hoa') {
+    const [x, y] = F(X ? -35 : -30, X ? -38 : -37);
+    const canh = [0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-10" rx="6.2" ry="8.5" transform="rotate(${a})" fill="#ffd447" stroke="${MAN}" stroke-width="2.2"/>`).join('');
+    c.v(`<g transform="translate(${p2(x, y)}) rotate(-12)">${canh}<circle cx="0" cy="0" r="5.2" fill="#e87a1a" stroke="${MAN}" stroke-width="2"/></g>`);
+  } else if (d === 'mu') {
+    const [x, y] = F(0, X ? -46 : -44);
+    c.v(`<g transform="translate(${p2(x, y)})"><path d="M-48 4L0 -30L48 4Q0 14 -48 4Z" fill="#f5dc93" stroke="${MAN}" stroke-width="3.4"/><path d="M-32 -7Q0 2 32 -7M-17 -18Q0 -11 17 -18" fill="none" stroke="#c89b44" stroke-width="2"/><path d="M-11 -22Q0 -18 11 -22" fill="none" stroke="#d6377a" stroke-width="3.2"/></g>`);
+  } else if (d === 'kinh' && !h.kinh) {
+    const a = F(-ex, ey), b = F(ex, ey), ka = K(-ex), kb = K(ex);
+    const rx = 18, ry = 13;
+    c.v(`<g stroke="${MAN}" stroke-width="3.2"><path d="M${p2(a[0] + rx * ka, a[1] - 2)}Q${p2((a[0] + b[0]) / 2, a[1] - 7)} ${p2(b[0] - rx * kb, b[1] - 2)}" fill="none" stroke-width="3.6"/><rect x="${r(a[0] - rx * ka)}" y="${r(a[1] - ry)}" width="${r(rx * 2 * ka)}" height="${r(ry * 2)}" rx="7" fill="#2a1240"/><rect x="${r(b[0] - rx * kb)}" y="${r(b[1] - ry)}" width="${r(rx * 2 * kb)}" height="${r(ry * 2)}" rx="7" fill="#2a1240"/><path d="M${p2(a[0] - 10 * ka, a[1] - 6)}L${p2(a[0] - 2 * ka, a[1] - 9)}M${p2(b[0] - 10 * kb, b[1] - 6)}L${p2(b[0] - 2 * kb, b[1] - 9)}" stroke="#ffd447" stroke-width="2.4"/></g>`);
+  } else if (d === 'khan') {
+    const [x, y] = F(0, X ? 50 : 44), w = X ? 46 : 38;
+    c.v(`<g transform="translate(${p2(x, y)})" stroke="${MAN}" stroke-width="2.8"><path d="M${r(-w)} -5Q0 11 ${r(w)} -5L${r(w - 4)} 10Q0 23 ${r(-w + 4)} 10Z" fill="#7d3cb5"/><path d="M12 6L24 31L8 34L2 10Z" fill="#9b54d6"/><path d="${SAO}" transform="translate(0 7) scale(.62)" fill="#f3b72f" stroke-width="2"/></g>`);
+  } else if (d === 'vuong') {
+    const [x, y] = F(0, X ? -46 : -44);
+    c.v(`<g transform="translate(${p2(x, y)})" stroke="${MAN}" stroke-width="2.8"><path d="M-22 3L-26 -20L-9 -8L0 -26L9 -8L26 -20L22 3Q0 9 -22 3Z" fill="#f3b72f"/><circle cx="0" cy="-6" r="4.2" fill="#d6377a" stroke-width="1.8"/><circle cx="-13" cy="-2" r="2.6" fill="#fff" stroke="none"/><circle cx="13" cy="-2" r="2.6" fill="#fff" stroke="none"/></g>`);
+  }
 }
 
 function mat(c, h, F, K, ex, ey, rx, ry) {
@@ -561,6 +595,7 @@ const DANG = {
 let dem0 = 0;
 export function meo(con, tam, o = {}) {
   const c = new But('m' + String(o.id ?? (++dem0).toString(36)).replace(/[^\w-]/g, '') + '-', con === 'cam' ? 'cam' : 'xam');
+  c.do = o.do || '';
   mau(c); (DANG[tam] || DANG.vui)(c);
   const v = o.vien ? `<g fill="#fff" stroke="#fff" stroke-width="17">${c.b}</g>` : '';
   const t = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="${MAN}" stroke-linejoin="round" stroke-linecap="round" class="meo meo-${c.con} meo-${tam}${o.lop ? ' ' + o.lop : ''}" ${o.nhan ? `role="img" aria-label="${String(o.nhan).replace(/[<&"]/g, k => `&#${k.charCodeAt()};`)}"` : 'aria-hidden="true"'}${o.co ? ` width="${o.co}" height="${o.co}"` : ''}><defs>${c.f}</defs><g class="meo-tho">${v}${c.m}</g></svg>`;

@@ -23,28 +23,28 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
-- **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển, xem trên máy tính và iPad ngang.
-- **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.
-- **Hai bé mèo Xám và Cam** ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.
-- **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.
+- **Thêm 975 từ mới trong 65 chủ đề**: nâng kho từ lên **6.300 từ trong 420 chủ đề** (biển, nuôi mèo, mua hàng trên mạng, chuỗi cung ứng, thuê xe, thư viện, hội thoại Part 2–4, thành ngữ văn phòng…), giữ nguyên tiến độ cũ.
+- **Hai bé mèo Phộng (xám) và Mai (vàng trắng)**: đồng hành cổ vũ khi em trả lời đúng, dỗ dành nhẹ khi sai, và có **Tiệm của Phộng & Mai** để đổi điểm thưởng lấy cá khô cùng 6 phụ kiện mặc trực tiếp lên hai bé (nơ hồng, hoa mai vàng, nón lá nhỏ, kính râm biển, khăn quàng tím, vương miện nhỏ).
+- **Chuyến tàu 2 phút, mốc chuỗi ngày và đường chặng**: thêm lượt luyện nhanh 8 câu trộn từ vựng & Part 5, thanh chuỗi ngày kèm mốc **3 · 7 · 14 · 30 ngày** ngay trên vé ga, và đường chặng phát sáng ở từng ga trong trang Từ vựng.
+- **Nâng cấp 8 cảnh cũ & góc dọc Vũng Tàu**: bổ sung chi tiết kiến trúc thật (tượng Hầu–Cẩu Chùa Cầu, đèn chùm tim Cầu Tình Yêu & Cá Chép Hóa Rồng, gương cầu lồi Sơn Trà, rêu phong & Làng Pháp Cầu Vàng, bia & viền vòm đá Hải Vân, khung đá thanh & đỉnh đồng Ngọ Môn, bệ ngắm cảnh Cầu Trường Tiền, ngói lưu ly & Đại Hồng Chung Chùa Thiên Mụ), chụp lại ảnh chờ mới, và màn hình dọc Vũng Tàu nay thấy đủ hai bé mèo 3D trên lan can.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
 
+**Từ bản 1.39.1**
+
+- **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
+- **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển.
+
+**Từ bản 1.39.0**
+
+- **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng.
+- **Hai bé mèo** ngồi trên vé ở màn hình ga, vui khi học, dỗi khi nghỉ một ngày, giận khi nghỉ từ hai ngày.
+- **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.
+
 **Từ bản 1.38.1**
 
 - **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.
-
-**Từ bản 1.38.0**
-
-- **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.
-- **Bộ cài cũ hơn 1.38.0 cần cài tay một lần cuối** để có phần tự cập nhật này.
-
-**Từ bản 1.37.0**
-
-- **Có bản mới là ứng dụng báo ngay**: bảng thông báo hiện ra, cho biết có gì mới. Đang làm bài thì đợi xong bài mới hiện. Xem lại trong **Cài đặt**, nút **Có gì mới**.
-- **Hỏi bản mới thường xuyên hơn**: mỗi khi quay lại ứng dụng và nửa giờ một lần, trước đây sáu giờ một lần.
 
 </details>
 

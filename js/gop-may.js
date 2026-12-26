@@ -22,7 +22,7 @@ export function gopMay(g,m,k){const co=!!g,G=g||{};
   if(!nhu(m.drive,k.drive)&&(nhu(m.drive,G.drive)||!Object.keys(m.drive).length))m.drive=k.drive;
   // việc trong ngày: cùng ngày thì cộng, khác ngày thì lấy ngày mới hơn
   if(m.viec.n===k.viec.n){const n=m.viec.n,a=G.viec?.n===n?G.viec:{};const x=Math.max(m.viec.tcm||0,k.viec.tcm||0);dem(a,m.viec,k.viec);if(x)m.viec.tcm=x;if(n!==undefined)m.viec.n=n}else if((k.viec.n||0)>(m.viec.n||0))m.viec=k.viec;
-  const T=G.tc||{};dem(T.ngay,m.tc.ngay,k.tc.ngay);ngan(T.kl,m.tc.kl,k.tc.kl,to);ngan(T.giu,m.tc.giu,k.tc.giu,giu);ngan(T.ch,m.tc.ch,k.tc.ch,giu);m.tc.tieu=cong(T.tieu,m.tc.tieu,k.tc.tieu,co);m.tc.ve=Math.min(2,cong(T.ve,m.tc.ve,k.tc.ve,co));
+  const T=G.tc||{};dem(T.ngay,m.tc.ngay,k.tc.ngay);ngan(T.kl,m.tc.kl,k.tc.kl,to);ngan(T.giu,m.tc.giu,k.tc.giu,giu);ngan(T.ch,m.tc.ch,k.tc.ch,giu);ngan(T.do,m.tc.do,k.tc.do,giu);ngan(T.mac,m.tc.mac,k.tc.mac,giu);m.tc.an=Math.max(m.tc.an||0,k.tc.an||0);m.tc.tieu=cong(T.tieu,m.tc.tieu,k.tc.tieu,co);m.tc.ve=Math.min(2,cong(T.ve,m.tc.ve,k.tc.ve,co));
   // lựa chọn chung: chưa có gốc thì lựa chọn đã đặt trên mạng được ưu tiên hơn giá trị trống
   for(const x of Object.keys(k.cd))if(!nhu(m.cd[x],k.cd[x])&&(co?nhu(m.cd[x],G.cd?.[x]):k.cd[x]))m.cd[x]=k.cd[x];m.cd.thu=Math.max(m.cd.thu||0,k.cd.thu||0);
   return m}

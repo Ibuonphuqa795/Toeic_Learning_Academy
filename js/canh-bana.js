@@ -29,6 +29,8 @@ export function cauVang(q){
   // hai bàn tay ngửa đỡ cầu, soi gương nhau: ngón cái phía sườn núi, bốn ngón xòe ra thung lũng
   const tay=banTay(q.nhe?.44:.29),tm=mo({},{c:'tay',n:'da'}),dat=(u,lat,k)=>{const p=tim(u),h=hu(u),m=new T.Mesh(tay,tm);m.position.set(p.x,-.15,p.z);m.rotation.set(0,atan2(h.x,h.z),0);m.scale.set(lat*k,k,k);m.castShadow=m.receiveShadow=true;sc.add(m)};
   dat(.262,1,1.06);dat(.665,-1,1.12);
+  // mảng rêu phong bám tự nhiên quanh cổ tay và kẽ đá bàn tay
+  {const reu=new Khoi(),rl=layLa(reu);for(const[u,lat,k]of[[.262,1,1.06],[.665,-1,1.12]]){const p=tim(u),h=hu(u),t=V(-h.z,0,h.x);for(let i=0;i<(q.nhe?36:72);i++){const a=(R()-.5)*9*k*lat,b=2+R()*16*k,y=-3-b*.6+(R()-.5)*3;rl.tam(p.x-h.x*b+t.x*a,y,p.z-h.z*b+t.z*a,0,1,0,mau(i%2?'#4f6f32':'#6c863c').map(c=>c*(.8+R()*.35)),O.CO,.55+R()*.75,R()*6,.02)}}sc.add(reu.luoi(mo(),{bong:false,la:{xuyen:.3}}))}
   // sườn núi phía trong, thung lũng phía ngoài
   const dau=[tim(1.02),tim(-.03)],cao=(x,z)=>{const d=hypot(x-CX,z-CZ),v=d-RR,n=fbm(x*.045+3,z*.045,5)-.48;let h=v<0?mix(-11.5,24,smooth(0,-66,v))+n*9:mix(-11.5,-74,smooth(0,64,v))+n*(9+min(16,v*.4));for(const p of dau)h=mix(h,-.9+n*2,exp(-(((x-p.x)**2+(z-p.z)**2)/420)));for(const u of[.262,.665]){const p=tim(u),w=hu(u),c=p.x-w.x*19,e=p.z-w.z*19;h=mix(h,-10.6,exp(-(((x-c)**2+(z-e)**2)/60)))}return h};
   const nui=new Khoi(),G=q.nhe?58:86,B=330/G,at=(a,b)=>[a,cao(a,b),b];for(let i=0;i<G;i++)for(let j=0;j<G;j++){const x=-130+i*B,z=-215+j*B;nui.tam(at(x,z),at(x,z+B),at(x+B,z+B),at(x+B,z),loang('#4d6b35',.16,.09,'#a59a4a'))}
@@ -44,6 +46,8 @@ export function cauVang(q){
   // núi xa nhiều lớp
   const xa=new Khoi();[[250,'#7c8a5c',30,-52],[390,'#b0926c',58,-46],[590,'#cf9f7e',96,-40],[860,'#e2b392',150,-40]].forEach(([r,m,h,y0],l)=>{let pr;const n=q.nhe?70:120,mN=mau(m),suongN=tron2(mN,mau('#ffe2c4'),.62);for(let i=0;i<=n;i++){const a=-PI*1.06+i/n*PI*1.16,p=[cos(a)*r,sin(a)*r-20,y0+h*(.2+1.25*fbm(i*13/n+l*7,l*5+1,5))];if(pr)xa.tam([pr[0],-120,pr[1]],[p[0],-120,p[1]],[p[0],p[2],p[1]],[pr[0],pr[2],pr[1]],v=>tron2(suongN,mN,smooth(y0-8,y0+h*.75,v.y)));pr=p}});
   sc.add(xa.luoi(sang({side:HAI_MAT}),{bong:false}));
+  // bóng chóp Làng Pháp Bà Nà thấp thoáng trên đỉnh núi xa phía sườn trong
+  {const lp=new Khoi(),x=165,z=-195,y=28;lp.hop(x,y,z,26,14,14,'#d8c2b2');for(const[dx,dz,r,h]of[[-10,0,3.8,14],[0,-2,4.6,20],[11,2,3.4,13],[5,5,2.8,10]]){lp.tru(x+dx,y+5,z+dz,r,r*.92,h*.55,'#e2cfc0',10);lp.them(new T.ConeGeometry(r*1.18,h*.58,10),'#5a647a',M(x+dx,y+5+h*.55+h*.29,z+dz))}sc.add(lp.luoi(mo(),{bong:false}))}
   // biển mây dưới thung lũng, sương vắt ngang sườn, chim liệng, cánh hoa bay
   for(const[y,o,s,p]of[[-46,.94,.010,0],[-38,.72,.015,40]])sc.add(dv('bienMay',{y,dam:o,co:s,lech:p,sang:'#fff6ea',toi:'#c9a2c4'}));
   sc.add(dv('suong',[[-52,-20,-40,90,20,.5],[-70,-16,-110,150,26,.55],[10,-14,-130,110,20,.4],[-30,-26,20,70,18,.45]],{sang:'#fff0d8'}));

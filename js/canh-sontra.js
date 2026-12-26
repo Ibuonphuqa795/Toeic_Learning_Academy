@@ -102,6 +102,18 @@ export function sonTra(q){
   for(const[a,s]of[[-2.32,1],[-1.86,1],[-1.05,-1],[-.72,-1]]){const p=pt(a,BK+.45,CAO),g=new Khoi(),f=new Khoi();g.tru(0,-.3,0,.045,.045,3,'#8a9aa2',7);f.hop(0,2.35,.05,.42,.9,.03,'#ffd21c');for(let i=0;i<3;i++)f.tam([-.2,2.02+i*.28,.075],[.2,2.16+i*.28,.075],[.2,2.27+i*.28,.075],[-.2,2.13+i*.28,.075],'#14181a');
     f.hop(0,1.42,.05,.72,.72,.03,'#ff7a22');for(const e of[-1,1]){const y=1.42,x=-.1*s;f.tam([x,y,.08],[x+.24*s,y,.08],[x-.02*s,y+e*.28,.08],[x-.26*s,y+e*.28,.08],'#fff8ec');f.tam([x-.26*s,y+e*.28,.08],[x-.02*s,y+e*.28,.08],[x+.24*s,y,.08],[x,y,.08],'#fff8ec')}
     const m=M(p[0],p[1],p[2],0,atan2(TX-p[0],TZ-14-p[2]),0,1.12);rao.gop(g,m);bao.gop(f,m)}
+  // gương cầu lồi đặc trưng ở khúc cua đèo Sơn Trà, ghế đá ngắm vịnh và cọc tiêu lề trong
+  {const p=pt(-2.12,BK+.55,CAO),m=M(p[0],p[1],p[2],0,atan2(TX-p[0],TZ-10-p[2])+.18,0);
+    const g=new Khoi(),f=new Khoi();g.tru(0,-.2,0,.055,.055,2.7,'#8a9aa2',8);
+    g.them(new T.CylinderGeometry(.56,.56,.08,20).rotateX(PI/2),'#e04a1e',M(0,2.55,0));
+    g.them(new T.SphereGeometry(.48,18,12,0,PI*2,0,PI*.38).rotateX(PI/2),'#a8d4e6',M(0,2.55,-.28));
+    f.them(new T.TorusGeometry(.53,.04,8,20),'#ff7828',M(0,2.55,.04));
+    rao.gop(g,m);bao.gop(f,m);
+    // ghế đá ngồi ngắm Đà Nẵng bên rào hộ lan
+    const bp=pt(-1.66,BK-.85,CAO);rao.hop(bp[0],CAO+.46,bp[2],1.7,.1,.52,'#a4b2b8',-1.66+PI/2);
+    for(const e of[-.6,.6])rao.hop(bp[0]-sin(-1.66)*e,CAO+.22,bp[2]+cos(-1.66)*e,.14,.44,.44,'#7a8a92',-1.66+PI/2);
+    // cọc tiêu trắng đỏ phía ta-luy dương
+    for(const a of[-2.4,-2.05,-1.7,-1.35,-1.0,-.65]){const cp=pt(a,BK-9.7,CAO);rao.hop(cp[0],CAO+.35,cp[2],.14,.7,.14,'#d8e0e4',-a);bao.hop(cp[0],CAO+.58,cp[2],.15,.16,.15,'#ff4a38',-a)}}
   // cột điện, dây điện và ngọn đèn đường vàng
   const cot=new Khoi(),day=(a,b,v)=>{let p;for(let i=0;i<=16;i++){const k=i/16,c=a.clone().lerp(b,k);c.y-=4*v*k*(1-k);if(p)cot.thanh(p,c,.022,'#0a141a',3);p=c}};
   {const L=[[-1.99,BK+2.6,9.5],[-3.0,BK+2.2,9.5],[-.33,BK+2.4,9.5]].map(([a,r,h])=>{const p=pt(a,r,0);cot.tru(p[0],CAO-3,p[2],.17,.12,h+3,'#33454e',8);const u=V(-sin(a),0,cos(a));for(const y of[h-.5,h-1.3])cot.thanh(V(p[0],CAO+y,p[2]).addScaledVector(u,-1.1),V(p[0],CAO+y,p[2]).addScaledVector(u,1.1),.06,'#2a3a42',5);return{p,h}});for(const[i,j]of[[1,0],[0,2]])for(const y of[.5,1.3,1.32])for(const s of y==.5?[-.9,.9]:[0])day(V(L[i].p[0]+s*.4,CAO+L[i].h-y,L[i].p[2]+s*.6),V(L[j].p[0]+s*.4,CAO+L[j].h-y,L[j].p[2]+s*.6),.5+y*.3);

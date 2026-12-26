@@ -56,7 +56,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là tám danh thắng và ga cuối Vũng Tàu (sắp mở, hiện chỉ ngắm cảnh). Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hai bé mèo** ngồi trên vé: vui khi học, dỗi khi nghỉ một ngày, giận khi nghỉ từ hai ngày, học lại một toa là hết giận.
+- **Hai bé mèo Phộng (xám) và Mai (vàng trắng)** ngồi trên vé: vui khi học, dỗi khi nghỉ một ngày, giận khi nghỉ từ hai ngày, học lại một toa là hết giận. Có thể dùng điểm thưởng đổi cá khô và đồ mặc cho hai bé.
 - **Hoa đăng** là số từ đã học. Mỗi ga có từ 48 đến 52 chủ đề, ít nhất 720 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Lần đầu mở ứng dụng, thư tự hiện ra. Chạm để mở, và mở lại lúc nào cũng được.
 
@@ -64,7 +64,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 5.325 từ và cụm từ trong 355 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 6.300 từ và cụm từ trong 420 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng, biển, nuôi mèo, mua hàng trên mạng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -147,6 +147,7 @@ Mở từ trang **Đọc**. Đọc nghĩa tiếng Việt, rồi chạm từng t�
 
 Bấm nút tay cầm ở góc trên (trên máy tính là nút **Chơi**). Trò nào cũng dùng những từ em đã học, chơi vài phút là xong một lượt.
 
+- **Chuyến tàu 2 phút**: 8 câu trộn nhiều dạng từ vựng và Part 5, có thanh tiến độ, Phộng với Mai cổ vũ từng câu.
 - **Ghép đôi thần tốc**: 60 giây, nối từ với nghĩa.
 - **Tai thính**: 75 giây, không thấy chữ, chỉ nghe rồi nối nghĩa.
 - **Đúng hay sai**: 60 giây, từ và nghĩa có khớp không. Quẹt thẻ sang phải là đúng, sang trái là sai.
@@ -154,7 +155,7 @@ Bấm nút tay cầm ở góc trên (trên máy tính là nút **Chơi**). Trò 
 - **Vượt đèo năm tim**: 15 câu đủ kiểu, câu sai quay lại, hết năm tim là dừng.
 - **Chuyện trên tàu**: hội thoại TOEIC hiện từng câu, vừa nghe vừa đoán.
 
-Mỗi ngày có ba nhiệm vụ, xong cả ba thì mở quà 30 điểm. Đủ 200 điểm đổi được một **vé giữ chuỗi**: lỡ nghỉ một ngày thì vé tự dùng, chuỗi ngày học không đứt. Giữ được nhiều nhất hai vé. Cuối mỗi lượt có danh sách từ vừa nhầm và nút hẹn ôn lại vào ngày mai.
+Mỗi ngày có ba nhiệm vụ, xong cả ba thì mở quà 30 điểm. Học xong toa từ vựng hay ôn từ cũng cộng điểm thưởng. Điểm có thể đổi **cá khô và 6 món đồ mặc** (nơ, hoa mai, nón lá, kính râm, khăn quàng, vương miện) cho **Phộng và Mai**, hoặc đủ 200 điểm đổi một **vé giữ chuỗi**: lỡ nghỉ một ngày thì vé tự dùng, chuỗi ngày học không đứt. Giữ được nhiều nhất hai vé. Cuối mỗi lượt có danh sách từ vừa nhầm và nút hẹn ôn lại vào ngày mai.
 
 ## Chép chính tả
 

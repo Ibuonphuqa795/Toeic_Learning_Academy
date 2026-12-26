@@ -38,8 +38,16 @@ function chuaCau(den){const da=new Khoi(),go=new Khoi(),ngoi=new Khoi(),sg=new K
     for(let i=0;i<9;i++)ngoi.them(new T.CylinderGeometry(.13,.13,.03,14).rotateX(PI/2),i%2?'#e9eef5':'#3f69b0',M(-2.4+i*.6,y+.02+.26*pow((-2.4+i*.6)/3.3,2),.15))}
   // chùa phía sau
   da.hop(0,3.4,-4.6,8.6,5,4.6,vua,0,{ch:.8});dm(ngoi,10,7.2,2.3,{vong:u=>.3*u*u,dau:.4,hech:.34,s:17},M(0,5.95,-4.6));for(const s of[-1,1]){go.tam([s*4.3,5.9,-2.3],[s*4.3,5.9,-6.9],[s*4.3,8,-4.6],[s*4.3,8,-4.6],'#b0604a');go.tam([s*4.3,5.9,-6.9],[s*4.3,5.9,-2.3],[s*4.3,8,-4.6],[s*4.3,8,-4.6],'#b0604a')}
-  // hai cổng đầu cầu
-  for(const s of[-1,1]){da.hop(s*9.75,3.55,w+.05,.5,3.2,.7,vua,0,{ch:.5});da.hop(s*9.75,3.55,-w-.05,.5,3.2,.7,vua);da.hop(s*9.75,5.05,0,.5,.6,w*2+.8,vua)}
+  // hai cổng đầu cầu và bệ tượng Hầu (Khỉ) - Cẩu (Chó) đặc trưng của Chùa Cầu
+  for(const s of[-1,1]){da.hop(s*9.75,3.55,w+.05,.5,3.2,.7,vua,0,{ch:.5});da.hop(s*9.75,3.55,-w-.05,.5,3.2,.7,vua);da.hop(s*9.75,5.05,0,.5,.6,w*2+.8,vua);
+    da.hop(s*9.75,5.42,0,.72,.16,w*2+1.05,'#d9c5a2');
+    // bệ thờ nhỏ hai đầu cầu với tượng gỗ Hầu (trái) và Cẩu (phải)
+    const bx=s*8.25,by=san(bx);go.hop(bx,by+.36,-w+.38,.78,.72,.58,'#6a3122');go.hop(bx,by+.74,-w+.38,.86,.08,.64,'#8f422c');
+    go.them(new T.CylinderGeometry(.14,.18,.38,8),'#b78650',M(bx,by+.96,-w+.38));go.them(new T.SphereGeometry(.14,8,7),'#c7955c',M(bx,by+1.24,-w+.38));
+    if(s>0)go.them(new T.ConeGeometry(.07,.16,6),'#c7955c',M(bx-.14,by+1.22,-w+.46,0,0,.9))}
+  // vì kèo chồng rường gỗ bên trong cầu và bình hồ lô sứ đỉnh hai đầu mái
+  for(const x of[-6.7,-4.5,-2.35,2.35,4.5,6.7]){const y=san(x)+cao(x)-.24;go.hop(x,y,0,.16,.18,w*2-.1,GO);go.hop(x,y+.22,0,.12,.14,w*1.3,GO2)}
+  for(const s of[-1,1]){ngoi.them(new T.SphereGeometry(.14,8,6),'#e8b84a',M(s*9.55,san(9.5)+3.88,0));ngoi.them(new T.ConeGeometry(.08,.24,6),'#e8b84a',M(s*9.55,san(9.5)+4.1,0))}
   // hoành phi
   go.hop(0,san(0)+2.72,w+.1,1.7,.5,.07,'#7a1c14');go.hop(0,san(0)+2.72,w+.15,1.55,.36,.03,'#2a130c');for(let i=0;i<3;i++){const x=.5-i*.5;sg.hop(x,san(0)+2.72,w+.18,.24,.035,.02,'#ffcf62');sg.hop(x,san(0)+2.8,w+.18,.2,.03,.02,'#ffcf62');sg.hop(x,san(0)+2.72,w+.18,.035,.26,.02,'#ffcf62');sg.hop(x+.06,san(0)+2.63,w+.18,.16,.03,.02,'#ffcf62')}
   return{da,go,ngoi,sg,lo}}
@@ -86,6 +94,10 @@ export function hoiAn(q){
   const nen=new Khoi(),ke=loang('#8c7f74',.2,.8,'#6a6258'),lat=loang('#a08a78',.12,.4);for(const s of[-1,1]){nen.hop(s*23.4,.55,-14,27.4,1.1,s>0?96:67.5,lat);nen.hop(s*9.62,.1,-14+(s>0?0:0),.45,2.05,s>0?96:67.5,ke);nen.hop(s*9.7,1.16,-14,.62,.14,s>0?96:67.5,'#b3a596')}
   nen.hop(-37,.55,-2,55,1.1,43.5,lat);nen.hop(-37,.1,19.95,55,2.05,.5,ke);nen.hop(-37,1.16,20,55,.14,.7,'#b3a596');nen.hop(0,.5,-60,60,1.1,20,lat);
   for(let i=0;i<6;i++){nen.hop(9.2-i*.3,.92-i*.2,16.2,.34,.22,3,'#a3968a');nen.hop(-14-.0*i,.92-i*.2,20.3+i*.3,4,.22,.34,'#a3968a')}
+  // cột đèn sắt cổ ven kè sông Hoài và cụm chậu cây phố cổ
+  for(const[x,z]of[[10.2,10.5],[10.2,24.8],[-10.2,10.5],[-18.2,19.4],[-28.6,19.4]]){
+    go.tru(x,1.16,z,.11,.07,.45,'#2a2220',8);go.tru(x,1.6,z,.045,.035,2.55,'#2a2220',7);go.hop(x,4.18,z,.32,.07,.32,'#3a2e2a');
+    dsg.them(new T.CylinderGeometry(.13,.1,.28,6),'#ffe09a',M(x,3.98,z));den.push([x,3.95,z,4.8,'#ffb862',1.6]);qs.push([x,3.98,z,1.35,'#ffb862'])}
   // đèn lồng căng ngang lạch, mỗi dây đung đưa riêng
   const vet=[],day=[[21.5,7.3,1.35,13],[16.2,8.3,1.35,12],[11.2,8.9,1.25,12],[6.6,9.3,1.1,11]];day.forEach(([z,y,v,n],j)=>{const k=new Khoi(),s=new Khoi(),y0=y,f=u=>-v*(1-u*u),g=new T.Group();let p;for(let i=0;i<=26;i++){const u=i/26*2-1,a=V(u*12.6,f(u),0);if(p)k.thanh(p,a,.012,'#2a1c1a',3);p=a}
     for(let i=0;i<n;i++){const u=((i+.5)/n*2-1)*.93,h=MAU_DEN[(i*3+j*5+floor(R()*2))%MAU_DEN.length],c=.82+R()*.34,x=u*12.6;denLong((i+j*2)%5,h,k,s,M(x,f(u),0,0,R()*3,0,c));den.push([x,y0+f(u)-.6,z,5.6,h,1.7]);qs.push([x,y0+f(u)-.62*c,z,2.3*c,h]);if(abs(x)<9.2)vet.push([x,z,y0+f(u)-.7,.34*c,h,1])}

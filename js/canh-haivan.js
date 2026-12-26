@@ -34,7 +34,13 @@ export function haiVan(q){
     const kk=khe(zz);ray.hop(X-nx*2.15,RAY-.1-(kk<.1?2.2:.35),zz-nz*2.15,.5,kk<.1?4.6:.9,L+.15,loang('#b9ab95',.14,.5),ry);if(kk>.08)ray.hop(X+nx*2.15,RAY-.45,zz+nz*2.15,.5,.9,L+.15,loang('#b9ab95',.14,.5),ry)}
   for(let z=Z0;z>-190;z-=1.1)ray.hop(duong(z),RAY-.03,z,2,.14,.36,'#6b5344',huong(z));
   for(let i=0;i<5;i++){const z=-38+(i-2)*8.4,ry=huong(z),x=duong(z),y0=min(cao(x,z),RAY-3)-3;ray.hop(x,(RAY-1+y0)/2,z,3.9,RAY-1-y0,1.7,loang('#b3a48c',.16,.5),ry);ray.hop(x,RAY-1.4,z,4.5,.5,2.2,'#c4b69e',ry);
-    if(i<4){const z2=z-4.2;for(let j=0;j<8;j++){const a=j/8*PI,b=(j+1)/8*PI,ra=3.4,za=z2+cos((a+b)/2)*ra,yy=RAY-4.2+sin((a+b)/2)*ra;ray.hop(duong(za),(yy+RAY-.6)/2,za,3.9,RAY-.6-yy,ra*PI/8+.25,loang('#ab9c84',.16,.5),huong(za))}}}
+    // đế đá chân trụ cầu vòm Đồn Cả
+    ray.hop(x,y0+1.2,z,4.6,2.2,2.4,loang('#938672',.16,.5),ry);
+    if(i<4){const z2=z-4.2;for(let j=0;j<8;j++){const a=j/8*PI,b=(j+1)/8*PI,ra=3.4,za=z2+cos((a+b)/2)*ra,yy=RAY-4.2+sin((a+b)/2)*ra,rya=huong(za),xa=duong(za),nx=cos(rya),nz=-sin(rya);ray.hop(xa,(yy+RAY-.6)/2,za,3.9,RAY-.6-yy,ra*PI/8+.25,loang('#ab9c84',.16,.5),rya);
+      // viền đá vòm (voussoir) nổi nhẹ hai mặt cầu
+      for(const s of[-1,1])ray.hop(xa+nx*s*2.02,yy+.12,za+nz*s*2.02,.18,.34,ra*PI/8+.12,'#cfc2ab',rya)}}}
+  // cột tín hiệu đường sắt trước cửa hầm Hải Vân
+  {const z=-146,x=duong(z)-2.5,y=RAY-.2;ray.tru(x,y,z,.09,.07,5.2,'#d8dcd8',8);ray.hop(x,y+4.9,z,.32,1.1,.28,'#262c32');ray.them(new T.SphereGeometry(.12,8,6),'#34d474',M(x,y+5.15,z+.15));ray.them(new T.SphereGeometry(.12,8,6),'#d8342c',M(x,y+4.75,z+.15))}
   {const z=-154,x=duong(z),ry=huong(z),k=new Khoi(),h=new T.Shape();h.moveTo(-6,-3);h.lineTo(-6,8);h.lineTo(6,8);h.lineTo(6,-3);h.lineTo(2.3,-3);h.lineTo(2.3,2.5);h.absarc(0,2.5,2.3,0,PI,false);h.lineTo(-2.3,-3);k.them(new T.ExtrudeGeometry(h,{depth:1.6,bevelEnabled:false}),loang('#b8aa94',.14,.4));k.hop(0,8.3,.8,12.8,.7,2.2,'#cdbfa8');k.hop(0,1,-.1,4.6,8,.2,'#15181c');ray.gop(k,M(x,RAY,z,0,ry+PI,0))}
   // đường đèo quanh co cắt vào sườn núi, tường hộ lan thấp phía vực, lên tới Hải Vân Quan
   const deo=new Khoi(),tranh=deoP();{let pv;const w=2.3,L2=v=>v.toArray();tranh.forEach((p,i)=>{const a=tranh[max(0,i-1)],b=tranh[min(tranh.length-1,i+1)],t=V(b.x-a.x,0,b.z-a.z).normalize(),y=p.y+.12,c=[-1,-.05,.05,1].map(k=>V(p.x-t.z*w*k,y,p.z+t.x*w*k));if(pv){const q=(m,n,h)=>deo.tam(L2(pv[m]),L2(pv[n]),L2(c[n]),L2(c[m]),h);const mt=loang('#8e8a8c',.08,.3);for(const[m,n,h]of[[0,1,mt],[2,3,mt],[1,2,i%6<3?'#f0e2b0':mt]]){deo.tam(L2(c[m]),L2(c[n]),L2(pv[n]),L2(pv[m]),h);q(m,n,h)}
@@ -42,7 +48,11 @@ export function haiVan(q){
       const m=caoG(p.x-t.z*7,p.z+t.x*7)<caoG(p.x+t.z*7,p.z-t.x*7)?3:0,ry=atan2(t.x,t.z);if(i%3)deo.hop((c[m].x+pv[m].x)/2,y+.32,(c[m].z+pv[m].z)/2,.28,.62,pv[m].distanceTo(c[m])*.96,i%6<3?'#efe9dc':'#e3dccd',ry)}pv=c})}
   const p1=V(YEN[0],0,YEN[1]);
   {const n=9,m=new T.InstancedMesh(xeMay().hinh(),mo({side:HAI_MAT}),n);for(let i=0;i<n;i++)m.setMatrixAt(i,M(0,-50,0));m.frustumCulled=false;m.castShadow=false;sc.add(ten(m,'xemay'))}
-  {const p=p1,y=cao(p.x,p.z)-.3,k=new Khoi(),gach=loang('#a8705a',.2,.6,'#6f6358'),h=new T.Shape();h.moveTo(-5.4,0);h.lineTo(-5,8.2);h.lineTo(5,8.2);h.lineTo(5.4,0);h.lineTo(1.8,0);h.lineTo(1.8,3.6);h.absarc(0,3.6,1.8,0,PI,false);h.lineTo(-1.8,0);k.them(new T.ExtrudeGeometry(h,{depth:5,bevelEnabled:false}).translate(0,0,-2.5),gach);k.hop(0,8.5,0,11.2,.6,6,gach);for(let i=0;i<6;i++)for(const s of[-1,1])k.hop(-4.8+i*1.92,9.2,s*2.8,.9,.9,.4,gach);k.hop(0,6.6,2.6,3.4,1.1,.2,'#e6dccb');for(const s of[-1,1]){k.hop(s*10.5,-1.6,0,11,12.4,1.6,gach);k.tru(s*17,-9,0,2.9,2.6,14.4,loang('#8d8a80',.16,.5,'#5f6b4a'),14)}
+  {const p=p1,y=cao(p.x,p.z)-.3,k=new Khoi(),gach=loang('#a8705a',.2,.6,'#6f6358'),h=new T.Shape();h.moveTo(-5.4,0);h.lineTo(-5,8.2);h.lineTo(5,8.2);h.lineTo(5.4,0);h.lineTo(1.8,0);h.lineTo(1.8,3.6);h.absarc(0,3.6,1.8,0,PI,false);h.lineTo(-1.8,0);k.them(new T.ExtrudeGeometry(h,{depth:5,bevelEnabled:false}).translate(0,0,-2.5),gach);k.hop(0,8.5,0,11.2,.6,6,gach);for(let i=0;i<6;i++)for(const s of[-1,1])k.hop(-4.8+i*1.92,9.2,s*2.8,.9,.9,.4,gach);
+    // tấm bia "Thiên Hạ Đệ Nhất Hùng Quan" có khung viền, bậc đá lên cổng và cửa vòm sâu
+    k.hop(0,6.6,2.55,3.7,1.3,.16,'#8c5e4a');k.hop(0,6.6,2.64,3.3,1.02,.1,'#ebe1cf');for(let i=0;i<6;i++)k.hop(-1.2+i*.48,6.6,2.71,.22,.46,.04,'#6d3826');
+    for(let i=0;i<5;i++)k.hop(0,.15+i*.22,3.4-i*.35,4.2,.24,.45,'#c4b69e');
+    for(const s of[-1,1]){k.hop(s*10.5,-1.6,0,11,12.4,1.6,gach);k.tru(s*17,-9,0,2.9,2.6,14.4,loang('#8d8a80',.16,.5,'#5f6b4a'),14)}
     k.thanh(V(3.6,8.8,0),V(3.6,15,0),.07,'#e8e2d2',5);k.tam([3.65,14.9,0],[3.65,12.9,0],[6.7,12.7,.4],[6.7,14.7,.4],'#d8261c');k.tam([6.7,14.7,.4],[6.7,12.7,.4],[3.65,12.9,0],[3.65,14.9,0],'#d8261c');{const s=new T.Shape();for(let i=0;i<10;i++){const a=PI/2+i*PI/5,r=i%2?.24:.6;s[i?'lineTo':'moveTo'](cos(a)*r,sin(a)*r)}for(const e of[0,PI])k.them(new T.ShapeGeometry(s),'#ffd23f',M(5.15,13.8,.2+(e?-.05:.05),0,e-.13,0))}
     for(const[x,z,w]of[[-13,-7,8],[12,-9,6.4]]){k.hop(x,1.5,z,w,3.6,4.4,loang('#d9b48a',.12,.5));k.hop(x,1.2,z+2.25,1.2,2.2,.1,'#5a2a1c');mai(k,x,3.3,z,w+1.4,5.8,1.9,{mau:'#a8573a',toi:'#5e2c1e',up:.3})}deo.gop(k,M(p.x+1,y+.5,p.z-3,0,-.72,0,1.62))}
   sc.add(ray.luoi(mo({},{c:'da'})),deo.luoi(mo({side:HAI_MAT},{c:'da'})));

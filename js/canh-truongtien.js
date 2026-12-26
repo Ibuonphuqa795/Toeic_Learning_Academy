@@ -17,7 +17,12 @@ export function truongTien(q){
         for(let k=0;k<3;k++){const f=(k+.5)/3,X=V().lerpVectors(p,t,f);ds.them(new T.SphereGeometry(.12,5,4),tron2(mau('#fff0d8'),mau(AN[i]),.45),M(X.x+s*.3,X.y+.1,X.z));}qs.push([s*(B+.3),(p.y+t.y)/2+.2,(p.z+t.z)/2,3.6,AN[i]]);dl.push([s*(B+1),(p.y+t.y)/2,(p.z+t.z)/2,9,AN[i],8])}p=t;
       if(s>0&&j>0&&j<m&&h(u)>5){th.thanh(V(-B,y,z),V(B,y,z),.12,thep,5);if(j<m-1){const u2=(j+1)/m,z2=za+.6+u2*(S-1.2);if(h(u2)>5)th.thanh(V(-B,y,z),V(B,D+h(u2),z2),.07,thep,4)}}}}
     qs.push([B+1,D+1.2,za+S/2,9,AN[i]])}
-  const tru=loang('#a394a8',.14,.5,'#7d7088');for(let i=0;i<=n;i++){const z=Z0+i*S;be.hop(0,D/2-1.6,z,10.5,D+1.6,2.9,tru);for(const s of[-1,1])be.tru(s*5.2,-2.6,z,1.45,1.45,D+1.6,tru,14);be.hop(0,D-.9,z,13.6,.6,3.8,'#b8aac0');be.hop(0,.1,z,13,1.1,4.6,tru)}
+  const tru=loang('#a394a8',.14,.5,'#7d7088');for(let i=0;i<=n;i++){const z=Z0+i*S;be.hop(0,D/2-1.6,z,10.5,D+1.6,2.9,tru);for(const s of[-1,1]){be.them(new T.CylinderGeometry(1.5,1.65,D+1.8,3),tru,M(s*5.9,D/2-1.6,z,0,s>0?PI/2:-PI/2,0));
+    // bệ ngắm cảnh bán nguyệt nhô ra hai bên trụ cầu Trường Tiền và đèn cầu cổ
+    be.them(new T.CylinderGeometry(2.15,2.15,.32,12,1,false,0,PI),loang('#b7adc4',.06,.3),M(s*(B+2.6),D-.24,z,0,s>0?0:PI,0));
+    for(let a=0;a<=6;a++){const g=a/6*PI,px=s*(B+2.6+sin(g)*2.05),pz=z+cos(g)*2.05;th.hop(px,D+.42,pz,.06,1.02,.06,thep);if(a>0){const g0=(a-1)/6*PI;th.thanh(V(s*(B+2.6+sin(g0)*2.05),D+.94,z+cos(g0)*2.05),V(px,D+.94,pz),.045,thep,4)}}
+    th.tru(s*(B+4.4),D+.9,z,.05,.04,2.4,'#3c3852',6);ds.them(new T.SphereGeometry(.2,9,7),'#ffe8b0',M(s*(B+4.4),D+3.4,z));qs.push([s*(B+4.4),D+3.4,z,2.8,'#ffd28a'])}
+    be.hop(0,D-.9,z,13.6,.6,3.8,'#b8aac0');be.hop(0,.1,z,13,1.1,4.6,tru)}
   // người đi trên cầu: nữ sinh áo dài
   dungDoan(sc,khachTT(),{bong:{k:.4}});const ng=nguoiCau();for(const[ten_,k]of[['xe',xeDap('#f8f3ff')]]){const nm=new T.InstancedMesh(k.hinh(),mo({side:HAI_MAT}),ng[ten_].length);nm.frustumCulled=false;sc.add(ten(nm,ten_))}
   th.nuong(dl);be.nuong(dl);sc.add(th.luoi(bong({specular:'#fff',shininess:50,emissive:'#241a40'},{ld:1})),be.luoi(mo({},{c:'da',ld:1})),ds.luoi(sang({},{sang:1.6}),{bong:false}));

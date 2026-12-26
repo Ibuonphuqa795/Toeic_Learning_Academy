@@ -139,7 +139,7 @@ export function vungTau(q){
   // diều và hải âu
   DIEU.forEach(([x,y,z,s],i)=>{const g=new T.Group();g.add(dieu(i).luoi(mo({side:HAI_MAT}),{bong:false}));g.position.set(x,y,z);g.scale.setScalar(s);sc.add(ten(g,'dieu'+i))});
   sc.add(dv('chim',[[-26,20,-24,16,.3,1.3],[-34,24,-40,22,.28,1.2],[-20,17,-12,14,.32,1.1],[-52,30,-80,30,-.22,1.4],[-44,27,-70,26,-.22,1.3],[-70,36,-130,34,.2,1.5]],{mau:'#ffffff'}));
-  return{sc,mt,khung:{xa:7,/* có lan can sát máy nên góc máy chỉ lắc nhẹ */cam:{o:[20,15,52],n:[13,8.5,-60],f:46},doc:{o:[14,15,50],n:[-2,14,-60],f:60},ga:[-.17,-.02],gd:.07,lech:.12}}}
+  return{sc,mt,khung:{xa:7,/* có lan can sát máy nên góc máy chỉ lắc nhẹ */cam:{o:[20,15,52],n:[13,8.5,-60],f:46},doc:{o:[20.35,14.95,52.3],n:[15.5,10.6,-60],f:64},ga:[-.17,-.02],gd:.07,lech:.12}}}
 // làm mượt pháp tuyến của lưới đất ghép từ nhiều ô
 function muot(k){const N=new Map(),q=i=>k.p[i].toFixed(1)+','+k.p[i+1].toFixed(1)+','+k.p[i+2].toFixed(1);for(let i=0;i<k.p.length;i+=3){const a=N.get(q(i))||[0,0,0];for(let j=0;j<3;j++)a[j]+=k.n[i+j];N.set(q(i),a)}for(let i=0;i<k.p.length;i+=3){const a=N.get(q(i)),l=hypot(...a)||1;for(let j=0;j<3;j++)k.n[i+j]=a[j]/l}}
 export const DONG={vungTau:tim=>{const di=diDao(tim,khachDi(),loiDi),tn=THUYEN.map((_,i)=>tim('thuyen'+i)),d=DIEU.map((_,i)=>tim('dieu'+i));return{chay(t,dt){di(t,dt);tn.forEach((m,i)=>{if(!m)return;m.position.y=sin(t*.8+i)*.16;m.rotation.z=sin(t*.65+i*2)*.05;m.rotation.x=sin(t*.5+i)*.03});d.forEach((x,i)=>{if(!x)return;const g=DIEU[i];x.position.set(g[0]+sin(t*.23+i*2)*3.4,g[1]+sin(t*.37+i)*1.8,g[2]);x.rotation.set(-.2+sin(t*.6+i)*.08,sin(t*.3+i)*.3,sin(t*.45+i*1.3)*.18)})}}}};

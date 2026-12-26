@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.40.0
+
+- **Thêm 975 từ mới trong 65 chủ đề**, nâng tổng lên **6.300 từ trong 420 chủ đề**, giữ nguyên toàn bộ tiến độ cũ.
+- **Hai bé mèo Phộng (xám) và Mai (vàng trắng)**: đồng hành cổ vũ trong bài học, kèm **Tiệm của Phộng & Mai** đổi điểm lấy cá khô và 6 món đồ mặc trực tiếp lên hai bé.
+- **Chuyến tàu 2 phút, mốc chuỗi ngày và đường chặng**: lượt luyện nhanh 8 câu trộn nhiều kiểu, thanh mốc chuỗi **3 · 7 · 14 · 30 ngày** ngay trên vé ga, và đường chặng phát sáng ở mỗi ga trong trang Từ vựng.
+- **Nâng cấp 8 cảnh cũ & góc dọc Vũng Tàu**: bổ sung chi tiết kiến trúc thật cho tám cảnh cũ, chụp lại bộ ảnh chờ ngang/dọc mới, và chỉnh góc máy dọc Vũng Tàu để thấy cả hai bé mèo 3D trên lan can.
+
 ## 1.39.1
 
 - **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.

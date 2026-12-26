@@ -29,8 +29,11 @@ export function ngoMon(q){
   const go1=(x,z,w,d)=>{da.hop(x,H+.1,z,w+.5,.35,d+.5,'#d9c4a0');da.hop(x,H-.55,z,w+.18,.16,d+.18,'#e0caa4');for(const yy of[1.6,2.7,3.8])da.hop(x,yy,z,w+.03,.035,d+.03,'#a48d74');da.hop(x,.35,z,w+.35,.7,d+.35,loang('#8f8578',.12,.5))};go1(0,-7.9,57.8,16);for(const s of[-1,1])go1(s*23,12.1,11.8,30.2);
   const lc=(x0,z0,x1,z1)=>{const L=hypot(x1-x0,z1-z0),n=max(1,Math.round(L/1.7)),ry=atan2(x1-x0,z1-z0);for(let i=0;i<n;i++){const t=(i+.5)/n,x=mix(x0,x1,t),z=mix(z0,z1,t);da.hop(x,H+.78,z,.16,.62,L/n-.34,i%2?'#3f8f6a':'#d6a63c',ry);da.hop(mix(x0,x1,i/n),H+.85,mix(z0,z1,i/n),.34,1.15,.34,'#dcc8a4',ry)}da.hop((x0+x1)/2,H+1.18,(z0+z1)/2,.3,.14,L,'#e4d2b0',ry)};
   lc(-17,-.1,17,-.1);for(const s of[-1,1]){lc(s*17,0,s*17,26.9);lc(s*17,26.9,s*28.8,26.9);lc(s*28.8,26.9,s*28.8,-15.5)}
-  // chữ đại tự trên cửa giữa
+  // chữ đại tự trên cửa giữa, khung đá thanh quanh ba cổng chính và đôi đỉnh đồng cổ trước sân
   go.hop(0,4.62,.1,4.6,.72,.16,'#7a1f17');for(let i=0;i<2;i++){go.hop(-.9+i*1.8,4.62,.2,.62,.1,.05,'#ffd45c');go.hop(-.9+i*1.8,4.62,.2,.1,.5,.05,'#ffd45c');go.hop(-.9+i*1.8,4.42,.2,.5,.07,.05,'#ffd45c')}
+  for(const[x,w,h]of[[0,3.7,4.2],[-7.4,2.6,3.7],[7.4,2.6,3.7]]){da.hop(x,h+.12,.04,w+.6,.24,.28,'#9a938a');for(const s of[-1,1])da.hop(x+s*(w/2+.16),h/2,.04,.32,h,.28,'#9a938a')}
+  for(let i=0;i<3;i++)da.hop(0,-.08+i*.12,1.6-i*.42,5.6-i*.4,.14,.46,'#cbb998');
+  for(const s of[-1,1]){const vx=s*12.2,vz=6.2;da.hop(vx,.18,vz,1.5,.4,1.5,'#c7b594');go.tru(vx,.38,vz,.45,.34,.35,'#4a4438',10);go.them(new T.SphereGeometry(.56,12,9),'#5a5242',M(vx,1.08,vz,0,0,0,1,.88,1));go.tru(vx,1.35,vz,.48,.58,.24,'#4a4438',10);for(const e of[-1,1])go.them(new T.TorusGeometry(.16,.045,6,12),'#6c624d',M(vx+e*.56,1.38,vz,0,PI/2,0))}
   // lầu: hàng cột son, cửa, hai tầng mái
   const cot=(x,z,h,y=H)=>{go.tru(x,y+.12,z,.2,.18,h,SON,9);go.tru(x,y+.05,z,.3,.27,.2,'#cbb795',9)};
   const lau=(x,z,w,d,h1,w2,d2,h2,cao,vang,nx,nz)=>{const c=vang?HV:TL,ct=vang?HV2:TL2,y=H+.25;
