@@ -116,7 +116,7 @@ export function tre(k,x,y,z,h,o={}){const R=o.R||ngau(floor(x*11+z*37)),t1=mau(o
 export function bui(l,ds,R,m1,m2,o=O.CO,lay=.1){const a=mau(m1),b=mau(m2);for(const[x,y,z,s]of ds)l.tam(x,y+s*.42,z,(R()-.5)*.5,1,(R()-.5)*.5,tron2(a,b,R()),o,s,(R()-.5)*.25,lay*s)}
 // Rải cùng một mẫu ở nhiều chỗ: mỗi mẫu chỉ tốn một hai lệnh vẽ
 export function rai(sc,k,ds,o={}){const g=new T.Group(),th=(h,m,b)=>{const im=new T.InstancedMesh(h,m,ds.length);ds.forEach((d,i)=>im.setMatrixAt(i,d));im.castShadow=b&&o.bong!==false;im.receiveShadow=o.nhan!==false;im.frustumCulled=false;g.add(im);return im};if(!ds.length)return g;
-  if(k.p.length)th(k.hinh(),o.vl||mo(),true);if(k.la){const l=th(k.la.hinh(),laV({},o.la||{}),false);if(o.lop!=null)l.userData.lop=o.lop}sc.add(g);return g}
+  if(k.p.length){const m=th(k.hinh(),o.vl||mo(),true);if(o.ca)m.userData.lop=o.lop}if(k.la){const l=th(k.la.hinh(),laV({},o.la||{}),false);if(o.lop!=null)l.userData.lop=o.lop}sc.add(g);return g}
 
 export const TAN=new T.IcosahedronGeometry(1,1);
 // Tảng đá méo tự nhiên

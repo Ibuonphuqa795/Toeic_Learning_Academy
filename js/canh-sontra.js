@@ -79,7 +79,7 @@ export function sonTra(q){
   for(const p of ql)p[3]*=2.3;sc.add(quang(ql,{k:1.7}),quang(qs,{k:.55}),dv('vet',vet,{k:.75}));
   // quầng sáng của thành phố hắt lên chân trời
   // đom đóm chập chờn trong đám cỏ sát rào, thỉnh thoảng một vệt sao băng rơi về phía biển
-  {const F=ngau(77),d=[];for(let i=0;i<(nhe?16:34);i++){const a=-PI/2+(F()-.5)*1.5,r=BK+.6+F()*2.6-(i%4?0:F()*5);d.push([TX+cos(a)*r,CAO+.35+F()*1.5,TZ+sin(a)*r,.2+F()*.12,i%5?'#d8ff7a':'#ffe08a'])}sc.add(quang(d,{k:1.15,bay:.42}))}
+  {const F=ngau(77),d=[];for(let i=0;i<(nhe?22:40);i++){const a=-PI/2+(F()-.5)*1.5,r=BK+.6+F()*2.6-(i%4?0:F()*5);d.push([TX+cos(a)*r,CAO+.35+F()*1.5,TZ+sin(a)*r,.26+F()*.16,i%5?'#dcff7a':'#ffe08a'])}sc.add(quang(d,{k:1.75,bay:.42}))}
   sc.add(dv('saoBang',{tam:[-100,800,-3000],rong:[1700,260,1],huong:[-620,-330,0],ky:9}));
   sc.add(dv('suong',[[-300,70,-3000,2600,330,.3],[700,80,-3050,2800,360,.34],[60,50,-2300,1700,200,.26]],{sang:'#4aa6b8',troi:.002}));
   // tàu cá đèn xanh, thuyền câu mực trong vịnh

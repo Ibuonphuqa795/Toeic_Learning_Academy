@@ -1,9 +1,9 @@
 {
   "name": "chuyen-tau-cua-quynh",
   "productName": "Chuyen tau cua Quynh",
-  "version": "1.49.0",
+  "version": "1.50.0",
   "boCai": "1.41.0",
-  "maVo": "d4876cf501",
+  "maVo": "f078040c57",
   "description": "Ứng dụng ôn TOEIC đi từ Hội An qua Đà Nẵng đến Huế",
   "author": "Khoa",
   "private": true,

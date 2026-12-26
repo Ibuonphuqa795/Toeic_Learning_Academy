@@ -135,8 +135,8 @@ inspector|n|ɪnˈspektər|ɪnˈspektə|in-XPEK-tờ|người kiểm tra|An inspe
 inventor|n|ɪnˈventər|ɪnˈventə|in-VEN-tờ|nhà phát minh|The inventor sold his idea to a large company.|Nhà phát minh bán ý tưởng cho công ty lớn.|đừng nhầm inventory (hàng tồn kho)
 investor|n|ɪnˈvestər|ɪnˈvestə|in-VEX-tờ|nhà đầu tư|Every investor received a copy of the report.|Nhà đầu tư nào cũng nhận bản báo cáo.|invest (đầu tư)
 analyst|n|ˈænəlɪst|ˈænəlɪst|E-nờ-lixt|nhà phân tích|A market analyst studied the data.|Một nhà phân tích thị trường nghiên cứu số liệu.|analysis (sự phân tích)
-specialist|n|ˈspeʃəlɪst|ˈspeʃəlɪst|XPE-shờ-lixt|chuyên gia|You should see a skin specialist.|Bạn nên gặp bác sĩ chuyên khoa da.|specialize in (chuyên về)
-expert|n, adj|ˈekspɜːrt|ˈekspɜːt|EK-xpơt|chuyên gia|He is an expert on old maps.|Ông là chuyên gia về bản đồ cổ.|expertise (chuyên môn)
+specialist|n|ˈspeʃəlɪst|ˈspeʃəlɪst|XPE-shờ-lixt|chuyên gia một ngành hẹp, bác sĩ chuyên khoa|You should see a skin specialist.|Bạn nên gặp bác sĩ chuyên khoa da.|specialize in (chuyên về)
+expert|n, adj|ˈekspɜːrt|ˈekspɜːt|EK-xpơt|chuyên gia, người rất am hiểu|He is an expert on old maps.|Ông là chuyên gia về bản đồ cổ.|expertise (chuyên môn)
 operator|n|ˈɑːpəreɪtər|ˈɒpəreɪtə|O-pờ-rêi-tờ|người vận hành; tổng đài viên|The crane operator works in a small cabin.|Người lái cần cẩu làm trong buồng nhỏ.|tour operator (công ty du lịch)
 coordinator|n|koʊˈɔːrdɪneɪtər|kəʊˈɔːdɪneɪtə|câu-O-đi-nêi-tờ|điều phối viên|Contact the event coordinator with any questions.|Có thắc mắc xin liên hệ điều phối viên sự kiện.|coordinate (điều phối)
 successor|n|səkˈsesər|səkˈsesə|xợk-XE-xờ|người kế nhiệm|Mr. Cole will train his successor.|Ông Cole sẽ đào tạo người kế nhiệm.|trái nghĩa: predecessor

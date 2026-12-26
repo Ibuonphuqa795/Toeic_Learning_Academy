@@ -5,6 +5,7 @@ import {T,V} from './nen3d.js';
 import {U,moGoi,NET,nuongNhieu} from './vat-lieu.js';
 import {HauKy} from './hau-ky.js';
 import {THU_TU,DONG} from './canh.js';
+import {gocMay,gomKhung} from './trong-khung.js';
 const giam=matchMedia('(prefers-reduced-motion: reduce)');
 // Card đồ họa đời cũ (Intel HD Graphics 6000 trong MacBook Air 2015, máy văn phòng) hoặc máy không có card: dùng cấu trúc hình nhẹ để giữ trọn 60 hình/giây.
 // Safari giấu tên card nên nhận Mac Intel qua việc thiếu kiểu nén ảnh ASTC mà mọi chip Apple đều có.
@@ -37,13 +38,13 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   if(r){cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(r){if(dang>=0)hienAnh(dang);hong(true)}});
     // iPad hay thu hồi card khi ứng dụng nằm nền lâu: tạm dùng ảnh, về màn hình ga thì mở lại cảnh 3D
     cv.addEventListener('webglcontextrestored',()=>{if(!cv.hidden)return;matCard=true;if(!ban)moLai()})}
-  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r)return;const dpr=Math.min(devicePixelRatio||1,2),m=Math.min(devicePixelRatio||1,nho?2.4:2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?mucDau(m):Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const tyNet=pp/dpr;hk.gh.uniforms.net.value=tyNet>=.98?0:Math.max(.05,Math.min(.24,(1-tyNet)*.6));const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));const doi=cv.width!=w||cv.height!=h;if(doi){r.setSize(w,h,false);nuocLuc=-1e9}hk.co(w,h);dat();veLai=true;if(doi&&c)ve(0,performance.now())};// đổi cỡ là khung tranh bị xóa trắng: vẽ lại ngay, không thì cả cảnh tắt đen một khung hình
+  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r)return;const dpr=Math.min(devicePixelRatio||1,2),m=Math.min(devicePixelRatio||1,nho?2.4:2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?mucDau(m):Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const tyNet=pp/dpr;hk.gh.uniforms.net.value=tyNet>=.98?0:Math.max(.05,Math.min(.24,(1-tyNet)*.6));const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));const doi=cv.width!=w||cv.height!=h;if(doi){r.setSize(w,h,false);nuocLuc=-1e9}hk.co(w,h);if(c)gomKhung(c,W,H);dat();veLai=true;if(doi&&c)ve(0,performance.now())};// đổi cỡ là khung tranh bị xóa trắng: vẽ lại ngay, không thì cả cảnh tắt đen một khung hình
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm (không cấp phát vector mỗi khung)
-  const dat=()=>{if(!c||!cam)return;const K=c.khung,doc=W/H<.95,hep=W<=900,k=doc?K.doc:K.cam,troi=giam.matches?0:1;cam.fov=!doc&&W/H<1.45?k.f*1.45/(W/H)*.82+k.f*.18:k.f;cam.aspect=W/H;cam.near=K.gan||.3;
+  const dat=()=>{if(!c||!cam)return;const K=c.khung,{k,fov,x0,y0,x1,y1}=gocMay(K,W,H),troi=giam.matches?0:1;cam.fov=fov;cam.aspect=W/H;cam.near=K.gan||.3;
     const x=rx*.5+Math.sin(t*.07)*.55*troi,y=ry*.35+Math.sin(t*.053+1)*.3*troi;
     _o.set(k.o[0],k.o[1],k.o[2]);_n.set(k.n[0],k.n[1],k.n[2]);const d=K.xa||_o.distanceTo(_n);_ph.subVectors(_n,_o).normalize();_ng.crossVectors(_ph,_up).normalize();const e=1-vao;
     _o.addScaledVector(_ng,x*d*.05).addScaledVector(_ph,-e*e*d*.055*troi);_o.y=Math.max(_o.y+y*d*.035,K.thap??.9);cam.position.copy(_o);cam.lookAt(_n);
-    const g=K.ga||[0,0],x0=hep?0:g[0],y0=hep?(doc?K.gd||0:.04):g[1],x1=hep?0:-(K.lech??.1),y1=hep?(doc?.36:.3):0;cam.setViewOffset(W,H,W*(x0+(x1-x0)*ro),H*(y0+(y1-y0)*ro),W,H);cam.updateProjectionMatrix();cam.updateMatrixWorld();
+    cam.setViewOffset(W,H,W*(x0+(x1-x0)*ro),H*(y0+(y1-y0)*ro),W,H);cam.updateProjectionMatrix();cam.updateMatrixWorld();
     const s=c.mt.sun;tam.set(s.x,s.y,s.z).multiplyScalar(3000).add(cam.position).project(cam);const v=tam.z<1&&(s.x*_ph.x+s.y*_ph.y+s.z*_ph.z)>0?Math.max(0,1-Math.max(0,Math.abs(tam.x)-.9,Math.abs(tam.y)-.9)*1.6):0;nang.set(tam.x*.5+.5,tam.y*.5+.5,v)};
 
   /* ---------- dựng trước ở luồng riêng ---------- */
@@ -61,7 +62,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   let nongHK=false,nhieu3=null;const ca2=s=>{const c=new T.PerspectiveCamera(s.khung.cam.f,1.6,s.khung.gan||.3,4000);c.layers.enable(1);c.position.set(...s.khung.cam.o);c.lookAt(new T.Vector3(...s.khung.cam.n));c.updateMatrixWorld();return c};
   const lay=i=>{let k=kho.get(i);if(k){kho.delete(i);kho.set(i,k);return k.hua}
     k={i,bo:false};kho.set(i,k);const xep=f=>xepCho(i,f);k.hua=(async()=>{nhieu3??=nuongNhieu(r);const g=await goiTho(i);await nhieu3;if(k.bo||!r)return null;
-      const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),troi:sc.getObjectByName('troi'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
+      const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),troi:sc.getObjectByName('troi'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);gomKhung(x,W,H);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
       const ca=new T.PerspectiveCamera(60,1,.1,5000);ca.layers.set(31);ca.position.set(0,40,200);ca.lookAt(0,0,0);ca.updateMatrixWorld();
       await xep(()=>{r.setRenderTarget(hk.am);const p=Promise.all([r.compileAsync(s.sc,cam),s.troi?.nong(r)]);r.setRenderTarget(null);k.p=p});await k.p;if(k.bo||!r)return null;
       // làm nóng từng vật một: nạp hình lên card, nối shader cho ảnh chính, ảnh phản chiếu và bóng đổ
@@ -125,5 +126,5 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   document.addEventListener('visibilitychange',()=>{if(document.hidden)return;cu=performance.now();tong=dem=treo=cham=day_=nen=0;ha=null;leo=false;deu=0;tran=9;nuocLuc=bongLuc=-1e9;if(r&&W&&pp<mucDau(ppMax)-.01){pp=mucDau(ppMax);co()}});
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
   co();requestAnimationFrame(vong);
-  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},nghieng(x,y){mx=Math.max(-1,Math.min(1,x));my=Math.max(-1,Math.min(1,y))},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

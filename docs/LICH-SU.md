@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.50.0
+
+- **Vũng Tàu mượt hơn trên điện thoại**: máy chỉ vẽ những cây, dù, người nằm trong khung hình, vật ở xa dùng mẫu ít nét, mặt biển thôi soi lại cả bãi cát. Khung hình nặng nhất nhẹ đi gần một nửa, nhìn vẫn y như cũ. Tám ga kia cũng được nhờ.
+- **Điện thoại đủ mục như máy tính**: thêm **Hôm nay** và **Sổ từ** ở thanh dưới, hàng ga có tên và số hoa đăng, vuốt ngang để xem các ga, vé tàu có mốc chuỗi ngày kế tiếp.
+- **Kéo nhẹ ngón tay để nhìn quanh cảnh**, như rê chuột trên máy tính. Vuốt mạnh vẫn sang ga khác.
+- **Sửa lỗi**: hai từ “specialist” và “expert” cùng ghi một nghĩa nên ghép đúng vẫn có thể bị tính sai; nút của bài cũ bấm không ăn khi mạng chậm; ô chép chính tả và thanh chuỗi ngày dễ chạm hơn. Đom đóm ở Sơn Trà sáng hơn.
+
 ## 1.49.0
 
 - **Truyện dài kỳ “Ghế số 41”**: 84 tập, mỗi toa từ chính học xong mở một tập viết bằng đúng 5 từ vừa học. Điền từ vào truyện, đọc lại, nghe đọc cả tập, chạm vào câu để xem bản dịch. Phộng với Mai cũng có trong truyện.
