@@ -52,19 +52,32 @@ export function linhTrieu(o={}){const k=new Khoi(),da='#d9a27a',A=mau(o.ao||'#c4
 const MAU=[()=>aoDai('#8a4fc8',true),()=>aoDai('#f7f2fb',true),()=>aoDai('#d8466c',false),()=>aoDai('#3f9ec0',true),
   ()=>duKhach({ao:'#f4f1ea',quan:'#39506e',dui:1,toc:'#7a4d2c',mu:'luoi',balo:'#2f7a6a',da:'#efbf9c'}),()=>duKhach({ao:'#ffc94d',vay:1,toc:'#4a2b1c',dai:1,mu:'rong'}),
   ()=>duKhach({ao:'#5c8fd6',quan:'#cdb58c',toc:'#1d1614',may:1}),()=>duKhach({ao:'#ff7f6b',quan:'#f3efe6',toc:'#c08a4a',dai:1,da:'#f0c3a2',balo:'#7a4a8c'}),()=>linhTrieu(),()=>linhTrieu({co_:1,ao:'#e2a52c'})];
-// Xếp đoàn: đi một mình, đi đôi, hoặc cả nhà có trẻ nhỏ. dai: chiều dài đường (đơn vị cảnh), đưa mảng thì chia đoàn đều cho từng tuyến; o.co: tỉ lệ người; o.lan: nửa bề rộng lối đi
-export const xepDoan=(hat,so,dai,o={})=>{const R=ngau(hat),co=o.co||1,ds=[],dem=MAU.map(()=>0),D=[dai].flat(),T_=D.length;let so_=0;for(let i=0;i<so;i++){const tu=i%T_,dg=D[tu];const n=R()<.28?1:R()<.76?2:3,s=o.chieu||(R()<.5?-1:1),nh={tu,dai:dg,u:(Math.floor(i/T_)+.15+R()*.7)/Math.ceil(so/T_)*dg,s,v:(.5+R()*.4)*co,r:s*(o.lan??.8)*(.25+R()*.6),di:4+R()*26,dung:0,nhin:R()<.5?-1:1,ng:[]};
-    for(let j=0;j<n;j++){const L=o.loai||[0,5,1,6,3,4,2,7],l=L[(so_++*3+(R()<.3))%L.length],be=j==2;nh.ng.push({l,i:dem[l]++,du:(R()-.5)*.5*co,dr:(j-(n-1)/2)*.62*co,co:co*(be?.66:.95+R()*.1),ph:R()*6.28})}ds.push(nh)}return{ds,dem}};
+// Xếp đoàn: đi một mình, đi đôi, hoặc cả nhà có trẻ nhỏ. duong: một hay nhiều lối (số mét, hoặc lối của loi()); o.co: tỉ lệ người; o.w: khoảng còn trống [trái, phải] khi lối không tự ghi.
+// Mỗi chiều đi một làn bên phải mình, đoàn đông hơn bề rộng làn thì xếp thành hàng sau, nên hai đoàn gặp nhau không chạm vai.
+export const VAI=.55,HANG=.9;
+export const xepDoan=(hat,so,duong,o={})=>{const R=ngau(hat),co=o.co||1,ds=[],dem=MAU.map(()=>0),D=[duong].flat().map(x=>x.dai?x:{dai:x}),tong=D.reduce((a,l)=>a+l.dai,0),L=o.loai||[0,5,1,6,3,4,2,7];let so_=0;
+  D.forEach((l,tu)=>{const dg=l.dai,[a,b]=l.w||o.w||[-(o.lan??1),o.lan??1],giua=(a+b)/2,le=.27*co,n_=max(1,min(Math.round(so*dg/tong),Math.floor(dg/(2.6*co)))),lan=[[a,giua-le],[giua+le,b]],moi=[Math.floor(n_/2),Math.ceil(n_/2)];
+    for(const e of[0,1])for(let i=0;i<moi[e];i++){const n=R()<.3?1:R()<.78?2:3,cot=min(n,1+Math.floor((lan[e][1]-lan[e][0])/(VAI*co)+.001)),hg=Math.ceil(n/cot),nua=(cot-1)*VAI*co/2,z=q=>{const[x,y]=lan[q];return max(x+nua,min(y-nua,x+nua+R()*(y-x-2*nua)))},nh={tu,dai:dg,co,u:(i+.5+(R()-.5)*.3)/moi[e]*dg,s:e?1:-1,v:(.5+R()*.4)*co,lan:[z(0),z(1)],nua:(hg-1)*HANG*co/2,di:4+R()*26,dung:0,nhin:R()<.5?-1:1,ng:[]};nh.r=nh.lan[e];nh.u=max(nh.nua+.3,min(dg-nh.nua-.3,nh.u));
+      for(let j=0;j<n;j++){const m=L[(so_++*3+(R()<.3))%L.length],be=j==2,c=j%cot,h=Math.floor(j/cot),k=min(cot,n-h*cot);nh.ng.push({l:m,i:dem[m]++,du:(hg-1)*HANG*co/2-h*HANG*co+(R()-.5)*.14*co,dr:(c-(k-1)/2)*VAI*co,co:co*(be?.66:.95+R()*.1),ph:R()*6.28})}ds.push(nh)}});return{ds,dem}};
 // Dựng: mỗi mẫu một lưới nhân bản, thêm bóng đổ mềm dưới chân
 export function dungDoan(sc,d,o={}){const tong=d.dem.reduce((a,b)=>a+b,0),t=o.ten||'doan';d.dem.forEach((n,l)=>{if(!n)return;const m=new T.InstancedMesh(MAU[l]().hinh(),mo({side:HAI_MAT,...(o.vl||{})},{di:1}),n);for(let i=0;i<n;i++)m.setMatrixAt(i,M());m.frustumCulled=false;m.castShadow=false;m.receiveShadow=o.nhan!==false;sc.add(ten(m,t+l))});sc.add(ten(dat('bongChan',tong,o.bong||{}),t+'b'))}
-// Chạy: duong(u,r,tuyến) trả [x,y,z,hướng đi]. Đến cuối đường thì quay lại; thỉnh thoảng dừng chân ngắm cảnh.
+// Chạy: duong(u,r,tuyến) trả [x,y,z,hướng đi]. Đi theo làn, giữ khoảng với đoàn phía trước, thỉnh thoảng dừng ngắm cảnh;
+// tới cuối đường thì đợi làn bên kia trống rồi mới bước ngang sang và quay về.
 export function diDao(tim,d,duong,o={}){const t=o.ten||'doan',ms=d.dem.map((n,l)=>{const m=n&&tim(t+l);if(!m)return null;const a=new T.InstancedBufferAttribute(new Float32Array(n*2),2);a.setUsage(T.DynamicDrawUsage);m.geometry.setAttribute('bc',a);m.bc=a;return m}),bg=tim(t+'b');
-  for(const g of d.ds){g.k=1;g.h=null}
-  return(t_,dt)=>{let b=0;for(const g of d.ds){
-      if(g.dung>0){g.dung-=dt;if(g.dung<=0)g.di=7+((g.u*7.3)%1)*24}else{g.di-=dt;if(g.di<0){g.dung=3.5+((g.u*3.7)%1)*6;g.nhin=-g.nhin}}
-      const dich=g.dung>0?0:1;g.k+=(dich-g.k)*min(1,dt*3.5);g.u+=g.s*g.v*g.k*dt;if(g.u<.5&&g.s<0||g.u>g.dai-.5&&g.s>0){if(o.vong)g.u=g.s<0?g.dai-.5:.5;else{g.s=-g.s;g.r=-g.r}}
-      const e=duong(g.u,g.r,g.tu),ho=e[3]+(g.s<0?PI:0),hg=g.dung>0?e[3]+g.nhin*PI/2:ho;if(g.h==null)g.h=hg;let dh=(hg-g.h)%(2*PI);if(dh>PI)dh-=2*PI;if(dh<-PI)dh+=2*PI;g.h+=dh*min(1,dt*2.6);
-      for(const p of g.ng){const q=duong(min(g.dai,max(0,g.u+p.du)),g.r+p.dr,g.tu);p.ph+=g.v*g.k*dt*4.4/p.co;const m=ms[p.l],w=Ms(q[0],q[1],q[2],0,g.hang?q[3]:g.h+sin(t_*.23+p.du*20)*.12,0,p.co);if(m){m.setMatrixAt(p.i,w);m.bc.setXY(p.i,p.ph,g.k)}bg?.setMatrixAt(b++,w)}}
+  diDao.nghe?.(d,duong,t);// cho tools/thu-nguoi.mjs
+  const tuyen=[];for(const g of d.ds){g.k=1;g.h=null;g.sang=0;(tuyen[g.tu]??=[]).push(g)}
+  const cach=(g,h)=>g.nua+h.nua+.8*g.co,buoc=(g,dt)=>{const ban=tuyen[g.tu];let muc=1;
+    if(g.sang){const x=g.lan[g.s>0?1:0],q=x-g.r,l=g.v*.9*dt;if(abs(q)<=l){g.r=x;g.sang=0}else g.r+=(q>0?l:-l);g.k+=(0-g.k)*min(1,dt*6);return}
+    if(g.dung>0){g.dung-=dt;if(g.dung<=0)g.di=7+((g.u*7.3)%1)*24}else{g.di-=dt;if(g.di<0){g.dung=3.5+((g.u*3.7)%1)*6;g.nhin=-g.nhin}}
+    if(g.dung>0)muc=0;
+    for(const h of ban)if(h!=g&&(h.s==g.s||h.sang)){const x=(h.u-g.u)*g.s,c=cach(g,h);if(x>0&&x<c+1.2*g.co)muc=min(muc,x<c?0:h.sang?0:max(.12,h.v*h.k/g.v))}
+    const het=g.s<0?g.u-g.nua-.25*g.co:g.dai-g.nua-.25*g.co-g.u;if(het<=0){muc=0;if(!(g.dung>0)&&ban.every(h=>h==g||h.s==g.s&&!h.sang||abs(h.u-g.u)>cach(g,h)+.9*g.co)){g.s=-g.s;g.sang=1}}
+    g.k+=(muc-g.k)*min(1,dt*(muc<g.k?6:3));g.u+=g.s*g.v*g.k*dt};
+  return(t_,dt)=>{let b=0;for(const g of d.ds){if(g.hang)g.u+=g.s*g.v*dt;else buoc(g,dt);
+      const e=duong(g.u,g.r,g.tu),q=g.sang?(g.lan[g.s>0?1:0]>g.r?-1:1):0,ho=g.sang?e[3]+q*PI/2:g.dung>0?e[3]+g.nhin*PI/2:e[3]+(g.s<0?PI:0);if(g.h==null)g.h=ho;let dh=(ho-g.h)%(2*PI);if(dh>PI)dh-=2*PI;if(dh<-PI)dh+=2*PI;g.h+=dh*min(1,dt*(g.sang?4:2.6));
+      const nb=g.sang?.75:g.k;for(const p of g.ng){const q=duong(g.u+p.du,g.r+p.dr,g.tu);p.ph+=g.v*nb*dt*4.4/p.co;const m=ms[p.l],w=Ms(q[0],q[1],q[2],0,g.hang?q[3]:g.h+sin(t_*.23+p.du*20)*.12,0,p.co);if(m){m.setMatrixAt(p.i,w);m.bc.setXY(p.i,p.ph,nb)}bg?.setMatrixAt(b++,w)}}
     for(const m of ms)if(m){m.instanceMatrix.needsUpdate=true;m.bc.needsUpdate=true}if(bg)bg.instanceMatrix.needsUpdate=true}}
-// Đường gấp khúc trơn qua các điểm [x,y,z]; trả hàm đi theo mét và tổng chiều dài
-export const loi=(...p)=>{const L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+hypot(p[i][0]-p[i-1][0],p[i][2]-p[i-1][2]));return{dai:L[L.length-1],di:(u,r)=>{let i=1;while(i<p.length-1&&u>L[i])i++;const a=p[i-1],b=p[i],n=L[i]-L[i-1]||1,k=min(1,max(0,(u-L[i-1])/n)),dx=(b[0]-a[0])/n,dz=(b[2]-a[2])/n;return[a[0]+(b[0]-a[0])*k-dz*r,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k+dx*r,atan2(dx,dz)]}}};
+// Đường gấp khúc qua các điểm [x,y,z]; trả hàm đi theo mét và tổng chiều dài. Hướng đi xoay dần quanh mỗi khúc rẽ nên người không giật.
+// rong(trái, phải): khoảng trống hai bên lối, đo bằng DO=1 node tools/thu-nguoi.mjs
+export const loi=(...p)=>{const L=[0],H=[];for(let i=1;i<p.length;i++){const x=p[i][0]-p[i-1][0],z=p[i][2]-p[i-1][2],l=hypot(x,z)||1;L.push(L[i-1]+l);H.push([x/l,z/l])}const RE=.9;
+  return{dai:L[L.length-1],rong(a,b){this.w=[a,b];return this},di:(u,r)=>{let i=1;while(i<p.length-1&&u>L[i])i++;const a=p[i-1],b=p[i],n=L[i]-L[i-1]||1,k=min(1,max(0,(u-L[i-1])/n)),h=H[i-1],t0=u-L[i-1],t1=L[i]-u,re=min(RE,n/2);let x=h[0],z=h[1];const c=t0<re&&i>1?[H[i-2],t0]:t1<re&&i<p.length-1?[H[i],t1]:0;if(c){const w=.5*(1-max(0,c[1])/re);x+=(c[0][0]-x)*w;z+=(c[0][1]-z)*w;const l=hypot(x,z)||1;x/=l;z/=l}return[a[0]+(b[0]-a[0])*k-z*r,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k+x*r,atan2(x,z)]}}};

@@ -1,6 +1,6 @@
 // Bộ nhớ ngoại tuyến. Mọi tệp: có bản đã lưu thì dùng ngay, không hỏi mạng, nên mở ứng dụng là vào liền.
 // Bản mới được tải trọn gói vào kho LOI mới ở phía sau, lần mở kế tiếp mới dùng, nên không bao giờ lẫn tệp cũ với tệp mới. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-ccbc6448c9',KHO='kho-1f7f0b81d5',BAN='0edfb78a39717be7';
+const LOI='loi-e0d7ebb4f5',KHO='kho-79beb09197',BAN='8e4bb5a55f54b6c3';
 const NHA=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);// chạy thử trên máy mình thì luôn lấy tệp vừa sửa
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
 // Có bản mới thì mã KHO đổi dù chỉ một tệp nặng khác đi. Tệp nào còn đúng mã sha256 trong data/ban.json thì chuyển từ kho cũ sang,

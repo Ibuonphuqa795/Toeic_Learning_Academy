@@ -24,12 +24,19 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.
-- **Người tắm biển cử động thật**: bơi sải, nhún theo từng con sóng, té nước vào nhau, thả phao trôi, trẻ con chạy ở mép nước, có giọt nước bắn lên.
-- **Không nặng máy hơn**: cử động do card đồ họa tự tính, người ở xa dùng mẫu ít nét, đo ra tốc độ ngang bản trước.
+- **Mây trôi chậm và mượt** ở cả chín ga: trước đây mây đứng yên rồi nhảy một đoạn sau mỗi hai giây, giờ dời đều ở từng khung hình.
+- **Người đi không còn xuyên qua nhau, qua nhà hay đồ vật**: mỗi chiều đi một làn, đoàn sau nhường đoàn trước, tới cuối đường chờ trống rồi mới quay lại. Lối đi ở từng ga được đo lại cho khỏi đụng tường, cột, bồn cây và hai bé mèo.
+- **Bãi Sau thoáng hơn**: mỗi người tắm, bơi, thả phao có chỗ riêng, không chồng lên nhau.
+- **Máy không nặng hơn**: đo ra tốc độ ngang bản trước.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.46.0**
+
+- **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.
+- **Người tắm biển cử động thật**: bơi sải, nhún theo từng con sóng, té nước vào nhau, thả phao trôi, trẻ con chạy ở mép nước, có giọt nước bắn lên.
+- **Không nặng máy hơn**: cử động do card đồ họa tự tính, người ở xa dùng mẫu ít nét, đo ra tốc độ ngang bản trước.
 
 **Từ bản 1.45.0**
 
@@ -40,12 +47,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 - **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
 - **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
-
-**Từ bản 1.43.0**
-
-- **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
-- **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
-- **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
 
 </details>
 

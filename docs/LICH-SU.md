@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.47.0
+
+- **Mây trôi chậm và mượt** ở cả chín ga: trước đây mây đứng yên rồi nhảy một đoạn sau mỗi hai giây, giờ dời đều ở từng khung hình.
+- **Người đi không còn xuyên qua nhau, qua nhà hay đồ vật**: mỗi chiều đi một làn, đoàn sau nhường đoàn trước, tới cuối đường chờ trống rồi mới quay lại. Lối đi ở từng ga được đo lại cho khỏi đụng tường, cột, bồn cây và hai bé mèo.
+- **Bãi Sau thoáng hơn**: mỗi người tắm, bơi, thả phao có chỗ riêng, không chồng lên nhau.
+- **Máy không nặng hơn**: đo ra tốc độ ngang bản trước.
+
 ## 1.46.0
 
 - **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.

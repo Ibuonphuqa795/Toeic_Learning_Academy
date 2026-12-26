@@ -6,7 +6,8 @@ import {xepDoan,dungDoan,diDao} from './nguoi.js';
 /* ---------- Cầu Vàng: dài khoảng 150 m, 8 nhịp, hai bàn tay đá, cao khoảng 1.400 m trên núi Bà Nà. 1 đơn vị = 1 m ---------- */
 // Tim cầu: cung cong ôm sườn núi, tâm cung nằm phía sườn; u 0..1 dọc cầu
 const VR=78,VX=62,VZ=-46,VG0=2.02,VG1=4.12,VL=VR*(VG1-VG0),VW=2.6,timV=u=>{const a=mix(VG0,VG1,u);return V(VX+cos(a)*VR,0,VZ+sin(a)*VR)},huV=u=>{const a=mix(VG0,VG1,u);return V(cos(a),0,sin(a))};
-const khachVang=()=>xepDoan(23,15,VL,{lan:1.7});
+// bé Phộng dạo ở quãng 20 đến 31 m nên khách đi hai lối riêng, tới gần bé thì quay lại
+const QV=[0,31],khachVang=()=>xepDoan(23,15,[20,VL-31],{lan:1.75});
 export function cauVang(q){
   const sc=new T.Scene(),R=ngau(11),tim=timV,hu=huV,RR=VR,CX=VX,CZ=VZ,W=VW,L=VL;
   const mt={sun:V(-.50,.150,-.86).normalize(),fa:srgb('#e9b9b4'),fb:srgb('#ffb47c'),fd:.0021,fh:.55,fy:-34,sac:{no:.30,nguong:.94,xa:150,tia:.30,toi:[.016,.004,.018],am:[1.05,1.0,.93],bh:1.14,tp:1.08,vi:.2}};
@@ -57,7 +58,7 @@ export function cauVang(q){
   const vt=[];for(let i=0;i<60;i++){const u=.03+(i>>1)/30*.86,s=i%2?1:-1,p=tim(u),h=hu(u);vt.push(V(p.x+h.x*s*W,1.2,p.z+h.z*s*W))}sc.add(hoaDang(vt,.34,false));
   return{sc,mt,khung:{cam:{o:[23.5,8.6,27.5],n:[-10.5,1.2,-31],f:46},doc:{o:[25,9.4,31],n:[-7,2,-22],f:62},ga:[-.27,0],gd:0,lech:.27,thap:6}}
 }
-function dongVang(tim){const d=khachVang(),b=diDao(tim,d,(u,r)=>{const a=VG0+u/VR,R=VR+r;return[VX+cos(a)*R,.03,VZ+sin(a)*R,atan2(-sin(a),cos(a))]});return{chay:b}}
+function dongVang(tim){const d=khachVang(),b=diDao(tim,d,(u,r,i)=>{const a=VG0+(u+QV[i])/VR,R=VR+r;return[VX+cos(a)*R,.03,VZ+sin(a)*R,atan2(-sin(a),cos(a))]});return{chay:b}}
 // Bàn tay ngửa nâng mặt cầu. Gốc ở mặt cầu, x dọc cầu (+x phía ngón cái), +z phía thung lũng nơi bốn ngón vươn lên, −z phía sườn núi nơi cổ tay tựa vào đá.
 function banTay(s){
   const NG=[// khớp bàn, khớp giữa, khớp ngọn, đầu ngón; bán kính bốn chỗ: trỏ, giữa, áp út, út

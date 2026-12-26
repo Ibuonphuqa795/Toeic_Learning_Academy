@@ -11,7 +11,7 @@ const KE=50,Y1=3.9;// chân kè cách mép nước 50 m, mặt đường dạo c
 const gs=(x,z,a,b,r,s)=>exp(-(((x-a)/r)**2+((z-b)/s)**2));
 const TC=[-170,-800],HD=[34,-888];
 const caoNui=(x,z)=>{const h=132*gs(x,z,HD[0],HD[1],158,120)+44*gs(x,z,150,-930,90,90)+76*gs(x,z,TC[0],TC[1],70,66)+34*gs(x,z,-262,-812,64,54)+22*gs(x,z,-345,-812,46,30);return h-13+(fbm(x*.017+4,z*.017+2,5)-.47)*38*smooth(4,60,h)};
-const khachDi=()=>xepDoan(31,14,250,{loai:[4,5,6,7,5,4],lan:2.2});
+const khachDi=()=>xepDoan(31,14,250,{loai:[4,5,6,7,5,4],w:[-1.2,1.2]});
 const loiDi=(u,r)=>{const z=22-u,x=bo(z)+6.5+r,a=bo(z-1)-bo(z+1);return[x,caoCat(x,z),z,Math.atan2(a,-2)]};
 const THUYEN=[[-62,-70,.5,1],[-104,-150,2.3,1.1],[-86,-240,1.1,1.2],[-168,-250,.2,1.2],[-150,-390,2.8,1.3],[-250,-420,.9,1.4],[-210,-560,1.9,1.4]];
 // Tháp Tam Thắng: 143 cột trắng xếp hình chữ V, cao dần từ 3 m ở hai cánh tới hơn 30 m ở đỉnh, khánh thành cuối năm 2025
@@ -148,15 +148,20 @@ export function vungTau(q){
       G=mg.map(()=>[]),W=mg.map(()=>[]),X=mx.map(()=>[]),ph=[[],[],[]],gi=[],nN=nhe?90:240,nX=nhe?260:760;
     // dưới nước: đứng ngập chân tới ngực (kiểu 2, 3) hoặc bơi sát mặt nước (kiểu 1); hướng cho trục dài của vòng bơi chạy dọc bờ
     const co=be=>be?.62+R3()*.12:.94+R3()*.14,doc=z=>Math.atan2(bo(z+1)-bo(z-1),2),dung=(z,s,c,ry=R3()*6.28)=>{const x=bo(z)+s;return M(x,caoCat(x,z),z,0,ry,0,c)},sau=s=>-caoCat(bo(0)+s,0);
+    // ai cũng có chỗ riêng: giữ sẵn từng khoảng tròn (kể cả cả vòng bơi, vòng chạy), chỗ mới chạm chỗ cũ thì tìm nơi khác
+    const o_=new Map(),kh_=(x,z)=>floor(x/3)+','+floor(z/3),giu=ds=>{for(const[x,z,r]of ds)for(const a of[-1,0,1])for(const b of[-1,0,1])for(const q of o_.get(kh_(x+a*3,z+b*3))||[])if(hypot(q[0]-x,q[1]-z)<r+q[2])return false;for(const q of ds){const c=kh_(q[0],q[1]);o_.has(c)?o_.get(c).push(q):o_.set(c,[q])}return true};
+    const vong=(x,z,g,a,b,r)=>{const n=Math.ceil((a+b)*3),ds=[],c=cos(g),s=sin(g);for(let i=0;i<n;i++){const t=i/n*2*PI,X=a*cos(t),Z=b*sin(t);ds.push([x+X*c+Z*s,z-X*s+Z*c,r])}return ds},thu=f=>{for(let i=0;i<9;i++)if(f())return},loiKhach=s=>s>4.7&&s<8.3;
+    for(const[z,s,r]of[[-8,13,1.4],[-31,14.5,1.4],[-57,12,1.4],[-88,14,1.4],[-128,13,1.4],[-38,15,2.2],[-20,9.6,1.4],[-23,11,1.4],[-68,10,1.4]])giu([[bo(z)+s,z,r]]);for(const[x,z]of[[3.9,1.4],[6.2,1.4],[3.9,3],[6.2,3]])giu([[x,z,1.45]]);
     const xuong=(i,z,xa)=>{const u=R3(),be=R3()<.2,tho=xa||z<-34,D=tho?X:W,n=tho?7:3;// quá xa thì dùng mẫu ít nét
-      if(u<.3){const s=-13-R3()*22,r=3+R3()*4,x=bo(z)+s,m=M(x,0,z,0,doc(z),0,co(0));D[tho?[0,1,4,6][i%4]:i%3].push([m,1,r,1]);if(!xa)gi.push([m,9,r,1])}
-      else if(u<.78||xa){const s=-5-pow(R3(),1.2)*15,c=co(be),m=dung(z,be?max(s,-9):s,c),d=sau(be?max(s,-9):s);D[i%n].push([m,2,1,d]);if(!xa&&R3()<.55)gi.push([m,10,1,d/c])}
+      if(u<.3){const s=-13-R3()*22,r=3+R3()*4,x=bo(z)+s,c=co(0);if(!giu(vong(x,z,doc(z),r*.45*c,r*c,.62)))return false;const m=M(x,0,z,0,doc(z),0,c);D[tho?[0,1,4,6][i%4]:i%3].push([m,1,r,1]);if(!xa)gi.push([m,9,r,1])}
+      else if(u<.78||xa){const s0=-5-pow(R3(),1.2)*15,s=be?max(s0,-9):s0,c=co(be);if(!giu([[bo(z)+s,z,.62]]))return false;const m=dung(z,s,c),d=sau(s);D[i%n].push([m,2,1,d]);if(!xa&&R3()<.55)gi.push([m,10,1,d/c])}
       else{// hai người đứng đối mặt té nước
-        const s=-6-R3()*8,a=R3()*6.28,x=bo(z)+s;for(const e of[0,PI]){const X_=x-sin(a+e)*.95,Z_=z-cos(a+e)*.95,c=co(e&&be),m=M(X_,caoCat(X_,Z_),Z_,0,a+e,0,c),d=-caoCat(X_,Z_);D[(i+(e?1:0))%n].push([m,3,1,d]);gi.push([m,11,1,d/c])}}};
-    for(let i=0;i<nN;i++){const z=24-pow(R3(),.95)*135,u=R3();if(u<.72)xuong(i,z,false);else if(u<.8){const x=bo(z)+.7;W[i%3].push([M(x,caoCat(x,z),z,0,doc(z),0,co(1)),5,3.5+R3()*3,0])}else{const s=1.5+R3()*11;if(abs(z+38)<3&&s>9||hypot(bo(z)+s-5.6,z-2)<3)continue;(z<-40?X[i%7]:G[i%5]).push([dung(z,s,co(R3()<.25)),6])}}
-    for(let i=0;i<nX;i++){const z=-105-pow(R3(),1.1)*480;if(R3()<.72)xuong(i,z,true);else X[i%7].push([dung(z,R3()*17,co(R3()<.2)),6])}
+        const s=-6-R3()*8,a=R3()*6.28,x=bo(z)+s;if(!giu([[x,z,1.55]]))return false;for(const e of[0,PI]){const X_=x-sin(a+e)*.95,Z_=z-cos(a+e)*.95,c=co(e&&be),m=M(X_,caoCat(X_,Z_),Z_,0,a+e,0,c),d=-caoCat(X_,Z_);D[(i+(e?1:0))%n].push([m,3,1,d]);gi.push([m,11,1,d/c])}}return true};
+    const canBo=(i,z,xa)=>{let s=1.9+R3()*9;if(loiKhach(s))s=R3()<.5?1.9+R3()*2.6:8.5+R3()*2.4;if(!giu([[bo(z)+s,z,.45]]))return false;(xa||z<-40?X[i%7]:G[i%5]).push([dung(z,s,co(R3()<.25)),6]);return true};
+    for(let i=0;i<nN;i++){const u=R3();thu(()=>{const z=24-pow(R3(),.95)*135;if(u<.72)return xuong(i,z,false);if(u<.8){const x=bo(z)+.3,r=3.5+R3()*3,c=co(1);if(!giu(vong(x,z,doc(z),r*.12*c,r*c,.42)))return false;W[i%3].push([M(x,caoCat(x,z),z,0,doc(z),0,c),5,r,0]);return true}return canBo(i,z)})}
+    for(let i=0;i<nX;i++){const u=R3();thu(()=>{const z=-105-pow(R3(),1.1)*480;return u<.72?xuong(i,z,true):canBo(i,z,true)})}
     mg.forEach((f,i)=>{const k=f();raiSong(sc,k,G[i],R3,{bong:true});raiSong(sc,k,W[i],R3)});mx.forEach((m,i)=>raiSong(sc,nguoiXa(...m),X[i],R3,{lop:1}));raiSong(sc,giot(nhe?12:20),gi,R3,{lop:1});
-    for(let i=0;i<(nhe?20:46);i++){const z=20-R3()*210,s=-8-R3()*26;ph[i%3].push([M(bo(z)+s,.02,z,0,0,0,1.05),4,.8+R3()*1.6,sau(s)])}[['#ff4d3a','#ffffff'],['#ffd02e','#2f8fe0'],['#ff7ab0','#ffffff']].forEach((m,i)=>{const k=phao(...m),n=nguoiXa(mx[i][0],mx[i][1]);k.bp=[...Array(k.p.length/3).fill(0),...n.bp];k.gop(n,M(0,-1.02,0));raiSong(sc,k,ph[i],R3)})}
+    for(let i=0;i<(nhe?20:46);i++)thu(()=>{const z=20-R3()*210,s=-10-R3()*24,r=.8+R3()*1.6,x=bo(z)+s;if(!giu(vong(x,z,0,r*1.05,r*1.05,.72)))return false;ph[i%3].push([M(x,.02,z,0,0,0,1.05),4,r,sau(s)]);return true});[['#ff4d3a','#ffffff'],['#ffd02e','#2f8fe0'],['#ff7ab0','#ffffff']].forEach((m,i)=>{const k=phao(...m),n=nguoiXa(mx[i][0],mx[i][1]);k.bp=[...Array(k.p.length/3).fill(0),...n.bp];k.gop(n,M(0,-1.02,0));raiSong(sc,k,ph[i],R3)})}
 
   // diều và hải âu
   DIEU.forEach(([x,y,z,s],i)=>{const g=new T.Group();g.add(dieu(i).luoi(mo({side:HAI_MAT}),{bong:false}));g.position.set(x,y,z);g.scale.setScalar(s);sc.add(ten(g,'dieu'+i))});

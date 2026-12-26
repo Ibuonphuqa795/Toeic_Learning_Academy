@@ -199,21 +199,23 @@ XUONG.nang=o=>{const g=new T.Group();g.add(new T.HemisphereLight(o.troi,o.dat,o.
 // Bầu trời: ba tầng màu, quầng nắng, mây hai lớp, sao và trăng
 // Trời tốn công nhất trong cả khung hình mà mây lại trôi rất chậm, nên vẽ sẵn vào một tấm nền rồi mỗi khung chỉ vẽ lại một dải (1/24 tấm).
 // Tấm nền là mặt phẳng đứng trước hướng nhìn, đủ rộng cho ảnh chính lẫn ảnh phản chiếu dưới nước; sao nhấp nháy thì vẫn tính thẳng từng khung.
-XUONG.troi=o=>{const tr=o.trang,rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,depthBuffer:false}),uF={value:new T.Vector2(0,-1)},uR={value:new T.Vector4(-1,0,2,1)};const m=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{uF,uR,...{...chungU(),a:{value:srgb(o.dinh)},b:{value:srgb(o.giua)},m1:{value:srgb(o.may)},m2:{value:srgb(o.mayToi)},k:{value:o.doMay??.5},st:{value:o.sao||0},r:{value:o.matTroi??.0009},sc:{value:srgb(o.mauMatTroi||'#fff4d6')},uM:{value:tr?V(...tr.huong).normalize():V(0,-1,0)},rM:{value:tr?.co||0},cM:{value:srgb(tr?.mau||'#fff3d0')},cao:{value:o.mayCao??1},tK:{value:o.tich?.k??0},tH:{value:o.tich?.cao??1},tS:{value:srgb(o.tich?.mau||'#fffaf0')},tT:{value:srgb(o.tich?.toi||'#a9b8d8')},tL:{value:o.tich?.lech??0},tP:{value:o.tich?.phu??.62},tD:{value:(o.tich?.cao??1)*1.15},tN:U.n3}},
+// Mây trôi mượt: vẽ dần từng dải cho nhẹ máy, nhưng mỗi tấm nền là mây ở đúng MỘT thời điểm; lúc hiện thì đẩy hai tấm liền nhau
+// theo hướng gió tới đúng vị trí của khung hình đang xem rồi hòa vào nhau, nên mây dời từng chút một ở mỗi khung hình
+XUONG.troi=o=>{const tr=o.trang,mk=()=>new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,depthBuffer:false}),rts=[mk(),mk(),mk()],GIO=o.tich?.006/(1+.4*(o.tich.cao??1)):.007,uTm={value:0},uF={value:new T.Vector2(0,-1)},uR={value:new T.Vector4(-1,0,2,1)};const m=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{uF,uR,...{...chungU(),uT:uTm,a:{value:srgb(o.dinh)},b:{value:srgb(o.giua)},m1:{value:srgb(o.may)},m2:{value:srgb(o.mayToi)},k:{value:o.doMay??.5},st:{value:o.sao||0},r:{value:o.matTroi??.0009},sc:{value:srgb(o.mauMatTroi||'#fff4d6')},uM:{value:tr?V(...tr.huong).normalize():V(0,-1,0)},rM:{value:tr?.co||0},cM:{value:srgb(tr?.mau||'#fff3d0')},cao:{value:o.mayCao??1},tK:{value:o.tich?.k??0},tH:{value:o.tich?.cao??1},tS:{value:srgb(o.tich?.mau||'#fffaf0')},tT:{value:srgb(o.tich?.toi||'#a9b8d8')},tL:{value:o.tich?.lech??0},tP:{value:o.tich?.phu??.62},tD:{value:(o.tich?.cao??1)*1.15},tN:U.n3}},
   vertexShader:'varying vec3 d;uniform vec2 uF;uniform vec4 uR;void main(){vec2 p=uR.xy+uv*uR.zw;d=vec3(uF.x-uF.y*p.x,p.y,uF.y+uF.x*p.x);gl_Position=vec4(position.xy,0.,1.);}',
   fragmentShader:`varying vec3 d;uniform vec3 uSun,uFa,uFb,a,b,m1,m2,sc,uM,cM;uniform float uT,k,st,r,rM,cao,tK,tH,tL;uniform vec3 tS,tT;${NOISE}
   uniform highp sampler3D tN;float f2(vec2 p){return .18+.62*(texture(tN,vec3(p*.25,.13)).a*.74+texture(tN,vec3(p*1.07,.57)).a*.26);}
   ${o.tich?`/* mây khối: đi dọc tia nhìn xuyên qua một tầng dày, đơn vị km. Hình khối lấy từ khối nhiễu, mép được khoét bằng nhiễu nhỏ hơn, nắng tới đâu thì đi thử vài bước về phía mặt trời để biết */
   uniform float tP,tD;const float H0=1.;
-  float day(vec3 p,bool ky){float hf=(p.y-H0)/tD;if(hf<=0.||hf>=1.)return 0.;vec3 q=vec3(p.x+tL*3.1+uT*.006,p.y,p.z+uT*.002);float xa=length(p.xz);
+  float day(vec3 p,bool ky){float hf=(p.y-H0)/tD;if(hf<=0.||hf>=1.)return 0.;vec3 q=vec3(p.x+tL*3.1+uT*.006,p.y,p.z);float xa=length(p.xz);
     float cv=clamp((textureLod(tN,vec3(q.xz*.052,.41),0.).a-.5)*1.7+tP-.45*smoothstep(7.,2.5,xa),0.,1.);if(cv<=.05)return 0.;
     float n=textureLod(tN,q*vec3(.17,.2,.17),0.).r,hd=smoothstep(0.,.07,hf)*(1.-smoothstep(cv*.2,cv*1.05,hf)*.75);float b=n*hd-(1.-cv*.72);if(b<=0.)return 0.;
     float k=textureLod(tN,q*.68+vec3(0.,uT*-.002,0.),0.).g*.56+(ky?textureLod(tN,q*2.3,0.).g*.44:.22);return clamp((b*2.9-(1.-k)*.86)*1.6,0.,1.);}`:''}
   void main(){vec3 v=normalize(d);float y=max(v.y,0.),s=max(dot(v,uSun),0.);vec3 hz=mix(uFa,uFb,pow(s,3.));
   vec3 c=mix(hz,b,smoothstep(0.,.26,y));c=mix(c,a,smoothstep(.16,.75,y));c+=(uFb-c)*pow(s,14.)*.55;
-  vec2 q=v.xz/(y+.13);vec2 w=q*vec2(.55,.9)+vec2(uT*.006,0.);vec2 uo=vec2(f2(w*.7+3.),f2(w*.7+8.));float n=f2(w+uo*1.1),n2=f2(w+uSun.xz*.2+uo*1.1);
+  vec2 q=v.xz/(y+.13)+vec2(uT*${GIO.toFixed(5)},0.);vec2 w=q*vec2(.55,.9);vec2 uo=vec2(f2(w*.7+3.),f2(w*.7+8.));float n=f2(w+uo*1.1),n2=f2(w+uSun.xz*.2+uo*1.1);
   n+=(f2(w*3.6+uo*2.)-.5)*.22;float e=smoothstep(1.-k,1.2-k*.55,n)*smoothstep(.015,.16,y);float l=clamp(.62+(n-n2)*3.6-smoothstep(.0,.42,n-1.12+k)*.5,0.,1.);
-  float ti=f2(vec2(q.x*.35+q.y*.2,q.y*2.6)+uT*.004);ti=smoothstep(.52,.86,ti)*smoothstep(.1,.4,y)*.4*cao;
+  float ti=f2(vec2(q.x*.35+q.y*.2,q.y*2.6));ti=smoothstep(.52,.86,ti)*smoothstep(.1,.4,y)*.4*cao;
   float dM=0.,lot=1.;if(st>0.){
     float da=smoothstep(.35,0.,abs(dot(v,normalize(vec3(.62,-.35,.5)))))*fbm(v.xz*5.+v.y*3.);c+=st*vec3(.16,.15,.26)*da*da*1.6*smoothstep(.1,.5,y);}
   if(rM>0.){float cm=dot(v,uM);float g=acos(clamp(cm,-1.,1.));dM=smoothstep(rM,rM*.955,g);vec3 tx=normalize(cross(uM,vec3(0.,1.,0.))),ty=cross(tx,uM);vec2 pm=vec2(dot(v,tx),dot(v,ty))/rM;float bien=smoothstep(.42,.7,fbm(pm*1.5+4.));vec3 mt=cM*(1.06-.24*bien)*(1.-.22*dot(pm,pm));
@@ -226,20 +228,30 @@ XUONG.troi=o=>{const tr=o.trang,rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloat
     float al=(1.-Tr)*tK*smoothstep(.03,.075,v.y);if(rM>0.)al*=smoothstep(rM*1.05,rM*3.6,acos(clamp(dot(v,uM),-1.,1.)));if(al>0.){c=mix(c,L/max(1.-Tr,.001),al);lot*=1.-clamp(al,0.,1.);}}}`:''}
   c=mix(c,m1,ti*(1.-dM*.7));c=mix(c,mix(m2,m1,l)+uFb*pow(s,6.)*.25*(1.-e),e*.92*(1.-dM*.55));float dk=smoothstep(1.-r,1.-r*.72,s);c=mix(c,sc*1.7,dk*(1.-e*.6));lot*=(1.-ti*(1.-dM*.7))*(1.-e*.92*(1.-dM*.55))*(1.-dk*(1.-e*.6));
   gl_FragColor=vec4(c,max(lot,0.));}`});
-  const m2=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{uT:U.t,tx:{value:rt.texture},uF,uR,st:{value:o.sao||0}},vertexShader:'varying vec3 d;void main(){d=position;gl_Position=(projectionMatrix*vec4(mat3(viewMatrix)*position,1.)).xyww;}',
-  fragmentShader:`varying vec3 d;uniform sampler2D tx;uniform vec2 uF;uniform vec4 uR;uniform float uT,st;${NOISE}void main(){vec3 v=normalize(d);float y=max(v.y,0.),z=max(dot(v.xz,uF),.05);vec4 t=texture2D(tx,clamp((vec2(dot(v.xz,vec2(-uF.y,uF.x)),y)/z-uR.xy)/uR.zw,.001,.999));vec3 c=t.rgb;
+  const m2=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{uT:U.t,uSun:U.sun,tx:{value:rts[0].texture},ty:{value:rts[1].texture},uK:{value:new T.Vector3()},uM:m.uniforms.uM,rM:m.uniforms.rM,uF,uR,st:{value:o.sao||0}},vertexShader:'varying vec3 d;void main(){d=position;gl_Position=(projectionMatrix*vec4(mat3(viewMatrix)*position,1.)).xyww;}',
+  fragmentShader:`varying vec3 d;uniform sampler2D tx,ty;uniform vec2 uF;uniform vec4 uR;uniform float uT,st,rM;uniform vec3 uK,uM,uSun;${NOISE}
+  vec2 cho(vec2 h,float y){return clamp((vec2(dot(h,vec2(-uF.y,uF.x)),y)/max(dot(h,uF),.05)-uR.xy)/uR.zw,.001,.999);}
+  void main(){vec3 v=normalize(d);float y=max(v.y,0.);
+  // trăng và mặt trời đứng yên, chỉ mây dời
+  float dy=${GIO.toFixed(5)}*(y+${o.tich?'.02':'.13'})*smoothstep(rM*1.05,rM*2.+.12,length(v-uM))*smoothstep(.05,.2,length(v-uSun));
+  vec4 t=mix(texture2D(tx,cho(v.xz+vec2(dy*uK.x,0.),y)),texture2D(ty,cho(v.xz+vec2(dy*uK.y,0.),y)),uK.z);vec3 c=t.rgb;
   if(st>0.&&t.a>.01&&y>.08){vec2 g=v.xz/(y+.35)*70.;vec2 ig=floor(g);float h=h21(ig);if(h>=.9){float o=h21(ig+7.);vec2 f=fract(g)-.5-(vec2(h,o)-.5)*.6;c+=t.a*st*smoothstep(.02+.09*o,0.,length(f))*(.5+.5*sin(uT*1.6+h*90.))*smoothstep(.08,.4,y)*mix(vec3(.75,.85,1.),vec3(1.,.9,.7),o)*1.3;}}
   gl_FragColor=vec4(c+(h21(gl_FragCoord.xy)-.5)/160.,1.);}`});
   const x=new T.Mesh(new T.SphereGeometry(1,48,24),m2);x.frustumCulled=false;x.renderOrder=-10;x.name='troi';
-  const tam=new T.Mesh(new T.PlaneGeometry(2,2),m),cn=new T.OrthographicCamera(-1,1,1,-1,0,1),p=V(),DAI=32;tam.frustumCulled=false;x.canh=new T.Scene();x.canh.add(tam);let co=false,dai=0,lanCu=-1e9,w0=0,h0=0;
+  const tam=new T.Mesh(new T.PlaneGeometry(2,2),m),cn=new T.OrthographicCamera(-1,1,1,-1,0,1),p=V(),DAI=64,NHIP=40,CK=DAI*NHIP/1000;let doi=0,don2=true;const luc3=[0,0,0];tam.frustumCulled=false;x.canh=new T.Scene();x.canh.add(tam);let co=false,dai=0,lanCu=-1e9,w0=0,h0=0;
   x.nong=r=>r.compileAsync(x.canh,cn);
   x.ve=(r,cam,W,H,luc)=>{const F=uF.value,R=uR.value;let a=1e9,b=-1e9,c=0;if(!co){cam.getWorldDirection(p);const l=hypot(p.x,p.z)||1;F.set(p.x/l,p.z/l)}
     for(const i of[-1,1])for(const j of[-1,1]){p.set(i,j,.5).unproject(cam);p.x-=cam.position.x;p.y-=cam.position.y;p.z-=cam.position.z;const k=max((p.x*F.x+p.z*F.y)/p.length(),.12)*p.length(),u=(p.z*F.x-p.x*F.y)/k;a=min(a,u);b=max(b,u);c=max(c,Math.abs(p.y)/k)}
-    // mây trôi rất chậm nên vẽ sẵn tấm nền vừa đủ mịn và chỉ quét thêm 1 dải mỗi ~65 ms (đỡ đốt GPU ở 120 hình/giây)
-    const ppu=H*cam.projectionMatrix.elements[5]/2,tl=NET.la>1?.6:.55,tran=NET.la>1?1600:1152;let het=!co||W!=w0||H!=h0;if(het||a<R.x||b>R.x+R.z||c>R.w){const n=het?[a,b,c]:[min(a,R.x),max(b,R.x+R.z),max(c,R.w)],l=(n[1]-n[0])*.08;R.set(n[0]-l,0,n[1]-n[0]+2*l,n[2]*1.12);het=true;w0=W;h0=H;co=true;const w=min(tran,max(256,Math.ceil(R.z*ppu*tl))),h=min(tran,max(192,Math.ceil(R.w*ppu*tl)));if(rt.width!=w||rt.height!=h)rt.setSize(w,h)}
-    if(!het&&luc!=null&&luc-lanCu<65)return;if(luc!=null)lanCu=luc;
-    const cu=r.getRenderTarget(),nu=r.shadowMap.needsUpdate,h=rt.height,y0=het?0:floor(h*dai/DAI),y1=het?h:floor(h*(dai+1)/DAI);dai=het?0:(dai+1)%DAI;rt.scissor.set(0,y0,rt.width,y1-y0);rt.scissorTest=true;r.shadowMap.needsUpdate=false;r.setRenderTarget(rt);r.render(x.canh,cn);r.setRenderTarget(cu);r.shadowMap.needsUpdate=nu};
-  x.don=()=>{rt.dispose();m.dispose();tam.geometry.dispose();co=false};return x};
+    const ppu=H*cam.projectionMatrix.elements[5]/2,tl=NET.la>1?.6:.55,tran=NET.la>1?1600:1152;let het=!co||W!=w0||H!=h0;if(het||a<R.x||b>R.x+R.z||c>R.w){const n=het?[a,b,c]:[min(a,R.x),max(b,R.x+R.z),max(c,R.w)],l=(n[1]-n[0])*.08;R.set(n[0]-l,0,n[1]-n[0]+2*l,n[2]*1.12);het=true;w0=W;h0=H;co=true;const w=min(tran,max(256,Math.ceil(R.z*ppu*tl))),h=min(tran,max(192,Math.ceil(R.w*ppu*tl)));for(const rt of rts)if(rt.width!=w||rt.height!=h)rt.setSize(w,h)}
+    const t=U.t.value,K=m2.uniforms.uK.value,ve1=(rt,y0,y1)=>{const cu=r.getRenderTarget(),nu=r.shadowMap.needsUpdate;rt.scissor.set(0,y0,rt.width,y1-y0);rt.scissorTest=true;r.shadowMap.needsUpdate=false;r.setRenderTarget(rt);r.render(x.canh,cn);r.setRenderTarget(cu);r.shadowMap.needsUpdate=nu},
+      gan=()=>{const n=m2.uniforms;n.tx.value=rts[0].texture;n.ty.value=rts[1].texture};
+    if(het){uTm.value=luc3[0]=luc3[1]=t+CK*.5;ve1(rts[0],0,rts[0].height);don2=true;dai=0;doi=t}
+    else if(luc==null||luc-lanCu>=NHIP){if(luc!=null)lanCu=luc;
+      if(dai<DAI){if(!dai)luc3[2]=t+CK*2;uTm.value=luc3[2];const h=rts[2].height;ve1(rts[2],floor(h*dai/DAI),floor(h*(dai+1)/DAI));dai++}
+      // tấm mới xong và tấm cũ đã hòa hết: chuyển sang cặp kế tiếp
+      else if(don2||t-doi>=CK){don2?rts.splice(1,2,rts[2],rts[1]):rts.push(rts.shift());don2?luc3[1]=luc3[2]:(luc3[0]=luc3[1],luc3[1]=luc3[2]);don2=false;dai=0;doi=t}}
+    gan();K.set(t-luc3[0],t-luc3[1],don2?0:clamp((t-doi)/CK,0,1))};
+  x.don=()=>{rts.forEach(q=>q.dispose());m.dispose();tam.geometry.dispose();co=false};return x};
 // Mặt nước phản chiếu thật: vẽ cảnh lật ngược vào ảnh phụ, kéo dài vệt sáng theo gợn sóng.
 // o.bo: bản đồ độ sâu gần bờ {x,z,rong,dai,nx,nz,sau,d}: hình chữ nhật từ (x,z) dài rong × dai mét, d là Uint8Array nx*nz, 0 là mép nước, 255 là sâu "sau" mét.
 // Có bản đồ này thì nước nông trong thấy đáy, chuyển dần từ ngọc sang xanh thẫm, sóng bạc đầu cuộn vào bờ rồi rút để lại viền bọt

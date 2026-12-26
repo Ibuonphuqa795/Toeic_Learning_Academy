@@ -6,7 +6,8 @@ const GO='#4a2a1c',GO2='#6b3d26',NGOI={mau:'#54433e',mau2:'#876553',reu:'#5a6338
 // Chùa Cầu nằm dọc trục x, giữa lạch, mặt chính nhìn về +z
 const san=x=>2.05+.72*(1-pow(clamp(abs(x)/9),2));
 // khách dạo phố đêm: bến trái rẽ dọc kênh, bến phải, và qua Chùa Cầu
-const LOI=[loi([-42,1.13,17.5],[-14.2,1.13,17.3],[-12.2,1.13,15.4],[-11.7,1.13,-6]),loi([11.7,1.13,31],[11.7,1.13,-7]),loi(...[-8.4,-6.5,-4.5,-2.5,0,2.5,4.5,6.5,8.4].map(x=>[x,san(x),1.05]))],khachHoi=()=>xepDoan(83,15,LOI.map(l=>l.dai),{lan:.42});
+const // lối đi: mép bến bờ trái, bến trước nhà, bến bờ phải, hai nửa hành lang Chùa Cầu (chừa hai cô đang đứng ngắm)
+LOI=[loi([-42,1.13,20.05],[-16.4,1.13,20.05]).rong(-.32,.32),loi([-11.25,1.13,17.4],[-11.25,1.13,-3.4]).rong(-.4,.38),loi([11.25,1.13,13.4],[11.25,1.13,-5]).rong(-.38,.38),loi(...[-8.4,-6.5,-4.5,-2.3].map(x=>[x,san(x),1.05])).rong(-.32,.32),loi(...[.7,2.5,4.5,6.5,8.4].map(x=>[x,san(x),1.05])).rong(-.32,.32)],khachHoi=()=>xepDoan(83,17,LOI);
 function chuaCau(den){const da=new Khoi(),go=new Khoi(),ngoi=new Khoi(),sg=new Khoi(),lo=new Khoi(),w=1.95,vua=loang('#c4694a',.18,.7,'#b98a6a');
   // thân cầu xây gạch trát vữa, năm vòm nước chảy qua
   for(const s of[-1,1]){const h=new T.Shape();h.moveTo(-9.6,-1);h.lineTo(9.6,-1);for(let i=0;i<=24;i++){const x=9.6-i*.8;h.lineTo(x,san(x)-.05)}h.closePath();for(const[x,r]of[[0,1.45],[-3.7,1.2],[3.7,1.2],[-7,.95],[7,.95]]){const p=new T.Path(),y=san(x)-.75-r;p.moveTo(x-r,-.9);p.lineTo(x-r,y);p.absarc(x,y,r,PI,0,true);p.lineTo(x+r,-.9);p.closePath();h.holes.push(p)}

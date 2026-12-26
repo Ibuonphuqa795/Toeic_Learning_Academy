@@ -4,7 +4,7 @@ import {xepDoan,dungDoan,diDao,loi,linhTrieu} from './nguoi.js';
 
 const HV='#f0b22a',HV2='#a8600f',TL='#3f9a5e',TL2='#1d4f38',SON='#a3291d';
 // lối đi của du khách
-const LN=[loi([-13,-.18,66],[-11.6,-.18,34],[-10.4,-.18,5]),loi([12.2,-.18,64],[12.2,-.18,34],[11.4,-.18,5]),loi([-16,-.18,42.2],[16,-.18,41.8])],khachNgo=()=>xepDoan(47,17,LN.map(l=>l.dai),{lan:1.1,loai:[0,1,5,3,6,2,1,4,7,0]});
+const LN=[loi([-13,-.18,66],[-11.6,-.18,34],[-10.7,-.18,9]).rong(-1.2,1.2),loi([11.7,-.18,64],[11.7,-.18,34],[11.4,-.18,9]).rong(-.8,.95),loi([-8.4,-.18,41.6],[8.4,-.18,41.6]).rong(-1,1)],khachNgo=()=>xepDoan(47,17,LN,{loai:[0,1,5,3,6,2,1,4,7,0]});
 // đội đổi gác đi vòng quanh sân theo hàng đôi, hai cờ dẫn đầu
 const LG=(()=>{const p=[];for(let i=0;i<=56;i++){const a=i/56*2*PI,c=cos(a),s=sin(a),e=v=>sign(v)*pow(abs(v),.62);p.push([1+e(c)*7.2,-.18,23.5+e(s)*14.5])}return loi(...p)})(),doiGac=()=>{const ng=[];for(let r=0;r<7;r++)for(const s of[-1,1])ng.push({l:r?8:9,i:(r?r-1:0)*2+(s>0),du:-r*1.45,dr:s*.62,co:1.02,ph:s>0?0:.12});return{ds:[{tu:0,dai:1e9,u:LG.dai*1.2,s:1,v:.72,r:0,di:1e9,dung:0,nhin:1,hang:1,ng}],dem:[0,0,0,0,0,0,0,0,12,2]}},vongG=(u,r)=>LG.di(u%LG.dai,r);
 // đôi rồng chầu mặt nhật trên nóc lầu giữa

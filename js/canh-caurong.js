@@ -6,7 +6,7 @@ import {thuyenRong} from './thuyen-rong.js';
 
 /* ---------- Cầu Rồng: dài 666 m, năm nhịp 64+128+200+128+72 m, năm ống thép uốn thành thân rồng, đầu ở bờ đông hướng ra biển. 1 đơn vị = 2 m.
    Góc nhìn: bến thuyền bờ đông, phía nam cầu, ngó lên hướng bắc: phố Bạch Đằng bên trái, cầu Sông Hàn, cầu Thuận Phước và Sơn Trà phía sau ---------- */
-const RD=8,TRU=[-148,-116,-52,48,112,148],BEN=loi([171,1.12,147.4],[157,1.12,146.6],[146,1.12,147.2],[131,1.12,149.5]),khachBen=()=>xepDoan(31,9,BEN.dai,{co:.5,lan:.55});
+const RD=8,TRU=[-148,-116,-52,48,112,148],BEN=loi([171,1.12,147.4],[157,1.12,146.6],[146,1.12,147.2],[131,1.12,149.5]).rong(-.9,1.3),khachBen=()=>xepDoan(31,9,BEN,{co:.5});
 export function cauRong(q){
   const sc=new T.Scene(),R=ngau(7),D=RD;
   const mt={sun:V(-.62,.05,-.78).normalize(),fa:srgb('#4d4f9c'),fb:srgb('#ff9560'),fd:.00062,fh:.03,fy:0,sac:{no:.44,nguong:.8,toi:[.004,.002,.04],am:[1.05,1,.96],bh:1.2,tp:1.08,vi:.36}};
