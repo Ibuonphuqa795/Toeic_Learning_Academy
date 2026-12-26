@@ -23,6 +23,8 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
+- **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
+- **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển, xem trên máy tính và iPad ngang.
 - **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.
 - **Hai bé mèo Xám và Cam** ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.
 - **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.

@@ -2,6 +2,11 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.39.1
+
+- **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
+- **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển, xem trên máy tính và iPad ngang.
+
 ## 1.39.0
 
 - **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.

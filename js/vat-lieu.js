@@ -172,7 +172,7 @@ XUONG.troi=o=>{const tr=o.trang,rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloat
     float nh=ds*.32;int tr=0;for(int i=0;i<BUOC*2;i++){if(Tr<.02||t>b)break;vec3 p=v*t;float dn=day(p,true);if(dn>.003){if(tr==0){tr=4;t-=ds*.75;continue;}tr=4;float od=0.,h=.05;vec3 q=p;for(int j=0;j<${o.tich.oc>4?5:3};j++){q+=uSun*h;od+=day(q,false)*h;h*=1.75;}
         float hf=clamp((p.y-H0)/tD,0.,1.),li=max(exp(-od*11.),.46*exp(-od*2.4))*(1.-.3*exp(-dn*9.)*(1.-max(cs,0.)));
         vec3 cl=mix(tT*(.72+.5*hf),tS,clamp(li*1.12,0.,1.))+uFb*ph*li*.28;float al=1.-exp(-dn*nh*42.);cl=mix(cl,hz,1.-exp(-t*.042));L+=Tr*al*cl;Tr*=1.-al;t+=nh;}else if(tr>0){tr--;t+=nh;}else t+=ds;}
-    float al=(1.-Tr)*tK*smoothstep(.03,.075,v.y);if(al>0.){c=mix(c,L/max(1.-Tr,.001),al);lot*=1.-clamp(al,0.,1.);}}}`:''}
+    float al=(1.-Tr)*tK*smoothstep(.03,.075,v.y);if(rM>0.)al*=smoothstep(rM*1.05,rM*3.6,acos(clamp(dot(v,uM),-1.,1.)));if(al>0.){c=mix(c,L/max(1.-Tr,.001),al);lot*=1.-clamp(al,0.,1.);}}}`:''}
   c=mix(c,m1,ti*(1.-dM*.7));c=mix(c,mix(m2,m1,l)+uFb*pow(s,6.)*.25*(1.-e),e*.92*(1.-dM*.55));float dk=smoothstep(1.-r,1.-r*.72,s);c=mix(c,sc*1.7,dk*(1.-e*.6));lot*=(1.-ti*(1.-dM*.7))*(1.-e*.92*(1.-dM*.55))*(1.-dk*(1.-e*.6));
   gl_FragColor=vec4(c,max(lot,0.));}`});
   const m2=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{uT:U.t,tx:{value:rt.texture},uF,uR,st:{value:o.sao||0}},vertexShader:'varying vec3 d;void main(){d=position;gl_Position=(projectionMatrix*vec4(mat3(viewMatrix)*position,1.)).xyww;}',
