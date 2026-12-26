@@ -24,12 +24,17 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
-- **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
-- **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
+- **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
+- **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.43.0**
+
+- **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
+- **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
+- **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
 
 **Từ bản 1.42.0**
 
@@ -42,12 +47,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Mở khóa nhịp khung hình tối đa** (60–120 hình/giây) ở mọi chế độ, máy chạy mát hơn, đồ họa giữ nguyên.
 - **Thêm bộ cài riêng cho Mac Intel từ macOS 12 Monterey**, gồm MacBook Air 2015.
 - **Sửa góc dọc ga Vũng Tàu** trên iPhone và iPad.
-
-**Từ bản 1.40.0**
-
-- **Thêm 975 từ mới trong 65 chủ đề**: nâng kho từ lên **6.300 từ trong 420 chủ đề**, giữ nguyên tiến độ cũ.
-- **Hai bé mèo Phộng (xám) và Mai (vàng trắng)**: đồng hành cổ vũ trong bài học, kèm **Tiệm của Phộng & Mai** đổi cá khô và 6 phụ kiện.
-- **Chuyến tàu 2 phút, mốc chuỗi ngày 3 · 7 · 14 · 30 và đường chặng**; nâng cấp chi tiết 8 cảnh cũ.
 
 </details>
 

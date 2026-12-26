@@ -15,7 +15,7 @@ export function gopMay(g,m,k){const co=!!g,G=g||{};
     if(q===undefined)b[x]=r;else if(r!==undefined)b[x]=hai(p,q,r)}return b};
   const dem=(a,b,c)=>{a=vat(a)?a:{};for(const x of new Set([...Object.keys(b),...Object.keys(c)]))b[x]=cong(a[x],b[x],c[x],co);return b},to=(p,q,r)=>Math.max(q,r),giu=(p,q)=>q;
   ngan(G.tu,m.tu,k.tu,tu);ngan(G.cau,m.cau,k.cau,(p,q,r)=>cau(p,q,r,co));ngan(G.bai,m.bai,k.bai,(p,q,r)=>({toa:Math.max(q.toa,r.toa)}));
-  for(const x of['chep','gs'])ngan(G[x],m[x],k[x],giu);for(const x of['tai','gc'])ngan(G[x],m[x],k[x],(p,q,r)=>cap(p,q,r,co));
+  for(const x of['chep','gs'])ngan(G[x],m[x],k[x],giu);ngan(G.cu,m.cu,k.cu,to);for(const x of['tai','gc'])ngan(G[x],m[x],k[x],(p,q,r)=>cap(p,q,r,co));
   dem(G.ngay,m.ngay,k.ngay);for(const x of['thi','nd'])m[x]=ds(m[x],k[x]).slice(x=='thi'?-40:-80);
   // đề 200 câu: bài đang làm dở giữ của máy này, kết quả thì lấy lần nộp sau
   ngan(G.de,m.de,k.de,(p,q,r)=>ngan(p,{...q},r,(_,y,z)=>y.t&&z.t&&z.t>y.t?z:y));

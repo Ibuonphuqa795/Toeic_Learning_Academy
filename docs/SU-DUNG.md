@@ -11,6 +11,7 @@
 - [Cụm đồng nghĩa](#cụm-đồng-nghĩa)
 - [Họ từ](#họ-từ)
 - [Từ đi chung](#từ-đi-chung)
+- [Dịch theo cụm](#dịch-theo-cụm)
 - [Ghép câu](#ghép-câu)
 - [Chép chính tả](#chép-chính-tả)
 - [Nghe hiểu ý](#nghe-hiểu-ý)
@@ -26,29 +27,32 @@
 ## Một buổi học
 
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
-2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
+2. Bấm **Bắt đầu** ở ô màu tím trên cùng, đó luôn là việc nên làm tiếp. Xong thì quay lại, ô tím tự đổi sang việc kế.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
 4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có mười lăm đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 
-<img src="anh/hom-nay.webp" alt="Trang Hôm nay với số ngày tới ngày thi, điểm mục tiêu và danh sách việc" width="760">
+<img src="anh/hom-nay.webp" alt="Trang Hôm nay với một việc tiếp theo ở trên cùng và danh sách việc còn lại trong ngày" width="760">
 
-Đặt ba thứ ở mục **Mục tiêu**: ngày thi, điểm mong muốn, và mỗi ngày học được 20, 40 hay 60 phút. Ứng dụng xếp việc theo thứ tự nên làm:
+Trang này chỉ hiện việc trong ngày. Bấm **Xem thêm** ở cuối trang để mở phần còn lại: ngày thi, luyện chỗ yếu, trò chơi, sổ câu sai, hành trình, cài đặt.
+
+Đặt ba thứ ở mục **Mục tiêu** trong Xem thêm: ngày thi, điểm mong muốn, và mỗi ngày học được 20, 40 hay 60 phút. Ứng dụng xếp việc theo thứ tự nên làm:
 
 | Việc | Vì sao đứng ở đó |
 |---|---|
 | Ôn từ đến hạn | Bỏ qua thì quên, nên luôn làm đầu tiên |
 | Học từ mới | Số toa mỗi ngày được chia để xong trước ngày thi một tuần. Ba ngày cuối chỉ ôn |
+| Dịch theo cụm | 5 câu mỗi ngày, để hiểu cả câu chứ không chỉ từng từ |
 | Làm lại câu sai | Đúng những câu đã sai, vào đúng ngày cần nhớ lại |
 | Nghe, Part 5, đọc đoạn văn | Ưu tiên phần đang đúng ít nhất và bài chưa làm |
-| Chép chính tả | Luyện tai với từng câu ngắn |
+| Chép chính tả | Luyện tai với từng câu ngắn, có trong kế hoạch 60 phút |
 
 Trên iPhone và iPad cầm dọc, mở trang này từ vé ở Ga tàu.
 
 ### Luyện đúng chỗ yếu
 
-Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Part 7, riêng Part 5 chia theo loại ngữ pháp) từ các câu đã làm, rồi ghép một lượt khoảng 10 phút từ ba kỹ năng yếu nhất, luôn có cả nghe và đọc. Người mới thì làm **lượt dò** trước để ứng dụng biết chỗ yếu. Bấm **Xem từng kỹ năng** để thấy tỉ lệ đúng của mỗi phần.
+Nằm trong **Xem thêm** của trang Hôm nay. Ứng dụng đo 13 kỹ năng (Part 1 đến Part 7, riêng Part 5 chia theo loại ngữ pháp) từ các câu đã làm, rồi ghép một lượt khoảng 10 phút từ ba kỹ năng yếu nhất, luôn có cả nghe và đọc. Người mới thì làm **lượt dò** trước để ứng dụng biết chỗ yếu. Bấm **Xem từng kỹ năng** để thấy tỉ lệ đúng của mỗi phần.
 
 ## Ga tàu
 
@@ -131,6 +135,17 @@ Mở từ trang **Đọc**. Part 5 hay cho bốn dạng của cùng một từ, 
 ## Từ đi chung
 
 Mở từ trang **Đọc**. Tiếng Anh có những từ luôn đi với nhau, dịch từng chữ thì dễ sai: *make a decision* chứ không phải *do a decision*, *responsible for* chứ không phải *responsible of*. Có 200 câu trong năm nhóm: động từ và danh từ, động từ và giới từ, tính từ và giới từ, danh từ và giới từ, từ dễ lẫn. Mỗi lượt 10 câu, chọn xong hiện cả cụm và lý do. Câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
+
+## Dịch theo cụm
+
+<img src="anh/dich-cum.webp" alt="Bài dịch theo cụm: mỗi cụm tiếng Anh một hàng, đang chọn nghĩa cho từng cụm" width="760">
+
+Dành cho lúc hiểu từng từ mà chưa dịch được cả câu. Mở từ trang **Hôm nay** hoặc **Đọc**. Có 160 câu trong 16 bài, từ câu ba cụm tới câu dài kiểu Part 7. Mỗi câu có hai bước:
+
+1. **Chọn nghĩa cho từng cụm.** Câu đã cắt sẵn, mỗi hàng một cụm. Chọn nhầm thì chọn lại ngay. Đủ nghĩa thì hiện câu dịch xuôi để so với cách dịch từng mảnh.
+2. **Ghép các cụm thành câu.** Đọc câu tiếng Việt rồi xếp các cụm tiếng Anh cho đúng thứ tự.
+
+Đầu mỗi bài có một mẹo nhận ra chỗ cắt. Câu còn sai được hỏi lại ở những lượt sau.
 
 ## Ghép câu
 
@@ -218,7 +233,7 @@ Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc 
 
 ## Hành trình
 
-Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai.
+Mở **Hành trình** trong **Xem thêm** của trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai.
 
 ## Cài đặt
 

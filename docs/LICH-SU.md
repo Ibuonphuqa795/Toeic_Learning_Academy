@@ -2,6 +2,12 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.44.0
+
+- **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
+- **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
+- **Kế hoạch mỗi ngày**: thêm 5 câu dịch theo cụm. Chép chính tả chỉ còn trong kế hoạch 60 phút, vẫn mở được bất cứ lúc nào ở trang Nghe.
+
 ## 1.43.0
 
 - **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.

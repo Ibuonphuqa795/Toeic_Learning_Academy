@@ -1,6 +1,6 @@
 import {gopMay} from './gop-may.js';
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{},do:{},mac:{x:'',c:''},an:0},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},cu:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{},do:{},mac:{x:'',c:''},an:0},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
 const mo=s=>{const r=rong(),d={...r,...JSON.parse(s||'{}')};d.tc={...r.tc,...d.tc,do:{...(d.tc?.do||{})},mac:{...r.tc.mac,...(d.tc?.mac||{})},an:d.tc?.an||0};return d};
 let D=rong(),luuDuoc=true,goc='';/* goc: bản đang nằm trong bộ nhớ trình duyệt mà tab này biết */try{const s=localStorage.getItem(K);if(s){D=mo(s);goc=s}}catch(e){luuDuoc=false}
 // Ứng dụng có thể đang mở ở hai tab. Trước khi ghi, gộp phần tab kia vừa ghi vào sổ của tab này: chỗ nào chỉ một bên đổi thì lấy bên đó,
@@ -67,6 +67,7 @@ function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=
   if(Array.isArray(o.nd))s.nd=o.nd.slice(-80).map(x=>({t:N(x?.t),p:N(x?.p)==6?6:7,q:N(x?.q),s:N(x?.s),d:N(x?.d)})).filter(x=>x.q>0&&x.s>0);
   for(const[k,v]of Object.entries(vat(o.gc)))if(/^(ngan|vua|dai|p5)$/.test(k)&&Array.isArray(v)&&N(v[1])>0)s.gc[k]=[Math.max(0,Math.min(N(v[0]),N(v[1]))),N(v[1])];
   for(const k of Object.keys(vat(o.gs)))if(/^(\d+\.\d+|p5-\d+)$/.test(k))s.gs[k]=1;
+  for(const[k,v]of Object.entries(vat(o.cu)))if(/^\d{1,2}\.\d{1,3}$/.test(k)&&N(v)>0)s.cu[k]=N(v)>1?2:1;
   {const t=vat(o.tc),so=(x,r,m=1e6)=>Object.fromEntries(Object.entries(vat(x)).filter(([k])=>r.test(k)).map(([k,v])=>[k,Math.max(0,Math.min(m,N(v)))])),DO=/^(no|hoa|mu|kinh|khan|vuong)$/,do_=so(t.do,DO,1),mc=vat(t.mac),giuMac=v=>typeof v=='string'&&DO.test(v)&&do_[v]?v:'';s.tc={ngay:so(t.ngay,/^\d+$/),kl:so(t.kl,/^(doi|tai|ds|chu|tim|chuyen|nhanh)$/),ve:Math.max(0,Math.min(2,N(t.ve))),giu:so(t.giu,/^\d+$/,1),tieu:Math.max(0,N(t.tieu)),ch:so(t.ch,/^p3-\d+$/,1),do:do_,mac:{x:giuMac(mc.x),c:giuMac(mc.c)},an:Math.max(0,N(t.an))}}
   for(const[k,v]of Object.entries(vat(o.tai)))if(/^([a-z]{2,5}|c\d{1,3})$/.test(k)&&Array.isArray(v)&&N(v[1])>0)s.tai[k]=[Math.max(0,Math.min(N(v[0]),N(v[1]))),N(v[1])];
   for(const[k,v]of Object.entries(vat(o.de)))if(/^\d+$/.test(k)){const g={},tl=x=>/^[A-D-]{200}$/.test(x)?x:null,kieu=x=>['ca','nghe','doc'].includes(x)?x:'ca',tg=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^[5-7]$/.test(a)).map(([a,b])=>[a,N(b)])),tb=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^(1\d\d|200)$/.test(a)).map(([a,b])=>[a,N(b)]));

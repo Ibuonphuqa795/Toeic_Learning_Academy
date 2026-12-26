@@ -1,7 +1,7 @@
 // Kế hoạch mỗi ngày và chấm chép chính tả. Chỉ tính toán, không đụng tới trang nên kiểm thử riêng được.
 const kep=(x,a,b)=>Math.min(b,Math.max(a,x));
-// việc mỗi ngày theo số phút rảnh: bài nghe, câu Part 5, bài đọc Part 6 và 7, câu chép chính tả
-export const MUC={20:{nghe:1,p5:10,doc:0,chep:0},40:{nghe:2,p5:10,doc:1,chep:5},60:{nghe:3,p5:20,doc:2,chep:5}};
+// việc mỗi ngày theo số phút rảnh: bài nghe, câu Part 5, bài đọc Part 6 và 7, câu dịch theo cụm, câu chép chính tả
+export const MUC={20:{cum:5,nghe:1,p5:10,doc:0,chep:0},40:{cum:5,nghe:2,p5:10,doc:1,chep:0},60:{cum:5,nghe:3,p5:20,doc:2,chep:5}};
 export const ngaySo=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');if(!m)return null;const d=new Date(Date.UTC(+m[1],m[2]-1,+m[3]));return d.getUTCMonth()==m[2]-1?Math.floor(d/864e5):null};
 // han: số từ đến hạn; sai: số bài sai đến hạn; conToa: số toa từ chưa học; viec: những gì đã làm hôm nay; con: còn mấy ngày tới ngày thi (null nếu chưa đặt)
 export function keHoach({han=0,sai=0,conToa=0,viec={},con=null,phut=40}){
@@ -9,7 +9,7 @@ export function keHoach({han=0,sai=0,conToa=0,viec={},con=null,phut=40}){
   them('on',han+v('on'),1/6);
   // chia đều số toa còn lại cho tới một tuần trước ngày thi; ba ngày cuối chỉ ôn, không học từ mới
   const tong=conToa+v('toa');let toa=tong?1:0;if(con!=null&&con>=0)toa=con<=3?0:kep(Math.ceil(tong/Math.max(1,con-7)),1,phut>=60?3:2);
-  them('toa',Math.min(toa,tong),6);them('sai',sai+v('sai'),1);them('nghe',M.nghe,3);them('p5',M.p5,.5);them('doc',M.doc,5);them('chep',M.chep,1);
+  them('toa',Math.min(toa,tong),6);them('cum',M.cum,1);them('sai',sai+v('sai'),1);them('nghe',M.nghe,3);them('p5',M.p5,.5);them('doc',M.doc,5);them('chep',M.chep,1);
   return{ds,xong:ds.filter(x=>x.xong).length,tong:ds.length,ke:ds.find(x=>!x.xong)||null,phut:ds.reduce((s,x)=>s+x.phut,0)}}
 
 /* ---------- chép chính tả ---------- */

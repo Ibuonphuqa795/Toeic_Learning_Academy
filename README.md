@@ -66,7 +66,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="docs/anh/hom-nay.webp" alt="Trang Hôm nay: 45 ngày nữa tới ngày thi, điểm ước tính và năm việc cần làm"><br><b>Hôm nay học gì</b><br>Nhập ngày thi, điểm mong muốn và số phút mỗi ngày. App xếp sẵn việc, bạn chỉ cần làm từ trên xuống.</td>
+<td width="50%" valign="top"><img src="docs/anh/hom-nay.webp" alt="Trang Hôm nay: một việc tiếp theo ở trên cùng và danh sách việc còn lại trong ngày"><br><b>Hôm nay học gì</b><br>Nhập ngày thi, điểm mong muốn và số phút mỗi ngày. App xếp sẵn việc, bạn chỉ cần làm từ trên xuống.</td>
 <td width="50%" valign="top"><img src="docs/anh/hoc-tu.webp" alt="Thẻ từ shipment với hai giọng đọc, phiên âm, câu ví dụ và cách dùng"><br><b>Từ vựng nhớ lâu</b><br>Đoán nghĩa, nghe, đọc to, rồi gõ lại. Từ sắp quên tự quay lại đúng lúc.</td>
 </tr>
 <tr>
@@ -87,6 +87,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 - **Nhịp đọc**: đo thời gian từng bài Part 6, 7 rồi so với tốc độ cần có khi thi.
 - **Cụm đồng nghĩa**: 120 cặp cách nói mà Part 7 hay đổi qua lại.
 - **Từ đi chung**: 200 câu về cụm cố định như *make a decision* và các cặp dễ lẫn.
+- **Dịch theo cụm**: cắt câu dài thành từng cụm, hiểu nghĩa từng cụm rồi ghép lại thành câu, 160 câu từ dễ tới khó.
 - **Ghép câu và họ từ**: xếp từ thành câu đúng, đổi từ loại cho khớp.
 - **Chạm tra từ**: chấm xong, chạm vào từ bất kỳ trong bài để xem nghĩa và cho vào lịch ôn.
 - **Đề của riêng bạn**: nạp tệp PDF và audio, app phát bài nghe và chấm điểm. Tệp chỉ nằm trên máy bạn.
