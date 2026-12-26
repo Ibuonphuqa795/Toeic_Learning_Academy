@@ -231,7 +231,7 @@ Bấm **nút bánh răng** ở đầu trang. Mở được cả khi đang học,
 - **Hình ảnh**: *Tự chọn* hợp với đa số máy. Dòng ngay bên dưới cho biết máy đang chạy bản nào và bao nhiêu hình mỗi giây.
 - **Mỗi ngày học được**: 20, 40 hoặc 60 phút.
 - **Học khi không có mạng**: tải hết bài về máy.
-- **Sao lưu tiến độ**: lưu tệp, chép mã, hoặc nạp lại từ mã và tệp đã lưu.
+- **Sao lưu tiến độ**: lưu tệp, chép mã, hoặc nạp lại từ mã và tệp đã lưu. Đã đăng nhập Google thì phần này thu lại thành dòng **Sao lưu thêm bằng tay**, bấm vào mới mở.
 - **120 hình/giây**: máy tính có màn hình 120 Hz thì tự chạy 120. iPhone Pro và iPad Pro thì Safari mặc định chỉ cho trang web chạy 60; muốn mở thì vào Cài đặt, Ứng dụng, Safari, Nâng cao, Cờ tính năng (Feature Flags), tắt *Prefer Page Rendering Updates near 60fps* rồi đóng hẳn Safari và mở lại. Không chạm vào máy 20 giây thì cảnh về 60 cho đỡ nóng. Bật Tiết kiệm pin thì iPhone chỉ cho 30.
 
   | Máy | Ứng dụng tự chọn |
@@ -290,7 +290,7 @@ Không đăng nhập thì tiến độ chỉ nằm trên máy đang dùng.
 
 **Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây, mỗi lần quay lại ứng dụng và nửa giờ một lần. Vừa mở, chưa chạm gì thì nó tự chuyển rồi hiện bảng *Đã cập nhật* kèm danh sách có gì mới. Đang dùng thì hiện bảng *Có bản mới* với nút *Cập nhật ngay*; đang làm bài thì đợi xong bài mới hiện. Xem lại danh sách trong **Cài đặt**, nút **Có gì mới**. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Khi chính ứng dụng cần thay, bảng *Có bản ứng dụng mới* hiện ra: bấm **Cập nhật ngay** là nó tải (khoảng 190 MB), tự thoát rồi tự mở lại ở bản mới, tiến độ còn nguyên. Bấm *Để sau* thì vào **Cài đặt** cập nhật lúc nào cũng được. Bộ cài cũ hơn 1.38.0 chưa có phần này nên phải tải và cài tay một lần cuối.
 
-**Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
+**Giữ một bản dự phòng.** Chưa đăng nhập Google thì hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
 
 1. Ở máy cũ: mở **Cài đặt**, bấm **Chép mã**, rồi gửi mã sang máy mới.
 2. Ở máy mới: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này**, rồi bấm lần nữa để xác nhận.

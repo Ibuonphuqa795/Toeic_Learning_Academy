@@ -55,7 +55,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=78;const PB='1.38.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=78;const PB='1.38.1';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -103,16 +103,22 @@ function veCai(){const c=K.kho.d.cd,o=$('#caiam'),g=+document.body.dataset.ga||0
   <h3>Tiếng phong cảnh</h3>${gat('batam','Âm thanh '+GA[g].ten,TIENG[g],c.am!==0)}<label class="keo${c.am!==0?'':' mo2'}">Âm lượng<input type="range" id="to" min="0" max="100" step="5" value="${c.to??60}"${c.am!==0?'':' disabled'}></label>`;
   if(f?.a)$(`[data-a=${f.a}]${f.i?`[data-i="${f.i}"]`:''}`,o)?.focus({preventScroll:true})}
 const chonNut=(a,ten,ds,k)=>`<div class="loc" role="group" aria-label="${ten}">${ds.map(([i,t])=>`<button data-a="${a}" data-i="${i}" aria-pressed="${k==i}">${t}</button>`).join('')}</div>`;
-async function moCai(muc){const c=K.kho.d.cd,o=$('#cai');
+// đã đăng nhập và đồng bộ được thì sao lưu bằng tay chỉ còn là một dòng, bấm mới mở
+const khungLuu=()=>{const gon=K.kho.ok&&DBO.yen(),than=`<div class="ma" id="ma">Đang tạo mã</div><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="chepma">Chép mã</button></div><p class="mo" id="giun">${GB.nhan()}</p>
+  <details class="dbmo"><summary>Nạp lại từ mã hoặc tệp đã lưu</summary><label for="nap">Dán mã từ máy khác, hoặc chọn tệp đã lưu<textarea class="hop" id="nap" spellcheck="false"></textarea></label><div class="nutnhom"><button class="nut p n" data-a="chontep">Chọn tệp</button><button class="nut p n" data-a="napma">Thay tiến độ ở máy này</button></div><input type="file" id="naptep" accept=".txt,text/plain" hidden></details>`;return gon?`<details class="dbmo" data-gon><summary>Sao lưu thêm bằng tay</summary><p>Tiến độ đã tự lưu vào tài khoản Google của em, không cần làm gì ở đây. Muốn giữ thêm một bản riêng thì lưu tệp.</p>${than}</details>`
+  :`<h3>Sao lưu tiến độ</h3><p>${K.kho.ok?'Tiến độ lưu ngay trên máy này. Giữ thêm một tệp hoặc một đoạn mã phòng khi đổi máy hay lỡ xóa dữ liệu.':'<b>Trình duyệt đang chặn lưu trữ</b>, nên tiến độ sẽ mất khi đóng trang. Hãy chép mã dưới đây trước khi đóng.'}</p>${than}`};
+const dienMa=async()=>{const s=await K.maSaoLuu(),n=$('#ma');if(n)n.textContent=s};
+// vừa đăng nhập hay đăng xuất lúc bảng đang mở; đang dán mã dở thì để yên
+function doiLuu(){if(DBO.yen())$('.giub')?.remove();const o=$('#saoluu');if(!o||!!$('[data-gon]',o)==(K.kho.ok&&DBO.yen())||$('#nap')?.value||o.contains(document.activeElement))return;o.innerHTML=khungLuu();dienMa()}
+function moCai(muc){const c=K.kho.d.cd,o=$('#cai');
   o.innerHTML=`<div class="caidau"><h2>Cài đặt</h2><button class="tron" data-a="caidong" aria-label="Đóng cài đặt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>${DBO.khung()}
   <h3>Giọng đọc chính</h3>${chonNut('giong','Giọng đọc chính',[[0,'Giọng Mỹ'],[1,'Giọng Anh']],giong())}<details class="dbmo"><summary>Không nghe thấy tiếng?</summary><p>Trên iPhone, gạt tắt chế độ im lặng rồi tăng âm lượng. Nếu vẫn không có tiếng, tải lại trang.</p></details>
   <div id="caiam"></div>
   <h3 id="caihinh">Hình ảnh</h3>${chonNut('hinh','Hình ảnh',[[0,'Tự chọn'],[1,'Đẹp nhất'],[2,'Nhẹ máy']],c.hinh||0)}<p class="mo" id="donhip">Bản ${PB}</p><button class="nut p n" data-a="comoi">Có gì mới</button>${CM.boCaiMoi()?` <button class="nut n" data-a="capbc">Cập nhật ứng dụng lên ${CM.boCaiMoi()}</button>`:''}${sk?.nhe&&!c.hinh?'<p class="mo">Máy này đang dùng bản nhẹ để chạy mượt.</p>':sk?.bac==2?`<p class="mo">Máy này đang chạy bậc cao nhất, vẽ ${sk.so_.w} × ${sk.so_.h} điểm ảnh${sk.so_.p3?', dải màu rộng P3':''}.</p>`:''}
   <h3>Mỗi ngày học được</h3><div class="loc" role="group" aria-label="Số phút mỗi ngày">${[20,40,60].map(x=>`<button data-a="phut" data-n="${x}" aria-pressed="${(c.phut||40)==x}">${x} phút</button>`).join('')}</div>
   ${APP||!('serviceWorker'in navigator)?'':`<h3>Học khi không có mạng</h3><p class="mo">Trên iPhone, iPad: mở bằng Safari, bấm Chia sẻ, chọn Thêm vào Màn hình chính, rồi mở từ đó và bấm nút dưới.</p><button class="nut p n" data-a="taihet">Tải hết về máy (${MB} MB)</button><p class="mo">Dùng Mac hoặc Windows? <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest" target="_blank" rel="noopener">Tải ứng dụng</a></p>`}
-  <h3>Sao lưu tiến độ</h3><p>${K.kho.ok?'Tiến độ lưu ngay trên máy này. Giữ thêm một tệp hoặc một đoạn mã phòng khi đổi máy hay lỡ xóa dữ liệu.':'<b>Trình duyệt đang chặn lưu trữ</b>, nên tiến độ sẽ mất khi đóng trang. Hãy chép mã dưới đây trước khi đóng.'}</p><div class="ma" id="ma">Đang tạo mã</div><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="chepma">Chép mã</button></div><p class="mo" id="giun">${GB.nhan()}</p>
-  <details class="dbmo"><summary>Nạp lại từ mã hoặc tệp đã lưu</summary><label for="nap">Dán mã từ máy khác, hoặc chọn tệp đã lưu<textarea class="hop" id="nap" spellcheck="false"></textarea></label><div class="nutnhom"><button class="nut p n" data-a="chontep">Chọn tệp</button><button class="nut p n" data-a="napma">Thay tiến độ ở máy này</button></div><input type="file" id="naptep" accept=".txt,text/plain" hidden></details>`;
-  o.hidden=false;$('#amnut').setAttribute('aria-expanded',true);veCai();doNhip();o.focus({preventScroll:true});o.scrollTop=0;if(muc)$(muc)?.scrollIntoView({block:'start'});const s=await K.maSaoLuu(),n=$('#ma');if(n)n.textContent=s}
+  <div id="saoluu">${khungLuu()}</div>`;
+  o.hidden=false;$('#amnut').setAttribute('aria-expanded',true);veCai();doNhip();o.focus({preventScroll:true});o.scrollTop=0;if(muc)$(muc)?.scrollIntoView({block:'start'});dienMa()}
 let cuVe=null;function dongCai(){const o=$('#cai');if(o.hidden)return;o.hidden=true;o.textContent='';$('#amnut').setAttribute('aria-expanded',false);if(location.hash=='#cai-dat')history.replaceState(null,'','#ga');const f=cuVe;cuVe=null;f?.()}
 async function taiHet(n){if(n.dataset.x)return;n.dataset.x=1;try{const t=await(await fetch('data/tep.json')).json(),ds=[...t.loi,...t.kho];let i=0,xong=0,hut=0;await navigator.serviceWorker.ready;navigator.storage?.persist?.().catch(()=>{});await Promise.all(day(6).map(async()=>{while(i<ds.length){const f=ds[i++];try{const r=await fetch(f);if(!r.ok)throw 0;await r.arrayBuffer()}catch(x){hut++}n.textContent=`Đang tải ${Math.round(++xong/ds.length*100)}%`}}));n.textContent=hut?`Còn thiếu ${hut} tệp, bấm để tải tiếp`:'Đã tải xong, học được khi mất mạng';if(hut)delete n.dataset.x}catch(x){n.textContent='Chưa tải được. Kiểm tra mạng rồi bấm lại';delete n.dataset.x}}
 
@@ -443,9 +449,9 @@ TA=luyenTai({$,e,ic,K,bang,bao,tieng,dung,noi,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.
 NY=ngheY({$,e,ic,K,bang,bao,tron,tieng,dung,noi,phat,docCham,khoMo,TU:()=>TU,coThu:id=>!!MOC[id]&&!GIA.has(id),gach:h=>LT.gach(h),dongTra:()=>LT.dong(),V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,NY.HD);
 GC=ghepCau({$,e,ic,K,bang,bao,tieng,dung,noi,V:()=>V,dat:v=>{V=v},TU:()=>TU,cauP5:()=>kho7(5).filter(x=>!x.de),vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,GC.HD);
 TC=troChoi({$,$$,e,ic,K,bang,bao,tron,day,w,loaT,giong,tieng,dung,phat,trung,nhieuTu,dam,khuyet,khoMo,TU:()=>TU,cauP5:()=>kho7(5).filter(mo),sapHoc:()=>{const b=baiKe();return b?[b,...day(6).map(k=>b+k+1).filter(x=>x<=TU.length)]:[]},V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,TC.HD);
-GB=giuBan({$,e,ic,K,bao,tongThuoc});Object.assign(HD,GB.HD);
+GB=giuBan({$,e,ic,K,bao,tongThuoc,yen:()=>DBO.yen()});Object.assign(HD,GB.HD);
 // có tiến độ từ máy khác về: vẽ lại những trang chỉ để xem, còn bài đang làm thì để yên
-DBO=dongBo({$,e,ic,K,bao,APP,veLai:function veLai(){const r=location.hash.slice(1)||'ga';if(!$('#cai').hidden){cuVe=veLai;return}if(V)return;if(r=='ga'){if($('.ga')){xem=gaDang();canh(xem);veGa()}}else if(/^(hom-nay|tu|choi|hanh-trinh|cau-sai|thi)$/.test(r)){const o=$('.than'),y=o?.scrollTop;duong();if(o&&$('.than'))$('.than').scrollTop=y}}});Object.assign(HD,DBO.HD);
+DBO=dongBo({$,e,ic,K,bao,APP,doiLuu,veLai:function veLai(){const r=location.hash.slice(1)||'ga';if(!$('#cai').hidden){cuVe=veLai;return}if(V)return;if(r=='ga'){if($('.ga')){xem=gaDang();canh(xem);veGa()}}else if(/^(hom-nay|tu|choi|hanh-trinh|cau-sai|thi)$/.test(r)){const o=$('.than'),y=o?.scrollTop;duong();if(o&&$('.than'))$('.than').scrollTop=y}}});Object.assign(HD,DBO.HD);
 DC=diChung({$,e,ic,K,bang,bao,tron,tieng,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,DC.HD);
 HT=hoTu({$,e,ic,K,bang,bao,tron,day,loaiVi,tieng,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,HT.HD);
 document.addEventListener('click',ev=>{const n=ev.target.closest('[data-a]');if(n&&!n.disabled){if(n.closest('summary'))ev.preventDefault();HD[n.dataset.a]?.(n)}});

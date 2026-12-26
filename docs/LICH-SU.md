@@ -2,6 +2,10 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.38.1
+
+- **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.
+
 ## 1.38.0
 
 - **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.

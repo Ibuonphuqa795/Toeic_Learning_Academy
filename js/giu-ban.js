@@ -4,8 +4,8 @@ export function giuBan(c){const{$,e,ic,K,bao}=c,CACH=14,HOAN=5,cd=()=>K.kho.d.cd
 const ngayHoc=()=>Object.keys(K.kho.d.ngay).length,dangKe=()=>c.tongThuoc()>=25||ngayHoc()>=4||K.kho.d.thi.length>0;
 const cachDay=()=>cd().sl?K.homNay()-cd().sl:null;
 const nhan=()=>{const n=cachDay();return n==null?'Chưa giữ bản nào.':n<=0?'Vừa giữ hôm nay.':`Giữ lần cuối ${n} ngày trước.`};
-// khung nhắc ở trang Hôm nay, chỉ hiện khi đã có tiến độ đáng giữ và bản cũ đã quá hai tuần
-const khung=()=>{const n=cachDay(),h=K.homNay();if(!dangKe()||n!=null&&n<CACH||(cd().slh||0)>h)return'';
+// khung nhắc ở trang Hôm nay, chỉ hiện khi đã có tiến độ đáng giữ, bản cũ đã quá hai tuần và sổ chưa được lưu lên tài khoản Google
+const khung=()=>{const n=cachDay(),h=K.homNay();if(!dangKe()||c.yen()||n!=null&&n<CACH||(cd().slh||0)>h)return'';
   return`<section class="phan giub"><h2>Giữ một bản tiến độ<small>${n==null?'chưa giữ lần nào':`lần cuối ${n} ngày trước`}</small></h2><p>Tiến độ chỉ nằm trên máy này. Lưu một tệp nhỏ phòng khi đổi máy hoặc trình duyệt xóa dữ liệu.</p><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="giusau">Để sau</button></div></section>`};
 const daGiu=()=>{cd().sl=K.homNay();delete cd().slh;K.luu();$('.giub')?.remove();const n=$('#giun');if(n)n.textContent=nhan()};
 async function tep(){const d=new Date(),ten=`tien-do-Quynh-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.txt`;let f;

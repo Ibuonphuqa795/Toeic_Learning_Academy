@@ -23,11 +23,15 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.
-- **Bộ cài cũ hơn 1.38.0 cần cài tay một lần cuối** để có phần tự cập nhật này.
+- **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.38.0**
+
+- **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.
+- **Bộ cài cũ hơn 1.38.0 cần cài tay một lần cuối** để có phần tự cập nhật này.
 
 **Từ bản 1.37.0**
 
@@ -38,11 +42,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 - **Đăng nhập Google ngay từ ứng dụng Mac và Windows**: bấm nút, trình duyệt mở ra để đăng nhập, xong quay lại ứng dụng là vào luôn, không phải gõ mã.
 - **Mỗi tài khoản một sổ**: đăng nhập tài khoản nào thì máy mở đúng sổ của tài khoản đó, không hỏi gộp nữa. Hai người dùng chung một máy cũng không lẫn sổ.
-
-**Từ bản 1.35.0**
-
-- **Nút Đăng nhập ngay đầu trang**: đăng nhập rồi thì nút hiện tên em.
-- **Mục Cài đặt riêng**, mở bằng nút bánh răng: đồng bộ nhiều máy, giọng đọc, nhạc, tiếng phong cảnh, hình ảnh, số phút mỗi ngày, tải về máy và sao lưu tiến độ nằm chung một chỗ. Đang học vẫn mở được, đóng lại thì bài còn nguyên.
 
 </details>
 

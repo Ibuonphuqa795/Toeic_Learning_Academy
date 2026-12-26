@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.38.1',['Cài đặt gọn hơn: đăng nhập Google rồi thì phần sao lưu bằng tay thu lại thành một dòng.']],
 ['1.38.0',['Ứng dụng Mac và Windows tự cập nhật trọn vẹn: bấm Cập nhật ngay, ứng dụng tải bản mới, thoát rồi tự mở lại.']],
 ['1.37.0',['Có bản mới là ứng dụng báo ngay, kèm danh sách có gì mới. Xem lại lúc nào cũng được trong Cài đặt.']],
 ['1.36.0',['Đăng nhập Google ngay từ ứng dụng Mac và Windows, trình duyệt mở ra rồi quay lại là vào luôn.','Mỗi tài khoản một sổ học riêng, hai người dùng chung máy không lẫn nhau.']],
