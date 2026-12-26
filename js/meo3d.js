@@ -6,7 +6,7 @@
 //   dang: 'ngoi' | 'nam' | 'dung' | 'nguaco' | 'ngu'
 //   o.nhe: bản dưới 3500 tam giác, không có lớp lông   o.ve: 'gian' | 'doi' | 'vui', bỏ trống là mặt thường
 //   o.long: hệ số lượng lông (0 là tắt)                 o.R: bộ sinh số riêng nếu muốn hai con khác nhau từng sợi
-import {T,PI,sin,cos,abs,min,max,sqrt,pow,exp,floor,ceil,atan2,clamp,mix,smooth,ngau,nhieu,V,mau,tron2,Khoi,layLa,laV,mauDinh,O} from './nen3d.js';
+import {T,PI,sin,cos,abs,min,max,sqrt,pow,exp,floor,ceil,atan2,clamp,mix,smooth,ngau,nhieu,V,mau,tron2,Khoi,layLa,laV,mo,mauDinh,O} from './nen3d.js';
 
 /* ---------- trường khoảng cách ----------
    Mỗi khối chiếm 20 số: loại, nhánh, độ nhập, phần thân, rồi tham số.
@@ -182,6 +182,7 @@ function chiTiet(k,con,F,d,R,o,ngu,r,sayNgu){const c=r.c,ve=NET[o.ve],W=MAU[con]
     // lông tơ mọc từ mép trong và đáy tai, xòe lên phía ngọn
     if(!nhe){const la=layLa(k),u=x=>q>0?x:1-x;for(const[u0,v0,u1,v1,w,al]of[[.13,.14,.44,.58,.0062,.9],[.13,.32,.40,.74,.0045,.8],[.16,.03,.48,.44,.0085,1],[.36,.0,.62,.38,.0090,.8],[.62,.0,.76,.32,.0070,.6]]){const A=at(u(u0),v0,.0014),B=at(u(u1),v1,.0036),f=ch([B[0]-A[0],B[1]-A[1],B[2]-A[2]]),S_=ch(cr(f,Fr)),m_=tron2(W.tai,W.taiS,al*(xam?1:.72)).map(x=>min(1,x*1.4));
       {const a_=P(...A),b_=P(...B),e_=P(...cg(A,S_,1)),s_=[e_[0]-a_[0],e_[1]-a_[1],e_[2]-a_[2]];cumLong(la,a_,b_,s_,w*.80,m_,Hg(...Fr))}}}}
+  k.laDau=(k.la?.p.length||0)/3;k.mat=[k.p.length/3];
   /* mắt */
   for(const q of[-1,1]){const O=[q*mt.x,mt.y,mt.z],N0=matHuong(q),X=ch(cr([0,1,0],N0)),Y=cr(N0,X),nT=nhe?14:22;// X hướng sang +x
     const vien=g=>{const x=cos(g)*q,y=sin(g);/* x>0 về phía đuôi mắt */let a=1/sqrt((x/mt.a)**2+(y/(mt.b*(y>0?mt.tren:1)))**2);const gt=atan2(y,-x);a*=1+.13*exp(-(((gt+.42)/.32)**2));const gd=atan2(y,x);a*=1+.06*exp(-(((gd-.35)/.35)**2));return a},mi=g=>{const a=vien(g),e=sin(g)-(ve?.c1||0)*cos(g)*q;return ve?.c0!=null&&e>0?min(a,ve.c0/e):a},
@@ -197,6 +198,7 @@ function chiTiet(k,con,F,d,R,o,ngu,r,sayNgu){const c=r.c,ve=NET[o.ve],W=MAU[con]
     // viền mí
     const m=nhe?12:22,B=nhe?2:3,G=[];for(let i=0;i<m;i++){const g=i/m*2*PI,a=mi(g)*1.005,e=cau(cos(g)*a,sin(g)*a,mt.R),ra=ch(cg(Hg(...cg([0,0,0],[X[0]*cos(g)+Y[0]*sin(g),X[1]*cos(g)+Y[1]*sin(g),X[2]*cos(g)+Y[2]*sin(g)],1)),e.n,0)),rr=(xam?.00100:.00085)*(1+.45*max(0,sin(g)))*s,V_=[];for(let j=0;j<=B;j++){const f=(j/B-.5)*PI*1.15,n=ch([ra[0]*sin(f)+e.n[0]*cos(f),ra[1]*sin(f)+e.n[1]*cos(f),ra[2]*sin(f)+e.n[2]*cos(f)]);V_.push({p:cg(cg(e.p,e.n,.0004),n,rr),n,c:j>B*.6?tron2(W.vien,xam?W.long:W.trang,xam?.35:.45):W.vien})}G.push(V_)}
     for(let i=0;i<m;i++)for(let j=0;j<B;j++){const a=G[i][j],b=G[(i+1)%m][j],c_=G[(i+1)%m][j+1],e=G[i][j+1];for(const v of[a,c_,b,a,e,c_]){k.p.push(...v.p);k.n.push(...v.n);k.c.push(...v.c)}}}
+  k.mat[1]=k.p.length/3;
   /* mũi: tam giác hồng bo tròn, hai lỗ mũi */
   const bm=[[0,.0050],[.18,.0070],[.38,.0076],[.6,.0056],[.82,.0028],[1,.0009]],Z0=xam?.0610:.0628;luoiUV(k,nhe?4:8,nhe?3:6,(u,v)=>{const a=u*2-1,w=noiT(bm,v),y=-.0162-.0098*v+.0009*a*a*(1-v),e=F.dan(P(a*w,y,Z0),.00075*(1-a*a*.9)*sin(PI*min(1,v*.9+.12)));return{p:e.p,n:e.n,c:W.mui.map((x,i)=>x*(1-.12*v)*(1+(v<.2?.10:0)))}},true);
   const veDan=(L,w,m,cao=.0004)=>{const p=[],n=[];for(const q of L){const e=F.dan(P(...q),cao);p.push(e.p);n.push(e.n)}dai(k,p,n,w,m,false)};
@@ -206,12 +208,21 @@ function chiTiet(k,con,F,d,R,o,ngu,r,sayNgu){const c=r.c,ve=NET[o.ve],W=MAU[con]
   /* râu và lông mày */
   const nr=nhe?2:6;for(const q of[-1,1]){for(let i=0;i<nr;i++){const u=i/(nr-1),a=[q*(.0165+.004*(i%2)),-.0245-.0095*u,.0445-.004*(i%2)],L=.052+.014*R()-(i==nr-1?.012:0),g=mix(.16,-.62,u)+(R()-.5)*.1,h=[q*.93,g,.10-.25*u],bd=F.dan(P(...a),-.0005).p;dai(k,[bd,...(nhe?[.5,1]:[.14,.32,.54,.78,1]).map(x=>P(...cg(cg(a,h,L*x),[0,-1,-.4],(.013+.012*u)*x*x-.004*x)))],Hg(q*.15,.45,.88),x=>.00034*s*(1-x*.92)+.00003,W.rau,true)}
     if(!nhe)for(let i=0;i<3;i++){const a=[q*(.017+.003*i),.0145,.030-.003*i],bd=F.dan(P(...a),-.0005),g=[q*(.28+.22*i),.86,.42],L=.040-.003*i;dai(k,[bd.p,...[.2,.45,.72,1].map(x=>P(...cg(cg(a,g,L*x),[q*.5,-.1,-1],.013*x*x)))],Hg(q*.2,.2,.95),x=>.00022*s*(1-x*.9)+.00002,W.rau,true)}}
+  k.hetDau=k.p.length/3;
   /* kẽ ngón chân */
   if(!nhe)for(const{ban}of r.chan){if(ban.an)continue;const m=new T.Matrix4().makeRotationFromEuler(new T.Euler(...(ban.q||[0,0,0]),'YXZ')).elements,R0=ban.r||[.0185,.0152,.0265];for(const e of[-1,0,1]){const L=[],Nn=[];for(let i=0;i<4;i++){const u=i/3,a=mix(.95,.12,u),x=e*R0[0]*.50*(1-.1*u),y=sin(a)*R0[1]*.9,z=cos(a*.9)*R0[2]*1.0,p=[ban.c[0]+m[0]*x+m[4]*y+m[8]*z,max(.004,ban.c[1]+m[1]*x+m[5]*y+m[9]*z),ban.c[2]+m[2]*x+m[6]*y+m[10]*z],g=F.dan(p,.0004);L.push(g.p);Nn.push(g.n)}dai(k,L,Nn,x=>.0007*(.4+.6*x),(xam?mau('#b9aca6'):mau('#c9b6ac')),false)}}}
 
 /* ---------- lông ----------
    Mượn ô cỏ trong tập vẽ lá của app: mỗi tấm nhỏ nằm xuôi chiều lông có chừng 50 sợi mảnh, gốc chìm dưới da, ngọn hơi vểnh.
    Tấm lấy màu ngay dưới gốc nên lông tự phủ qua mép vá, mép nhìn mềm như thật. */
+/* ---------- xương: mỗi đỉnh biết mình theo đầu, theo đuôi hay theo chân nào (vat-lieu.js đọc để cử động) ---------- */
+function ganXuong(k,F,r,d,dang){const m=new Float64Array(7),bo=(x,y,z)=>{m.fill(9);for(let q=0;q<F.n;q++){const i=q*N;if(F.A[i+1]>=90)continue;const g=cach(F.A,i,x,y,z),h=F.A[i+3];if(g<m[h])m[h]=g}const c=min(m[2],m[3],m[4],m[5]);
+    const dau=smooth(-.024,.024,min(m[THAN],c,m[DUOI])-m[DAU]),du=smooth(-.012,.012,min(m[THAN],m[DAU])-m[DUOI])*smooth(-.003,.003,c-m[DUOI]),truoc=min(m[2],m[3]),sau=min(m[4],m[5]),ch_=smooth(-.030,.030,m[THAN]-c)*(1-dau)*(1-du);return[dau,du>.01?du*r.duoi.tim(x,y,z).s/r.duoi.dai:0,truoc<sau?ch_:0,truoc<sau?0:ch_]},
+  lam=(p,dau0,dau1,mat)=>{const n=p.length/3,o=new Int8Array(n*4);for(let i=0;i<n;i++){const w=mat&&i>=mat[0]&&i<mat[1]?[1,-1,0,0]:i>=dau0&&i<dau1?[1,0,0,0]:bo(p[i*3],p[i*3+1],p[i*3+2]);for(let j=0;j<4;j++)o[i*4+j]=Math.round(w[j]*127)}return o};
+  k.xg=lam(k.p,k.nLuoi,k.hetDau,k.mat);if(k.la)k.xgLa=lam(k.la.p,0,k.laDau);
+  const e=d.iv,s=d.s,P=r.duoi.P,dg=r.dangDung,t0=dg?.02:dang=='nam'?.66:.55,q=P[floor(t0*(P.length-1))],R3=[0,1,2,4,5,6,8,9,10].map(i=>d.e[i]/s);
+  k.xuong={o:[d.e[12],d.e[13],d.e[14]],g:d.P(0,-.022,-.030),m:R3,s,t:q,k:[t0,dg?1:0,.176,.150]}}
+
 function phuLong(k,F,l,R,n,rong,cao,ti){const la=layLa(k),m=l.ix.length/3,S=new Float32Array(m);let tong=0;for(let i=0;i<m;i++){const a=l.ix[i*3],b=l.ix[i*3+1],c=l.ix[i*3+2],p=l.p,L=min(l.fl[a*4+3],l.fl[b*4+3],l.fl[c*4+3]);if(L<.002)continue;const x=a*3,y=b*3,z=c*3,q=cr([p[y]-p[x],p[y+1]-p[x+1],p[y+2]-p[x+2]],[p[z]-p[x],p[z+1]-p[x+1],p[z+2]-p[x+2]]);tong+=S[i]=(L<.0098?1.5:1)*sqrt(q[0]*q[0]+q[1]*q[1]+q[2]*q[2])}
   // mỗi ô không gian nhỏ góp dần diện tích, đủ một phần thì mọc một tấm: không chỗ nào dày cục, không chỗ nào hói
   const A0=tong/n,O_=sqrt(A0/2)*1.7,gop=new Float32Array(4096);for(let i=0;i<4096;i++)gop[i]=R()*A0;
@@ -225,7 +236,8 @@ function phuLong(k,F,l,R,n,rong,cao,ti){const la=layLa(k),m=l.ix.length/3,S=new 
 // Cảnh đêm: gọi nuong(den) như mọi khối khác (tọa độ đèn tính theo gốc con mèo) rồi luoi(mo({},{ld:1})), lông cũng ăn đèn.
 class KhoiMeo extends Khoi{
   nuong(den){super.nuong(den);const la=this.la;if(la){const t={p:la.p,n:la.n};Khoi.prototype.nuong.call(t,den);this.ldLa=t.l}return this}
-  luoi(mat,o={}){const la=this.la,ld=this.ldLa;this.la=this.ldLa=null;const m=super.luoi(mat,o);if(!la)return m;const g=new T.Group(),h=la.hinh();if(ld)h.setAttribute('ld',mauDinh(ld.map(x=>x*.25)));const k=new T.Mesh(h,laV({depthWrite:false},{xuyen:.35,lat:.45,...(ld?{ld:1}:{}),...o.la}));k.renderOrder=1;k.receiveShadow=o.nhan!==false;g.add(m,k);return g}}
+  hinh(){const g=super.hinh();if(this.xg)g.setAttribute('xg',new T.BufferAttribute(this.xg.slice(),4,true));return g}
+  luoi(mat,o={}){const la=this.la,ld=this.ldLa;this.la=this.ldLa=null;const m=super.luoi(mat,o);if(!la)return m;const g=new T.Group(),h=la.hinh();if(this.xgLa)h.setAttribute('xg',new T.BufferAttribute(this.xgLa.slice(),4,true));if(ld)h.setAttribute('ld',mauDinh(ld.map(x=>x*.25)));const k=new T.Mesh(h,laV({depthWrite:false},{xuyen:.35,lat:.45,...(ld?{ld:1}:{}),...o.la}));k.renderOrder=1;k.receiveShadow=o.nhan!==false;g.add(m,k);return g}}
 
 export function meo3d(con,dang,o={}){const R=o.R||ngau(con=='xam'?14:19),k=new KhoiMeo(),F=new Truong(),r=tuThe(con,dang,F,R,o.nhe),ngu=dang=='ngu',ve=NET[o.ve],c=r.c={...DANG[con]};if(ve&&!ngu)Object.assign(c,{tai:{...c.tai,nga:c.tai.nga+ve.tai[0],xoay:c.tai.xoay+ve.tai[1]},mieng:c.mieng*.4+ve.mieng});const nham=ngu||!!ve?.nham,d=dungDau(con,F,r.dau,nham,c);F.xong();const to=toMau(con,r,d,!o.nhe&&o.long!==0),iv=d.iv;
   // khung bao thân
@@ -233,5 +245,7 @@ export function meo3d(con,dang,o={}){const R=o.R||ngau(con=='xam'?14:19),k=new K
   const s=o.nhe?(con=='xam'?.0206:.0196):con=='xam'?.0143:.0127,m=s*1.6;for(let j=0;j<3;j++){lo[j]-=m;hi[j]+=m}lo[1]=max(lo[1],-m*1.2);
   // hộp mặt, theo trục của đầu
   const x=con=='xam'?.066:.058,a=[-x,-.056,-.011],b=[x,.050,.074],le=s*1.25/d.s,trong=(X,Y,Z)=>{const p=iv[0]*X+iv[4]*Y+iv[8]*Z+iv[12],q=iv[1]*X+iv[5]*Y+iv[9]*Z+iv[13],e=iv[2]*X+iv[6]*Y+iv[10]*Z+iv[14];return p>a[0]+le&&p<b[0]-le&&q>a[1]+le&&q<b[1]-le&&e>a[2]+le&&e<b[2]-le};
-  const than=keoLuoi(F,null,lo,hi,s,trong,to),mat=keoLuoi(F,d,a,b,o.nhe?.0086:ngu?.0043:.0039,null,to);doVao(k,than);doVao(k,mat);
-  o.dem?.(than.ix.length/3,mat.ix.length/3);chiTiet(k,con,F,d,R,o,nham,r,ngu);if(!o.nhe&&o.long!==0){const q=(o.long||1)*(con=='xam'?1:.8);phuLong(k,F,than,R,floor(1380*q),.0150,con=='xam'?.17:.13,2.7);phuLong(k,F,mat,R,floor(430*q),.0072,.14,2.3)}return k}
+  const than=keoLuoi(F,null,lo,hi,s,trong,to),mat=keoLuoi(F,d,a,b,o.nhe?.0086:ngu?.0043:.0039,null,to);doVao(k,than);doVao(k,mat);k.nLuoi=k.p.length/3;
+  o.dem?.(than.ix.length/3,mat.ix.length/3);chiTiet(k,con,F,d,R,o,nham,r,ngu);if(!o.nhe&&o.long!==0){const q=(o.long||1)*(con=='xam'?1:.8);phuLong(k,F,than,R,floor(1380*q),.0150,con=='xam'?.17:.13,2.7);phuLong(k,F,mat,R,floor(430*q),.0072,.14,2.3)}r.dangDung=dang=='dung';ganXuong(k,F,r,d,dang);return k}
+// Bản cử động được: i là 0 (Phộng) hoặc 1 (Mai), den là đèn nướng sẵn theo tọa độ của con mèo
+export function meoSong(con,dang,{nhe,ve,den}={}){const k=meo3d(con,dang,{nhe,ve}),meo={i:con=='xam'?0:1,...k.xuong},ld=den?{ld:1}:{};if(den)k.nuong(den);return k.luoi(mo({},{meo,...ld}),{bong:false,la:{meo}})}

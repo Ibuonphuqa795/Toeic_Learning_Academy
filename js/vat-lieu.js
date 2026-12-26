@@ -1,6 +1,6 @@
 // Vật liệu, shader và các vật thể đặc biệt. Chỉ chạy ở luồng chính, nơi có GPU.
 // Mọi shader đều xuất màu sRGB vào ảnh nửa thực (có thể sáng quá 1), hau-ky.js lo phần còn lại.
-import {T,PI,sin,cos,max,min,floor,hypot,V,M,Ms,MM,srgb,mau,mix,Khoi,ngau,O,tron2,clamp} from './nen3d.js';
+import {T,PI,sin,cos,max,min,floor,hypot,V,M,Ms,MM,srgb,mau,mix,Khoi,ngau,O,tron2,clamp,MEO} from './nen3d.js';
 export const U={t:{value:0},sun:{value:V(0,.2,-1).normalize()},fa:{value:V(.8,.8,.8)},fb:{value:V(1,.9,.7)},fd:{value:.002},fh:{value:0},fy:{value:0},gio:{value:1},den:{value:1},n3:{value:null}};
 export const NOISE=`float h21(vec2 p){p=fract(p*vec2(234.34,435.345));p+=dot(p,p+34.23);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
@@ -58,12 +58,28 @@ const NOI=`{vec3 sx=dFdx(vWs),sy=dFdy(vWs),Nw=normalize(vNw)*(gl_FrontFacing?1.:
 const NANG=la=>T.ShaderChunk.lights_lambert_pars_fragment.replace(/float dotNL[^;]*;[\s\S]*?BRDF_Lambert\( material\.diffuseColor \);/,`float nl=dot(geometryNormal,directLight.direction);${la?'vec3 ir=clamp(nl*.8+.2,0.,1.)*directLight.color;reflectedLight.directDiffuse+=(ir+directLight.color*vec3(.9,1.05,.32)*max(-nl,0.)*.5)*BRDF_Lambert(material.diffuseColor);':'vec3 ir=saturate(nl)*directLight.color;reflectedLight.directDiffuse+=ir*BRDF_Lambert(material.diffuseColor);'}
   vec3 hv=normalize(directLight.direction+geometryViewDir);float e=exp2(gB*9.+1.);reflectedLight.directDiffuse+=saturate(nl)*directLight.color*pow(saturate(dot(geometryNormal,hv)),e)*(e+8.)*.0127*(.04+.96*pow(1.-saturate(dot(geometryViewDir,hv)),5.))*min(1.,gB*6.);`);
 const noi=s=>{Object.assign(s.uniforms,{uSun:U.sun,uFa:U.fa,uFb:U.fb,uFd:U.fd,uFh:U.fh,uFy:U.fy,uT:U.t,uDen:U.den,uGio:U.gio,tN:U.n3})};
+// Xương của mèo: xg = (mức theo đầu, vị trí dọc đuôi 0..1 hoặc -1 nếu là mắt, chân trước, chân sau). Tính ngay trên card nên lưới không phải nạp lại
+const XUONG_MEO=`attribute vec4 xg;uniform vec4 uMa,uMb,uMc,uMk;uniform vec3 uMo,uMg,uMt;uniform mat3 uMm;uniform float uMs;
+vec3 xM(vec3 v,vec3 a){float c=cos(a.z),s=sin(a.z);v.xy=mat2(c,s,-s,c)*v.xy;c=cos(a.y);s=sin(a.y);v.yz=mat2(c,s,-s,c)*v.yz;c=cos(a.x);s=sin(a.x);v.xz=mat2(c,-s,s,c)*v.xz;return v;}
+void meoD(inout vec3 p,inout vec3 n){float w=xg.x;mat3 mT=transpose(uMm);
+  if(w>.5){vec3 q=mT*(p-uMo)/uMs;if(xg.y<-.5)q.y=mix(q.y,-.0015,uMa.w);else{float e=smoothstep(.034,.075,q.y)*step(.010,abs(q.x)),k=q.x>0.?uMc.w:uMb.w;q.x+=sign(q.x)*e*k*.016;q.z-=e*abs(k)*.014;q.y-=e*abs(k)*.007;}p=uMo+uMm*q*uMs;}
+  float cao=smoothstep(.03,.19,p.y);p.x*=1.+uMb.x*.026*(1.-w)*cao;p.y+=uMb.x*.0034*cao;
+  float ch=xg.z+xg.w;if(uMc.y>.001){p.y+=uMc.y*.0045*cos(uMc.x*12.566)*cao;
+    if(ch>.01){float tr=step(xg.w,xg.z),h=mix(uMk.w,uMk.z,tr),f=fract(uMc.x+(p.x>0.?0.:.5)+tr*.25),u=clamp((f-.62)/.38,0.,1.),dz=f<.62?1.-f/.31:-cos(u*3.1416),len=f<.62?0.:sin(u*3.1416),k=clamp((h-p.y)/h,0.,1.);
+      p.z+=dz*.066*k*ch*uMc.y+len*sin(k*3.1416)*mix(.022,.030,tr)*uMc.y*ch;p.y+=len*.034*smoothstep(.25,.9,k)*ch*uMc.y;}}
+  if(xg.y>0.){float t=clamp((xg.y-uMk.x)/(1.-uMk.x),0.,1.);
+    if(uMk.y<.5){float g=uMb.y*smoothstep(0.,1.,t);vec3 d=p-uMt;float s0=sin(uMb.z-t*1.6);p=uMt+xM(d,vec3(g*.26*s0,0.,0.));p.y+=g*length(d)*(.30+.30*s0)*t;}
+    else{float s0=sin(uMb.z-t*2.1),g=uMb.y*t;vec3 a=vec3(0.,g*.35*cos(uMb.z*.6-t*1.5),g*s0);p=uMt+xM(p-uMt,a);n=xM(n,a);}}
+  if(w>.003){vec3 a=uMa.xyz*w;p=uMg+uMm*xM(mT*(p-uMg),a);n=uMm*xM(mT*n,a);}}
+`;
 function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
   mat.onBeforeCompile=s=>{noi(s);if(la)s.uniforms.tLa={value:veLa()};
+    const me=ct.meo;if(me){const k=MEO[me.i],v3=a=>({value:V(...a)});Object.assign(s.uniforms,{uMa:k.a,uMb:k.b,uMc:k.c,uMo:v3(me.o),uMg:v3(me.g),uMt:v3(me.t),uMk:{value:new T.Vector4(...me.k)},uMs:{value:me.s},uMm:{value:new T.Matrix3().fromArray(me.m)}})}
     let v=s.vertexShader,f=s.fragmentShader;
     v=`varying vec3 vWs;uniform float uT,uGio;${ho?'varying vec3 vNw;':''}${la?'attribute vec2 uvl;attribute vec3 g;varying vec2 vUl;':''}${ct.ld?'attribute vec4 ld;varying vec3 vLd;':''}\n`+v
       .replace('#include <color_vertex>','#include <color_vertex>\nvColor.rgb*=vColor.rgb;'+(ct.ld?'vLd=ld.rgb*ld.rgb*4.;':''))
       .replace('#include <fog_vertex>','vWs=(vec4(mvPosition.xyz,0.)*viewMatrix).xyz+cameraPosition;'+(ho?'vNw=(vec4(transformedNormal,0.)*viewMatrix).xyz;':''));
+    if(me)v=XUONG_MEO+v.replace('#include <beginnormal_vertex>','#include <beginnormal_vertex>\nvec3 pMeo=position;meoD(pMeo,objectNormal);').replace('#include <begin_vertex>','#include <begin_vertex>\ntransformed=pMeo;');
     // người bước đi: bc = (pha bước, mức đi 0..1). Chân và tà áo đánh ngược hai bên, tay vung đối chân; đứng yên thì chỉ thở nhẹ
     if(ct.di)v='attribute vec2 bc;\n'+v.replace('#include <begin_vertex>',`#include <begin_vertex>
       {float y0=position.y,sd=clamp(position.x*15.,-1.,1.),cn=1.-smoothstep(.5,.96,y0),nh=sin(bc.x);
@@ -91,7 +107,7 @@ function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
     if(ct.sang)f=f.replace('#include <opaque_fragment>',`outgoingLight*=${ct.sang.toFixed(2)};\n#include <opaque_fragment>`);
     f=f.replace('#include <colorspace_fragment>',RAS).replace('#include <fog_fragment>',(ct.f||'')+SUONG+'gl_FragColor.rgb=mix(gl_FragColor.rgb,cS,fS);');
     s.vertexShader=v;s.fragmentShader=f};
-  const kh=loai+JSON.stringify(ct);mat.customProgramCacheKey=()=>kh;return mat}
+  const kh=loai+JSON.stringify(ct.meo?{...ct,meo:1}:ct);mat.customProgramCacheKey=()=>kh;return mat}
 const khoVL=new Map();
 // Vật liệu dùng chung giữa các cảnh nên shader chỉ phải biên dịch một lần
 export function vatLieu([loai,o,ct],rai){const k=JSON.stringify([loai,o,ct,!!rai]);let m=khoVL.get(k);if(m)return m;

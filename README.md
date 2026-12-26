@@ -101,7 +101,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 
 ## Tám ga trên đường tàu
 
-Tám cảnh 3D có nhạc và âm thanh riêng. Học càng nhiều, hoa đăng ở mỗi ga càng sáng. Ga cuối **Vũng Tàu** sắp mở, đã vào ngắm cảnh được. Hai bé mèo **Phộng** (xám) và **Mai** (vàng trắng) đi cùng, cổ vũ khi học và sẽ dỗi nếu bỏ học.
+Chín cảnh 3D có nhạc và âm thanh riêng, cảnh nào cũng có hai bé mèo 3D ngồi ngắm và đi dạo. Học càng nhiều, hoa đăng ở mỗi ga càng sáng. Ga cuối **Vũng Tàu** sắp mở, đã vào ngắm cảnh được. Hai bé mèo **Phộng** (xám) và **Mai** (vàng trắng) đi cùng, cổ vũ khi học và sẽ dỗi nếu bỏ học.
 
 <img src="docs/anh/github/tam-ga.webp" alt="Tám ga: Phố cổ Hội An, Cầu Rồng, Bán đảo Sơn Trà, Cầu Vàng, Đèo Hải Vân, Ngọ Môn, Cầu Trường Tiền, Chùa Thiên Mụ" width="100%">
 

@@ -1,7 +1,7 @@
 // Vũng Tàu: buổi sớm ở Bãi Sau, nhìn dọc bãi cát cong về phía Núi Nhỏ có tượng Chúa Kitô Vua, hải đăng và Hòn Bà.
 // 1 đơn vị = 1 m ở gần; Núi Nhỏ và các tòa nhà được kéo lại gần cho vừa khung hình. Máy nhìn về tây nam (−z), biển ở bên trái, nắng sớm từ biển chiếu vào.
 import {T,PI,sin,cos,abs,min,max,sqrt,pow,floor,hypot,exp,clamp,mix,smooth,ngau,nhieu,fbm,V,mau,srgb,tron2,M,Khoi,loang,mo,bong,troi,nuoc,nang,dat as dv,ten,tangDa,cay,dua,thong,bui,layLa,La,rai,O,HAI_MAT,bong_} from './nen3d.js';
-import {meo3d} from './meo3d.js';
+import {meoSong} from './meo3d.js';
 import {duKhach,xepDoan,dungDoan,diDao} from './nguoi.js';
 
 // đường mép nước theo z, và độ cao bãi cát theo khoảng cách tới mép nước
@@ -132,9 +132,9 @@ export function vungTau(q){
     for(let i=0;i<(nhe?20:46);i++){const z=20-R()*210,s=-7-R()*30;ph[i%3].push(M(bo(z)+s,.02,z,0,R()*6,0,1.05))}[['#ff4d3a','#ffffff'],['#ffd02e','#2f8fe0'],['#ff7ab0','#ffffff']].forEach((m,i)=>{const k=phao(...m);k.gop(nguoiXa(mx[i][0],mx[i][1]),M(0,-1.02,0));rai(sc,k,ph[i],{bong:false})})}
 
   /* ----- hai bé mèo phơi nắng trên lan can trắng của đài ngắm biển ----- */
-  {const k=new Khoi(),x=LC[0],y=LC[1],z=LC[2],tr=loang('#f6f1e6',.05,.8);k.hop(x+5.5,y-.07,z,11,.14,.56,tr);k.hop(x+5.5,y-.2,z,11,.12,.4,'#e9e1d2');k.hop(x-.12,y-.62,z,.46,1.3,.6,'#f1eadd');k.hop(x-.12,y+.05,z,.58,.1,.72,tr);k.them(new T.SphereGeometry(.17,20,14),'#f3ecdf',M(x-.12,y+.25,z));for(let i=0;i<23;i++){const X=x+.42+i*.44;k.them(new T.LatheGeometry([[.1,0],[.12,.05],[.06,.14],[.12,.42],[.07,.68],[.1,.78],[.1,.82]].map(([r,h])=>new T.Vector2(r,h)),10),'#f3ecdf',M(X,y-1.14,z))}k.hop(x+5.5,y-1.25,z,11,.22,.6,'#e4dccc');sc.add(ten(k.luoi(mo({},{c:'vua'})),'lancan'));
-    const h=new Khoi(),l=ngau(3);for(const[a,b,r]of[[1.95,-.05,.24],[2.3,.1,.34],[2.8,.1,.44],[2.1,-.34,.26],[2.6,-.36,.38],[3.5,.05,.5]])bong_(h,x+a,y+b,z+.12-abs(b)*.2,r,{R:l,t1:mau('#2f6230'),t2:mau('#8fb548'),sl:26,hoa:'#e0409a',hoa2:'#ff9ad0',tyHoa:.72,oHoa:O.GIAY,det:.85,co:.5});sc.add(h.luoi(mo(),{la:{xuyen:.8}}));
-    [['xam','nam',.52,.04,-.42,1.55],['cam','ngoi',1.22,-.02,-.55,1.5]].forEach(([con,dang,a,b,ry,s],i)=>{const m=meo3d(con,dang,{nhe,ve:undefined}).luoi(mo());m.position.set(x+a,y,z+b);m.rotation.y=ry;m.scale.setScalar(s);sc.add(ten(m,'meo'+i))})}
+  {const lv=new T.Group();sc.add(ten(lv,'lanvt'));const k=new Khoi(),x=LC[0],y=LC[1],z=LC[2],tr=loang('#f6f1e6',.05,.8);k.hop(x+5.5,y-.07,z,11,.14,.56,tr);k.hop(x+5.5,y-.2,z,11,.12,.4,'#e9e1d2');k.hop(x-.12,y-.62,z,.46,1.3,.6,'#f1eadd');k.hop(x-.12,y+.05,z,.58,.1,.72,tr);k.them(new T.SphereGeometry(.17,20,14),'#f3ecdf',M(x-.12,y+.25,z));for(let i=0;i<23;i++){const X=x+.42+i*.44;k.them(new T.LatheGeometry([[.1,0],[.12,.05],[.06,.14],[.12,.42],[.07,.68],[.1,.78],[.1,.82]].map(([r,h])=>new T.Vector2(r,h)),10),'#f3ecdf',M(X,y-1.14,z))}k.hop(x+5.5,y-1.25,z,11,.22,.6,'#e4dccc');lv.add(ten(k.luoi(mo({},{c:'vua'})),'lancan'));
+    const h=new Khoi(),l=ngau(3);for(const[a,b,r]of[[1.95,-.05,.24],[2.3,.1,.34],[2.8,.1,.44],[2.1,-.34,.26],[2.6,-.36,.38],[3.5,.05,.5]])bong_(h,x+a,y+b,z+.12-abs(b)*.2,r,{R:l,t1:mau('#2f6230'),t2:mau('#8fb548'),sl:26,hoa:'#e0409a',hoa2:'#ff9ad0',tyHoa:.72,oHoa:O.GIAY,det:.85,co:.5});lv.add(h.luoi(mo(),{la:{xuyen:.8}}));
+    [['xam','nam',.52,.04,-.42,1.55],['cam','ngoi',1.22,-.02,-.55,1.5]].forEach(([con,dang,a,b,ry,s],i)=>{const m=meoSong(con,dang,{nhe});m.position.set(x+a,y,z+b);m.rotation.y=ry;m.scale.setScalar(s);lv.add(ten(m,'meo'+i))})}
 
   // diều và hải âu
   DIEU.forEach(([x,y,z,s],i)=>{const g=new T.Group();g.add(dieu(i).luoi(mo({side:HAI_MAT}),{bong:false}));g.position.set(x,y,z);g.scale.setScalar(s);sc.add(ten(g,'dieu'+i))});

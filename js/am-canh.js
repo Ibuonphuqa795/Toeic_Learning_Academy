@@ -7,8 +7,8 @@ let MUC=null,tong=null,lop=null,ten='',bat=true,to=.6,coDan=true,ban=false,noi=f
 const an=()=>document.hidden;
 // chỉ có tới 7,5 kHz nên giải mã ở 24 kHz cho nhẹ bộ nhớ một nửa
 const giai=(b,hz=24000)=>new Promise((x,z)=>{let c;try{c=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(2,1,hz)}catch(e){c=mo()}const q=c.decodeAudioData(b,x,z);q?.then?.(x,z)});
-const tai=async f=>{const r=await fetch('am/'+f+'.mp3');if(!r.ok)throw Error(f);return giai(await r.arrayBuffer())};
-const lay=t=>{if(kho.has(t)){const p=kho.get(t);kho.delete(t);kho.set(t,p);return p}const p=(async()=>{MUC??=fetch('data/am.json').then(r=>r.json());const m=(await MUC)[t],n=await tai(t+'-nen');return{m,n,d:tai(t+'-doan').catch(()=>null)}})();p.catch(()=>{kho.delete(t);MUC=null});kho.set(t,p);while(kho.size>2)kho.delete(kho.keys().next().value);return p};
+const tai=async(f,d='mp3')=>{const r=await fetch('am/'+f+'.'+d);if(!r.ok)throw Error(f);return giai(await r.arrayBuffer())};
+const lay=t=>{if(kho.has(t)){const p=kho.get(t);kho.delete(t);kho.set(t,p);return p}const p=(async()=>{MUC??=fetch('data/am.json').then(r=>r.json());const m=(await MUC)[t],n=await tai(t+'-nen',m.f);return{m,n,d:tai(t+'-doan',m.f).catch(()=>null)}})();p.catch(()=>{kho.delete(t);MUC=null});kho.set(t,p);while(kho.size>2)kho.delete(kho.keys().next().value);return p};
 const muc=()=>!bat||cam||an()?0:to*to*1.9*(noi?.16:1);
 const chinh=(tc=.5)=>{const c=dangChay();if(c&&tong){tong.gain.cancelScheduledValues(c.currentTime);tong.gain.setTargetAtTime(muc(),c.currentTime,tc)}};
 const ngung=(l,ra=RA)=>{const c=dangChay();clearTimeout(l.h1);clearTimeout(l.h2);l.het=true;if(!c)return;l.g.gain.cancelScheduledValues(c.currentTime);l.g.gain.setTargetAtTime(0,c.currentTime,ra/3.5);setTimeout(()=>{for(const s of l.s)try{s.stop()}catch(e){}l.g.disconnect()},ra*1400+200)};
@@ -31,7 +31,7 @@ let nh=2,tn=.5,chon='',DS=null,tongN=null,ban2=null,mauN=0,dem=null,choN={};// c
 const mucN=()=>nh!=2||cam||an()?0:tn*tn*2.4*(noi?.2:1)*(ban?.8:1),bai=()=>chon||ten;
 const chinhN=(tc=.6)=>{const c=dangChay();if(c&&tongN){tongN.gain.cancelScheduledValues(c.currentTime);tongN.gain.setTargetAtTime(mucN(),c.currentTime,tc)}};
 const dungN=(ra=2.6)=>{const l=ban2;ban2=null;if(!l)return;const c=dangChay();choN[l.t]=(l.tu+c.currentTime-l.luc)%l.L;l.g.gain.cancelScheduledValues(c.currentTime);l.g.gain.setTargetAtTime(0,c.currentTime,ra/3.5);setTimeout(()=>{try{l.s.stop()}catch(e){}l.g.disconnect()},ra*1000+300)};
-async function vaoN(t){const c=mo();if(!c||!t)return;const ma=++mauN;try{DS??=await fetch('data/nhac.json').then(r=>r.json());if(!DS[t])return;if(dem?.t!=t){const b=await giai(await(await fetch('am/nhac-'+t+'.mp3')).arrayBuffer(),32000);if(ma!=mauN)return;dem={t,b}}}catch(e){DS=DS||null;return}
+async function vaoN(t){const c=mo();if(!c||!t)return;const ma=++mauN;try{DS??=await fetch('data/nhac.json').then(r=>r.json());if(!DS[t])return;if(dem?.t!=t){const b=await giai(await(await fetch('am/nhac-'+t+'.'+(DS[t].f||'mp3'))).arrayBuffer(),32000);if(ma!=mauN)return;dem={t,b}}}catch(e){DS=DS||null;return}
   if(ma!=mauN||nh!=2||cam||an())return;if(!tongN){tongN=c.createGain();tongN.gain.value=0;tongN.connect(c.destination)}dungN();const L=DS[t].L,tu=choN[t]||0,g=c.createGain(),s=c.createBufferSource();g.gain.value=0;g.gain.setTargetAtTime(1,c.currentTime,1.1);g.connect(tongN);
   // tệp có dư nửa giây ở đầu và cuối nên vòng nối khép kín
   s.buffer=dem.b;s.loop=true;s.loopStart=.45;s.loopEnd=.45+L;s.connect(g);s.start(0,.45+tu);ban2={t,g,s,L,tu,luc:c.currentTime};chinhN(.5);amCanh.doi?.()}

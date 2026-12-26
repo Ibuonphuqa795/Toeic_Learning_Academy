@@ -83,7 +83,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     catch(e){console.error(e)}
     if(i==dang)bao?.(false)}
   const anhU=()=>{const m=c.mt;for(const k of['sun','fa','fb'])U[k].value.copy(m[k]);U.fd.value=m.fd;U.fh.value=m.fh||0;U.fy.value=m.fy||0;U.gio.value=m.gio??1;U.den.value=m.den??1};
-  const ve=(dt,now=performance.now())=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt);c.den?.chay(t,dt);
+  const ve=(dt,now=performance.now())=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt,cam,c.khung);c.den?.chay(t,dt);
     // bóng đổ động (tàu Hải Vân, cầu Trường Tiền) cập nhật theo thời gian thực (~6 lần/giây) thay vì theo số khung hình, tránh vẽ thừa 24 lần/giây trên màn 120 Hz
     if(c.khung.bongDong&&now-bongLuc>=c.khung.bongDong*32){bongLuc=now;r.shadowMap.needsUpdate=true}
     // mặt nước gợn sóng và lấp lánh ở trọn nhịp màn hình (60–120+ hình/giây), còn ảnh phản chiếu lật ngược vẽ lại mỗi ~30 ms là mượt không phân biệt được

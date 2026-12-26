@@ -24,12 +24,18 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Mở khóa FPS tối đa & tối ưu phần cứng mát máy (không giảm đồ họa)**: gỡ giới hạn 30 hình/giây ở chế độ *Nhẹ máy* và mở trọn tần số quét màn hình (60–120+ hình/giây) ở mọi chế độ; bật bộ đệm HDR 32-bit giảm nửa băng thông VRAM, giãn nhịp cập nhật mây khối, phản chiếu mặt nước và bóng đổ động theo thời gian thực, loại bỏ cấp phát bộ nhớ thừa mỗi khung, giúp cả MacBook Pro chip M lẫn MacBook Air Intel chạy mát và mượt rõ rệt.
-- **Thêm bản cài riêng tối ưu cho MacBook Air Early 2015 / Mac Intel (macOS 12 Monterey trở lên)**: tệp `ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg` chạy Electron 43.10.1 với tăng tốc phần cứng **Apple Metal**, giữ đúng độ nét gốc 1440×900 và giới hạn luồng dựng nền hợp CPU 2 nhân / 8 GB RAM / Intel HD Graphics 6000.
-- **Sửa góc dọc ga Vũng Tàu trên iPhone và iPad**: đặt lại góc máy dọc để cả hai bé mèo **Phộng** và **Mai 3D** hiện trọn trong khoảng thoáng giữa màn hình, không còn bị khung vé hay bóng thoại che.
+- **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
+- **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
+- **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.41.0**
+
+- **Mở khóa nhịp khung hình tối đa** (60–120 hình/giây) ở mọi chế độ, máy chạy mát hơn, đồ họa giữ nguyên.
+- **Thêm bộ cài riêng cho Mac Intel từ macOS 12 Monterey**, gồm MacBook Air 2015.
+- **Sửa góc dọc ga Vũng Tàu** trên iPhone và iPad.
 
 **Từ bản 1.40.0**
 
@@ -41,12 +47,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 - **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
 - **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển.
-
-**Từ bản 1.39.0**
-
-- **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng.
-- **Hai bé mèo** ngồi trên vé ở màn hình ga, vui khi học, dỗi khi nghỉ một ngày, giận khi nghỉ từ hai ngày.
-- **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.
 
 </details>
 

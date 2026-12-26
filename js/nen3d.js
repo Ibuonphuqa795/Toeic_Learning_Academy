@@ -10,6 +10,8 @@ export const nhieu=(x,y)=>{const i=floor(x),j=floor(y),f=x-i,g=y-j,u=f*f*(3-2*f)
 export const fbm=(x,y,n=4)=>{let s=0,a=.5;while(n--){s+=a*nhieu(x,y);x=x*2.03+7.1;y=y*2.03+3.7;a*=.5}return s};
 export const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
 export const mau=h=>{const c=new T.Color(h);return[c.r,c.g,c.b]};
+// cử động của hai bé mèo: 0 là Phộng, 1 là Mai. a = quay, cúi, nghiêng đầu, nhắm mắt; b = thở, biên độ đuôi, pha đuôi, tai phải; c = pha bước, mức đi, chưa dùng, tai trái
+export const MEO=[0,1].map(()=>({a:{value:new T.Vector4()},b:{value:new T.Vector4()},c:{value:new T.Vector4()}}));
 export const srgb=h=>{h=parseInt(h.slice(1),16);return new T.Vector3((h>>16&255)/255,(h>>8&255)/255,(h&255)/255)};
 export const tron2=(a,b,t)=>a.map((x,i)=>mix(x,b[i],t));
 const E=new T.Euler(),Q=new T.Quaternion(),P=V(),S=V(),MS=new T.Matrix4();

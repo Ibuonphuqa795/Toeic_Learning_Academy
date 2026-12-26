@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.42.0
+
+- **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
+- **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
+- **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
+- **Bố cục**: tên và lời giới thiệu ga không còn bị hai bé mèo trên vé che ở màn 1024 và ở Đèo Hải Vân; màn điện thoại nằm ngang gọn hơn.
+
 ## 1.41.0
 
 - **Mở khóa FPS tối đa & tối ưu phần cứng mát máy hơn (không giảm đồ họa hay tính năng)**: gỡ khóa 30 hình/giây ở chế độ Nhẹ máy và khóa 60 hình/giây trên màn 120 Hz; chuyển bộ đệm hậu kỳ sang HDR 32-bit `R11G11B10F` giảm một nửa băng thông VRAM; giãn nhịp cập nhật mây khối, ảnh phản chiếu mặt nước và bóng đổ động theo thời gian thực; loại bỏ cấp phát bộ nhớ thừa trong vòng vẽ; tối ưu tự động cho Intel HD Graphics 6000 (giữ nguyên độ nét 1440×900, 1 luồng dựng nền cho CPU 2 nhân).
