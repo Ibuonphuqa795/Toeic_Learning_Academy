@@ -58,7 +58,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=82;const PB='1.40.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=83;const PB='1.41.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -117,7 +117,7 @@ function moCai(muc){const c=K.kho.d.cd,o=$('#cai');
   o.innerHTML=`<div class="caidau"><h2>Cài đặt</h2><button class="tron" data-a="caidong" aria-label="Đóng cài đặt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>${DBO.khung()}
   <h3>Giọng đọc chính</h3>${chonNut('giong','Giọng đọc chính',[[0,'Giọng Mỹ'],[1,'Giọng Anh']],giong())}<details class="dbmo"><summary>Không nghe thấy tiếng?</summary><p>Trên iPhone, gạt tắt chế độ im lặng rồi tăng âm lượng. Nếu vẫn không có tiếng, tải lại trang.</p></details>
   <div id="caiam"></div>
-  <h3 id="caihinh">Hình ảnh</h3>${chonNut('hinh','Hình ảnh',[[0,'Tự chọn'],[1,'Đẹp nhất'],[2,'Nhẹ máy']],c.hinh||0)}<p class="mo" id="donhip">Bản ${PB}</p><button class="nut p n" data-a="comoi">Có gì mới</button>${CM.boCaiMoi()?` <button class="nut n" data-a="capbc">Cập nhật ứng dụng lên ${CM.boCaiMoi()}</button>`:''}${sk?.nhe&&!c.hinh?'<p class="mo">Máy này đang dùng bản nhẹ để chạy mượt.</p>':sk?.bac==2?`<p class="mo">Máy này đang chạy bậc cao nhất, vẽ ${sk.so_.w} × ${sk.so_.h} điểm ảnh${sk.so_.p3?', dải màu rộng P3':''}.</p>`:''}
+  <h3 id="caihinh">Hình ảnh</h3>${chonNut('hinh','Hình ảnh',[[0,'Tự chọn'],[1,'Đẹp nhất'],[2,'Nhẹ máy']],c.hinh||0)}<p class="mo" id="donhip">Bản ${PB}</p><button class="nut p n" data-a="comoi">Có gì mới</button>${CM.boCaiMoi()?` <button class="nut n" data-a="capbc">Cập nhật ứng dụng lên ${CM.boCaiMoi()}</button>`:''}${sk?.intelCu&&!c.hinh?'<p class="mo">Đã tự động tối ưu cho Intel HD Graphics để chạy mượt và mát máy.</p>':sk?.nhe?'<p class="mo">Chế độ nhẹ máy: giữ đủ chi tiết cảnh và chạy ở nhịp khung tối đa của màn hình.</p>':sk?.bac==2?`<p class="mo">Máy này đang chạy bậc cao nhất, vẽ ${sk.so_.w} × ${sk.so_.h} điểm ảnh${sk.so_.p3?', dải màu rộng P3':''}.</p>`:''}
   <h3>Mỗi ngày học được</h3><div class="loc" role="group" aria-label="Số phút mỗi ngày">${[20,40,60].map(x=>`<button data-a="phut" data-n="${x}" aria-pressed="${(c.phut||40)==x}">${x} phút</button>`).join('')}</div>
   ${APP||!('serviceWorker'in navigator)?'':`<h3>Học khi không có mạng</h3><p class="mo">Trên iPhone, iPad: mở bằng Safari, bấm Chia sẻ, chọn Thêm vào Màn hình chính, rồi mở từ đó và bấm nút dưới.</p><button class="nut p n" data-a="taihet">Tải hết về máy (${MB} MB)</button><p class="mo">Dùng Mac hoặc Windows? <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest" target="_blank" rel="noopener">Tải ứng dụng</a></p>`}
   <div id="saoluu">${khungLuu()}</div>`;
@@ -418,6 +418,7 @@ function duong(){const r=(location.hash.slice(1)||'ga'),P=V;clearTimeout(tuSang)
   if(r=='de-drive'||(x=r.match(/^(?:lam-)?dd-(\d+-\d+)$/))){if(innerWidth>900)canh(7);else if(sk&&sk.dang<0)canh(xem);return x?DD.veDe(x[1]):DD.veKho()}
   if(x=r.match(/^tu-sai(?:-de-(\d+))?$/)){if(!x[1]||DB[x[1]]){if(sk&&sk.dang<0)canh(xem);return TS.ve(x[1]?+x[1]:0)}}
   if(x=r.match(/^(lam-|xem-|luyen-)?de-(\d+)$/)){const n=+x[2];if(DB[n]){if(innerWidth>900)canh(7);else if(sk&&sk.dang<0)canh(xem);return x[1]=='xem-'?PT.xemDe(n):PT.veDe(n)}}
+  if(x=r.match(/^ga-([1-9])$/)){xem=+x[1]-1;nav('ga');canh(xem);return veGa()}
   {const g={nghe:4,chep:4,bay:4,'nghe-y':4,doc:5,'dong-nghia':5,'ho-tu':5,'di-chung':5,'ghep-cau':5,'cau-sai':5,'cho-yeu':5,'loai-cau':5,thi:7,'phong-thi':7,so:6,'nghe-tu':6,'loc-tu':6,'hanh-trinh':6,thu:0}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
   ({'hom-nay':veHomNay,'cau-sai':veSai,'cho-yeu':()=>LY.ve(),'loai-cau':()=>LC.ve(),bay:()=>P2.veBay(),chep:moChep,'dong-nghia':()=>LT.mo(),'ho-tu':()=>HT.ve(),'di-chung':()=>DC.ve(),'luyen-tai':()=>TA.ve(),'nghe-y':()=>NY.ve(),'ghep-cau':()=>GC.ve(),'nghe-tu':()=>NT.mo(),'loc-tu':()=>LO.ve(),tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh,choi:()=>TC.ve(),nhanh:()=>TC.nhanh(),thu:()=>veThu()}[r]||(()=>{nav('ga');canh(xem);veGa()}))();if(r=='cai-dat')moCai()}
 const HD={

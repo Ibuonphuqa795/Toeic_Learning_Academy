@@ -12,8 +12,9 @@ export const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
 export const mau=h=>{const c=new T.Color(h);return[c.r,c.g,c.b]};
 export const srgb=h=>{h=parseInt(h.slice(1),16);return new T.Vector3((h>>16&255)/255,(h>>8&255)/255,(h&255)/255)};
 export const tron2=(a,b,t)=>a.map((x,i)=>mix(x,b[i],t));
-const E=new T.Euler(),Q=new T.Quaternion(),P=V(),S=V();
+const E=new T.Euler(),Q=new T.Quaternion(),P=V(),S=V(),MS=new T.Matrix4();
 export const M=(x=0,y=0,z=0,rx=0,ry=0,rz=0,sx=1,sy=sx,sz=sx)=>new T.Matrix4().compose(P.set(x,y,z),Q.setFromEuler(E.set(rx,ry,rz,'YXZ')),S.set(sx,sy,sz));
+export const Ms=(x=0,y=0,z=0,rx=0,ry=0,rz=0,sx=1,sy=sx,sz=sx)=>MS.compose(P.set(x,y,z),Q.setFromEuler(E.set(rx,ry,rz,'YXZ')),S.set(sx,sy,sz));
 export const MM=(...m)=>m.reduce((a,b)=>new T.Matrix4().multiplyMatrices(a,b));
 
 /* ---------- lời dặn vật liệu ----------

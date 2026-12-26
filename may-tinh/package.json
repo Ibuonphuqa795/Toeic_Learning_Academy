@@ -1,9 +1,9 @@
 {
   "name": "chuyen-tau-cua-quynh",
   "productName": "Chuyen tau cua Quynh",
-  "version": "1.40.0",
-  "boCai": "1.38.0",
-  "maVo": "7c6b38f2d7",
+  "version": "1.41.0",
+  "boCai": "1.41.0",
+  "maVo": "d4876cf501",
   "description": "Ứng dụng ôn TOEIC đi từ Hội An qua Đà Nẵng đến Huế",
   "author": "Khoa",
   "private": true,
@@ -11,6 +11,7 @@
   "scripts": {
     "gom": "node gom.mjs",
     "intel": "node gom.mjs && electron-builder --mac dmg --x64 -c.electronVersion=26.6.10 -c.mac.minimumSystemVersion=10.13.0 -c.dmg.artifactName=ChuyenTauCuaQuynh-Mac-Intel.dmg",
+    "air": "node gom.mjs && electron-builder --mac dmg --x64 -c.electronVersion=43.10.1 -c.mac.minimumSystemVersion=12.0.0 -c.dmg.artifactName=ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg",
     "chipm": "node gom.mjs && electron-builder --mac dmg --arm64 -c.dmg.artifactName=ChuyenTauCuaQuynh-Mac-ChipM.dmg",
     "win": "node gom.mjs && electron-builder --win nsis --x64"
   },

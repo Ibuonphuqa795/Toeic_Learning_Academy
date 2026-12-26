@@ -34,7 +34,8 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 | **Bất kỳ máy nào** | [Mở trang web](https://ibuonphuqa795.github.io/Toeic_Learning_Academy/) và học, không phải cài |
 | **iPhone, iPad** | [Thêm vào Màn hình chính](#iphone-và-ipad), dùng như một ứng dụng |
 | **Mac có chip M1, M2, M3, M4...** | [Tải bản Mac chip M](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) |
-| **Mac có chip Intel** | [Tải bản Mac Intel](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) |
+| **Mac có chip Intel (macOS 12 Monterey trở lên)** | [Tải bản Mac Intel Monterey](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg) *(tối ưu cho MacBook Air 2015 / Intel HD 6000)* |
+| **Mac có chip Intel (macOS 10.13 – 11)** | [Tải bản Mac Intel cũ](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) |
 | **Windows 10, 11** | [Tải bản Windows](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe) |
 
 > [!TIP]

@@ -3,7 +3,7 @@
 const fs=require('fs'),path=require('path'),{createHash}=require('crypto'),{spawn,execFile}=require('child_process');
 const so=v=>String(v).replace(/^v/,'').split('.').reduce((a,x)=>a*1000+(+x||0),0);
 const chay=(l,a)=>new Promise((x,z)=>execFile(l,a,{timeout:300000},(e,o,l2)=>e?z(Error(String(l2||e.message).slice(0,300))):x(String(o))));
-const TEP=process.platform==='win32'?'ChuyenTauCuaQuynh-Windows.exe':`ChuyenTauCuaQuynh-Mac-${process.arch==='arm64'?'ChipM':'Intel'}.dmg`;
+const TEP=process.platform==='win32'?'ChuyenTauCuaQuynh-Windows.exe':process.arch==='arm64'?'ChuyenTauCuaQuynh-Mac-ChipM.dmg':+process.versions.electron.split('.')[0]>=30?'ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg':'ChuyenTauCuaQuynh-Mac-Intel.dmg';
 const THAY=`P=$1;APP=$2;MOI=$3;CU=$4;LEN=$5;HONG=$6;shift 6
 i=0;while kill -0 "$P" 2>/dev/null&&[ $i -lt 150 ];do sleep 0.2;i=$((i+1));done
 kill -0 "$P" 2>/dev/null&&exit 1

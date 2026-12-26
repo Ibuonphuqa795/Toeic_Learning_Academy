@@ -1,5 +1,5 @@
 // Cầu Rồng, Đà Nẵng: năm nhịp thân rồng, phố đêm sông Hàn.
-import {T,PI,sin,cos,abs,min,max,pow,floor,hypot,atan2,exp,clamp,mix,smooth,ngau,fbm,V,mau,srgb,tron2,M,Khoi,loang,mo,bong,sang,troi,nuoc,quang,nang,hoaDang,dat as dv,ten,cay,rai,O,HAI_MAT,denLong,MAU_DEN,bong_} from './nen3d.js';
+import {T,PI,sin,cos,abs,min,max,pow,floor,hypot,atan2,exp,clamp,mix,smooth,ngau,fbm,V,mau,srgb,tron2,M,Ms,Khoi,loang,mo,bong,sang,troi,nuoc,quang,nang,hoaDang,dat as dv,ten,cay,rai,O,HAI_MAT,denLong,MAU_DEN,bong_} from './nen3d.js';
 import {luoiSdf,toKhuat,thuon,nhap} from './nan-khoi.js';
 import {xepDoan,dungDoan,diDao,loi} from './nguoi.js';
 import {thuyenRong} from './thuyen-rong.js';
@@ -117,7 +117,7 @@ const doanXe=()=>{const R=ngau(77),xe=[];for(let i=0;i<30;i++)xe.push({x:R()*420
 function dongRong(tim){const D=RD,xe=doanXe(),xm=tim('xe'),xq=tim('xeq'),lua=tim('lua'),phao=tim('phao'),tb=[0,1,2].map(i=>tim('thuyen'+i)),kh=diDao(tim,khachBen(),BEN.di);let on=0,het=0,sau=6;return{
     vui(){het=6;phao.no()},
     chay(t,dt){kh(t,dt);tb.forEach((g,i)=>{g.position.y=sin(t*.8+i)*.06;g.rotation.z=sin(t*.6+i)*.012;const g0=g.userData.g??=g.position.clone(),u=sin(t*.03+i*1.9)*7;g.position.x=g0.x+sin(g.rotation.y)*u;g.position.z=g0.z+cos(g.rotation.y)*u});sau-=dt;if(sau<0){sau=26;het=4.2}het-=dt;on+=((het>0?1:0)-on)*min(1,dt*3);lua.visible=on>.01;lua.material.uniforms.k.value=on;
-      if(!xq)return;const a=xq.geometry.attributes.position;xe.forEach((e,i)=>{e.x+=e.v*e.s*dt*-1;if(e.x>230)e.x=-210;if(e.x<-210)e.x=230;const z=e.s*e.l,d=e.s>0?PI:0;xm.setMatrixAt(i,M(e.x,D+.04,z,0,d,0));a.setXYZ(i*2,e.x-e.s*1.5,D+.62,z);a.setXYZ(i*2+1,e.x+e.s*1.4,D+.62,z)});a.needsUpdate=true;xm.instanceMatrix.needsUpdate=true}}
+      if(!xq)return;const a=xq.geometry.attributes.position;xe.forEach((e,i)=>{e.x+=e.v*e.s*dt*-1;if(e.x>230)e.x=-210;if(e.x<-210)e.x=230;const z=e.s*e.l,d=e.s>0?PI:0;xm.setMatrixAt(i,Ms(e.x,D+.04,z,0,d,0));a.setXYZ(i*2,e.x-e.s*1.5,D+.62,z);a.setXYZ(i*2+1,e.x+e.s*1.4,D+.62,z)});a.needsUpdate=true;xm.instanceMatrix.needsUpdate=true}}
 }
 // Đầu rồng: khối sọ nặn từ hàm khoảng cách, bờm là các mảnh thép hình ngọn lửa xếp lớp ngược về sau. Mõm hướng +x, gốc ở gáy.
 function dauRong(q){const k=new Khoi(),s=new Khoi(),el=(x,y,z,a,b)=>{const u=(x-a[0])/b[0],v=(y-a[1])/b[1],w=(z-a[2])/b[2];return(hypot(u,v,w)-1)*min(b[0],b[1],b[2])},cat=(a,b,k)=>-nhap(-a,b,k);

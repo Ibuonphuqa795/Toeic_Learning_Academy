@@ -17,6 +17,7 @@ jobs:
       matrix:
         include:
           - { ten: mac-intel, may: macos-15-intel, lenh: intel, tep: ChuyenTauCuaQuynh-Mac-Intel.dmg }
+          - { ten: mac-intel-monterey, may: macos-15-intel, lenh: air, tep: ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg }
           - { ten: mac-chipm, may: macos-15, lenh: chipm, tep: ChuyenTauCuaQuynh-Mac-ChipM.dmg, them: '--do --force-device-scale-factor=2' }
           - { ten: windows, may: windows-latest, lenh: win, tep: ChuyenTauCuaQuynh-Windows.exe }
     name: ${{ matrix.ten }}

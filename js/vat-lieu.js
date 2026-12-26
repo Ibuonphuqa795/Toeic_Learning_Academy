@@ -1,6 +1,6 @@
 // Vật liệu, shader và các vật thể đặc biệt. Chỉ chạy ở luồng chính, nơi có GPU.
 // Mọi shader đều xuất màu sRGB vào ảnh nửa thực (có thể sáng quá 1), hau-ky.js lo phần còn lại.
-import {T,PI,sin,cos,max,min,floor,hypot,V,M,MM,srgb,mau,mix,Khoi,ngau,O,tron2,clamp} from './nen3d.js';
+import {T,PI,sin,cos,max,min,floor,hypot,V,M,Ms,MM,srgb,mau,mix,Khoi,ngau,O,tron2,clamp} from './nen3d.js';
 export const U={t:{value:0},sun:{value:V(0,.2,-1).normalize()},fa:{value:V(.8,.8,.8)},fb:{value:V(1,.9,.7)},fd:{value:.002},fh:{value:0},fy:{value:0},gio:{value:1},den:{value:1},n3:{value:null}};
 export const NOISE=`float h21(vec2 p){p=fract(p*vec2(234.34,435.345));p+=dot(p,p+34.23);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
@@ -180,12 +180,13 @@ XUONG.troi=o=>{const tr=o.trang,rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloat
   if(st>0.&&t.a>.01&&y>.08){vec2 g=v.xz/(y+.35)*70.;vec2 ig=floor(g);float h=h21(ig);if(h>=.9){float o=h21(ig+7.);vec2 f=fract(g)-.5-(vec2(h,o)-.5)*.6;c+=t.a*st*smoothstep(.02+.09*o,0.,length(f))*(.5+.5*sin(uT*1.6+h*90.))*smoothstep(.08,.4,y)*mix(vec3(.75,.85,1.),vec3(1.,.9,.7),o)*1.3;}}
   gl_FragColor=vec4(c+(h21(gl_FragCoord.xy)-.5)/160.,1.);}`});
   const x=new T.Mesh(new T.SphereGeometry(1,48,24),m2);x.frustumCulled=false;x.renderOrder=-10;x.name='troi';
-  const tam=new T.Mesh(new T.PlaneGeometry(2,2),m),cn=new T.OrthographicCamera(-1,1,1,-1,0,1),p=V(),DAI=24;tam.frustumCulled=false;x.canh=new T.Scene();x.canh.add(tam);let co=false,dai=0,mat=0,w0=0,h0=0;
+  const tam=new T.Mesh(new T.PlaneGeometry(2,2),m),cn=new T.OrthographicCamera(-1,1,1,-1,0,1),p=V(),DAI=32;tam.frustumCulled=false;x.canh=new T.Scene();x.canh.add(tam);let co=false,dai=0,lanCu=-1e9,w0=0,h0=0;
   x.nong=r=>r.compileAsync(x.canh,cn);
-  x.ve=(r,cam,W,H)=>{const F=uF.value,R=uR.value;let a=1e9,b=-1e9,c=0;if(!co){cam.getWorldDirection(p);const l=hypot(p.x,p.z)||1;F.set(p.x/l,p.z/l)}
+  x.ve=(r,cam,W,H,luc)=>{const F=uF.value,R=uR.value;let a=1e9,b=-1e9,c=0;if(!co){cam.getWorldDirection(p);const l=hypot(p.x,p.z)||1;F.set(p.x/l,p.z/l)}
     for(const i of[-1,1])for(const j of[-1,1]){p.set(i,j,.5).unproject(cam);p.x-=cam.position.x;p.y-=cam.position.y;p.z-=cam.position.z;const k=max((p.x*F.x+p.z*F.y)/p.length(),.12)*p.length(),u=(p.z*F.x-p.x*F.y)/k;a=min(a,u);b=max(b,u);c=max(c,Math.abs(p.y)/k)}
-    // độ mịn của tấm nền bằng đúng độ mịn màn hình; góc máy lệch ra ngoài hoặc đổi độ nét thì vẽ lại trọn tấm
-    const ppu=H*cam.projectionMatrix.elements[5]/2;let het=!co||W!=w0||H!=h0;if(het||a<R.x||b>R.x+R.z||c>R.w){const n=het?[a,b,c]:[min(a,R.x),max(b,R.x+R.z),max(c,R.w)],l=(n[1]-n[0])*.07;R.set(n[0]-l,0,n[1]-n[0]+2*l,n[2]*1.1);het=true;w0=W;h0=H;co=true;const w=min(3072,Math.ceil(R.z*ppu)),h=min(3072,Math.ceil(R.w*ppu));if(rt.width!=w||rt.height!=h)rt.setSize(w,h)}
+    // mây trôi rất chậm nên vẽ sẵn tấm nền vừa đủ mịn và chỉ quét thêm 1 dải mỗi ~65 ms (đỡ đốt GPU ở 120 hình/giây)
+    const ppu=H*cam.projectionMatrix.elements[5]/2,tl=NET.la>1?.6:.55,tran=NET.la>1?1600:1152;let het=!co||W!=w0||H!=h0;if(het||a<R.x||b>R.x+R.z||c>R.w){const n=het?[a,b,c]:[min(a,R.x),max(b,R.x+R.z),max(c,R.w)],l=(n[1]-n[0])*.08;R.set(n[0]-l,0,n[1]-n[0]+2*l,n[2]*1.12);het=true;w0=W;h0=H;co=true;const w=min(tran,max(256,Math.ceil(R.z*ppu*tl))),h=min(tran,max(192,Math.ceil(R.w*ppu*tl)));if(rt.width!=w||rt.height!=h)rt.setSize(w,h)}
+    if(!het&&luc!=null&&luc-lanCu<65)return;if(luc!=null)lanCu=luc;
     const cu=r.getRenderTarget(),nu=r.shadowMap.needsUpdate,h=rt.height,y0=het?0:floor(h*dai/DAI),y1=het?h:floor(h*(dai+1)/DAI);dai=het?0:(dai+1)%DAI;rt.scissor.set(0,y0,rt.width,y1-y0);rt.scissorTest=true;r.shadowMap.needsUpdate=false;r.setRenderTarget(rt);r.render(x.canh,cn);r.setRenderTarget(cu);r.shadowMap.needsUpdate=nu};
   x.don=()=>{rt.dispose();m.dispose();tam.geometry.dispose();co=false};return x};
 // Mặt nước phản chiếu thật: vẽ cảnh lật ngược vào ảnh phụ, kéo dài vệt sáng theo gợn sóng.
@@ -207,7 +208,7 @@ XUONG.nuoc=o=>{const rt=new T.WebGLRenderTarget(512,512,{samples:0,...NET.gon?KH
     float ren=texture(tN,vec3(p*.13,uT*.03)).g,ren2=texture(tN,vec3(p*.42+uT*.01,uT*.05)).g,lo=ren*.42+ren2*.33+mix(texture(tN,vec3(p*1.5,uT*.06)).g,.5,smoothstep(30.,140.,L))*.25;`:''}
     g*=s;float far=1./(1.+L*.012);vec3 n=normalize(vec3(-g.x*far,1.,-g.y*far));
     vec2 uv=q.xy/q.w+g*vec2(.012,.04)*(.35+.65*far);float gt=h21(gl_FragCoord.xy+fract(uT)*17.)-.5;vec3 r=vec3(0.);float tw=0.;
-    for(int i=0;i<${NET.la>1?12:6};i++){float k=(float(i)-${NET.la>1?'5.5+gt)/5.5':'2.5+gt)/2.5'};float w=exp(-k*k*1.4);r+=texture2D(tR,clamp(uv+vec2(k*g.x*.006,k*.024*keo*(.35+min(s,1.5))),.002,.998)).rgb*w;tw+=w;}r/=tw;
+    for(int i=0;i<${NET.la>1?8:6};i++){float k=(float(i)-${NET.la>1?'3.5+gt)/3.5':'2.5+gt)/2.5'};float w=exp(-k*k*1.4);r+=texture2D(tR,clamp(uv+vec2(k*g.x*.006,k*.024*keo*(.35+min(s,1.5))),.002,.998)).rgb*w;tw+=w;}r/=tw;
     float fr=f0+(1.-f0)*pow(1.-clamp(dot(-v,n),0.,1.),3.6);vec3 deep=mix(c2,c1,smoothstep(.32,.62,texture(tN,vec3(p*.0075+g*.02,.2)).a));deep+=c2*max(0.,g.x+g.y)*.12;
     ${B?`deep=mix(c0,mix(c2,deep,smoothstep(1.2,dB*.9,dep)),1.-exp(-dep*.75));fr*=smoothstep(.0,1.1,dep)*.75+.25;`:''}
     vec3 c=mix(deep,r,clamp(fr,0.,.96));vec3 h=normalize(uSun-v);float gl=pow(max(dot(n,h),0.),420.)+pow(max(dot(normalize(vec3(-g.x*.5,1.,-g.y*.5)),h),0.),90.)*.22;
@@ -235,9 +236,9 @@ XUONG.quang=(ds,o={})=>{const g=new T.BufferGeometry(),p=[],c=[],s=[];for(const[
 // Hoa đăng: mỗi từ đã thuộc là một chiếc đèn sen sáng lên trong cảnh
 XUONG.hoaDang=(vt,co=1,noi=true)=>{const k=new Khoi(),n=9,nong=mau('#fff0b8'),hong=mau('#ff5fa0'),nhat=mau('#ffc2dc');for(let v=0;v<3;v++)for(let i=0;i<n;i++){const g=new T.SphereGeometry(1,5,5,PI*.25,PI*.5,.12,PI-.24),a=(i+v*.5)/n*2*PI,L=.6-v*.09;k.them(g,p=>{const t=clamp(hypot(p.x,p.z)*1.5+p.y*.5);return tron2(tron2(nong,nhat,clamp(t*1.5)),hong,clamp(t*1.7-.7))},MM(M(0,.02,0,0,a,0),M(0,0,.07,1.02-v*.36,0,0),M(0,L/2,0,0,0,0,.18,L/2,.12),M(0,0,-.7)))}
   k.them(new T.CylinderGeometry(.06,.07,.26,8),'#fffbe0',M(0,.18,0));k.them(new T.CylinderGeometry(.42,.36,.05,14),'#1f6b45',M(0,.02,0));
-  const im=new T.InstancedMesh(k.hinh(),vatLieu(['sang',{},{sang:1.12}],1),vt.length);im.frustumCulled=false;const q=XUONG.quang(vt.map(p=>[p[0],p[1]+.35*co,p[2],2.6*co,'#ff9a5c']),{k:.4}),sz=q.geometry.attributes.s,ps=q.geometry.attributes.position,cur=new Float32Array(vt.length),g=new T.Group();g.add(im,q);let so=0;
-  g.dat=n=>{so=n};g.ngay=()=>{for(let i=0;i<cur.length;i++)cur[i]=i<so?1:0};
-  g.chay=(t,dt)=>{let co_=0;for(let i=0;i<vt.length;i++){const d=i<so?1:0;cur[i]+=(d-cur[i])*min(1,dt*2.2);if(cur[i]>.002)co_=i+1;const p=vt[i],b=noi?sin(t*1.1+i*1.7)*.05*co:0,x=p[0]+(noi?sin(t*.13+i)*.5*co:0),e=cur[i]*(1+.25*sin(cur[i]*PI));im.setMatrixAt(i,M(x,p[1]+b,p[2],noi?sin(t*.9+i)*.05:0,i+t*.05,noi?cos(t*.8+i*2)*.05:0,max(.0001,e*co)));ps.setXYZ(i,x,p[1]+b+.35*co,p[2]);sz.setX(i,2.6*co*cur[i])}im.count=co_;im.instanceMatrix.needsUpdate=true;ps.needsUpdate=true;sz.needsUpdate=true};g.name='den';g.chay(0,0);im.count=vt.length;return g};
+  const im=new T.InstancedMesh(k.hinh(),vatLieu(['sang',{},{sang:1.12}],1),vt.length);im.frustumCulled=false;const q=XUONG.quang(vt.map(p=>[p[0],p[1]+.35*co,p[2],2.6*co,'#ff9a5c']),{k:.4}),sz=q.geometry.attributes.s,ps=q.geometry.attributes.position,cur=new Float32Array(vt.length),g=new T.Group();g.add(im,q);let so=0,doi=true;
+  g.dat=n=>{if(n!=so){so=n;doi=true}};g.ngay=()=>{for(let i=0;i<cur.length;i++)cur[i]=i<so?1:0;doi=true};
+  g.chay=(t,dt)=>{if(!doi&&(!so||!noi))return;let co_=0,chua=false;for(let i=0;i<vt.length;i++){const d=i<so?1:0;if(Math.abs(d-cur[i])>.001){cur[i]+=(d-cur[i])*min(1,dt*2.2);if(Math.abs(d-cur[i])<=.001)cur[i]=d;else chua=true}if(cur[i]>.002)co_=i+1;if(!co_&&!chua)continue;const p=vt[i],b=noi?sin(t*1.1+i*1.7)*.05*co:0,x=p[0]+(noi?sin(t*.13+i)*.5*co:0),e=cur[i]*(1+.25*sin(cur[i]*PI));im.setMatrixAt(i,Ms(x,p[1]+b,p[2],noi?sin(t*.9+i)*.05:0,i+t*.05,noi?cos(t*.8+i*2)*.05:0,max(.0001,e*co)));ps.setXYZ(i,x,p[1]+b+.35*co,p[2]);sz.setX(i,2.6*co*cur[i])}im.count=co_;im.instanceMatrix.needsUpdate=true;ps.needsUpdate=true;sz.needsUpdate=true;doi=chua};g.name='den';g.chay(0,0);im.count=vt.length;return g};
 // Biển mây nhìn từ trên cao
 XUONG.bienMay=o=>{const m=new T.Mesh(new T.PlaneGeometry(o.rong||1500,o.rong||1500).rotateX(-PI/2),new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{...chungU(),o:{value:o.dam},s:{value:o.co},p:{value:o.lech||0},c1:{value:srgb(o.sang||'#fffbf2')},c2:{value:srgb(o.toi||'#b8bde6')}},vertexShader:'varying vec3 w;void main(){vec4 a=modelMatrix*vec4(position,1.);w=a.xyz;gl_Position=projectionMatrix*viewMatrix*a;}',
   fragmentShader:`varying vec3 w;uniform vec3 uSun,uFa,uFb,c1,c2;uniform float uT,o,s,p;${NOISE}void main(){vec2 q=w.xz*s+p+vec2(uT*.022,uT*.008);float u=fbm(q*.8)*.9;float n=fbm(q+u)+(fbm(q*4.+u*2.)-.48)*.18,n2=fbm(q+uSun.xz*.3+u);float a=smoothstep(.32,.6,n);float l=clamp(.55+(n-n2)*3.,0.,1.);vec3 v=normalize(w-cameraPosition);vec3 hz=mix(uFa,uFb,pow(max(dot(v,uSun),0.),3.));vec3 c=mix(c2,c1,l);c+=uFb*pow(max(dot(v,uSun),0.),8.)*.35*l;float L=length(w-cameraPosition);c=mix(c,hz,1.-exp(-L*.0024));a=mix(a,1.,smoothstep(120.,600.,L));gl_FragColor=vec4(c,a*o*smoothstep(8.,40.,L));}`}));m.position.y=o.y;m.renderOrder=2;return m};

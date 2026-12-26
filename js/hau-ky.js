@@ -4,8 +4,8 @@ import {T} from './nen3d.js';
 import {U,NOISE,NET,KHUON} from './vat-lieu.js';
 const DINH='varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
 export class HauKy{
-  constructor(r,bac){this.r=r;const nhe=bac<1,cao=bac>1;this.ao=cao;const hf=r.extensions.has('EXT_color_buffer_float')||r.extensions.has('EXT_color_buffer_half_float')?T.HalfFloatType:T.UnsignedByteType,gon=!cao&&r.extensions.has('EXT_color_buffer_float'),rt=(o={})=>new T.WebGLRenderTarget(8,8,{type:hf,depthBuffer:false,...gon&&!o.type?KHUON:{},...o});
-    NET.gon=gon;// ảnh 32 bit một điểm thay vì 64: khử răng cưa nhẹ hơn hẳn trên iPhone, iPad; không có kênh trong suốt nhưng các ảnh này không cần
+  constructor(r,bac){this.r=r;const nhe=bac<1,cao=bac>1;this.ao=cao;const hf=r.extensions.has('EXT_color_buffer_float')||r.extensions.has('EXT_color_buffer_half_float')?T.HalfFloatType:T.UnsignedByteType,gon=r.extensions.has('EXT_color_buffer_float'),rt=(o={})=>new T.WebGLRenderTarget(8,8,{type:hf,depthBuffer:false,...gon&&!o.type?KHUON:{},...o});
+    NET.gon=gon;// ảnh 32 bit HDR (R11G11B10F) giảm một nửa băng thông VRAM và tỏa nhiệt cho cả chip M lẫn Intel/iPad mà giữ nguyên dải sáng HDR
     this.A=rt({depthBuffer:true,samples:nhe?2:4,...(cao?{depthTexture:new T.DepthTexture(8,8,T.UnsignedIntType)}:{})});this.cu=rt({type:T.UnsignedByteType});// hai ảnh nhỏ để làm nóng: phải cùng định dạng và số mẫu với ảnh thật thì card mới dùng lại được
     this.am=rt({depthBuffer:true,samples:nhe?2:4});this.am2=rt({depthBuffer:true});this.b=[];this.c=[];for(let i=0;i<5;i++){this.b.push(rt());if(i<4)this.c.push(rt())}
     this.cam=new T.OrthographicCamera(-1,1,1,-1,0,1);this.sc=new T.Scene();this.tam=new T.Mesh(new T.PlaneGeometry(2,2));this.tam.frustumCulled=false;this.sc.add(this.tam);
@@ -21,7 +21,7 @@ export class HauKy{
       if(net>.001){vec3 a=texture2D(tA,u+vec2(px.x,0.)).rgb,b=texture2D(tA,u-vec2(px.x,0.)).rgb,d=texture2D(tA,u+vec2(0.,px.y)).rgb,e=texture2D(tA,u-vec2(0.,px.y)).rgb;vec3 thap=min(c,min(min(a,b),min(d,e))),cao=max(c,max(max(a,b),max(d,e)));c=clamp(c+(c*4.-a-b-d-e)*net,thap,cao);}
       ${cao?`if(kO>0.){float o=texture2D(tO,u).r,sg=smoothstep(.75,1.25,max(c.r,max(c.g,c.b)));c*=mix(vec3(1.),mix(vec3(o),vec3(1.),vec3(.02,.05,.13)*(1.-o)),kO*(1.-sg));}`:''}
       c+=texture2D(tB,u).rgb*kb;
-      ${nhe?'':`if(kr>.001){vec2 d=(nang-u)/${cao?32:22}.;vec2 p=u+d*h21(gl_FragCoord.xy+fract(uT)*31.);float s=0.,w=1.;for(int i=0;i<${cao?30:20};i++){vec3 e=texture2D(tN,p).rgb;s+=max(0.,max(e.r,max(e.g,e.b))-.02)*w;w*=${cao?.952:.93};p+=d;}c+=mN*min(s*${cao?.041:.06},1.)*kr;}`}
+      ${nhe?'':`if(kr>.001){vec2 d=(nang-u)/${cao?18:15}.;vec2 p=u+d*h21(gl_FragCoord.xy+fract(uT)*31.);float s=0.,w=1.;for(int i=0;i<${cao?16:14};i++){vec3 e=texture2D(tN,p).rgb;s+=max(0.,max(e.r,max(e.g,e.b))-.02)*w;w*=${cao?.912:.898};p+=d;}c+=mN*min(s*${cao?.075:.088},1.)*kr;}`}
       if(ph>0.){vec3 x=pow(max(c,0.),vec3(2.2))*1.12;x=x*(2.51*x+.03)/(x*(2.43*x+.59)+.14);c=mix(c,pow(clamp(x,0.,1.),vec3(1./2.2)),ph);}// đường cong của phim chụp: chỗ sáng dịu dần, chỗ tối có chiều sâu
       float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l),c,bh);c+=toi*(1.-smoothstep(0.,.55,l));c*=mix(vec3(1.),am,smoothstep(.35,1.,l));c=(c-.45)*tp+.45;
       c=max(c,0.);vec3 q=max(c-.74,0.);c=min(c,.74)+.27*(1.-exp(-q/.27));
@@ -38,10 +38,10 @@ export class HauKy{
         void main(){vec3 p=vt(u);float z=-p.z;if(z>xa){gl_FragColor=vec4(1.);return;}
         vec3 a=vt(u+vec2(px.x,0.))-p,b=p-vt(u-vec2(px.x,0.)),c=vt(u+vec2(0.,px.y))-p,d=p-vt(u-vec2(0.,px.y));vec3 n=normalize(cross(abs(a.z)<abs(b.z)?a:b,abs(c.z)<abs(d.z)?c:d));
         float R=clamp(z*.034,.3,7.),rs=R*P.y*.5/z,g=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2832,s=0.,R2=R*R;vec2 tl=vec2(px.x/px.y,1.);
-        for(int i=0;i<14;i++){float t=(float(i)+.6)/14.,q=g+float(i)*2.39996;vec3 v=vt(u+vec2(cos(q),sin(q))*tl*rs*t)-p;float vv=dot(v,v),vn=dot(v,n)-.012*z*.12-.01;float f=max(R2-vv,0.)/R2;s+=f*f*f*max(vn/(sqrt(vv)+.02),0.);}
-        float o=max(0.,1.-s*.58);o=mix(1.,o*o*(1.5-.5*o),exp(-pow(z*uFd,1.35)*1.4)*(1.-smoothstep(xa*.55,xa,z)));gl_FragColor=vec4(o,0.,0.,1.);}`);
-      this.mM=sm({...v,t:{value:null},h:{value:new T.Vector2()}},`uniform sampler2D t;uniform vec2 h;void main(){float z=zz(u),s=texture2D(t,u).r*1.,w=1.;for(int i=1;i<5;i++)for(int j=-1;j<2;j+=2){vec2 q=u+h*float(i*j);float k=exp(-float(i*i)*.09)*max(0.,1.-abs(zz(q)-z)/(z*.03+.05));s+=texture2D(t,q).r*k;w+=k;}gl_FragColor=vec4(s/w,0.,0.,1.);}`)}
-    const w=Math.max(2,this.A.width>>1),h=Math.max(2,this.A.height>>1),v=this.uO,m=this.mM.uniforms;if(this.o1.width!=w||this.o1.height!=h){this.o1.setSize(w,h);this.o2.setSize(w,h)}v.px.value.set(1/w,1/h);v.xa.value=xa;if(cam){const e=cam.projectionMatrix.elements;v.P.value.set(e[0],e[5],e[8],e[9]);v.nf.value.set(cam.near,cam.far)}
+        for(int i=0;i<10;i++){float t=(float(i)+.6)/10.,q=g+float(i)*2.39996;vec3 v=vt(u+vec2(cos(q),sin(q))*tl*rs*t)-p;float vv=dot(v,v),vn=dot(v,n)-.012*z*.12-.01;float f=max(R2-vv,0.)/R2;s+=f*f*f*max(vn/(sqrt(vv)+.02),0.);}
+        float o=max(0.,1.-s*.81);o=mix(1.,o*o*(1.5-.5*o),exp(-pow(z*uFd,1.35)*1.4)*(1.-smoothstep(xa*.55,xa,z)));gl_FragColor=vec4(o,0.,0.,1.);}`);
+      this.mM=sm({...v,t:{value:null},h:{value:new T.Vector2()}},`uniform sampler2D t;uniform vec2 h;void main(){float z=zz(u),s=texture2D(t,u).r*1.,w=1.;for(int i=1;i<4;i++)for(int j=-1;j<2;j+=2){vec2 q=u+h*float(i*j)*1.25;float k=exp(-float(i*i)*.14)*max(0.,1.-abs(zz(q)-z)/(z*.03+.05));s+=texture2D(t,q).r*k;w+=k;}gl_FragColor=vec4(s/w,0.,0.,1.);}`)}
+    const scAO=Math.min(.5,960/Math.max(1,this.A.width,this.A.height)),w=Math.max(2,Math.round(this.A.width*scAO)),h=Math.max(2,Math.round(this.A.height*scAO)),v=this.uO,m=this.mM.uniforms;if(this.o1.width!=w||this.o1.height!=h){this.o1.setSize(w,h);this.o2.setSize(w,h)}v.px.value.set(1/w,1/h);v.xa.value=xa;if(cam){const e=cam.projectionMatrix.elements;v.P.value.set(e[0],e[5],e[8],e[9]);v.nf.value.set(cam.near,cam.far)}
     this.tamve(this.mO,this.o1);m.t.value=this.o1.texture;m.h.value.set(1/w,0);this.tamve(this.mM,this.o2);m.t.value=this.o2.texture;m.h.value.set(0,1/h);this.tamve(this.mM,this.o1);this.gh.uniforms.tO.value=this.o1.texture;if(!cam)this.r.setRenderTarget(null)}
   tamve(m,dich){this.tam.material=m;this.r.setRenderTarget(dich);this.r.render(this.sc,this.cam)}
   // các bước hậu kỳ chạy thử sẵn, để khung hình đầu tiên không phải chờ biên dịch

@@ -32,7 +32,8 @@ Bấm biểu tượng Apple ở góc trái trên, chọn **Giới thiệu về m
 
 | Máy ghi | Tải tệp | Cần |
 |---|---|---|
-| **Bộ xử lý: Intel** (gồm MacBook Air 2016) | [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) | macOS 10.13 trở lên |
+| **Bộ xử lý: Intel** (macOS 12 Monterey trở lên — tối ưu cho MacBook Air Early 2015 / Intel HD Graphics 6000) | [`ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg) | macOS 12 trở lên |
+| **Bộ xử lý: Intel đời cũ hơn** | [`ChuyenTauCuaQuynh-Mac-Intel.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel.dmg) | macOS 10.13 – 11 |
 | **Chip: Apple M1, M2, M3...** | [`ChuyenTauCuaQuynh-Mac-ChipM.dmg`](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg) | macOS 13 trở lên |
 
 ### Cài

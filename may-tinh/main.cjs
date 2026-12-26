@@ -15,6 +15,8 @@ const BANVO=KIEM&&co('banvo')||app.getVersion(),BC=require('./bo-cai.cjs')({ban:
 protocol.registerSchemesAsPrivileged([{scheme:'tau',privileges:{standard:true,secure:true,supportFetchAPI:true,stream:true,codeCache:true}}]);
 app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');
 app.commandLine.appendSwitch('ignore-gpu-blocklist');
+// Bật Apple Metal + dựng ảnh trực tiếp bằng GPU cho macOS (MacBook Pro chip M và MacBook Air Intel chạy macOS 12 Monterey trở lên) để mượt và mát máy hơn
+if(!CHUP&&process.platform==='darwin'&&+process.versions.electron.split('.')[0]>=30){app.commandLine.appendSwitch('use-angle','metal');app.commandLine.appendSwitch('enable-gpu-rasterization');app.commandLine.appendSwitch('enable-zero-copy')}
 if(CHUP)app.commandLine.appendSwitch('enable-unsafe-swiftshader');
 if(!CHUP&&!app.requestSingleInstanceLock())app.quit();
 

@@ -1,6 +1,6 @@
 // Người đi dạo: dựng mẫu người (luồng riêng), xếp đoàn, rồi cho bước đi (luồng chính).
 // Chân, tay, tà áo cử động trong shader (chi tiết `di` ở vat-lieu.js); ở đây chỉ dời chỗ và đếm nhịp bước.
-import {T,PI,sin,cos,abs,min,max,hypot,atan2,ngau,V,M,Khoi,mau,mo,dat,ten,aoDai,fbm,HAI_MAT} from './nen3d.js';
+import {T,PI,sin,cos,abs,min,max,hypot,atan2,ngau,V,M,Ms,Khoi,mau,mo,dat,ten,aoDai,fbm,HAI_MAT} from './nen3d.js';
 
 const DEM=new T.SphereGeometry(1,7,5);
 // Du khách: o.ao, o.quan (màu), o.vay: váy, o.dui: quần đùi, o.toc: màu tóc, o.dai: tóc dài, o.mu: 'rong' | 'luoi', o.balo, o.may: máy ảnh trước ngực
@@ -42,7 +42,7 @@ export function diDao(tim,d,duong,o={}){const t=o.ten||'doan',ms=d.dem.map((n,l)
       if(g.dung>0){g.dung-=dt;if(g.dung<=0)g.di=7+((g.u*7.3)%1)*24}else{g.di-=dt;if(g.di<0){g.dung=3.5+((g.u*3.7)%1)*6;g.nhin=-g.nhin}}
       const dich=g.dung>0?0:1;g.k+=(dich-g.k)*min(1,dt*3.5);g.u+=g.s*g.v*g.k*dt;if(g.u<.5&&g.s<0||g.u>g.dai-.5&&g.s>0){if(o.vong)g.u=g.s<0?g.dai-.5:.5;else{g.s=-g.s;g.r=-g.r}}
       const e=duong(g.u,g.r,g.tu),ho=e[3]+(g.s<0?PI:0),hg=g.dung>0?e[3]+g.nhin*PI/2:ho;if(g.h==null)g.h=hg;let dh=(hg-g.h)%(2*PI);if(dh>PI)dh-=2*PI;if(dh<-PI)dh+=2*PI;g.h+=dh*min(1,dt*2.6);
-      for(const p of g.ng){const q=duong(min(g.dai,max(0,g.u+p.du)),g.r+p.dr,g.tu);p.ph+=g.v*g.k*dt*4.4/p.co;const m=ms[p.l],w=M(q[0],q[1],q[2],0,g.hang?q[3]:g.h+sin(t_*.23+p.du*20)*.12,0,p.co);if(m){m.setMatrixAt(p.i,w);m.bc.setXY(p.i,p.ph,g.k)}bg?.setMatrixAt(b++,w)}}
+      for(const p of g.ng){const q=duong(min(g.dai,max(0,g.u+p.du)),g.r+p.dr,g.tu);p.ph+=g.v*g.k*dt*4.4/p.co;const m=ms[p.l],w=Ms(q[0],q[1],q[2],0,g.hang?q[3]:g.h+sin(t_*.23+p.du*20)*.12,0,p.co);if(m){m.setMatrixAt(p.i,w);m.bc.setXY(p.i,p.ph,g.k)}bg?.setMatrixAt(b++,w)}}
     for(const m of ms)if(m){m.instanceMatrix.needsUpdate=true;m.bc.needsUpdate=true}if(bg)bg.instanceMatrix.needsUpdate=true}}
 // Đường gấp khúc trơn qua các điểm [x,y,z]; trả hàm đi theo mét và tổng chiều dài
 export const loi=(...p)=>{const L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+hypot(p[i][0]-p[i-1][0],p[i][2]-p[i-1][2]));return{dai:L[L.length-1],di:(u,r)=>{let i=1;while(i<p.length-1&&u>L[i])i++;const a=p[i-1],b=p[i],n=L[i]-L[i-1]||1,k=min(1,max(0,(u-L[i-1])/n)),dx=(b[0]-a[0])/n,dz=(b[2]-a[2])/n;return[a[0]+(b[0]-a[0])*k-dz*r,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k+dx*r,atan2(dx,dz)]}}};
