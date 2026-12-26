@@ -7,7 +7,7 @@ const DEM=[[-.55,.95,.55,5,'#ffc98a',1.5],[2.6,1.5,1.4,6,'#ffb070',1.5],[1.2,2.2
 // mỗi bé: [dáng, chỗ đứng màn ngang, chỗ đứng màn dọc nếu khác]. Chỗ đứng: p vị trí, r hướng nhìn, s cỡ, di quãng đi dạo dọc trục x, cha vật chở bé (thuyền thì bé nhấp nhô theo)
 const CH={
   hoiAn:{den:DEM,xam:['nam',{cha:'thuyen0',p:[0,.47,1.95],r:1.6,s:1.75},{p:[3.9,6.36,.1],r:-.2,s:2.9}],cam:['ngoi',{cha:'thuyen0',p:[0,.47,2.95],r:1.95,s:1.6},{p:[6.1,6.12,.1],r:-.3,s:2.8}]},
-  cauRong:{den:DEM.map(x=>[...x.slice(0,5),x[5]*1.8]),xam:['ngoi',{p:[134.7,26.62,1.25],r:.45,s:4.2}],cam:['nguaco',{p:[136.35,26.6,.95],r:.7,s:4}]},
+  cauRong:{den:DEM.map(x=>[...x.slice(0,5),x[5]*1.8]),xam:['ngoi',{p:[118.2,23.6,1.5],r:.45,s:4.2}],cam:['nguaco',{p:[122.5,25.66,1.1],r:.7,s:4}]},
   sonTra:{den:DEM,xam:['ngoi',{p:[4.95,119.97,-5.6],r:-.2,s:2.3},{p:[2.5,119.97,-5.7],r:.2,s:3}],cam:['nguaco',{p:[3.85,119.97,-5.6],r:.1,s:2.2},{p:[4.4,119.97,-5.7],r:-.25,s:2.9}]},
   cauVang:{cam:['ngoi',{p:[5.75,6.98,-1.35],r:.5,s:3}],xam:['dung',{p:[9.2,.03,10],r:-.8,s:2.3,di:[-1,.8]}]},
   haiVan:{xam:['ngoi',{cha:'thungmeo',p:[-1.35,.95,0],r:-.5,s:5.4}],cam:['nguaco',{cha:'thungmeo',p:[1.35,.95,.1],r:-.9,s:5.2}]},

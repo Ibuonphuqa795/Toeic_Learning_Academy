@@ -76,6 +76,13 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 2. **Nghe và đọc to** theo giọng Mỹ, giọng Anh hoặc giọng chậm.
 3. **Ghép** từ với nghĩa.
 4. **Tự gõ lại** từ trí nhớ. Từ sai được hỏi lại ở cuối toa.
+5. **Đọc truyện** (28 chủ đề từ chính): điền 5 từ vừa học vào một tập của “Ghế số 41”.
+
+Từ toa mới thứ ba trở đi, đầu toa có thêm phần **Khởi động**: ba từ cũ còn nhớ yếu được hỏi lại. Quên thì từ đó quay lại vào ngày mai.
+
+**Truyện dài kỳ “Ghế số 41”** nằm ở đầu trang Từ vựng. Linh tới Hội An chơi, gặp hai con mèo, rồi bị cuốn vào chuyện một chuyến tàu đêm đã ngừng chạy ba mươi năm. Có 84 tập, học xong một toa từ chính thì mở một tập. Ở mỗi tập, bấm **Nghe cả tập** để máy đọc, chạm vào một câu để xem bản dịch, hoặc bấm **Tự điền lại 5 từ** để ôn. Toa đã học từ trước thì tập của toa đó mở sẵn.
+
+<img src="anh/truyen.webp" alt="Một tập truyện sau khi điền đủ năm từ, có nút nghe và nút hiện bản dịch" width="760">
 
 **Lọc nhanh từ đã biết** cũng nằm đầu trang Từ vựng, nên dùng trước khi học. Mỗi lượt 20 từ, mỗi từ chỉ cần chọn nghĩa hoặc bấm *Không biết*. Từ đã biết thì bài học bỏ qua, và quay lại trong lịch ôn sau 4 đến 10 ngày để chắc là không phải đoán trúng. Toa nào biết cả 5 từ thì tính là học xong. Từ chưa biết để dành cho bài học, hoặc bấm một nút để ôn ngay từ ngày mai.
 
@@ -86,7 +93,7 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 | Kết quả | Từ quay lại sau |
 |---|---|
 | Nhớ đúng | Lần lượt 1, 2, 4, 8, 16, 32 ngày, khoảng nghỉ dài gấp đôi mỗi lần nhớ |
-| Quên | 1 ngày, bắt đầu lại từ đầu |
+| Quên | 1 ngày, rồi bắt đầu lại. Từ từng nhớ lâu mà quên thì được giãn ra nhanh hơn từ mới |
 
 **Sổ từ** tìm được cả tiếng Anh lẫn tiếng Việt không dấu, và lọc theo *Đã thuộc*, *Hay sai*, *Đánh dấu*. Bấm ngôi sao trên thẻ từ để đánh dấu.
 

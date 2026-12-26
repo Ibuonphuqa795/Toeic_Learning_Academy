@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.49.0',['Truyện dài kỳ Ghế số 41: 84 tập, mỗi toa học xong mở một tập viết bằng đúng 5 từ vừa học. Nghe được, xem bản dịch được, và có cả Phộng với Mai.','Đầu mỗi toa hỏi lại vài từ cũ sắp quên; trả lời sai thì thấy ngay từ đó trong câu ví dụ.','Đầu rồng ở Cầu Rồng nặn lại theo ảnh thật. Mặt nước và nền gạch hết nhấp nháy, thêm biển mây ở Bà Nà, sao băng ở Hội An và Sơn Trà.']],
 ['1.48.0',['Cầu Rồng dựng lại sát ngoài đời: năm ống thép, đầu rồng nhiều lớp tấm thép, xe cộ và người đứng xem, Cầu Tình Yêu và tượng Cá Chép Hóa Rồng. Phộng và Mai ngồi trên đầu rồng.','Hết mảng tối trên mặt biển Vũng Tàu; bóng nước ở các ga soi đúng chỗ, mây trôi đều và giữ độ nét.']],
 ['1.47.0',['Mây ở cả chín ga trôi chậm và mượt, không còn giật từng đoạn.','Người đi dạo biết đi theo làn và nhường nhau, không còn xuyên qua người khác, qua nhà hay đồ vật.']],
 ['1.46.0',['Vũng Tàu có người nằm phơi nắng trên ghế và trên khăn, ngay cạnh những cây dù.','Người tắm biển cử động như thật: bơi sải, nhún theo sóng, té nước, thả phao, trẻ con chạy ở mép nước. Máy không phải làm nặng hơn trước.']],

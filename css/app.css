@@ -410,3 +410,8 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 .ng{display:none}.ngat-cum .ng{display:inline;color:var(--sen);font-style:normal;font-weight:700;user-select:none;-webkit-user-select:none}.ngatd{margin:0 0 12px}.ngatd p{display:none;margin:8px 0 0}.ngat-cum .ngatd p{display:block}.ngat-cum .bai p{line-height:1.8}.ngat-cum .bai .dich{line-height:1.5}
 .hang+.phan{border-top:1px solid var(--ke)}.phan .cn.them{border-top:0}.phan .cn.them:last-child{margin-bottom:-10px}.phan>.cn.them+.cn.them{border-top:1px solid var(--ke);margin-top:0}
 .cn.them summary{gap:14px}.cn.them summary::after{flex:none}
+/* truyện dài kỳ */
+.tr{margin:10px 0 18px;padding:14px 18px;border-radius:16px;background:#fff6dc}.tr p{margin:0;padding:7px 8px;border-radius:10px;font-size:19px;line-height:1.55;cursor:pointer}.tr small{display:none;font-size:15px;line-height:1.4;color:#6d5200}.tr.dich small,.tr .mo1 small{display:block}.tr .doc{background:#ffe7a3}
+.tr mark{background:none;color:var(--tim);font-weight:700;padding:0}.tr .trong{min-width:3.6em}.tr .trong.ke{background:var(--vang);border-radius:6px 6px 0 0}.trl{padding:10px 14px;margin-top:0}#trk{position:sticky;bottom:-28px;padding:12px 0 28px;background:#fdfbff}#tr p{scroll-margin-bottom:180px}@media(max-height:700px){.than:has(#trk) .trl{display:none}}.trkhoa{color:var(--phu)}.trhen{background:#fff6dc;border-radius:14px;padding:12px 16px;margin:0 0 14px}.chan .vd{margin:8px 0;background:none;padding:0;border:0;box-shadow:none}.chan .cdung{margin:6px 0}.than>p+a.nut{margin-top:14px}
+@media(max-width:560px){.tr{padding:8px 8px}.tr p{font-size:18px;padding:6px 8px}}
+@media(max-height:700px){.than:has(#tr)~.chan .gt{display:none}}

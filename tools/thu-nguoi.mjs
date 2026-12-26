@@ -12,17 +12,18 @@ const F=x=>x-Math.floor(x),choBien=([m,k,h,z,w],t)=>{const q=h*6.2832,dir=F(h*7.
   if(k<1.5){const A=t*.75*nh/z*dir+q;p=[z*.45*cos(A),0,z*sin(A)];tx=-.45*sin(A);tz=cos(A);const l=Math.hypot(tx,tz);tx/=l;tz/=l}else if(k<2.5)p=[sin(t*.47+q)*.25,0,cos(t*.39+q)*.3-J*.12];else if(k<3.5)p=[sin(t*.6+q)*.15,0,0];else if(k<4.5)p=[z*cos(t*.09*dir+q),0,z*sin(t*.09*dir+q)];else if(k<5.5){const A=t*2.1*nh/z*dir+q;p=[z*.12*cos(A),0,z*sin(A)]}else p=[0,0,0];
   const ds=k<1.5?[-.55,0,.55]:[0];return ds.map(e=>{const v=new T.Vector3(p[0]+tx*e,0,p[2]+tz*e).applyMatrix4(m);return[v.x,v.y,v.z]})};
 const laNguoi=/^(doan|dao|gac)\d+$/,RN=.2;
+const GOC=new T.Group();
 for(const ten of TEN){const[k]=L(ten,{net:512,nhe:0}),nut={},bien=[],v=new T.Vector3(),tam=[];
   const di=(r,M)=>{const m=new T.Matrix4().compose(new T.Vector3(...r.p),new T.Quaternion().setFromEuler(new T.Euler(...r.q)),new T.Vector3(...r.s)).premultiply(M);
     if(r.n){let o;if(r.im){o=new T.InstancedMesh(new T.BufferGeometry(),null,r.im.length/16);o.instanceMatrix.array.set(r.im)}else o=new T.Object3D();o.position.set(...r.p);o.rotation.set(...r.q);o.scale.set(...r.s);o.name=r.n;nut[r.n]??=o}
     if(r.tao){if(r.n&&!nut[r.n].isInstancedMesh&&/b$/.test(r.n))nut[r.n]=null}
     if(r.vl&&!laNguoi.test(r.n||'')&&!/^(meo|thuyen|day|dieu|xe|do$)/.test(r.n||'')&&r.vl&&bienDong(k,r,m,bien)&&r.lop!==1)tam.push([k.hinh[r.g],m,r.im,r.n]);(r.c||[]).forEach(c=>di(c,m))};
   k.goc.forEach(r=>di(r,new T.Matrix4()));
-  DUONG.length=0;let d;try{d=D[ten](n=>nut[n]||null,null)}catch(e){console.log(ten,'LOI',e.message);tongLoi++;continue}
+  DUONG.length=0;let d;try{d=D[ten](n=>{const o=nut[n]||null;if(o&&!o.parent)GOC.add(o);return o},null)}catch(e){console.log(ten,'LOI',e.message);tongLoi++;continue}
   const ms=Object.entries(nut).filter(([n,o])=>laNguoi.test(n)&&o?.isInstancedMesh);
   // chạy thử, ghi chỗ đứng
   const N=PH*60*10,vt=[];let nhay=0;const cuP=[];
-  for(let i=0;i<N;i++){try{d.chay(i*.1,.1,{position:new T.Vector3(0,5,30)},k.khung)}catch(e){if(!i)console.log(ten,'chay:',e.message.slice(0,80))}const P=[];for(const[n,o]of ms)for(let j=0;j<o.count;j++){const a=o.instanceMatrix.array,q=j*16;if(!a[q+15])continue;P.push([a[q+12],a[q+13],a[q+14],Math.hypot(a[q],a[q+1],a[q+2]),n+'#'+j])}
+  for(let i=0;i<N;i++){try{d.chay(i*.1,.1,{position:new T.Vector3(0,5,30)},k.khung)}catch(e){if(!i)console.log(ten,'chay:',(e.stack||"").split("\n").slice(0,3).join(" "))}const P=[];for(const[n,o]of ms)for(let j=0;j<o.count;j++){const a=o.instanceMatrix.array,q=j*16;if(!a[q+15])continue;P.push([a[q+12],a[q+13],a[q+14],Math.hypot(a[q],a[q+1],a[q+2]),n+'#'+j])}
     P.forEach((p,j)=>{const c=cuP[j];if(c&&i>1&&Math.hypot(p[0]-c[0],p[2]-c[2])>.32)nhay++;cuP[j]=p});vt.push(P)}
   // ô lưới chứa điểm trên bề mặt đồ vật ở gần nơi có người đi
   const can=new Map(),khoa=(x,z)=>Math.floor(x/O)*100003+Math.floor(z/O);for(const P of vt)for(const p of P)for(const a of[-O,0,O])for(const b of[-O,0,O]){const q=khoa(p[0]+a,p[2]+b);const c=can.get(q);if(!c)can.set(q,{y0:p[1],y1:p[1],d:[]});else{c.y0=Math.min(c.y0,p[1]);c.y1=Math.max(c.y1,p[1])}}

@@ -24,14 +24,22 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
+- **Truyện dài kỳ “Ghế số 41”**: 84 tập, mỗi toa từ chính học xong mở một tập viết bằng đúng 5 từ vừa học. Điền từ vào truyện, đọc lại, nghe đọc cả tập, chạm vào câu để xem bản dịch. Phộng với Mai cũng có trong truyện.
+- **Nhớ lâu hơn**: đầu mỗi toa hỏi lại ba từ cũ còn nhớ yếu. Trả lời sai thì thấy ngay từ đó trong câu ví dụ, từ quên nhiều lần có thêm cách dùng. Ôn xong được mời đọc lại tập truyện có từ vừa quên.
+- **Đầu rồng ở Cầu Rồng nặn lại theo ảnh thật**: mõm cuộn, bờm lửa, mắt trái tim, râu nhiều lớp, cổ ngắn và dựng.
+- **Hết chập chờn**: mặt nước, nền gạch và đường kẻ ở xa không còn nhấp nháy ở cả chín ga.
+- **Cảnh mềm hơn**: biển mây bồng bềnh dưới Cầu Vàng, sao băng ở Hội An và Sơn Trà, đom đóm trên đèo, bánh xe đạp lăn và chân đạp thật ở Huế, tán cây không còn lõi đen.
+
+<details>
+<summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.48.0**
+
 - **Cầu Rồng dựng lại sát ngoài đời**: năm ống thép ghép từng đoạn, khung móng ngựa, cáp treo từng cặp, vây lưng, và cái đầu ghép từ nhiều lớp tấm thép với mắt hình trái tim. Lửa phun ra đúng màu lửa.
 - **Quang cảnh quanh cầu**: mép cầu uốn sóng, vỉa hè gạch cam, lan can xanh, cột đèn treo cờ phướn, ô tô, xe buýt, xe tải và xe máy chạy theo làn bên phải, người đứng xem rồng dọc vỉa hè, Cầu Tình Yêu, tượng Cá Chép Hóa Rồng phun nước, thuyền câu neo bên sông.
 - **Phộng và Mai ngồi trên đầu rồng**, máy tính, iPad hay điện thoại đều thấy.
 - **Hết mảng tối trên mặt biển Vũng Tàu**: bóng soi dưới nước trước đây bị lệch, kéo loang màu vỏ tàu ra cả một vùng. Các ga khác có nước cũng được sửa theo. Tàu hàng ngoài khơi được nặn lại.
 - **Mây trôi đều và giữ nguyên độ nét** suốt lúc trôi.
-
-<details>
-<summary><b>Ba bản gần đây</b></summary>
 
 **Từ bản 1.47.0**
 
@@ -45,11 +53,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.
 - **Người tắm biển cử động thật**: bơi sải, nhún theo từng con sóng, té nước vào nhau, thả phao trôi, trẻ con chạy ở mép nước, có giọt nước bắn lên.
 - **Không nặng máy hơn**: cử động do card đồ họa tự tính, người ở xa dùng mẫu ít nét, đo ra tốc độ ngang bản trước.
-
-**Từ bản 1.45.0**
-
-- **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
-- **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
 
 </details>
 

@@ -40,7 +40,7 @@ export function cauVang(q){
   const da=new Khoi();for(const u of[.262,.665]){const p=tim(u),w=hu(u),t=V(-w.z,0,w.x);for(let i=0;i<13;i++){const a=(R()-.5)*15,b=13+R()*13,r=1.5+R()*2.3,x=p.x-w.x*b+t.x*a,z=p.z-w.z*b+t.z*a;da.them(tangDa(r,i+u*9,2),'#ffffff',M(x,cao(x,z)+r*.25,z,R(),R()*6,R()))}}sc.add(da.luoi(mo({},{c:'tay',n:'da'})));
   // rừng: tán tròn, thông, điểm vài cây hoa; không che lối nhìn dọc cầu
   const mc=[['#2f5a30','#9bb04e'],['#466f35','#c9b757'],['#28503c','#7da058']],xaCau=(x,z)=>abs(hypot(x-CX,z-CZ)-RR);
-  for(const xaXa of[0,1])mc.forEach((m,mi)=>{const o=new Khoi();mi==2?thong(o,0,0,0,9,{la:'#1f4a36',la2:'#8fa75c',R:ngau(5),n:xaXa?5:6,sl:xaXa?6:13,...(xaXa?{co:1.5}:{})}):cay(o,0,0,0,7,3.2,{la:m[0],la2:m[1],R:ngau(m[0].length+mi*9),n:xaXa?4:5,sl:xaXa?10:15,co:xaXa?1.35:1.05,xa:xaXa});const ds=[];
+  for(const xaXa of[0,1])mc.forEach((m,mi)=>{const o=new Khoi();mi==2?thong(o,0,0,0,9,{la:'#1f4a36',la2:'#8fa75c',R:ngau(5),n:xaXa?5:6,sl:xaXa?6:13,...(xaXa?{co:1.5}:{})}):cay(o,0,0,0,7,3.2,{la:m[0],la2:m[1],R:ngau(m[0].length+mi*9),n:xaXa?4:5,sl:xaXa?10:22,co:xaXa?1.35:1.02,xa:xaXa});const ds=[];
     for(let i=0,g=0;i<(xaXa?(q.nhe?150:330):(q.nhe?55:85))&&g<9000;g++){const x=-96+R()*270,z=-200+R()*290,d=xaCau(x,z),y=cao(x,z);if(y<-58||d<6||x-z*.2>112||hypot(x-20,z-24)<52==!!xaXa)continue;let s=.62+R()*.8;const trong=hypot(x-CX,z-CZ)<RR;if(d<(trong?30:16))s=min(s,((trong?mix(-2.6,3,smooth(12,30,d)):-1.6)-y)/7.6);if(s<.45||[.262,.665].some(u=>{const p=tim(u),w=hu(u);return hypot(x-p.x+w.x*14,z-p.z+w.z*14)<13})||hypot(x-dau[1].x,z-dau[1].z)<13||z>40)continue;ds.push(M(x,y-.8,z,0,R()*6,0,s));i++}rai(sc,o,ds)});
   // bụi hoa cúc tím, vàng ven sườn
   {const k=new Khoi(),l=layLa(k);for(let i=0;i<(q.nhe?260:620);i++){const u=.05+R()*.92,p=tim(u),w=hu(u),r=7+pow(R(),.7)*15,x=p.x-w.x*r,z=p.z-w.z*r,y=cao(x,z);if(y>-1)continue;const m=['#a874e8','#8a55cf','#ffd45c','#f3a0d0','#5f8a3c'][floor(R()*5)];l.tam(x,y+.45,z,0,1,0,mau(m).map(c=>c*(.8+R()*.4)),m=='#5f8a3c'?O.CO:O.HOA,1+R()*.9,R()*6,.04)}sc.add(k.luoi(mo(),{bong:false,la:{xuyen:.5}}))}
@@ -50,7 +50,7 @@ export function cauVang(q){
   // bóng chóp Làng Pháp Bà Nà thấp thoáng trên đỉnh núi xa phía sườn trong
   {const lp=new Khoi(),x=165,z=-195,y=28;lp.hop(x,y,z,26,14,14,'#d8c2b2');for(const[dx,dz,r,h]of[[-10,0,3.8,14],[0,-2,4.6,20],[11,2,3.4,13],[5,5,2.8,10]]){lp.tru(x+dx,y+5,z+dz,r,r*.92,h*.55,'#e2cfc0',10);lp.them(new T.ConeGeometry(r*1.18,h*.58,10),'#5a647a',M(x+dx,y+5+h*.55+h*.29,z+dz))}sc.add(lp.luoi(mo(),{bong:false}))}
   // biển mây dưới thung lũng, sương vắt ngang sườn, chim liệng, cánh hoa bay
-  for(const[y,o,s,p]of[[-46,.94,.010,0],[-38,.72,.015,40]])sc.add(dv('bienMay',{y,dam:o,co:s,lech:p,sang:'#fff6ea',toi:'#c9a2c4'}));
+  sc.add(dv('bienMay',{y:-41,dam:1,co:.0115,cao:24,sang:'#fff3e0',toi:'#cfa3c0'}));
   sc.add(dv('suong',[[-52,-20,-40,90,20,.5],[-70,-16,-110,150,26,.55],[10,-14,-130,110,20,.4],[-30,-26,20,70,18,.45]],{sang:'#fff0d8'}));
   sc.add(dv('chim',[[-34,20,-60,18,.2,1.1],[-32,21.5,-62,19,.2,1],[-35,22,-58,17,.2,1],[-60,30,-120,28,-.14,1.4],[-57,31,-118,30,-.14,1.3]],{mau:'#fffaf0'}));
   sc.add(dv('canhRoi',{n:q.nhe?40:90,tam:[8,4,4],rong:[44,14,44],mau:['#b07cf0','#e6b8ff','#ffd0ea','#ffe9b0'],co:.11,gio:[.9,-.22,.3]}));

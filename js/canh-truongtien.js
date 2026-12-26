@@ -24,7 +24,7 @@ export function truongTien(q){
     th.tru(s*(B+4.4),D+.9,z,.05,.04,2.4,'#3c3852',6);ds.them(new T.SphereGeometry(.2,9,7),'#ffe8b0',M(s*(B+4.4),D+3.4,z));qs.push([s*(B+4.4),D+3.4,z,2.8,'#ffd28a'])}
     be.hop(0,D-.9,z,13.6,.6,3.8,'#b8aac0');be.hop(0,.1,z,13,1.1,4.6,tru)}
   // người đi trên cầu: nữ sinh áo dài
-  dungDoan(sc,khachTT(),{bong:{k:.4}});const ng=nguoiCau();for(const[ten_,k]of[['xe',xeDap('#f8f3ff')]]){const nm=new T.InstancedMesh(k.hinh(),mo({side:HAI_MAT}),ng[ten_].length);nm.frustumCulled=false;sc.add(ten(nm,ten_))}
+  dungDoan(sc,khachTT(),{bong:{k:.4}});const ng=nguoiCau();for(const[ten_,k]of[['xe',xeDap('#f8f3ff')]]){const nm=new T.InstancedMesh(k.hinh(),mo({side:HAI_MAT},{xe:1}),ng[ten_].length);nm.frustumCulled=false;sc.add(ten(nm,ten_))}
   th.nuong(dl);be.nuong(dl);sc.add(th.luoi(bong({specular:'#fff',shininess:50,emissive:'#241a40'},{ld:1})),be.luoi(mo({},{c:'da',ld:1})),ds.luoi(sang({},{sang:1.6}),{bong:false}));
   // hai bờ
   const bo=new Khoi(),nha=new Khoi(),cs=new Khoi(),cy=new Khoi();

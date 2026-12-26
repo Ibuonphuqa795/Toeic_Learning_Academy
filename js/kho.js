@@ -28,7 +28,7 @@ export const daHoc=(b,i)=>(tu(b,i)?.b||0)>0;
 export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(o.b,sai?1:2);o.h=homNay()+CACH[o.b];if(sai)o.x=(o.x||0)+1;delete o.l;D.tu[k]=o;nhip();luu()}
 // lọc nhanh: đã biết thì vào hộp 3, hẹn rải từ 4 đến 10 ngày để không dồn về một ngày; chưa biết thì ghi l để lần lọc sau hỏi từ khác trước
 export function loc(b,i,biet){const k=b+'.'+i,o=D.tu[k]||{b:0};if(biet){o.b=Math.max(o.b,3);o.h=homNay()+CACH[3]+Math.floor(Math.random()*7);delete o.l}else o.l=1;D.tu[k]=o;nhip();luu()}
-export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung)o.b=Math.min(6,o.b+1);else{o.b=1;o.x=(o.x||0)+1}o.h=homNay()+CACH[o.b];D.tu[k]=o;nhip();luu()}
+export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung)o.b=Math.min(6,o.b+1);else{o.b=o.b>3?2:1;o.x=(o.x||0)+1}o.h=homNay()+(dung?CACH[o.b]:1);/* quên một từ từng nhớ lâu thì mai hỏi lại, nhớ ra thì được nghỉ dài hơn từ mới */D.tu[k]=o;nhip();luu()}
 // gặp từ lạ trong bài đọc, đưa thẳng vào lịch ôn từ ngày mai
 export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o.h=homNay()+1;delete o.l;D.tu[k]=o;nhip();luu()}
 export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b&&!o.l)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}

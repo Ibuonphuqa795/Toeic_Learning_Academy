@@ -2,6 +2,14 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.49.0
+
+- **Truyện dài kỳ “Ghế số 41”**: 84 tập, mỗi toa từ chính học xong mở một tập viết bằng đúng 5 từ vừa học. Điền từ vào truyện, đọc lại, nghe đọc cả tập, chạm vào câu để xem bản dịch. Phộng với Mai cũng có trong truyện.
+- **Nhớ lâu hơn**: đầu mỗi toa hỏi lại ba từ cũ còn nhớ yếu. Trả lời sai thì thấy ngay từ đó trong câu ví dụ, từ quên nhiều lần có thêm cách dùng. Ôn xong được mời đọc lại tập truyện có từ vừa quên.
+- **Đầu rồng ở Cầu Rồng nặn lại theo ảnh thật**: mõm cuộn, bờm lửa, mắt trái tim, râu nhiều lớp, cổ ngắn và dựng.
+- **Hết chập chờn**: mặt nước, nền gạch và đường kẻ ở xa không còn nhấp nháy ở cả chín ga.
+- **Cảnh mềm hơn**: biển mây bồng bềnh dưới Cầu Vàng, sao băng ở Hội An và Sơn Trà, đom đóm trên đèo, bánh xe đạp lăn và chân đạp thật ở Huế, tán cây không còn lõi đen.
+
 ## 1.48.0
 
 - **Cầu Rồng dựng lại sát ngoài đời**: năm ống thép ghép từng đoạn, khung móng ngựa, cáp treo từng cặp, vây lưng, và cái đầu ghép từ nhiều lớp tấm thép với mắt hình trái tim. Lửa phun ra đúng màu lửa.

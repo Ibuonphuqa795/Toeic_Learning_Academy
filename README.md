@@ -87,6 +87,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 - **Nhịp đọc**: đo thời gian từng bài Part 6, 7 rồi so với tốc độ cần có khi thi.
 - **Cụm đồng nghĩa**: 120 cặp cách nói mà Part 7 hay đổi qua lại.
 - **Từ đi chung**: 200 câu về cụm cố định như *make a decision* và các cặp dễ lẫn.
+- **Truyện dài kỳ “Ghế số 41”**: 84 tập, mỗi toa học xong mở một tập viết bằng đúng 5 từ vừa học, nghe đọc và xem bản dịch được.
 - **Dịch theo cụm**: cắt câu dài thành từng cụm, hiểu nghĩa từng cụm rồi ghép lại thành câu, 160 câu từ dễ tới khó.
 - **Ghép câu và họ từ**: xếp từ thành câu đúng, đổi từ loại cho khớp.
 - **Chạm tra từ**: chấm xong, chạm vào từ bất kỳ trong bài để xem nghĩa và cho vào lịch ôn.

@@ -22,7 +22,7 @@ import {nhipDoc} from './nhip-doc.js';
 import {luyenTai} from './luyen-tai.js';
 import {ngheY} from './nghe-y.js';
 import {ghepCau} from './ghep-cau.js';
-import {dichCum} from './cum.js';import {ngatCum} from './ngat-cum.js';
+import {dichCum} from './cum.js';import {truyen} from './chuyen.js';import {ngatCum} from './ngat-cum.js';
 import {giuBan} from './giu-ban.js';
 import {troChoi} from './tro-choi.js';
 import {meoNha,mocChuoi} from './meo-nha.js';
@@ -59,9 +59,9 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=86;const PB='1.48.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=85;const PB='1.49.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
-let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,CUM=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
+let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,CUM=null,TR=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
 const thuoc=b=>day(15).filter(i=>K.daHoc(b,i)).length,LOI=28,// 28 chủ đề đầu là từ chính, mỗi ga 4 chủ đề. Ga 1 là Hội An (chủ đề 25 đến 28, thêm sau nên giữ nguyên mã cũ để không mất tiến độ)
  ST=2,CU=[0,1,3,4,5,6,7,ST],// ga Sơn Trà thêm sau: chỉ có từ mở rộng, để từ chính của bảy ga cũ giữ nguyên chỗ
@@ -156,6 +156,7 @@ function duongChang(g){const ds=chinh(g).length?chinh(g):them(g).slice(0,4),ke=b
   return`<div class="chang" role="group" aria-label="Đường chặng ở ${GA[g].ten}">${ds.map((b,i)=>{const t=K.kho.d.bai[b]?.toa||0,x=t>=3,dang=b==ke&&!x;return`<a class="chang-o${x?' x':dang?' ke':t?' do':''}" href="#hoc-${b}" title="${e(TU[b-1].vi)}"><i>${x?ic('dungr'):i+1}</i><span>${e(TU[b-1].vi)}</span></a>`}).join('')}</div>${mr.length?`<p class="chang-phu">Từ mở rộng: đã sáng ${mrXong}/${mr.length} chủ đề</p>`:''}`}
 function veTu(){const h=K.denHan().length;bang('Từ vựng',`<div class="haio"><a class="o" href="#on"><b>${h}</b>từ cần ôn hôm nay</a><a class="o v" href="#so"><b>${tongThuoc()}/${TONG()}</b>từ đã thuộc, mở sổ từ</a></div>
   <a class="hang" href="#nhanh"><span>Chuyến tàu 2 phút<small>8 câu ngắn trộn từ vựng &amp; Part 5, Phộng với Mai cổ vũ từng câu</small></span>${ic('ga')}</a>
+  <a class="hang" href="#truyen"><span>Truyện dài kỳ: Ghế số 41<small>${TR.nhan()}</small></span>${ic('tu')}</a>
   <a class="hang" href="#nghe-tu"><span>Nghe từ rảnh tay<small>máy đọc từ, nghĩa và câu ví dụ nối tiếp, hợp lúc đi đường hay làm việc nhà</small></span>${ic('nghe')}</a>
   <a class="hang" href="#choi"><span>Trò chơi &amp; Tiệm của Phộng &amp; Mai<small>${TC.nhan()}</small></span>${ic('choi')}</a>
   <a class="hang" href="#loc-tu"><span>Lọc nhanh từ đã biết<small>mỗi từ vài giây, bài học sẽ bỏ qua từ em đã biết</small></span>${ic('dungr')}</a>
@@ -166,16 +167,19 @@ function veTu(){const h=K.denHan().length;bang('Từ vựng',`<div class="haio">
 const nghiaTach=s=>s.toLowerCase().split(/[,;()]/).map(x=>x.trim()).filter(Boolean),trung=(a,b)=>{const y=nghiaTach(b.vi);return a.en==b.en||nghiaTach(a.vi).some(p=>y.some(q=>p==q||(p.length>3&&q.includes(p))||(q.length>3&&p.includes(q))))};
 const nhieuTu=(x,n)=>{const ra=[],lay=ds=>{for(const y of tron(ds)){if(ra.length>=n)return;if(!trung(x,y)&&!ra.some(z=>trung(z,y)))ra.push(y)}};const cung=day(15).filter(i=>i!=x.i).map(i=>w(x.b,i)),p=x.pos.split(',')[0];lay(cung.filter(y=>y.pos.split(',')[0]==p));if(ra.length<n)lay(TU.flatMap(t=>t.w.map((_,i)=>w(t.id,i))).filter(y=>y.pos.split(',')[0]==p));if(ra.length<n)lay(cung);return ra};
 function hocBai(b){const t0=K.kho.d.bai[b]?.toa||0,t=t0>=3?0:t0;batToa(b,t)}
-function batToa(b,t){canh(gaCua(b));napTruoc('t'+b);const lai=t<(K.kho.d.bai[b]?.toa||0),du=day(5).map(k=>t*5+k),la=du.filter(i=>!LO.biet(b,i)),ids=lai||!la.length?du:la,// học lần đầu thì bỏ qua từ đã lọc là biết rồi
+// ba từ đã học, chưa tới hạn, còn nhớ yếu nhất: hỏi lại trước khi học từ mới, nhớ lại xen kẽ thì giữ được lâu hơn
+const khoiDong=()=>{const n=K.homNay(),L=Object.entries(K.kho.d.tu).filter(([,o])=>o.b>0&&o.b<6&&o.h>n);return L.length<10?[]:tron(tron(L).sort((a,b)=>a[1].b-b[1].b).slice(0,12)).slice(0,3).map(([k],j)=>{const[b,i]=k.split('.').map(Number);return{k:j%2?'nghe':'dien',b,i,khoi:1}}).filter(s=>TU[s.b-1]?.w[s.i])};
+function batToa(b,t){canh(gaCua(b));napTruoc('t'+b);TR.nap();const lai=t<(K.kho.d.bai[b]?.toa||0),du=day(5).map(k=>t*5+k),la=du.filter(i=>!LO.biet(b,i)),ids=lai||!la.length?du:la,// học lần đầu thì bỏ qua từ đã lọc là biết rồi
   noi=/adv|conj|prep/,kieu=tron(['go','dien','chep','go','dien']);
-  V={loai:'hoc',b,t,lai,sai:new Set(),lien:0,n:0,kq:null,ds:ids.map(i=>[b,i]),hang:[...ids.map(i=>({k:'doan',b,i})),...(ids.length>1?[{k:'ghep'}]:[]),...tron(ids).map((i,j)=>({k:noi.test(w(b,i).pos)&&kieu[j]=='go'?'dien':kieu[j],b,i}))]};veBuoc()}
-function onTap(){const ds=K.denHan().slice(0,20);if(!ds.length){const b=baiKe();bang('Ôn hôm nay',`<h2>Hôm nay chưa có từ nào đến hạn</h2><p>Từ vừa học sẽ quay lại sau 1, 2, 4, 8, 16 rồi 32 ngày. Nhớ được thì khoảng nghỉ dài gấp đôi, quên thì về lại 1 ngày.</p><div class="nutnhom">${b?`<a class="nut" href="#hoc-${b}">Học ${e(TU[b-1].vi)}</a>`:''}<a class="nut p" href="#so">Mở sổ từ</a></div>`,{lui:'ga'});return}
+  V={loai:'hoc',b,t,lai,sai:new Set(),lien:0,n:0,kq:null,ds:ids.map(i=>[b,i]),hang:[...(lai?[]:khoiDong()),...ids.map(i=>({k:'doan',b,i})),...(ids.length>1?[{k:'ghep'}]:[]),...tron(ids).map((i,j)=>({k:noi.test(w(b,i).pos)&&kieu[j]=='go'?'dien':kieu[j],b,i}))]};veBuoc()}
+function onTap(){TR.nap();const ds=K.denHan().slice(0,20);if(!ds.length){const b=baiKe();bang('Ôn hôm nay',`<h2>Hôm nay chưa có từ nào đến hạn</h2><p>Từ vừa học sẽ quay lại sau 1, 2, 4, 8, 16 rồi 32 ngày. Nhớ được thì khoảng nghỉ dài gấp đôi, quên thì về lại 1 ngày.</p><div class="nutnhom">${b?`<a class="nut" href="#hoc-${b}">Học ${e(TU[b-1].vi)}</a>`:''}<a class="nut p" href="#so">Mở sổ từ</a></div>`,{lui:'ga'});return}
   canh(gaCua(ds[0][0]));V={loai:'on',sai:new Set(),lien:0,n:0,kq:null,ds,hang:tron(ds).map(([b,i])=>{const o=K.tu(b,i),c=o.b<=1?['nghe','dien']:/adv|conj|prep/.test(w(b,i).pos)?['dien','chep']:['go','chep','dien'];return{k:c[Math.floor(Math.random()*c.length)],b,i}})};veBuoc()}
 const DAUH={doan:'Đoán nghĩa trước khi xem',ghep:'Ghép từ với nghĩa',dien:'Điền từ vào câu',go:'Nhìn nghĩa, gõ từ tiếng Anh',chep:'Nghe và gõ lại từ',nghe:'Nghe và chọn nghĩa'};
 function khungBuoc(than,chan=''){const P=V,pc=Math.round(P.n/P.hang.length*100),td=P.loai=='on'?`Ôn hôm nay<small>${P.ds.length} từ</small>`:`${e(TU[P.b-1].vi)}<small>Toa ${P.t+1} trên 3</small>`;
   bang(td,than,{lam:1,lui:P.loai=='on'?'ga':'tu',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan})}
 const luaChon=(ds,o={})=>`<div class="lc ${o.lop||''}">${ds.map((x,i)=>`<button data-a="chon" data-i="${i}"><span class="k">${i+1}</span><span>${x}</span></button>`).join('')}</div>`;
-function veBuoc(){dung();const P=V;if(P.n>=P.hang.length)return hetToa();const s=P.hang[P.n];P.kq=null;
+function veBuoc(){dung();const P=V;if(P.n>=P.hang.length){if(P.loai=='hoc'&&!P.tr&&TR.co(P.b,P.t)){P.tr=1;P.hang.push({k:'tr'})}else return hetToa()}const s=P.hang[P.n];P.kq=null;
+  if(s.k=='tr'){TR.bat(P.b,P.t,loi=>chan('d',loi?'Điền xong cả tập':'Điền đúng cả 5 từ','Năm từ vừa học đều nằm trong tập này. Đọc lại một lần cho nhớ.','Xong toa'));khungBuoc(TR.ve());$('.than').focus({preventScroll:true});TR.cuon();return}
   if(s.k=='ghep'){P.g={tr:tron(P.ds),ph:tron(P.ds),a:null,b:null,xong:new Set()};khungBuoc(`<h2>${DAUH.ghep}</h2><p class="mo">Chạm một từ, rồi chạm nghĩa của nó.</p><div class="ghep" style="margin-top:14px"><div>${P.g.tr.map(([b,i])=>`<button class="e" lang="en" data-a="ghep" data-v="a" data-i="${i}">${e(w(b,i).en)}</button>`).join('')}</div><div>${P.g.ph.map(([b,i])=>`<button data-a="ghep" data-v="b" data-i="${i}">${e(w(b,i).vi)}</button>`).join('')}</div></div>`);return}
   const x=w(s.b,s.i);let h='';
   if(s.k=='doan'||s.k=='nghe'){if(!s.o)s.o=tron([x,...nhieuTu(x,3)]);
@@ -185,7 +189,7 @@ function veBuoc(){dung();const P=V;if(P.n>=P.hang.length)return hetToa();const s
   if(s.k=='dien'){if(!s.o)s.o=tron([x,...nhieuTu(x,3)]);h=`<h2>${DAUH.dien}</h2><p class="cau" lang="en">${khuyet(x.cau,x.en)}</p><p class="mo">${e(x.dich)}</p><div style="height:16px"></div>`+luaChon(s.o.map(y=>`<span lang="en">${e(y.en)}</span>`),{lop:'hai'})}
   if(s.k=='go')h=`<h2>${DAUH.go}</h2><p class="nghia">${e(x.vi)} <span class="loai">(${loaiVi(x.pos)})</span></p><p class="goiy" aria-label="Bắt đầu bằng chữ ${x.en[0]}, ${x.en.length} ký tự">${e(x.en.split('').map((c,i)=>i==0||/[ -]/.test(c)?c:'_').join(''))}</p>`+onhap();
   if(s.k=='chep')h=`<h2>${DAUH.chep}</h2><button class="loa to" data-a="doc" data-b="${x.b}" data-i="${x.i}" data-k="${giong()}">${ic('loa')}Nghe lại</button><div class="nutnhom">${loa(x.b,x.i,giong()?0:1,giong()?'Giọng Mỹ':'Giọng Anh')}${loa(x.b,x.i,2,'Đọc chậm')}</div>`+onhap();
-  khungBuoc(h);if(s.k!='go'&&s.k!='dien')doc(x.b,x.i,giong(),$('.loa'));const n=$('#nhap');n?n.focus({preventScroll:true}):$('.than').focus({preventScroll:true})}
+  if(s.khoi)h=`<p class="luat"><b>Khởi động:</b> còn nhớ từ này không?</p>`+h;khungBuoc(h);if(s.k!='go'&&s.k!='dien')doc(x.b,x.i,giong(),$('.loa'));const n=$('#nhap');n?n.focus({preventScroll:true}):$('.than').focus({preventScroll:true})}
 const onhap=()=>`<form data-f="go"><label class="an" for="nhap">Gõ từ tiếng Anh</label><input class="nhap" id="nhap" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ từ tiếng Anh"><div class="nutnhom"><button class="nut">Kiểm tra</button><button type="button" class="nut p" data-a="chuabiet">Không nhớ</button></div></form>`;
 // gõ entree cho entrée, best seller cho best-seller vẫn là đúng
 const chuan=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’`]/g,"'").replace(/[\s-]+/g,' ').trim();
@@ -194,11 +198,13 @@ function traLoi(dungS,o={}){const P=V,s=P.hang[P.n],x=w(s.b,s.i);if(P.kq!=null)r
   if(s.k=='doan'){const D=$('.than');D.innerHTML=`<div class="tudau"><div><p class="tu${x.en.length>13?' dai':''}" lang="en">${e(x.en)}</p><p class="loai">${loaiVi(x.pos)}</p></div>${nutSao(x.b,x.i)}</div><p class="nghia">${e(x.vi)}</p>${chiTiet(x)}`;D.scrollTop=0;
     chan(o.bo?'':dungS?'d':'s',o.bo?'':dungS?'Đoán đúng':'Chưa đúng, không sao',`Nghe giọng chậm rồi <b>đọc to theo 3 lần</b>.`+(o.chon?` Bạn vừa chọn “${e(o.chon.vi)}”, đó là nghĩa của <b>${e(o.chon.en)}</b>.`:''),'Đã đọc to, tiếp tục','tiep',o.bo?'':MN.coVu(dungS,P.lien));if(dungS)tieng.dung();doc(x.b,x.i,giong(),$('.am3 .loa:nth-child('+(giong()+1)+')'));return}
   if(!dungS){P.sai.add(x.b+'.'+x.i);P.hang.push({k:s.k,b:s.b,i:s.i,lai:1})}
-  if(P.loai=='on'&&!s.lai)K.on(x.b,x.i,dungS);
+  if(P.loai=='on'&&!s.lai)K.on(x.b,x.i,dungS);if(s.khoi&&!dungS){K.mai(x.b,x.i);K.luu()}
   $$('.lc button').forEach((n,i)=>{n.disabled=true;if(s.o[i].en==x.en)n.classList.add('d');else if(o.i==i)n.classList.add('s')});const ip=$('#nhap');if(ip){ip.disabled=true;$$('form .nut').forEach(n=>n.hidden=true)}
   let g=`<b lang="en">${e(x.en)}</b> <span class="ipa">/${e(giong()?x.uk:x.us)}/</span>: ${e(x.vi)}.`;
   if(s.k=='dien'){const ds=s.o.filter(y=>y.en!=x.en);g+=`<br>Loại ${ds.map(y=>`<b lang="en">${e(y.en)}</b> (${e(y.vi)})`).join(', ')}: không khớp nghĩa câu.`}
   else if(o.go!=null&&!dungS)g+=o.go?`<br>Bạn gõ “${e(o.go)}”${lech(o.go,chuan(x.en))==1?', chỉ lệch một chữ.':'.'}`:'';
+  // trả lời sai thì cho thấy từ nằm trong câu, từ quên nhiều lần thì thêm cách đọc và cách dùng
+  if(!dungS){if(s.k!='dien')g+=`<div class="vd">${loaT(x.b,x.i,3,'Nghe câu ví dụ')}<p lang="en">${dam(x.cau,x.en)}<small lang="vi">${e(x.dich)}</small></p></div>`;if((K.tu(x.b,x.i)?.x||0)>2||s.k=='dien')g+=`<p class="cdung"><b>Cách dùng:</b> ${e(x.ghi)}</p>`}
   if(!dungS)g+=` Từ này sẽ hỏi lại ở cuối ${P.loai=='on'?'lượt ôn':'toa'}.`;
   dungS?tieng.dung():tieng.sai();chan(dungS?'d':'s',dungS?'Đúng':'Chưa đúng',g,'Tiếp tục','tiep',MN.coVu(dungS,P.lien));if(s.k!='nghe')setTimeout(()=>{if(V==P&&P.kq!=null)doc(x.b,x.i,giong())},420)}
 function chan(l,td,g,nut,a='tiep',meo_=''){ $('.chan')?.remove();const d=document.createElement('div');d.className='chan '+l;d.innerHTML=`${meo_}${td?`<b class="kq">${ic(l=='d'?'dungr':'sair')}${td}</b>`:''}<div class="gt">${g}</div><button class="nut" data-a="${a}">${nut}</button>`;$('.bang').append(d);$('.nut',d).focus({preventScroll:true})}
@@ -208,9 +214,11 @@ function ghepCham(n){const P=V,G=P.g,i=+n.dataset.i,v=n.dataset.v;if(n.classList
 function hetToa(){const P=V;dung();if(P.loai=='hoc'){P.ds.forEach(([b,i])=>K.hoc(b,i,P.sai.has(b+'.'+i)));const o=K.kho.d.bai[P.b]||{toa:0};o.toa=Math.max(o.toa,P.t+1);K.kho.d.bai[P.b]=o;K.viec('toa');K.luu();LO.tienToa(P.b)}
   const g=P.loai=='hoc'?gaCua(P.b):xem;sk?.den(thuocGa(sk.dang<0?g:sk.dang));sk?.vui();tieng.xong();const sai=P.ds.filter(([b,i])=>P.sai.has(b+'.'+i)),dg=P.ds.length-sai.length,diemThuong=P.loai=='on'?10:dg==P.ds.length?15:10;K.thuong(diemThuong);
   const ds=`<ul class="dstu">${P.ds.map(([b,i])=>{const x=w(b,i),s=P.sai.has(b+'.'+i);return`<li>${loaT(b,i,giong(),'Nghe '+x.en)}<div><b lang="en">${e(x.en)}</b> <span class="ipa">/${e(giong()?x.uk:x.us)}/</span><br>${e(x.vi)}</div><small>${s?'gặp lại ngày mai':'gặp lại sau '+(K.tu(b,i).h-K.homNay())+' ngày'}</small></li>`}).join('')}</ul>`;
+  // truyện: ôn xong thì mời đọc lại tập có từ vừa quên, học xong thì hé tên tập sau
+  const quen=P.loai=='on'&&sai.map(([b,i])=>[w(b,i),TR.cua(b,i)]).find(x=>x[1]),hen=P.loai=='hoc'?TR.hen(P.b,P.t):'';
   const thuongDong=`<p class="diemthuong">+${diemThuong} điểm thưởng cho Phộng và Mai · <a href="#choi">Đổi cá khô &amp; đồ mặc</a></p>`;
-  if(P.loai=='on'){const con=K.denHan().length;bang('Ôn xong',`${MN.mung()}<h2>Nhớ đúng ngay ${dg} trên ${P.ds.length} từ</h2><p>Từ nhớ được sẽ quay lại sau khoảng nghỉ dài gấp đôi. Từ quên quay lại ngày mai.</p>${thuongDong}${ds}`,{lui:'ga',chan:`<div class="chan hai">${con?'<button class="nut" data-a="onnua">Ôn tiếp</button>':''}<a class="nut ${con?'p':''}" href="#ga">Về ga</a></div>`});V=null;return}
-  const N=P.ds.length,sau=P.lai?P.t+1:K.kho.d.bai[P.b]?.toa||0,het=sau>2,ke=het?baiKe():P.b;bang(e(TU[P.b-1].vi),`${MN.mung()}<h2>${het?'Đã xong cả chủ đề, ':''}${het?'thêm':'Thêm'} ${N} hoa đăng ở ${GA[g].ten}</h2><p>${dg==N?`Đúng cả ${N} từ ngay lần đầu.`:`Đúng ngay ${dg} từ. ${sai.length} từ còn lại sẽ quay lại sớm hơn.`} Ga này đã sáng ${thuocGa(g)} trên ${chuDe(g).length*15} hoa đăng.</p>${thuongDong}${ds}`,{lui:'tu',chan:`<div class="chan hai">${ke?`<button class="nut" data-a="toa" data-b="${ke}" data-t="${het?K.kho.d.bai[ke]?.toa||0:sau}">${het?'Học '+e(TU[ke-1].vi):'Lên toa '+(sau+1)}</button>`:''}<a class="nut p" href="#ga">Ngắm cảnh</a></div>`});xem=g;V=null}
+  if(P.loai=='on'){const con=K.denHan().length;bang('Ôn xong',`${MN.mung()}<h2>Nhớ đúng ngay ${dg} trên ${P.ds.length} từ</h2><p>Từ nhớ được sẽ quay lại sau khoảng nghỉ dài gấp đôi. Từ quên quay lại ngày mai.</p>${thuongDong}${quen?`<a class="hang" href="${quen[1].h}"><span>Gặp lại <b lang="en">${e(quen[0].en)}</b> trong truyện<small>Ghế số 41, tập ${quen[1].k}: ${e(quen[1].ten)}</small></span>${ic('phat')}</a>`:''}${ds}`,{lui:'ga',chan:`<div class="chan hai">${con?'<button class="nut" data-a="onnua">Ôn tiếp</button>':''}<a class="nut ${con?'p':''}" href="#ga">Về ga</a></div>`});V=null;return}
+  const N=P.ds.length,sau=P.lai?P.t+1:K.kho.d.bai[P.b]?.toa||0,het=sau>2,ke=het?baiKe():P.b;bang(e(TU[P.b-1].vi),`${MN.mung()}<h2>${het?'Đã xong cả chủ đề, ':''}${het?'thêm':'Thêm'} ${N} hoa đăng ở ${GA[g].ten}</h2><p>${dg==N?`Đúng cả ${N} từ ngay lần đầu.`:`Đúng ngay ${dg} từ. ${sai.length} từ còn lại sẽ quay lại sớm hơn.`} Ga này đã sáng ${thuocGa(g)} trên ${chuDe(g).length*15} hoa đăng.</p>${thuongDong}${hen?`<p class="trhen">Truyện “Ghế số 41”, tập sau: <b>${e(hen)}</b>. Học toa tiếp theo để mở.</p>`:''}${ds}`,{lui:'tu',chan:`<div class="chan hai">${ke?`<button class="nut" data-a="toa" data-b="${ke}" data-t="${het?K.kho.d.bai[ke]?.toa||0:sau}">${het?'Học '+e(TU[ke-1].vi):'Lên toa '+(sau+1)}</button>`:''}<a class="nut p" href="#ga">Ngắm cảnh</a></div>`});xem=g;V=null}
 
 /* ---------- sổ từ ---------- */
 let loc={k:'hoc',s:''};
@@ -428,16 +436,17 @@ function veHanh(){const t=tongThuoc(),ch=K.chuoi(),hp=[['Mới học',1,1],['Đa
 
 /* ---------- điều hướng ---------- */
 const di=h=>{if(location.hash=='#'+h)duong();else location.hash=h};
-function duong(){const r=(location.hash.slice(1)||'ga'),P=V;clearTimeout(tuSang);PT.roi();DD.roi();NT.roi();LO.roi();TA.roi();NY.roi();TC.roi();if(P?.loai=='thi'&&!r.startsWith('thi-dang')){clearInterval(gio);thiNghe=false}imAu();imChep();V=null;let x;const hn=innerWidth>900?'hom-nay':'ga',goc=/^(hoc-|on$|nghe-tu|loc-tu)/.test(r)?'tu':/^(hom-nay|cau-sai|cho-yeu|hanh-trinh|tu-sai$)/.test(r)?hn:r=='choi'?innerWidth>900?'':'ga':r=='chep'||r=='bay'||r=='luyen-tai'||r=='nghe-y'?'nghe':/^p[1-4]-/.test(r)?'nghe':/^p[5-7]/.test(r)?'doc':/^(phong|thi|de-|dd-|lam-d|xem-de|luyen-de|tu-sai-de)/.test(r)?'thi':r=='cam-nang'||r=='dong-nghia'||r=='ho-tu'||r=='di-chung'||r=='ghep-cau'?'doc':r=='loai-cau'?LC.trang()||hn:r;nav(goc);$('#choinut').toggleAttribute('aria-current',r=='choi');dongCai();amCanh.cam(r=='phong-thi'&&K.kho.d.drive?.pha=='nghe');
+function duong(){const r=(location.hash.slice(1)||'ga'),P=V;clearTimeout(tuSang);PT.roi();DD.roi();NT.roi();LO.roi();TA.roi();NY.roi();TC.roi();TR.roi();if(P?.loai=='thi'&&!r.startsWith('thi-dang')){clearInterval(gio);thiNghe=false}imAu();imChep();V=null;let x;const hn=innerWidth>900?'hom-nay':'ga',goc=/^(hoc-|on$|nghe-tu|loc-tu|truyen)/.test(r)?'tu':/^(hom-nay|cau-sai|cho-yeu|hanh-trinh|tu-sai$)/.test(r)?hn:r=='choi'?innerWidth>900?'':'ga':r=='chep'||r=='bay'||r=='luyen-tai'||r=='nghe-y'?'nghe':/^p[1-4]-/.test(r)?'nghe':/^p[5-7]/.test(r)?'doc':/^(phong|thi|de-|dd-|lam-d|xem-de|luyen-de|tu-sai-de)/.test(r)?'thi':r=='cam-nang'||r=='dong-nghia'||r=='ho-tu'||r=='di-chung'||r=='ghep-cau'?'doc':r=='loai-cau'?LC.trang()||hn:r;nav(goc);$('#choinut').toggleAttribute('aria-current',r=='choi');dongCai();amCanh.cam(r=='phong-thi'&&K.kho.d.drive?.pha=='nghe');
   if(x=r.match(/^hoc-(\d+)$/)){const b=+x[1];if(b>=1&&b<=TU.length){xem=gaCua(b);return hocBai(b)}}
   if(x=r.match(/^p([1-467])-(\d+)$/)){canhPhan(+x[1]);if(sk&&sk.dang<0)canh(xem);return moBai(+x[1],x[2]-1)}
+  if(x=r.match(/^truyen-(\d+)-([0-2])$/)){canh(gaCua(+x[1]));return TR.doc(+x[1],+x[2])}
   if(r=='cam-nang'){if(innerWidth>900)canh(6);return veCamNang()}
   if(r=='de-drive'||(x=r.match(/^(?:lam-)?dd-(\d+-\d+)$/))){if(innerWidth>900)canh(7);else if(sk&&sk.dang<0)canh(xem);return x?DD.veDe(x[1]):DD.veKho()}
   if(x=r.match(/^tu-sai(?:-de-(\d+))?$/)){if(!x[1]||DB[x[1]]){if(sk&&sk.dang<0)canh(xem);return TS.ve(x[1]?+x[1]:0)}}
   if(x=r.match(/^(lam-|xem-|luyen-)?de-(\d+)$/)){const n=+x[2];if(DB[n]){if(innerWidth>900)canh(7);else if(sk&&sk.dang<0)canh(xem);return x[1]=='xem-'?PT.xemDe(n):PT.veDe(n)}}
   if(x=r.match(/^ga-([1-9])$/)){xem=+x[1]-1;nav('ga');canh(xem);return veGa()}
   {const g={nghe:4,chep:4,bay:4,'nghe-y':4,doc:5,'dong-nghia':5,'ho-tu':5,'di-chung':5,'ghep-cau':5,'dich-cum':5,'cau-sai':5,'cho-yeu':5,'loai-cau':5,thi:7,'phong-thi':7,so:6,'nghe-tu':6,'loc-tu':6,'hanh-trinh':6,thu:0}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
-  ({'hom-nay':veHomNay,'cau-sai':veSai,'cho-yeu':()=>LY.ve(),'loai-cau':()=>LC.ve(),bay:()=>P2.veBay(),chep:moChep,'dong-nghia':()=>LT.mo(),'ho-tu':()=>HT.ve(),'di-chung':()=>DC.ve(),'luyen-tai':()=>TA.ve(),'nghe-y':()=>NY.ve(),'ghep-cau':()=>GC.ve(),'dich-cum':()=>CUM.ve(),'nghe-tu':()=>NT.mo(),'loc-tu':()=>LO.ve(),tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh,choi:()=>TC.ve(),nhanh:()=>TC.nhanh(),thu:()=>veThu()}[r]||(()=>{nav('ga');canh(xem);veGa()}))();if(r=='cai-dat')moCai()}
+  ({'hom-nay':veHomNay,'cau-sai':veSai,'cho-yeu':()=>LY.ve(),'loai-cau':()=>LC.ve(),bay:()=>P2.veBay(),chep:moChep,'dong-nghia':()=>LT.mo(),'ho-tu':()=>HT.ve(),'di-chung':()=>DC.ve(),'luyen-tai':()=>TA.ve(),'nghe-y':()=>NY.ve(),'ghep-cau':()=>GC.ve(),'dich-cum':()=>CUM.ve(),'nghe-tu':()=>NT.mo(),truyen:()=>TR.trang(),'loc-tu':()=>LO.ve(),tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh,choi:()=>TC.ve(),nhanh:()=>TC.nhanh(),thu:()=>veThu()}[r]||(()=>{nav('ga');canh(xem);veGa()}))();if(r=='cai-dat')moCai()}
 const HD={ngat:n=>{ngat=!ngat;try{localStorage['chuyentau.ngat']=ngat?'1':'0'}catch(x){}document.documentElement.classList.toggle('ngat-cum',ngat);n.setAttribute('aria-pressed',ngat);n.textContent=(ngat?'Ẩn':'Hiện')+' chỗ ngắt cụm'},
   meo:n=>MN.cham(n),ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},mothu:moThu,cai:()=>{$('#cai').hidden?moCai():dongCai()},comoi:()=>CM.xem(),capbc:()=>CM.capNhat(),caidong:()=>{dongCai();$('#amnut').focus({preventScroll:true})},
   batam:()=>{const c=K.kho.d.cd;c.am=c.am===0?1:0;K.luu();amCanh.dat({bat:c.am});veCai()},nhac:n=>{const c=K.kho.d.cd;c.nh=+n.dataset.i;if(c.nh==1)c.am=1;K.luu();amCanh.dat({nhac:c.nh,bat:c.am});veCai()},doibai:()=>amCanh.sau().then(veCai),hinh:n=>{K.kho.d.cd.hinh=+n.dataset.i;K.luu();try{sessionStorage.setItem('mocai','#caihinh')}catch(x){}location.reload()},taihet:taiHet,
@@ -475,6 +484,7 @@ ND=nhipDoc({K});
 TA=luyenTai({$,e,ic,K,bang,bao,tieng,dung,noi,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,TA.HD);
 NY=ngheY({$,e,ic,K,bang,bao,tron,tieng,dung,noi,phat,docCham,khoMo,TU:()=>TU,coThu:id=>!!MOC[id]&&!GIA.has(id),gach:h=>LT.gach(h),dongTra:()=>LT.dong(),V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,NY.HD);
 CUM=dichCum({$,e,ic,K,bang,bao,tron,tieng,dung,noi,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,CUM.HD);
+TR=truyen({$,$$,e,ic,K,bang,bao,tron,tieng,dung,noi,chuDe:b=>TU[b-1].vi,ga:b=>GA[gaCua(b)].ten});Object.assign(HD,TR.HD);
 GC=ghepCau({$,e,ic,K,bang,bao,tieng,dung,noi,V:()=>V,dat:v=>{V=v},TU:()=>TU,cauP5:()=>kho7(5).filter(x=>!x.de),vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,GC.HD);
 TC=troChoi({$,$$,e,ic,K,MN,bang,bao,tron,day,w,loaT,giong,tieng,dung,phat,trung,nhieuTu,dam,khuyet,khoMo,TU:()=>TU,cauP5:()=>kho7(5).filter(mo),sapHoc:()=>{const b=baiKe();return b?[b,...day(6).map(k=>b+k+1).filter(x=>x<=TU.length)]:[]},V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,TC.HD);
 GB=giuBan({$,e,ic,K,bao,tongThuoc,yen:()=>DBO.yen()});Object.assign(HD,GB.HD);

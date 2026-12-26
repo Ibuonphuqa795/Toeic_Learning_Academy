@@ -7,7 +7,7 @@ import {thuyen as thuyenCau} from './canh-vungtau.js';
 
 /* ---------- Cầu Rồng: dài 666 m, năm nhịp 64+128+200+128+72 m, năm ống thép uốn thành thân rồng, đầu ở bờ đông hướng ra biển. 1 đơn vị = 2 m.
    Góc nhìn: bến thuyền bờ đông, phía nam cầu, ngó lên hướng bắc: phố Bạch Đằng bên trái, cầu Sông Hàn, cầu Thuận Phước và Sơn Trà phía sau ---------- */
-const C0=[170,18.5,58],RD=8,TRU=[-148,-116,-52,48,112,148],BEN=loi([166,1.12,23.6],[152,1.12,24.8],[139,1.12,28.6],[125,1.12,35.8]).rong(-.9,1.3),khachBen=()=>xepDoan(31,9,BEN,{co:.5});
+const C0=[164,16.6,53],RD=8,TRU=[-148,-116,-52,48,112,148],BEN=loi([166,1.12,23.6],[152,1.12,24.8],[139,1.12,28.6],[125,1.12,35.8]).rong(-.9,1.3),khachBen=()=>xepDoan(31,9,BEN,{co:.5});
 export function cauRong(q){
   const sc=new T.Scene(),R=ngau(7),D=RD;
   const mt={sun:V(-.62,.05,-.78).normalize(),fa:srgb('#4d4f9c'),fb:srgb('#ff9560'),fd:.00062,fh:.03,fy:0,sac:{no:.44,nguong:.8,toi:[.004,.002,.04],am:[1.05,1,.96],bh:1.2,tp:1.08,vi:.36}};
@@ -59,7 +59,7 @@ export function cauRong(q){
      ds[floor(R()*6)].push(M(x,H1,z,0,gan?atan2(rg.dau.x-x,-z)+(R()-.5)*.7:R()*6.28,0,.5+R()*.05))}
    mx.forEach((m,i)=>lop1(rai(sc,nguoiNho(...m,i%2),ds[i],{bong:false}).children[0]))}
   be.nuong(dl);
-  sc.add(be.luoi(mo({},{c:'da',ld:1})),rg.van.luoi(bong({side:HAI_MAT,emissive:'#3a1800',specular:'#ffdf9a',shininess:46},{ld:1})),van2.luoi(sang({side:HAI_MAT},{sang:1.05}),{bong:false}),lop1(rg.toi.luoi(mo(),{bong:false})),lop1(rg.cap.luoi(sang({},{sang:.8}),{bong:false,nhan:false})),rg.sang.luoi(sang({},{sang:1.7}),{bong:false,nhan:false}),den.luoi(sang({},{sang:1.5}),{bong:false,nhan:false}));
+  sc.add(be.luoi(mo({},{c:'da',ld:1})),rg.van.luoi(bong({side:HAI_MAT,emissive:'#3a1800',specular:'#ffdf9a',shininess:46},{ld:1})),rg.vd.luoi(mo({side:HAI_MAT,emissive:'#331500'},{ld:1})),van2.luoi(sang({side:HAI_MAT},{sang:1.05}),{bong:false}),lop1(rg.toi.luoi(mo(),{bong:false})),lop1(rg.cap.luoi(sang({},{sang:.8}),{bong:false,nhan:false})),rg.sang.luoi(sang({},{sang:1.7}),{bong:false,nhan:false}),den.luoi(sang({},{sang:1.5}),{bong:false,nhan:false}));
   // xe chạy trên cầu: ô tô, taxi, xe buýt, xe tải, xe máy; đi bên phải, mỗi làn một tốc độ nên không xe nào đâm xe nào
   {const xe=doanXe();mauXe().forEach((k,i)=>{const n=xe.filter(e=>e.k==i).length,m=new T.InstancedMesh(k.hinh(),sang({},{sang:1.05}),n);m.frustumCulled=false;sc.add(ten(lop1(m),'xe'+i))});sc.add(ten(quang(xe.flatMap(e=>e.k>4?[[0,0,0,1.5,'#fff0c0'],[0,0,0,1,'#ff3a2a']]:[[0,0,0,2.8,'#fff0c0'],[0,0,0,1.8,'#ff3a2a']]),{k:.6}),'xeq'))}
   // phố bờ tây và bờ đông: nhà, cửa sổ sáng đèn, biển hiệu
@@ -132,7 +132,7 @@ export function cauRong(q){
   // thuyền câu neo phía bắc cầu
   {const g=thuyenCau().hinh();[[128,-40,.5,.8],[137,-47,.35,.75],[120,-52,.7,.85],[150,-58,.2,.8],[108,-66,.9,.8]].forEach(([x,z,r,k],i)=>{const m=new T.Mesh(g,mo({side:HAI_MAT,emissive:'#1c1420'}));m.position.set(x,0,z);m.rotation.y=r;m.scale.setScalar(k);m.castShadow=false;sc.add(ten(m,'cau'+i))});sc.add(quang([[128,3,-40,3,'#ffd08a'],[137,3,-47,3,'#ffd08a'],[120,3,-52,3,'#ffb45a'],[150,3,-58,3,'#ffe0a0'],[108,3,-66,3,'#ffb45a']],{k:.4}))}
   const ben_=Array.from({length:15},(_,i)=>BEN.di(i/14*BEN.dai,0)),vt=[],L=ngau(3);let g=0;while(vt.length<60&&g++<6000){const b=-.62+L()*1.2,d=34+pow(L(),1.2)*82,x=C0[0]-cos(b+.64)*d,z=C0[2]-sin(b+.64)*d;if(z<15&&z>-15||hypot(x-92,z-43)<11||ben_.some(p=>hypot(p[0]-x,p[2]-z)<4)||hypot(x-146,z-21.5)<6||vt.some(p=>hypot(p.x-x,p.z-z)<2.6))continue;vt.push(V(x,.05,z))}vt.sort((a,b)=>b.z-a.z);sc.add(hoaDang(vt,.85));
-  return{sc,mt,khung:{cam:{o:C0,n:[104,10.2,-12],f:41},doc:{o:[168,18,54],n:[122,24.5,-6],f:57},ga:[-.09,-.03],gd:.02,lech:.12,thap:2.6}}
+  return{sc,mt,khung:{cam:{o:C0,n:[101,12.2,-11],f:38},doc:{o:[160,15,46],n:[114,23,-6],f:55},ga:[-.09,-.03],gd:.02,lech:.12,thap:2.6}}
 }
 // kiểu xe: 0 ô tô trắng, 1 ô tô đỏ, 2 taxi xanh lá, 3 xe buýt, 4 xe tải, 5-6 xe máy
 const lop1=o=>{o.userData.lop=1;return o};// nhỏ quá, khỏi soi bóng dưới nước cho nhẹ máy
