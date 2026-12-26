@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Ứng dụng Mac và Windows tự cập nhật trọn vẹn**: bấm *Cập nhật ngay*, ứng dụng tải bộ cài mới, thoát rồi tự mở lại. Bản mới không mở lên được thì nó tự quay về bản cũ.
+- **Bộ cài cũ hơn 1.38.0 cần cài tay một lần cuối** để có phần tự cập nhật này.
+
+**Từ bản 1.37.0**
+
 - **Có bản mới là ứng dụng báo ngay**: bảng thông báo hiện ra, cho biết có gì mới. Đang làm bài thì đợi xong bài mới hiện. Xem lại trong **Cài đặt**, nút **Có gì mới**.
 - **Hỏi bản mới thường xuyên hơn**: mỗi khi quay lại ứng dụng và nửa giờ một lần, trước đây sáu giờ một lần.
 

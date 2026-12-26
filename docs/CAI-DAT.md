@@ -81,7 +81,7 @@ Ba đề 200 câu và audio đã nằm trong đó. Đề tự nạp từ Drive c
 - **Mac, Windows, từ bản 1.3.1**: có mạng thì ứng dụng tự tải câu hỏi, nhạc, cảnh và giao diện mới, chỉ tải phần đã đổi, rồi dùng từ lần mở sau. Đang học hay đang thi không bị đổi giữa chừng. Bản mới mà không mở được thì ứng dụng tự quay về bản trong bộ cài.
 - **Mac, Windows, bản 1.3.0 trở về trước**: tải tệp mới ở [trang phát hành](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest) và cài đè lên một lần. Tiến độ được giữ nguyên.
 
-Thỉnh thoảng phần vỏ ứng dụng cần thay, khi đó ứng dụng báo **Có bộ cài mới** và bạn cài đè lên như trên.
+Thỉnh thoảng chính ứng dụng cần thay. Từ bản 1.38.0, bấm **Cập nhật ngay** là nó tự tải, thoát rồi mở lại ở bản mới; bản mới không mở lên được thì nó tự quay về bản cũ. Bộ cài cũ hơn 1.38.0 báo **Có bộ cài mới**, bạn cài đè lên như trên một lần cuối.
 
 ## Gỡ ứng dụng
 

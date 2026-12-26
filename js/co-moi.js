@@ -1,33 +1,42 @@
-// Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi; bộ cài máy tính quá cũ thì nhắc tải lại.
+// Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.38.0',['Ứng dụng Mac và Windows tự cập nhật trọn vẹn: bấm Cập nhật ngay, ứng dụng tải bản mới, thoát rồi tự mở lại.']],
 ['1.37.0',['Có bản mới là ứng dụng báo ngay, kèm danh sách có gì mới. Xem lại lúc nào cũng được trong Cài đặt.']],
 ['1.36.0',['Đăng nhập Google ngay từ ứng dụng Mac và Windows, trình duyệt mở ra rồi quay lại là vào luôn.','Mỗi tài khoản một sổ học riêng, hai người dùng chung máy không lẫn nhau.']],
 ['1.35.0',['Nút Đăng nhập ở đầu trang.','Mục Cài đặt riêng, mở bằng nút bánh răng.']],
 ['1.34.0',['Đăng nhập Google để điện thoại, iPad và máy tính tự đồng bộ tiến độ.']],
 ['1.33.0',['Lá thư đầu tiên, và ứng dụng máy tính tự vào bản mới.']]];
-const O='chuyentau.ban',O2='chuyentau.bocai',TAI='https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest';
+const O='chuyentau.ban',O2='chuyentau.bocai',O3='chuyentau.bocai.sau',O4='chuyentau.bocai.xong',TAI='https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest';
 const so=v=>String(v).split('.').reduce((a,x)=>a*1000+(+x||0),0),lay=k=>{try{return localStorage.getItem(k)}catch(x){return null}},ghi=(k,v)=>{try{localStorage.setItem(k,v)}catch(x){}};
 // ảnh ga lần trước có sẵn từ trước khi trang chạy nghĩa là máy này từng mở ứng dụng; người mới tinh thì không báo gì
 const TUNG=!!lay('chuyentau.anh');
 // chờ lúc rảnh (không giữa bài, không mở Cài đặt) mới hiện; mỗi lúc chỉ một bảng, bảng tới sau xếp hàng
-export function coMoi({$,PB,APP,ranh}){const hang=[];let nhip=0;
+export function coMoi({$,PB,APP,ranh}){const hang=[];let nhip=0,bc=null,thoi=false;
 const xet=()=>{clearTimeout(nhip);if(!hang.length)return;if(!$('#moi')&&!document.hidden&&ranh())return hien(hang.shift());nhip=setTimeout(xet,1500)};
 const xep=f=>{hang.push(f);xet()};
-function hien({t,than,nut,phu,lam}){const d=document.createElement('dialog');d.id='moi';d.setAttribute('aria-labelledby','moit');d.innerHTML=`<h2 id="moit">${t}</h2><div class="moithan">${than}</div><div class="nutnhom">${nut?`<button class="nut" id="moilam">${nut}</button>`:''}<button class="nut${nut?' p':''}" id="moidong">${phu||'Đã hiểu'}</button></div>`;
-  const dong=()=>{if(d.close&&d.open)d.close();d.remove();xet()};d.addEventListener('cancel',e=>{e.preventDefault();dong()});d.addEventListener('click',e=>{if(e.target==d)dong()});document.body.append(d);d.showModal?d.showModal():d.setAttribute('open','');
-  $('#moidong').onclick=dong;if(nut)$('#moilam').onclick=()=>{dong();lam()}}
+function hien({t,than,nut,phu,lam,boQua,khoa}){$('#moi')?.remove();const d=document.createElement('dialog');d.id='moi';d.setAttribute('aria-labelledby','moit');d.innerHTML=`<h2 id="moit">${t}</h2><div class="moithan">${than}</div><div class="nutnhom">${nut?`<button class="nut" id="moilam">${nut}</button>`:''}<button class="nut${nut?' p':''}" id="moidong">${phu||'Đã hiểu'}</button></div>`;
+  const dong=()=>{if(d.close&&d.open)d.close();d.remove();xet()},bo=()=>{dong();boQua?.()};d.addEventListener('cancel',e=>{e.preventDefault();if(!khoa)bo()});d.addEventListener('click',e=>{if(e.target==d&&!khoa)bo()});document.body.append(d);d.showModal?d.showModal():d.setAttribute('open','');
+  $('#moidong').onclick=bo;if(nut)$('#moilam').onclick=()=>{dong();lam()}}
 const ds=L=>L.map(([v,x],i)=>`${L.length>1?`<h3>${i?'Bản '+v:'Mới nhất, bản '+v}</h3>`:''}<ul>${x.map(y=>`<li>${y}</li>`).join('')}</ul>`).join('');
-const moTai=()=>open(TAI,'_blank','noopener'),CU='<p class="moicai"><b>Bộ cài trên máy này đã cũ.</b> Nội dung vẫn tự cập nhật, nhưng muốn đăng nhập và đồng bộ thì cần tải bộ cài mới và cài lại một lần. Tiến độ trên máy vẫn còn.</p>';
-// bộ cài trước 1.34.0 không cho trang gọi ra mạng nên không đồng bộ được
-const boCaiCu=async()=>{if(!APP)return false;try{const r=await fetch('data/ban.json');const c=r.headers.get('content-security-policy');return!!c&&!/googleapis/.test(c)}catch(x){return false}};
+const moTai=()=>open(TAI,'_blank','noopener'),CU=m=>`<p class="moicai"><b>Bộ cài trên máy này đã cũ.</b> ${m==2?'Muốn đăng nhập và đồng bộ thì cần tải bộ cài mới và cài lại':'Tải bộ cài mới và cài lại'} một lần cuối. Từ lần sau ứng dụng tự cập nhật, chỉ cần bấm một nút. Tiến độ trên máy vẫn còn.</p>`;
+// 2: bộ cài trước 1.34.0, không cho trang gọi ra mạng nên không đồng bộ được. 1: trước 1.38.0, chưa biết tự thay. 0: ổn
+const boCaiCu=async()=>{if(!APP)return 0;try{const r=await fetch('data/ban.json'),c=r.headers.get('content-security-policy'),v=r.headers.get('x-bo-cai');if(v){const x=lay(O4);if(x&&so(v)>=so(x)){ghi(O4,'');xep({t:'Ứng dụng đã cập nhật xong',than:`<p>Máy này đang dùng bộ cài ${v}. Tiến độ học vẫn còn nguyên.</p>`,phu:'Học thôi'})}return 0}return!c?0:/googleapis/.test(c)?1:2}catch(x){return 0}};
+// vỏ ứng dụng nói gì về bộ cài mới: k là co, tai, cai, loi, hong
+const capNhat=()=>{if(!bc?.tu)return moTai();thoi=false;hien({t:'Đang tải bản '+bc.ban,than:`<progress id="moitd" max="100" value="0" aria-label="Đã tải"></progress><p class="mo" id="moichu" role="status">Khoảng ${bc.mb} MB. Xong thì ứng dụng tự thoát rồi mở lại.</p>`,phu:'Thôi',khoa:true,boQua:()=>{thoi=true;location.assign('tau://app/bo-cai-thoi')}});location.assign('tau://app/bo-cai')};
+const tuVo=d=>{const td=$('#moitd');if(d.k=='co'){const moi=bc?.ban!=d.ban;bc=d;if(moi&&!td&&Date.now()-(+lay(O3)||0)>864e5)xep({t:'Có bản ứng dụng mới',than:d.tu?`<p>Bản ${d.ban} đã sẵn sàng. Bấm cập nhật là ứng dụng tự tải khoảng ${d.mb} MB, thoát rồi mở lại. Tiến độ học được giữ nguyên.</p>`:`<p>Bản ${d.ban} đã sẵn sàng, nhưng ứng dụng đang nằm ở chỗ không tự thay được. Tải bộ cài rồi kéo vào Applications, từ lần sau nó tự cập nhật.</p>`,nut:d.tu?'Cập nhật ngay':'Tải bộ cài mới',phu:'Để sau',lam:capNhat,boQua:()=>ghi(O3,Date.now())});return}
+  if(d.k=='tai'&&td){td.value=d.p;$('#moichu').textContent=`Đã tải ${d.p}% của ${bc.mb} MB.`}
+  if(d.k=='cai'&&td){ghi(O4,bc.ban);td.removeAttribute('value');$('#moit').textContent='Đang cài';$('#moichu').textContent='Ứng dụng sắp thoát rồi tự mở lại. Đừng tắt máy.';$('#moidong').hidden=true}
+  if(d.k=='loi'&&!thoi||d.k=='hong'){ghi(O4,'');hien({t:'Chưa cập nhật được',than:`<p>${d.k=='hong'?(d.vi=='quyen'?'macOS chưa cho ứng dụng tự thay bộ cài.':'Bản mới không mở lên được nên ứng dụng đã quay về bản cũ.')+' Hãy tải bộ cài và cài tay lần này.':d.vi=='mang'?'Mạng bị ngắt giữa chừng.':'Tải hoặc kiểm tra bộ cài bị lỗi.'} Bản đang dùng và tiến độ học vẫn còn nguyên.</p>`,nut:d.k=='loi'?'Thử lại':'Tải bộ cài mới',phu:'Để sau',lam:d.k=='loi'?capNhat:moTai})}};
+if(APP)addEventListener('bo-cai',e=>tuVo(e.detail));
 return{
   async batDau(){const cu=lay(O),caiCu=await boCaiCu();ghi(O,PB);
     if(cu!=PB&&(cu||TUNG)&&!(cu&&so(cu)>so(PB))){const L=cu?MOI.filter(([v])=>so(v)>so(cu)).slice(0,3):MOI.slice(0,1);if(caiCu)ghi(O2,Date.now());
-      return xep({t:'Đã cập nhật bản '+PB,than:ds(L.length?L:MOI.slice(0,1))+(caiCu?CU:'<p class="mo">Tiến độ học vẫn còn nguyên.</p>'),...(caiCu?{nut:'Tải bộ cài mới',phu:'Để sau',lam:moTai}:{phu:'Học thôi'})})}
-    if(caiCu&&Date.now()-(+lay(O2)||0)>2592e5){ghi(O2,Date.now());xep({t:'Có bộ cài mới',than:CU,nut:'Tải bộ cài mới',phu:'Để sau',lam:moTai})}},
+      return xep({t:'Đã cập nhật bản '+PB,than:ds(L.length?L:MOI.slice(0,1))+(caiCu?CU(caiCu):'<p class="mo">Tiến độ học vẫn còn nguyên.</p>'),...(caiCu?{nut:'Tải bộ cài mới',phu:'Để sau',lam:moTai}:{phu:'Học thôi'})})}
+    if(caiCu&&Date.now()-(+lay(O2)||0)>2592e5){ghi(O2,Date.now());xep({t:'Có bộ cài mới',than:CU(caiCu),nut:'Tải bộ cài mới',phu:'Để sau',lam:moTai})}},
   // k: 'moi' vỏ cũ, phải mở lại ứng dụng; 'vo' cần bộ cài mới; còn lại thì đổi ngay được
   toi(k,doi){if(k=='vo')return xep({t:'Có bộ cài mới',than:'<p>Bản mới cần bộ cài mới. Tải về rồi cài lại một lần, tiến độ trên máy vẫn còn.</p>',nut:'Tải bộ cài mới',phu:'Để sau',lam:moTai});
     if(k=='moi')return xep({t:'Đã tải xong bản mới',than:`<p>Thoát ứng dụng${/Mac/.test(navigator.platform)?' (Cmd + Q)':''} rồi mở lại là dùng bản mới.</p>`});
     xep({t:'Có bản mới',than:'<p>Bản mới đã tải xong. Cập nhật mất vài giây, tiến độ học được giữ nguyên.</p>',nut:'Cập nhật ngay',phu:'Để sau',lam:doi})},
+  capNhat,boCaiMoi:()=>bc&&bc.ban,
   xem:()=>hien({t:'Có gì mới',than:ds(MOI),phu:'Đóng'})}}

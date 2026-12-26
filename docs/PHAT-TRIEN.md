@@ -126,6 +126,8 @@ Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được tr�
 - Sửa câu hỏi, nhạc, giao diện: chạy `node tools/tep.mjs` rồi đẩy lên `main`. Máy đã cài tự nhận, không cần bản phát hành mới.
 - Nội dung cần vỏ mới (ví dụ dùng tính năng mới trong `main.cjs`): tăng `VO` ở cả `tools/ban.mjs` và `may-tinh/cap-nhat.cjs`. Máy cũ sẽ giữ bản đang có và báo cần tải bộ cài.
 
+**Ứng dụng tự thay bộ cài** (`may-tinh/bo-cai.cjs`, từ 1.38.0). Sửa `main.cjs`, `cap-nhat.cjs`, `bo-cai.cjs` hay đổi bản Electron thì nâng `version` và đặt `boCai` bằng đúng số đó trong `may-tinh/package.json`; quên thì `tools/tep.mjs` báo lỗi. Số này vào `data/ban.json` (`may`), máy có vỏ cũ hơn sẽ hỏi trang GitHub và mời cập nhật khi bộ cài đã đóng gói xong. Chỉ đổi nội dung thì giữ nguyên `boCai`, máy đã cài khỏi phải tải lại 190 MB. Thử bằng `may-tinh/thu-bo-cai.mjs`, GitHub chạy trên cả ba loại máy trước khi phát hành.
+
 Để ra bộ cài mới, đổi `version` trong `may-tinh/package.json` và viết lại `may-tinh/PHAT-HANH.md`, rồi đẩy lên `main`. Nếu giữ nguyên `version`, các tệp của bản đó được thay bằng tệp mới.
 
 Trang web do GitHub Pages phục vụ từ nhánh `main`.

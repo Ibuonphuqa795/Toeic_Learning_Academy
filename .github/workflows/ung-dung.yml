@@ -53,6 +53,12 @@ jobs:
         if: runner.os == 'macOS'
         shell: bash
         run: A=$(ls -d /tmp/*.app) && node may-tinh/thu-cap-nhat.mjs "$(ls "$A"/Contents/MacOS/* | head -1)"
+      - name: Thử tự thay bộ cài trên macOS
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          A=$(ls -d /tmp/*.app) && cp -R "$A" /Applications/ && B="/Applications/$(basename "$A")"
+          node may-tinh/thu-bo-cai.mjs "$(ls "$B"/Contents/MacOS/* | head -1)" "may-tinh/ra/${{ matrix.tep }}"
       - name: Cài và mở thử trên Windows
         if: runner.os == 'Windows'
         shell: pwsh
@@ -73,6 +79,10 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: node may-tinh\thu-cap-nhat.mjs (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter ChuyenTauCuaQuynh.exe | Select-Object -First 1).FullName
+      - name: Thử tự thay bộ cài trên Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: node may-tinh\thu-bo-cai.mjs (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter ChuyenTauCuaQuynh.exe | Select-Object -First 1).FullName "may-tinh\ra\${{ matrix.tep }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'thu-${{ matrix.ten }}', path: thu, if-no-files-found: ignore }

@@ -10,6 +10,8 @@ const CSP="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src '
 const KIEM=co('kiem'),NGUON=KIEM&&/^http:\/\/127\.0\.0\.1:\d+\/$/.test(co('nguon')||'')?co('nguon'):'https://ibuonphuqa795.github.io/Toeic_Learning_Academy/';
 app.setPath('userData',KIEM||path.join(app.getPath('appData'),'ChuyenTauCuaQuynh'));
 const CN=require('./cap-nhat.cjs')({goc:GOC,kho:path.join(app.getPath('userData'),'noi-dung'),tai:async u=>{const r=await net.fetch(NGUON+u,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(120000)});if(r.status!==200)throw Error(r.status+' '+u);return Buffer.from(await r.arrayBuffer())}});
+// thử: --banvo= giả làm vỏ cũ hơn, để thay bằng bộ cài thật do máy thử phát ra
+const BANVO=KIEM&&co('banvo')||app.getVersion(),BC=require('./bo-cai.cjs')({ban:BANVO,lay:(u,o)=>net.fetch(u,o),nguon:KIEM?NGUON+'phat-hanh.json':'https://api.github.com/repos/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest',kho:path.join(app.getPath('userData'),'bo-cai'),exe:process.execPath,them:KIEM?['--kiem='+KIEM,'--nguon='+NGUON]:[]});
 protocol.registerSchemesAsPrivileged([{scheme:'tau',privileges:{standard:true,secure:true,supportFetchAPI:true,stream:true,codeCache:true}}]);
 app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');
 app.commandLine.appendSwitch('ignore-gpu-blocklist');
@@ -30,7 +32,7 @@ function mo(){
   cua.on('closed',()=>{cua=null});
   cua.on('page-title-updated',e=>e.preventDefault());
   cua.webContents.setWindowOpenHandler(({url})=>{ngoai(url);return{action:'deny'}});
-  cua.webContents.on('will-navigate',(e,u)=>{if(u==='tau://app/doi-ban'){e.preventDefault();daNhac=false;moTrang(cua);return}if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
+  cua.webContents.on('will-navigate',(e,u)=>{if(u==='tau://app/doi-ban'){e.preventDefault();daNhac=false;moTrang(cua);return}if(u==='tau://app/bo-cai'||u==='tau://app/bo-cai-thoi'){e.preventDefault();u.endsWith('thoi')?BC.thoi():capBoCai();return}if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
   if(CHUP){cua.loadURL('tau://app/index.html?kiem=1'+(process.argv.includes('--ve')?'&ve=1':''));return thu(cua)}
   moTrang(cua);
 }
@@ -41,11 +43,17 @@ async function moTrang(c){
   // từng lượt một: máy chậm có thể mất vài giây mới trả lời; máy ngủ thì mỗi lượt chỉ tính tối đa 6 giây
   const ngu=ms=>new Promise(x=>setTimeout(x,ms)),len=()=>Promise.race([c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false),ngu(5000)]);let giay=0,lui=false;
   for(;;){const t=Date.now();await ngu(1000);if(c.isDestroyed())return;const roi=await len();if(c.isDestroyed())return;giay+=Math.min(6,(Date.now()-t)/1000);
-    if(roi===true){CN.on();if(KIEM)kiem(c,lui);return}
+    if(roi===true){CN.on();if(KIEM)kiem(c,lui);else guiBC();return}
     if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();await nap()}
     else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));return app.exit(3)}}}
-async function xemMoi(){luc=Date.now();const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k==='moi'?'moi-ngay':k}'}))`).catch(()=>{})}return k}
+// báo cho trang về bộ cài mới: có bản mới, đang tải bao nhiêu, đang cài, hỏng
+let hongBC=null;const noi=d=>{if(cua&&!cua.isDestroyed())cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('bo-cai',{detail:${JSON.stringify(d)}}))`).catch(()=>{})};
+const guiBC=()=>{const b=BC.co();if(hongBC){noi({k:'hong',vi:hongBC});hongBC=null}else if(b)noi({k:'co',ban:b.ban,mb:b.mb,tu:b.tu})};
+async function capBoCai(){const xong=await BC.lam(p=>noi(typeof p==='number'?{k:'tai',p}:p==='cai'?{k:'cai'}:{k:'loi',vi:p.loi}));if(xong){await session.defaultSession.flushStorageData();app.quit();setTimeout(()=>app.exit(0),8000)}return xong}
+async function xemMoi(){luc=Date.now();const k=await CN.xem(),b0=BC.co()?.ban,b=await BC.xem(CN.may());if(b&&b.ban!==b0)guiBC();if((k==='moi'||k==='vo'&&!b)&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k==='moi'?'moi-ngay':k}'}))`).catch(()=>{})}return k}
 async function kiem(c,lui){const k=await CN.xem();
+  // --bocai: thử thay cả ứng dụng, xem thu-bo-cai.mjs
+  if(process.argv.includes('--bocai')){const b=await BC.xem(CN.may()),x=b&&await BC.lam(p=>{if(typeof p==='object')console.log('BOCAI '+JSON.stringify(p))});console.log('BOCAI '+JSON.stringify({co:b?.ban||null,tu:!!b?.tu,xong:!!x}));return x?app.quit():app.exit(0)}
   // --doi: thử nút Dùng ngay, đổi sang bản vừa tải mà không phải mở lại ứng dụng
   if(k==='moi'&&process.argv.includes('--doi')){const cu=CN.dang();c.webContents.executeJavaScript(`location.href='tau://app/doi-ban'`).catch(()=>{});for(let i=0;i<40&&CN.dang()===cu;i++)await new Promise(x=>setTimeout(x,250));return}
   console.log('CAPNHAT '+JSON.stringify({ket:k,lui,dang:CN.dang()||null,trang:await c.webContents.executeJavaScript(`document.documentElement.dataset.thu||''`)}));app.exit(0)}
@@ -82,12 +90,12 @@ const thucDon=()=>{const mac=process.platform==='darwin';Menu.setApplicationMenu
   {label:'Đi tới',submenu:[['Ga tàu','ga'],['Hôm nay','hom-nay'],['Từ vựng','tu'],['Nghe','nghe'],['Đọc','doc'],['Thi thử','thi'],['Sổ từ','so']].map(([label,h],i)=>({label,accelerator:'CmdOrCtrl+'+(i+1),click:()=>cua?.webContents.executeJavaScript(`document.querySelector('#nav a[href="#${h}"]')?.click()`).catch(()=>{})}))},
   {label:'Cửa sổ',submenu:[{role:'minimize',label:'Thu xuống'},{role:'close',label:'Đóng'}]}]))};
 
-app.whenReady().then(()=>{
+app.whenReady().then(()=>{hongBC=BC.len();
   // trả tệp trong gói cho trang; hiểu cả yêu cầu từng đoạn để tua được bài nghe
   const lay=(url,doan)=>{const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
     if(u.host!=='app'||!f.startsWith(GOC+path.sep))return{ma:403,b:Buffer.from('')};
     let b;try{b=fs.readFileSync(CN.duong(p.slice(1)))}catch(e){return{ma:404,b:Buffer.from('')}}
-    const h={'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-security-policy':CSP,'cache-control':'no-cache','accept-ranges':'bytes'},m=/bytes=(\d*)-(\d*)/.exec(doan||''),n=b.length;let ma=200;
+    const h={'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-security-policy':CSP,'cache-control':'no-cache','accept-ranges':'bytes','x-bo-cai':BANVO},m=/bytes=(\d*)-(\d*)/.exec(doan||''),n=b.length;let ma=200;
     if(m&&(m[1]||m[2])){const a=m[1]?+m[1]:Math.max(0,n-+m[2]),z=Math.min(n-1,m[1]&&m[2]?+m[2]:n-1);if(a>z)return{ma:416,b:Buffer.from(''),h:{'content-range':'bytes */'+n}};b=b.subarray(a,z+1);ma=206;h['content-range']=`bytes ${a}-${z}/${n}`}
     h['content-length']=String(b.length);return{ma,b,h}};
   const vet=(u,k)=>{if(CHUP)VET.push([Math.round(performance.now()),k.ma,k.b.length,u.slice(10)].join(' '));return k},doanCua=h=>{for(const k in h||{})if(k.toLowerCase()==='range')return h[k]};
