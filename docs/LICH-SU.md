@@ -2,6 +2,12 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.46.0
+
+- **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.
+- **Người tắm biển cử động thật**: bơi sải, nhún theo từng con sóng, té nước vào nhau, thả phao trôi, trẻ con chạy ở mép nước, có giọt nước bắn lên.
+- **Không nặng máy hơn**: cử động do card đồ họa tự tính, người ở xa dùng mẫu ít nét, đo ra tốc độ ngang bản trước.
+
 ## 1.45.0
 
 - **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.

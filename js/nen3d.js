@@ -178,7 +178,7 @@ export function thuyenGo(o={}){const k=new Khoi(),s=new Khoi(),L=o.dai||7.2,n=18
 /* ---------- đóng gói để chuyển giữa hai luồng ---------- */
 export function goi(sc){const hinh=[],id=new Map(),ch=[];
   const cat=(a,n)=>{ch.push(a.buffer);return a};
-  const g=h=>{if(id.has(h))return id.get(h);if(!h.boundingSphere)h.computeBoundingSphere();const at={};for(const[k,a]of Object.entries(h.attributes))at[k]=[cat(a.array),a.itemSize,a.normalized];const b=h.boundingSphere;hinh.push({at,ix:h.index&&cat(h.index.array),cau:[b.center.x,b.center.y,b.center.z,b.radius]});id.set(h,hinh.length-1);return hinh.length-1};
+  const g=h=>{if(id.has(h))return id.get(h);if(!h.boundingSphere)h.computeBoundingSphere();const at={};for(const[k,a]of Object.entries(h.attributes))at[k]=[cat(a.array),a.itemSize,a.normalized,a.isInstancedBufferAttribute?1:0];const b=h.boundingSphere;hinh.push({at,ix:h.index&&cat(h.index.array),cau:[b.center.x,b.center.y,b.center.z,b.radius]});id.set(h,hinh.length-1);return hinh.length-1};
   const n=o=>{const r={n:o.name,p:o.position.toArray(),q:o.rotation.toArray().slice(0,3),s:o.scale.toArray(),h:o.visible};if(o.renderOrder)r.ro=o.renderOrder;if(o.userData.lop!=null)r.lop=o.userData.lop;
     if(o.userData.tao)r.tao=o.userData.tao;else if(o.isMesh){r.g=g(o.geometry);r.vl=o.material.dac;r.b=o.castShadow;r.nh=o.receiveShadow;r.fc=o.frustumCulled;if(o.isInstancedMesh)r.im=cat(o.instanceMatrix.array)}
     if(o.children.length)r.c=o.children.map(n);return r};

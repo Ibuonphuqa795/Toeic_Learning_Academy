@@ -24,11 +24,17 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
-- **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
+- **Bãi Sau có người phơi nắng**: nằm ghế và trải khăn ngay cạnh những cây dù, người đọc sách, người quạt nón, người gối đầu ngủ.
+- **Người tắm biển cử động thật**: bơi sải, nhún theo từng con sóng, té nước vào nhau, thả phao trôi, trẻ con chạy ở mép nước, có giọt nước bắn lên.
+- **Không nặng máy hơn**: cử động do card đồ họa tự tính, người ở xa dùng mẫu ít nét, đo ra tốc độ ngang bản trước.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.45.0**
+
+- **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
+- **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
 
 **Từ bản 1.44.0**
 
@@ -40,12 +46,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
 - **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
 - **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
-
-**Từ bản 1.42.0**
-
-- **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
-- **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
-- **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
 
 </details>
 

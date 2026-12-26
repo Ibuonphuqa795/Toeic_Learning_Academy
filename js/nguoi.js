@@ -4,10 +4,10 @@ import {T,PI,sin,cos,abs,min,max,hypot,atan2,ngau,V,M,Ms,Khoi,mau,mo,dat,ten,aoD
 
 const DEM=new T.SphereGeometry(1,7,5);
 // Du khách: o.ao, o.quan (màu), o.vay: váy, o.dui: quần đùi, o.toc: màu tóc, o.dai: tóc dài, o.mu: 'rong' | 'luoi', o.balo, o.may: máy ảnh trước ngực
-export function duKhach(o){const k=new Khoi(),da=o.da||'#e3b08a',toc=o.toc||'#2a1a16',ao=v=>{const c=mau(o.ao),t=.88+.24*fbm(v.x*9+v.y*3,v.z*9,2);return c.map(q=>q*t)};
+export function duKhach(o){const k=new Khoi(),bp=k.bp=[],gan=n=>{while(bp.length<k.p.length/3)bp.push(n)},da=o.da||'#e3b08a',toc=o.toc||'#2a1a16',ao=v=>{const c=mau(o.ao),t=.88+.24*fbm(v.x*9+v.y*3,v.z*9,2);return c.map(q=>q*t)};
   const S=(o.vay?[[0,1.4],[.07,1.4],[.165,1.345],[.175,1.24],[.15,1.06],[.165,.95],[.21,.78],[.26,.55],[.275,.5]]:[[0,1.4],[.075,1.4],[.185,1.345],[.19,1.24],[.172,1.06],[.178,.9],[.17,.84]]).map(([r,y])=>new T.Vector2(r,y)).reverse();k.them(new T.LatheGeometry(S,14),ao,M(0,0,0,0,0,0,1,1,.68));
-  for(const s of[-1,1]){const x=s*.088;if(!o.vay)k.them(new T.CylinderGeometry(.092,o.dui?.098:.066,o.dui?.42:.82,8),o.quan||'#3d4a66',M(x,o.dui?.72:.49,0));if(o.vay||o.dui)k.them(new T.CylinderGeometry(.062,.044,.5,7),da,M(x,.32,0));k.hop(x,.04,.045,.09,.08,.25,o.giay||'#f1ece4');
-    k.thanh(V(s*.17,1.32,0),V(s*.215,1.07,.0),.052,ao,7,.046);k.thanh(V(s*.215,1.07,0),V(s*.21,.82,.07),.036,da,6,.03);k.them(new T.SphereGeometry(.036,6,5),da,M(s*.21,.8,.08))}
+  for(const s of[-1,1]){const x=s*.088;if(!o.vay)k.them(new T.CylinderGeometry(.092,o.dui?.098:.066,o.dui?.42:.82,8),o.quan||'#3d4a66',M(x,o.dui?.72:.49,0));gan(0);if(o.vay||o.dui)k.them(new T.CylinderGeometry(.062,.044,.5,7),da,M(x,.32,0));k.hop(x,.04,.045,.09,.08,.25,o.giay===0?da:o.giay||'#f1ece4');gan(s*2);
+    k.thanh(V(s*.17,1.32,0),V(s*.215,1.07,.0),.052,ao,7,.046);k.thanh(V(s*.215,1.07,0),V(s*.21,.82,.07),.036,da,6,.03);k.them(new T.SphereGeometry(.036,6,5),da,M(s*.21,.8,.08));gan(s)}
   k.them(new T.CylinderGeometry(.048,.058,.12,7),da,M(0,1.43,0));k.them(new T.SphereGeometry(.102,12,9),da,M(0,1.575,.012,0,0,0,.95,1.18,1.02));k.them(new T.SphereGeometry(.116,12,9),toc,M(0,1.606,-.024,0,0,0,1,1.06,1));for(const s of[-1,1]){k.them(DEM,'#2a1a1c',M(s*.036,1.592,.104,0,s*.32,0,.0145,.009,.007));k.them(DEM,toc,M(s*.037,1.616,.105,0,s*.3,s*-.12,.02,.004,.005))}k.them(DEM,'#c2564c',M(0,1.522,.106,0,0,0,.021,.0075,.007));k.them(DEM,da,M(0,1.56,.117,.2,0,0,.011,.019,.012));
   if(o.dai)k.them(new T.CapsuleGeometry(.075,.26,3,8),toc,M(0,1.42,-.095,.08,0,0,1.2,1,.5));
   if(o.mu=='rong'){k.them(new T.CylinderGeometry(.3,.31,.018,20),'#ecd9a6',M(0,1.665,-.01,-.08));k.them(new T.SphereGeometry(.125,12,6,0,6.3,0,PI/2),'#ecd9a6',M(0,1.665,-.01));k.them(new T.CylinderGeometry(.128,.128,.035,12),'#c8436a',M(0,1.69,-.01))}
@@ -15,6 +15,28 @@ export function duKhach(o){const k=new Khoi(),da=o.da||'#e3b08a',toc=o.toc||'#2a
   if(o.balo){k.them(new T.CapsuleGeometry(.12,.2,3,8),o.balo,M(0,1.17,-.19,0,0,0,1.05,1,.72));for(const s of[-1,1])k.thanh(V(s*.1,1.36,-.06),V(s*.11,1.1,.115),.014,o.balo,4)}
   if(o.may){k.hop(0,1.12,.155,.12,.08,.07,'#23222a');k.tru(0,1.12,.2,.03,.03,.001,'#0d0d12',8);for(const s of[-1,1])k.thanh(V(s*.09,1.37,.02),V(s*.05,1.15,.14),.007,'#23222a',3)}
   return k}
+
+// Người nằm phơi nắng. o.lung: độ dốc lưng ghế (0 là nằm phẳng), o.y: độ cao mặt nằm, o.sap: nằm sấp, o.co: co một chân, o.tay: 'dau' gối đầu | 'sach' đọc sách | 'quat' quạt nón | 'xuoi'
+// Đầu về phía −z, chân về phía +z như chiếc ghế. Trả về khối kèm phần thân để shader cho thở và đung đưa chân
+export function nguoiNam(o={}){const k=new Khoi(),bp=[],da=mau(o.da||'#e0ab84'),toc=o.toc||'#1f1512',gan=n=>{while(bp.length<k.p.length/3)bp.push(n)},g=o.lung||0,y=o.y??.06,d=V(0,sin(g),-cos(g)),nl=V(0,cos(g),sin(g)).multiplyScalar(o.sap?-1:1),H=V(0,y+.12,0),at=(u,x=0,h=0)=>H.clone().addScaledVector(d,u).addScaledVector(V(0,cos(g),sin(g)),h).add(V(x,0,0));
+  const kh=(g3,m,c,r,sx,sy,sz)=>k.them(g3,m,new T.Matrix4().compose(c,new T.Quaternion().setFromUnitVectors(V(0,1,0),r),V(sx,sy,sz)));
+  // mình: hông, bụng, ngực; đồ bơi tô theo khoảng cách dọc thân
+  const doc=v=>(v.y-H.y)*d.y+(v.z-H.z)*d.z,vai=mau(o.ao||'#e8463c'),quan=mau(o.quan||o.ao||'#2f63c4'),than=v=>{const u=doc(v);return o.kin?(u<.52?vai:da):o.ao&&u>.3&&u<.43?vai:u<.07?quan:da};
+  kh(new T.CapsuleGeometry(.125,.34,2,8),than,at(.26),d,1.3,1.02,.78);gan(5);kh(new T.SphereGeometry(.15,7,4),quan,at(.02),d,1.12,.95,.8);gan(0);
+  if(o.ao&&!o.sap)for(const s of[-1,1])k.them(new T.SphereGeometry(.062,5,3),vai,M(...at(.36,s*.072,.075).toArray()));gan(5);
+  // chân
+  for(const s of[-1,1]){const co=o.co&&s>0,g0=at(-.02,s*.085),goi=co?V(s*.1,y+.46,.36):V(s*.1,y+(o.sap?.1:.13),.44),ban=co?V(s*.1,y+.06,.6):o.gac?V(s*.03,y+.1+(s>0?.09:0),.86):V(s*.13,y+.07,.87);k.thanh(g0,goi,.078,v=>v.z<(o.dui?.26:.05)?quan:da,5,.058);k.thanh(goi,ban,.056,da,5,.036);k.them(new T.SphereGeometry(.058,5,3),da,M(...goi.toArray()));gan(0);k.them(new T.SphereGeometry(.05,5,3),da,M(ban.x,ban.y+(o.sap?-.02:.05),ban.z+.03,0,0,0,.8,o.sap?.6:1.5,o.sap?1.7:.75));gan(co?0:6)}
+  // đầu, tóc, kính, nón
+  k.thanh(at(.47),at(.6),.05,da,5);const D=at(.7,0,o.sap?.02:.03);kh(new T.SphereGeometry(.103,8,5),da,D,d,.95,1.15,1);kh(new T.SphereGeometry(.117,8,5),toc,D.clone().addScaledVector(V(0,cos(g),sin(g)),o.sap?.03:-.03).addScaledVector(d,.02),d,1,1.1,.95);
+  if(o.dai)for(const s of[-1,1])k.thanh(at(.76,s*.05,-.02),at(.5,s*.13,-.06),.05,toc,4,.03);
+  if(!o.sap&&o.kinh!==0)for(const s of[-1,1])k.them(new T.SphereGeometry(.031,5,3),'#17141c',M(...at(.715,s*.04,.118).toArray(),0,0,0,1.15,.8,.8));
+  if(o.mu){const c=at(.77,0,.02);kh(new T.CylinderGeometry(.27,.28,.016,10),'#ecd9a6',c,d,1,1,1);kh(new T.SphereGeometry(.125,8,3,0,6.3,0,PI/2),'#ecd9a6',c,d,1,1,1);kh(new T.CylinderGeometry(.128,.128,.03,8),o.no||'#c8436a',c.clone().addScaledVector(d,.02),d,1,1,1)}gan(0);
+  // tay
+  const tay=(a,b,c,p)=>{k.thanh(a,b,.044,da,4,.036);k.thanh(b,c,.036,da,4,.028);k.them(new T.SphereGeometry(.036,4,3),da,M(...c.toArray()));gan(p||0)};
+  for(const s of[-1,1]){const a=at(.44,s*.17);if(o.sap)tay(a,at(.62,s*.32,-.06),at(.8,s*.08,-.06));else if(o.tay=='dau')tay(a,at(.68,s*.33,.02),at(.8,s*.06,-.04));else if(o.tay=='sach')tay(a,at(.24,s*.24,.1),at(.42,s*.09,.33));else if(o.tay=='quat'&&s>0)tay(a,at(.3,.27,.13),at(.5,.12,.33),7);else tay(a,at(.18,s*.25,.0),s>0&&o.gac?at(.12,.02,.13):at(-.06,s*.24,.02))}
+  if(o.tay=='sach'){const c=at(.43,0,.36);for(const s of[-1,1]){const a=at(.33,s*.005,.4),b=at(.53,s*.005,.4),e=at(.53,s*.13,.35),f=at(.33,s*.13,.35);k.tam(a.toArray(),b.toArray(),e.toArray(),f.toArray(),s>0?'#d8463c':'#c43a34')}gan(0)}
+  if(o.tay=='quat'){kh(new T.ConeGeometry(.2,.12,10,1,true),'#efe0b2',at(.56,.1,.38),V(0,cos(g),sin(g)),1,1,1);gan(7)}
+  k.bp=bp;return k}
 
 // Lính triều Nguyễn trong lễ đổi gác: nón dấu chóp đỏ, áo nẹp vàng, thắt lưng xanh, xà cạp. o.co_: vác cờ đuôi nheo, không thì vác giáo
 export function linhTrieu(o={}){const k=new Khoi(),da='#d9a27a',A=mau(o.ao||'#c42f26'),N=mau('#f0bf3e'),ao=v=>{const t=.88+.24*fbm(v.x*9+v.y*3,v.z*9,2),c=v.y<.66||v.z>.08&&abs(v.x)<.05?N:A;return c.map(q=>q*t)};

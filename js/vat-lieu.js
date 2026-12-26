@@ -72,6 +72,40 @@ void meoD(inout vec3 p,inout vec3 n){float w=xg.x;mat3 mT=transpose(uMm);
     else{float s0=sin(uMb.z-t*2.1),g=uMb.y*t;vec3 a=vec3(0.,g*.35*cos(uMb.z*.6-t*1.5),g*s0);p=uMt+xM(p-uMt,a);n=xM(n,a);}}
   if(w>.003){vec3 a=uMa.xyz*w;p=uMg+uMm*xM(mT*(p-uMg),a);n=uMm*xM(mT*n,a);}}
 `;
+// Người ở bãi biển: mọi cử động tính trên card từ thời gian, không nạp lại số liệu nào mỗi khung hình.
+// ik = (kiểu, lệch pha 0..1, bán kính lượn, độ sâu), bp = phần thân: 0 mình, ±1 tay, ±2 chân, 5 ngực thở, 6 bàn chân, 7 tay quạt; với giọt nước thì bp là số thứ tự 0..1
+// kiểu: 1 bơi sải, 2 nhún theo sóng, 3 té nước, 4 thả phao, 5 trẻ con chạy ở mép nước, 6 đứng chơi, 7 nằm phơi nắng, 8 giọt nước
+const TAM=`attribute vec4 ik;attribute float bp;
+void xoay(inout vec2 v,float a){float c=cos(a),s=sin(a);v=vec2(c*v.x-s*v.y,s*v.x+c*v.y);}
+void tamBien(inout vec3 p,inout vec3 n){float k=ik.x,h=ik.y,q=h*6.2832,sd=sign(bp),b=abs(bp),dir=fract(h*7.3)<.5?-1.:1.,nh=.85+.3*fract(h*13.7);
+  float ph=fract(ik.w*1.05+uT*.26+h*.12),J=pow(max(0.,cos(ph*6.2832)),4.);// sóng tới: trùng nhịp sóng vỡ của mặt nước
+  if(k<.5)return;
+  if(k>7.5){// giọt nước bắn lên rồi rơi
+    float loai=k-8.,r1=fract(bp*37.7+h),r2=fract(bp*91.3+h*3.),t,a=r2*6.2832,co=1.;vec3 g,v;
+    if(loai<1.5){float A=uT*.75*nh/ik.z*dir+q;t=fract(uT*1.9*nh+r1);g=vec3(ik.z*.45*cos(A),0.,ik.z*sin(A))-normalize(vec3(-.45*sin(A),0.,cos(A)))*dir*.95;v=vec3(cos(a)*.5,1.+r1*.9,sin(a)*.5);t*=.42;co=1.-t*2.2;}
+    else if(loai<2.5){t=(ph-.17)*3.85-r1*.12;co=step(0.,t)*step(t,.75);g=vec3(0.,ik.w,0.);v=vec3(cos(a),0.,sin(a))*(.6+r1)+vec3(0.,1.4+r2*1.3,0.);}
+    else{float s=fract(uT*.8*nh+h);t=(s-.14)/.8/nh-r1*.1;co=step(0.,t)*step(t,.8);float g0=(r2-.5)*.9;g=vec3(g0*.4,ik.w+.1,.5);v=vec3(g0*1.6,1.7+r1*1.5,1.5+fract(bp*17.)*1.7);}
+    p=g+v*t-vec3(0.,4.9*t*t,0.)+p*max(co,0.);n=vec3(0.,1.,0.);return;}
+  if(k>6.5){// nằm: ngực phập phồng, bàn chân đung đưa, tay quạt nón
+    float th=sin(uT*1.25*nh+q);if(b>4.5&&b<5.5)p+=n*.011*(th*.5+.5);if(b>5.5&&b<6.5){float m=smoothstep(-.35,.5,sin(uT*.31+q*3.));p.x+=sin(uT*2.1+q)*.05*m;p.y+=sin(uT*2.1+q+1.)*.018*m;}
+    if(b>6.5)p.z+=sin(uT*5.2+q)*.09*smoothstep(-.2,.4,sin(uT*.23+q));return;}
+  float a=0.,ro=0.,ch=0.,yaw=0.,cui=0.,len=0.;vec3 di=vec3(0.);
+  if(k<1.5){float w=uT*3.1*nh+q;a=-(w+(sd>0.?0.:3.1416));ro=.12;ch=sin(uT*9.*nh+(sd>0.?0.:3.1416))*.24;yaw=0.;float A=uT*.75*nh/ik.z*dir+q;vec2 t=vec2(-.45*sin(A),cos(A))*dir;
+    di=vec3(ik.z*.45*cos(A),.05+sin(uT*1.6+q)*.05,ik.z*sin(A));cui=1.5;len=sin(w)*.38;yaw=atan(t.x,t.y);}
+  else if(k<2.5){a=.35+sin(uT*2.3*nh+q+sd*.8)*.45*(1.-J);ro=mix(.45+.2*sin(uT*1.7+q),2.45,J);ch=sin(uT*2.6+q+sd*1.57)*.22;yaw=sin(uT*.33*nh+q)*.9;cui=-.1*J+.06*sin(uT*.9+q);di=vec3(sin(uT*.47+q)*.25,J*.34+.05*sin(uT*1.63+q),cos(uT*.39+q)*.3-J*.12);}
+  else if(k<3.5){float s=fract(uT*.8*nh+h),v=smoothstep(0.,.2,s)*(1.-smoothstep(.35,.95,s));a=.25+1.55*v;ro=.1-.25*v;ch=sin(uT*1.1+q+sd)*.12;yaw=sin(uT*.5+q)*.3;cui=.17-.2*v;di=vec3(sin(uT*.6+q)*.15,.1*v,0.);}
+  else if(k<4.5){a=.9+.5*sin(uT*1.5*nh+q+(sd>0.?0.:2.2));ro=.8;ch=sin(uT*3.+sd*1.57+q)*.3;yaw=uT*.12*dir+q;di=vec3(ik.z*cos(uT*.09*dir+q),.03+.09*sin(uT*1.63+ik.w*1.05*6.2832),ik.z*sin(uT*.09*dir+q));cui=.06*sin(uT*1.63+q);len=.07*sin(uT*1.3+q*2.);}
+  else if(k<5.5){float w=uT*8.*nh+q;a=-sin(w)*sd*.95;ro=.25;ch=sin(w)*sd*.8;float A=uT*2.1*nh/ik.z*dir+q;vec2 t=vec2(-.12*sin(A),cos(A))*dir;di=vec3(ik.z*.12*cos(A),abs(cos(w))*.07,ik.z*sin(A));yaw=atan(t.x,t.y);cui=.16;}
+  else{float v=smoothstep(.72,.9,sin(uT*.29*nh+q*2.))*step(0.,sd)*step(.45,fract(h*5.1));a=sin(uT*.8+q+sd)*.08;ro=.06+v*(2.45+.28*sin(uT*7.));ch=0.;yaw=sin(uT*.21*nh+q)*.55;cui=.02*sin(uT*.7+q);len=.025*sin(uT*.53+q);}
+  bool pa=k>3.5&&k<4.5;if(pa)p.y+=1.02;// người trong phao đã hạ xuống sẵn
+  if(b>.5&&b<1.5){vec3 o=vec3(sd*.17,1.32,0.);p-=o;p.yz=vec2(p.y*cos(a)+p.z*sin(a),-p.y*sin(a)+p.z*cos(a));xoay(p.xy,sd*ro);p+=o;n.yz=vec2(n.y*cos(a)+n.z*sin(a),-n.y*sin(a)+n.z*cos(a));xoay(n.xy,sd*ro);}
+  if(b>1.5&&b<2.5){float y=p.y-.84;p.z=p.z*cos(ch)-y*sin(ch);p.y=.84+y*cos(ch);}
+  if(pa)p.y-=1.02;
+  if(k<1.5){xoay(p.xz,len);xoay(n.xz,len);p.y-=1.12;}else xoay(p.xy,len);
+  {float c=cos(cui),s=sin(cui);p.yz=vec2(p.y*c-p.z*s,p.y*s+p.z*c);n.yz=vec2(n.y*c-n.z*s,n.y*s+n.z*c);}
+  {float c=cos(yaw),s=sin(yaw);p.xz=vec2(p.x*c+p.z*s,-p.x*s+p.z*c);n.xz=vec2(n.x*c+n.z*s,-n.x*s+n.z*c);}
+  p+=di;}
+`;
 function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
   mat.onBeforeCompile=s=>{noi(s);if(la)s.uniforms.tLa={value:veLa()};
     const me=ct.meo;if(me){const k=MEO[me.i],v3=a=>({value:V(...a)});Object.assign(s.uniforms,{uMa:k.a,uMb:k.b,uMc:k.c,uMo:v3(me.o),uMg:v3(me.g),uMt:v3(me.t),uMk:{value:new T.Vector4(...me.k)},uMs:{value:me.s},uMm:{value:new T.Matrix3().fromArray(me.m)}})}
@@ -80,6 +114,7 @@ function va(mat,ct,loai){const la=loai=='la',nen=loai=='sang',ho=!nen;
       .replace('#include <color_vertex>','#include <color_vertex>\nvColor.rgb*=vColor.rgb;'+(ct.ld?'vLd=ld.rgb*ld.rgb*4.;':''))
       .replace('#include <fog_vertex>','vWs=(vec4(mvPosition.xyz,0.)*viewMatrix).xyz+cameraPosition;'+(ho?'vNw=(vec4(transformedNormal,0.)*viewMatrix).xyz;':''));
     if(me)v=XUONG_MEO+v.replace('#include <beginnormal_vertex>','#include <beginnormal_vertex>\nvec3 pMeo=position;meoD(pMeo,objectNormal);').replace('#include <begin_vertex>','#include <begin_vertex>\ntransformed=pMeo;');
+    if(ct.tam)v=v.replace('void main() {',TAM+'void main() {').replace('#include <beginnormal_vertex>','#include <beginnormal_vertex>\nvec3 pTam=position;tamBien(pTam,objectNormal);').replace('#include <begin_vertex>','#include <begin_vertex>\ntransformed=pTam;');
     // người bước đi: bc = (pha bước, mức đi 0..1). Chân và tà áo đánh ngược hai bên, tay vung đối chân; đứng yên thì chỉ thở nhẹ
     if(ct.di)v='attribute vec2 bc;\n'+v.replace('#include <begin_vertex>',`#include <begin_vertex>
       {float y0=position.y,sd=clamp(position.x*15.,-1.,1.),cn=1.-smoothstep(.5,.96,y0),nh=sin(bc.x);
@@ -297,7 +332,7 @@ XUONG.bongChan=(n,o={})=>{const g=new T.PlaneGeometry(2,2),h=o.huong||[0,0],l=hy
   vertexShader:'uniform vec2 d;uniform float L;varying vec2 u;void main(){u=position.xy;vec4 w=modelMatrix*instanceMatrix*vec4(0.,0.,0.,1.);float s=length(instanceMatrix[0].xyz);vec2 e=vec2(-d.y,d.x);vec2 q=d*(position.y*.5+.5)*(L*1.7+.16)-d*.16+e*position.x*mix(.2,.34,uv.y);if(L<.01)q=position.xy*.34;w.xz+=q*s;w.y+=.025*s;gl_Position=projectionMatrix*viewMatrix*w;}',
   fragmentShader:'varying vec2 u;uniform float k,L;uniform vec3 c;void main(){float a=smoothstep(1.,.1,length(u));a*=a;if(L>.01){float v=u.y*.5+.5;a=(smoothstep(1.,.25,abs(u.x))*smoothstep(0.,.07,v)*smoothstep(1.,.72,v)*mix(1.,.5,v));}gl_FragColor=vec4(c,a*k);}'});const x=new T.InstancedMesh(g,m,n);x.frustumCulled=false;x.renderOrder=1;x.layers.set(1);return x};
 /* ---------- mở gói: dữ liệu từ luồng dựng thành vật thể three.js ---------- */
-export function moGoi({goc,hinh}){const hh=hinh.map(h=>{const g=new T.BufferGeometry();for(const[k,[a,n,c]]of Object.entries(h.at))g.setAttribute(k,new T.BufferAttribute(a,n,c));if(h.ix)g.setIndex(new T.BufferAttribute(h.ix,1));g.boundingSphere=new T.Sphere(V(...h.cau.slice(0,3)),h.cau[3]);return g});
+export function moGoi({goc,hinh}){const hh=hinh.map(h=>{const g=new T.BufferGeometry();for(const[k,[a,n,c,rieng]]of Object.entries(h.at))g.setAttribute(k,rieng?new T.InstancedBufferAttribute(a,n,c):new T.BufferAttribute(a,n,c));if(h.ix)g.setIndex(new T.BufferAttribute(h.ix,1));g.boundingSphere=new T.Sphere(V(...h.cau.slice(0,3)),h.cau[3]);return g});
   const n=r=>{let o;if(r.tao)o=XUONG[r.tao[0]](...r.tao[1]);else if(r.vl){const v=vatLieu(r.vl,r.im);if(r.im){o=new T.InstancedMesh(hh[r.g],v,0);o.instanceMatrix=new T.InstancedBufferAttribute(r.im,16);o.count=r.im.length/16;o.frustumCulled=false}else{o=new T.Mesh(hh[r.g],v);o.frustumCulled=r.fc}o.castShadow=r.b;o.receiveShadow=r.nh}else o=new T.Group();
     if(r.n)o.name=r.n;if(r.tao){o.position.add(V(...r.p))}else o.position.set(...r.p);o.rotation.set(...r.q);o.scale.set(...r.s);o.visible=r.h;if(r.ro)o.renderOrder=r.ro;if(r.lop!=null)o.layers.set(r.lop);for(const c of r.c||[])o.add(n(c));return o};
   const sc=new T.Scene();for(const r of goc)sc.add(n(r));return sc}
