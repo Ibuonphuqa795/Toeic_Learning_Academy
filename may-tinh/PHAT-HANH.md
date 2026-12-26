@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Đề thi 11**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc. Câu nào cũng có giải thích vì sao đúng; Part 1, 2 và 5 có cả lý do loại các câu còn lại. Bài đọc và lời thoại đều có nghĩa tiếng Việt.
+- Giờ có 11 đề, tổng cộng 2.200 câu làm và chấm ngay trong ứng dụng.
+
+**Từ bản 1.21.0**
+
 - **Bẫy hay dính ở Part 2**: ứng dụng nhớ mỗi lần chọn sai là vì kiểu bẫy nào trong sáu kiểu, như từ nghe na ná, lặp lại từ, hay bỏ lỡ câu trả lời vòng. Xem kiểu nào hay dính nhất, cách tránh, rồi luyện 10 câu có đúng kiểu đó. Mở từ mục Part 2 ở trang Nghe.
 - **Thêm 420 từ trong 28 chủ đề**, giờ có 3.780 từ trong 252 chủ đề. Gồm gần 300 từ cơ bản có mặt liên tục trong đề, cùng lớp học, giặt giũ, may vá, tiệc mừng, mua quần áo, thời tiết và động từ tả ảnh.
 - **Chạm từ để tra** giờ nhận ra gần như mọi từ trong bài. Chỉ từ đáng học mới có gạch chấm, nên bài đọc vẫn dễ nhìn.
