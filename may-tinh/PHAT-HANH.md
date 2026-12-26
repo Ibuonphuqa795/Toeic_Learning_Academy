@@ -1,5 +1,9 @@
 **Mới trong bản này**
 
+- **Cảnh trên iPhone và iPad không còn bị mờ, vỡ hạt**: trước đây ứng dụng tự giảm độ nét mỗi khi bạn chuyển sang ứng dụng khác rồi quay lại, và khi máy bật chế độ Tiết kiệm pin. Giờ cảnh giữ nguyên độ nét trong cả hai trường hợp, và nét hơn trước khi máy còn sức.
+
+**Từ bản 1.27.0**
+
 - **Đề thi 14**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
 - **Từ đi chung**, mở từ trang Đọc: 200 câu về những từ luôn đi với nhau như *make a decision*, *responsible for*, và những cặp dễ lẫn như *affect* với *effect*. Câu sai được hỏi lại.
 - **Thêm 180 từ trong 12 chủ đề**, giờ có 5.010 từ trong 334 chủ đề: con số, tháng và thứ, hình khối, nhạc cụ, động tác, con vật, hoa cây, tâm trạng, cụm động từ và câu nói thường ngày.
