@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Lá thư đầu tiên**: lần đầu mở ứng dụng, phong bì tự hiện ra.
+- **Mac và Windows vào bản mới ngay, không cần mở lại**: tải xong thì ứng dụng tự chuyển, hoặc hiện nút *Dùng ngay* nếu em đang học. Bộ cài cũ cũng tự tải nội dung mới, nhưng phải đóng rồi mở lại mới thấy.
+- **Dễ bắt đầu hơn cho người mới**: trang Nghe và trang Trò chơi nói rõ phải bắt đầu từ đâu khi chưa học từ nào.
+
+**Từ bản 1.32.0**
+
 - **Khu trò chơi**: sáu trò ngắn với từ đã học (ghép đôi, nghe nối nghĩa, đúng hay sai, xếp chữ, vượt đèo năm tim, chuyện trên tàu), ba nhiệm vụ mỗi ngày, điểm, kỷ lục và vé giữ chuỗi ngày học.
 - **Mượt hơn, đỡ nóng máy**: card đồ họa chỉ còn làm khoảng một nửa việc cho mỗi khung hình mà cảnh vẫn như cũ. Màn hình 120 Hz chạy được 120 hình/giây.
 - **Không tự hạ hình oan** khi cửa sổ bị che hoặc máy đang tiết kiệm pin.
@@ -24,7 +30,6 @@
 
 - **Ga mới: Bán đảo Sơn Trà.** Đứng ở khúc cua trên núi ban đêm, nhìn qua vịnh thấy trọn thành phố Đà Nẵng: cầu Thuận Phước, cầu Sông Hàn, Cầu Rồng, cầu Trần Thị Lý, vòng quay Mặt Trời và cả rừng đèn phố. Tám ga, tám cảnh 3D.
 - **Mở ứng dụng là vào ngay.** Trước đây mỗi lần mở, bản web hỏi lại mạng từng tệp một. Giờ dùng ngay bản đã lưu trong máy, nội dung mới tải ngầm và dùng từ lần mở sau.
-- **Một lá thư mới**, thư cũ vẫn đọc lại được ở bên dưới.
 - **Sửa lỗi trên điện thoại**: từ dài hơn 13 chữ cái như *representative*, *correspondence* và tên những ga dài trước đây không hiện ra.
 - **Ảnh chờ nét hơn trên điện thoại**, và hàng tên trên cùng không còn nằm trong vùng iPhone làm nhòe.
 

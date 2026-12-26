@@ -27,7 +27,7 @@ node tools/tep.mjs
 | `js/app.js` | Giao diện và các dạng bài |
 | `js/mo-dau.js` | Chạy trước mọi mô-đun: ảnh chờ của ga lần trước, tự cứu khi tệp cũ lẫn tệp mới. Không viết mã thẳng trong `index.html`, vỏ máy tính sẽ chặn |
 | `js/anh-mo.js` | Vẽ ảnh mở máy đúng cỡ iPhone, iPad khi đang ở Safari, để iOS cất vào biểu tượng lúc thêm vào Màn hình chính |
-| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này. Thư mới thì tăng `so` để ứng dụng lại báo "Có thư cho em", thư cũ chuyển xuống `THU_CU` |
+| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này. Thư mới thì tăng `so` để ứng dụng lại báo "Có thư cho em", thư cũ chuyển xuống `THU_CU` (để `null` nếu chưa có). Lần đầu mở ứng dụng, thư tự hiện ra |
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/luyen-yeu.js` | Đo kỹ năng yếu và ghép lượt luyện 10 phút |
@@ -118,7 +118,7 @@ Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được tr�
 2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có. Trên máy chip M còn đo số hình mỗi giây ở độ nét Retina.
 3. Riêng nhánh `main`: đưa ba tệp cùng `SHA256.txt` lên trang phát hành, kèm ghi chú trong `may-tinh/PHAT-HANH.md`.
 
-**Nội dung tự cập nhật.** Bản đã cài so `data/ban.json` trong máy với bản trên trang web sau khi mở 15 giây, rồi mỗi 6 giờ. Tệp nào đổi mã băm thì tải về, kiểm lại mã, dùng từ lần mở sau. Mã ở `may-tinh/cap-nhat.cjs`, bài thử ở `may-tinh/thu-cap-nhat.mjs`.
+**Nội dung tự cập nhật.** Bản đã cài so `data/ban.json` trong máy với bản trên trang web sau khi mở 5 giây, rồi mỗi 6 giờ. Tệp nào đổi mã băm thì tải về, kiểm lại mã. Bản nội dung chỉ được chọn lúc mở cửa sổ, nên tải lại trang không đổi được gì: vỏ từ 1.33.0 gửi `ban-moi` với `moi-ngay`, trang mở `tau://app/doi-ban` để vỏ đổi bản tại chỗ (tự đổi khi đang ở màn hình ga và chưa chạm gì, còn lại hiện nút *Dùng ngay*). Vỏ cũ gửi `moi`, trang nhắc đóng rồi mở lại ứng dụng. Mã ở `may-tinh/cap-nhat.cjs`, bài thử ở `may-tinh/thu-cap-nhat.mjs`.
 
 - Sửa câu hỏi, nhạc, giao diện: chạy `node tools/tep.mjs` rồi đẩy lên `main`. Máy đã cài tự nhận, không cần bản phát hành mới.
 - Nội dung cần vỏ mới (ví dụ dùng tính năng mới trong `main.cjs`): tăng `VO` ở cả `tools/ban.mjs` và `may-tinh/cap-nhat.cjs`. Máy cũ sẽ giữ bản đang có và báo cần tải bộ cài.

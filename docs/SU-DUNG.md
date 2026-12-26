@@ -56,7 +56,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là tám danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
 - **Hoa đăng** là số từ đã học. Mỗi ga có từ 48 đến 52 chủ đề, ít nhất 720 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
-- **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
+- **Phong bì hồng** cạnh vé là một lá thư. Lần đầu mở ứng dụng, thư tự hiện ra. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
@@ -264,6 +264,8 @@ Biểu tượng thêm trước bản 1.31.0 vẫn dùng bình thường, chỉ l
 ## Chuyển tiến độ sang máy khác
 
 Tiến độ chỉ lưu trên máy đang dùng, và không tự đồng bộ.
+
+**Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây. Đang ở màn hình ga thì nó tự chuyển, đang học thì hiện nút *Dùng ngay*. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Riêng bộ cài thì không tự thay được; khi nào thật cần bộ cài mới, ứng dụng sẽ nhắc.
 
 **Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Hành trình**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
 

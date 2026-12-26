@@ -30,22 +30,25 @@ function mo(){
   cua.on('closed',()=>{cua=null});
   cua.on('page-title-updated',e=>e.preventDefault());
   cua.webContents.setWindowOpenHandler(({url})=>{ngoai(url);return{action:'deny'}});
-  cua.webContents.on('will-navigate',(e,u)=>{if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
-  if(CHUP){cua.loadURL('tau://app/index.html'+(process.argv.includes('--ve')?'?ve=1':''));return thu(cua)}
+  cua.webContents.on('will-navigate',(e,u)=>{if(u==='tau://app/doi-ban'){e.preventDefault();daNhac=false;moTrang(cua);return}if(!u.startsWith('tau://app/')){e.preventDefault();ngoai(u)}});
+  if(CHUP){cua.loadURL('tau://app/index.html?kiem=1'+(process.argv.includes('--ve')?'&ve=1':''));return thu(cua)}
   moTrang(cua);
 }
 // Chạy bản nội dung đã tải. Sau 60 giây chưa lên được màn hình ga thì quay về bản có sẵn trong bộ cài.
 let daNhac=false;
 async function moTrang(c){
-  const nap=async()=>{if(CN.vuaDoi())await session.defaultSession.clearCodeCaches({}).catch(()=>{});if(!c.isDestroyed())c.loadURL('tau://app/index.html').catch(()=>{})};CN.chon();await nap();if(c.isDestroyed())return;
+  const nap=async()=>{if(CN.vuaDoi())await session.defaultSession.clearCodeCaches({}).catch(()=>{});if(!c.isDestroyed())c.loadURL('tau://app/index.html'+(KIEM?'?kiem=1':'')).catch(()=>{})};CN.chon();await nap();if(c.isDestroyed())return;
   // từng lượt một: máy chậm có thể mất vài giây mới trả lời; máy ngủ thì mỗi lượt chỉ tính tối đa 6 giây
   const ngu=ms=>new Promise(x=>setTimeout(x,ms)),len=()=>Promise.race([c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false),ngu(5000)]);let giay=0,lui=false;
   for(;;){const t=Date.now();await ngu(1000);if(c.isDestroyed())return;const roi=await len();if(c.isDestroyed())return;giay+=Math.min(6,(Date.now()-t)/1000);
     if(roi===true){CN.on();if(KIEM)kiem(c,lui);return}
     if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();await nap()}
     else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));return app.exit(3)}}}
-async function xemMoi(){const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k}'}))`).catch(()=>{})}return k}
-async function kiem(c,lui){const k=await CN.xem();console.log('CAPNHAT '+JSON.stringify({ket:k,lui,dang:CN.dang()||null,trang:await c.webContents.executeJavaScript(`document.documentElement.dataset.thu||''`)}));app.exit(0)}
+async function xemMoi(){const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k==='moi'?'moi-ngay':k}'}))`).catch(()=>{})}return k}
+async function kiem(c,lui){const k=await CN.xem();
+  // --doi: thử nút Dùng ngay, đổi sang bản vừa tải mà không phải mở lại ứng dụng
+  if(k==='moi'&&process.argv.includes('--doi')){const cu=CN.dang();c.webContents.executeJavaScript(`location.href='tau://app/doi-ban'`).catch(()=>{});for(let i=0;i<40&&CN.dang()===cu;i++)await new Promise(x=>setTimeout(x,250));return}
+  console.log('CAPNHAT '+JSON.stringify({ket:k,lui,dang:CN.dang()||null,trang:await c.webContents.executeJavaScript(`document.documentElement.dataset.thu||''`)}));app.exit(0)}
 // tự kiểm: chờ cảnh 3D hiện ra, đổi một ga, chụp lại và in vài số đo
 async function thu(c){
   const l=[];setTimeout(()=>{console.log('KIEMTHU '+JSON.stringify({electron:process.versions.electron,hong:'quá 260 giây',vet:VET.slice(0,60),loi:l}));app.exit(3)},260000);c.webContents.on('render-process-gone',(e,d)=>l.push('render-process-gone '+d.reason));app.on('child-process-gone',(e,d)=>l.push(d.type+' '+d.reason));c.webContents.on('console-message',(e,muc,tin)=>{const k=e&&e.message!==undefined?[e.level,e.message]:[muc,tin];if(k[0]==='error'||k[0]===3)l.push(String(k[1]).slice(0,300))});
@@ -92,7 +95,7 @@ app.whenReady().then(()=>{
   if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',(q,x)=>{const k=vet(q.url,lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
   else protocol.handle('tau',q=>{const k=vet(q.url,lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
   session.defaultSession.setPermissionRequestHandler((w,q,x)=>x(q==='clipboard-sanitized-write'||q==='fullscreen'));
-  thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,15000);setInterval(xemMoi,6*36e5)}
+  thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,5000);setInterval(xemMoi,6*36e5)}
   app.on('activate',()=>{if(!cua)mo()})});
 app.on('second-instance',()=>{if(cua){if(cua.isMinimized())cua.restore();cua.focus()}});
 app.on('before-quit',()=>CN.on());
