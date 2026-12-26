@@ -19,7 +19,7 @@ iPad và iPhone không mở được tệp dmg hay exe. Bản web thêm vào Mà
 2. Bấm nút **Chia sẻ** (hình vuông có mũi tên lên). Nếu chưa thấy mục ở bước 3, bấm **Xem thêm**.
 3. Chọn **Thêm vào Màn hình chính** (Add to Home Screen). Nếu có công tắc **Open as Web App** thì bật lên.
 4. Bấm **Thêm**, rồi mở ứng dụng từ biểu tượng mới.
-5. Trong ứng dụng, bấm **nút loa** cạnh tên, chọn **Tải hết về máy (73 MB)** để học được cả khi mất mạng.
+5. Trong ứng dụng, bấm **nút bánh răng** ở đầu trang, chọn **Tải hết về máy (73 MB)** để học được cả khi mất mạng.
 
 > [!IMPORTANT]
 > Hãy luôn học từ biểu tượng trên Màn hình chính. Tiến độ trong biểu tượng và trong Safari được lưu tách nhau.
@@ -71,7 +71,7 @@ Cần Windows 10 hoặc 11 bản 64-bit.
 | Bản | Cần làm |
 |---|---|
 | **Mac, Windows** | Không cần làm gì, bài học đã nằm sẵn trong ứng dụng |
-| **Web, iPad, iPhone** | Bấm nút loa, chọn **Tải hết về máy (73 MB)** một lần khi có mạng |
+| **Web, iPad, iPhone** | Bấm nút bánh răng, chọn **Tải hết về máy (73 MB)** một lần khi có mạng |
 
 Ba đề 200 câu và audio đã nằm trong đó. Đề tự nạp từ Drive cũng lưu trên máy nên không cần mạng.
 
@@ -97,7 +97,7 @@ Muốn giữ tiến độ trước khi gỡ, hãy [chép mã tiến độ](SU-DU
 
 | Hiện tượng | Cách xử lý |
 |---|---|
-| **Cảnh 3D chạy chậm, máy nóng** | Bấm nút loa, ở mục **Hình ảnh** chọn **Nhẹ máy** |
+| **Cảnh 3D chạy chậm, máy nóng** | Bấm nút bánh răng, ở mục **Hình ảnh** chọn **Nhẹ máy** |
 | **Chỉ thấy ảnh tĩnh, không chuyển động** | Card đồ họa không chạy nổi cảnh 3D nên ứng dụng chuyển sang ảnh. Mọi bài học vẫn dùng bình thường |
 | **iPhone, iPad không có tiếng** | Tắt chế độ im lặng, tăng âm lượng, rồi mở lại ứng dụng |
 | **Một số từ đọc giọng lạ hoặc không đọc** | 4 chủ đề chính ở ga Hội An, các từ mở rộng và câu trong Cụm đồng nghĩa dùng giọng của máy. Vào cài đặt giọng nói của máy và tải thêm giọng tiếng Anh |

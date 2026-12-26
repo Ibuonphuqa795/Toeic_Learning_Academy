@@ -1,7 +1,12 @@
 **Mới trong bản này**
 
-- **Học trên máy này, mở máy kia thấy tiếp**: đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì tiến độ tự đồng bộ. Hai máy cùng học thì gộp cả hai. Mở **Hành trình** để bật.
-- **Cần cài lại bộ cài này một lần** để ứng dụng trên Mac và Windows đồng bộ được. Trong ứng dụng thì ghép bằng mã lấy từ điện thoại hoặc trang web đã đăng nhập.
+- **Nút Đăng nhập ngay đầu trang**: đăng nhập rồi thì nút hiện tên em.
+- **Mục Cài đặt riêng**, mở bằng nút bánh răng: đồng bộ nhiều máy, giọng đọc, nhạc, tiếng phong cảnh, hình ảnh, số phút mỗi ngày, tải về máy và sao lưu tiến độ nằm chung một chỗ. Đang học vẫn mở được, đóng lại thì bài còn nguyên.
+
+**Từ bản 1.34.0**
+
+- **Học trên máy này, mở máy kia thấy tiếp**: đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì tiến độ tự đồng bộ. Hai máy cùng học thì gộp cả hai. Bấm **Đăng nhập** ở đầu trang để bật.
+- **Bộ cài cũ hơn 1.34.0 cần cài lại một lần** để ứng dụng trên Mac và Windows đồng bộ được. Trong ứng dụng thì ghép bằng mã lấy từ điện thoại hoặc trang web đã đăng nhập.
 
 **Từ bản 1.33.0**
 
@@ -221,9 +226,9 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Cần biết
 
-- Tiến độ lưu riêng trên từng máy. Vào **Hành trình** để chép mã sang máy khác.
+- Tiến độ lưu riêng trên từng máy. Vào **Cài đặt** để đồng bộ hoặc chép mã sang máy khác.
 - Chỉ khi phần vỏ ứng dụng thay đổi mới cần tải bộ cài. Ứng dụng sẽ báo khi có.
-- Cảnh 3D đã đo trên máy Mac chip M ảo của GitHub, nhưng chưa thử trên MacBook Air 2016, MacBook Pro M4 và iPad Pro thật. Nếu chạy chậm, bấm nút loa và chọn **Nhẹ máy**.
+- Cảnh 3D đã đo trên máy Mac chip M ảo của GitHub, nhưng chưa thử trên MacBook Air 2016, MacBook Pro M4 và iPad Pro thật. Nếu chạy chậm, mở **Cài đặt** và chọn **Nhẹ máy**.
 - Câu hỏi được soạn mới theo cấu trúc đề TOEIC, không phải đề thật của ETS. Điểm là ước tính.
 - Nhạc và âm thanh nền được tổng hợp bằng máy tính, không phải thu tại chỗ.
 

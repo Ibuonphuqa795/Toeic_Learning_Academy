@@ -18,7 +18,7 @@
 - [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
 - [Hành trình](#hành-trình)
-- [Âm thanh và hình ảnh](#âm-thanh-và-hình-ảnh)
+- [Cài đặt](#cài-đặt)
 - [Phím tắt](#phím-tắt)
 - [Đồng bộ tiến độ giữa các máy](#đồng-bộ-tiến-độ-giữa-các-máy)
 - [Chuyển tiến độ bằng mã, không cần tài khoản](#chuyển-tiến-độ-bằng-mã-không-cần-tài-khoản)
@@ -214,17 +214,22 @@ Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc 
 
 ## Hành trình
 
-Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai. Đây cũng là nơi chọn **giọng đọc chính** (Mỹ hoặc Anh) và **đồng bộ tiến độ** giữa các máy.
+Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai.
 
-## Âm thanh và hình ảnh
+## Cài đặt
 
-<img src="anh/cai-dat.webp" alt="Bảng âm thanh và hình ảnh mở từ nút loa" width="760">
+<img src="anh/cai-dat.webp" alt="Bảng Cài đặt mở từ nút bánh răng" width="760">
 
-Bấm **nút loa** cạnh tên ứng dụng:
+Bấm **nút bánh răng** ở đầu trang. Mở được cả khi đang học, đóng lại thì bài vẫn ở chỗ cũ.
 
+- **Đồng bộ nhiều máy**: đăng nhập, đăng xuất, lấy mã ghép máy. Nút **Đăng nhập** ở đầu trang cũng mở phần này.
+- **Giọng đọc chính**: Mỹ hoặc Anh.
 - **Âm thanh của ga**: tiếng nước, gió, chim, chuông của từng nơi. Bật, tắt và chỉnh âm lượng.
 - **Nhạc**: *Nhạc êm* là bản nhạc không lời của ga, *Đàn thưa* chỉ vài tiếng đàn sáo, *Tắt* thì chỉ còn tiếng thiên nhiên. Âm lượng chỉnh riêng, bấm **Đổi bài** để nghe bản khác.
 - **Hình ảnh**: *Tự chọn* hợp với đa số máy. Dòng ngay bên dưới cho biết máy đang chạy bản nào và bao nhiêu hình mỗi giây.
+- **Mỗi ngày học được**: 20, 40 hoặc 60 phút.
+- **Học khi không có mạng**: tải hết bài về máy.
+- **Sao lưu tiến độ**: lưu tệp, chép mã, hoặc nạp lại từ mã và tệp đã lưu.
 - **120 hình/giây**: máy tính có màn hình 120 Hz thì tự chạy 120. iPhone Pro và iPad Pro thì Safari mặc định chỉ cho trang web chạy 60; muốn mở thì vào Cài đặt, Ứng dụng, Safari, Nâng cao, Cờ tính năng (Feature Flags), tắt *Prefer Page Rendering Updates near 60fps* rồi đóng hẳn Safari và mở lại. Không chạm vào máy 20 giây thì cảnh về 60 cho đỡ nóng. Bật Tiết kiệm pin thì iPhone chỉ cho 30.
 
   | Máy | Ứng dụng tự chọn |
@@ -257,21 +262,21 @@ Mở trang bằng Safari, đợi vài giây cho cảnh hiện ra, bấm **Chia s
 
 Biểu tượng thêm trước bản 1.31.0 vẫn dùng bình thường, chỉ là mỗi lần mở có khoảng một giây trắng. Muốn hết thì thêm biểu tượng mới, nhưng **mỗi biểu tượng giữ một sổ học riêng**, nên làm đúng thứ tự này:
 
-1. Mở biểu tượng **cũ**, vào **Hành trình**, bấm **Chép mã**.
+1. Mở biểu tượng **cũ**, vào **Cài đặt**, bấm **Chép mã**.
 2. Mở trang bằng Safari, thêm biểu tượng mới như trên.
-3. Mở biểu tượng **mới**, vào **Hành trình**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này** hai lần.
+3. Mở biểu tượng **mới**, vào **Cài đặt**, mở **Nạp lại từ mã hoặc tệp đã lưu**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này** hai lần.
 4. Thấy đủ số từ và hoa đăng rồi mới xóa biểu tượng cũ. Xóa trước là mất tiến độ. Đề PDF và audio tự nạp thì phải nạp lại.
 
 ## Đồng bộ tiến độ giữa các máy
 
 Học trên điện thoại, mở iPad hay máy tính là thấy tiếp. Trên **mỗi máy** làm một lần:
 
-1. Mở **Hành trình**, kéo tới **Đồng bộ nhiều máy**, bấm **Đăng nhập bằng Google**.
+1. Bấm **Đăng nhập** ở đầu trang, rồi bấm **Đăng nhập bằng Google**.
 2. Chọn **cùng một tài khoản** trên mọi máy. Từ đó tiến độ tự đồng bộ, không phải làm gì thêm.
 
 Ứng dụng tự đồng bộ lúc mở, sau khi học vài giây và lúc rời ứng dụng. Mất mạng vẫn học bình thường, có mạng lại thì tự gộp. Hai máy cùng học thì giữ cả hai phần. Mỗi người một tài khoản, một sổ riêng, không ai thấy sổ của ai.
 
-- **Ứng dụng cài trên Mac và Windows**: Google không cho đăng nhập ngay trong ứng dụng loại này nên phải ghép bằng mã, một lần cho mỗi máy. Trên điện thoại hoặc trang web đã đăng nhập, mở **Hành trình**, bấm **Lấy mã ghép máy**, rồi nhập mã đó trong **Hành trình** của ứng dụng. Mã dùng một lần, trong 10 phút. Đừng gửi mã cho người khác. Bộ cài cũ hơn 1.34.0 phải tải bộ cài mới trước.
+- **Ứng dụng cài trên Mac và Windows**: Google không cho đăng nhập ngay trong ứng dụng loại này nên phải ghép bằng mã, một lần cho mỗi máy. Trên điện thoại hoặc trang web đã đăng nhập, mở **Cài đặt**, bấm **Lấy mã ghép máy**, rồi nhập mã đó trong **Cài đặt** của ứng dụng. Mã dùng một lần, trong 10 phút. Đừng gửi mã cho người khác. Bộ cài cũ hơn 1.34.0 phải tải bộ cài mới trước.
 - **Biểu tượng trên Màn hình chính iPhone, iPad** giữ sổ riêng với Safari nên cũng phải đăng nhập trong đó một lần. Nếu Google không cho đăng nhập ở đây thì dùng mã như trên.
 - **Máy đã có tiến độ riêng**: ứng dụng hỏi trước khi trộn. Cả hai đều của em thì chọn **Gộp cả hai**.
 - **Không đi theo tài khoản**: âm lượng, nhạc, độ nét của cảnh, đề PDF và audio tự nạp.
@@ -282,10 +287,10 @@ Không đăng nhập thì tiến độ chỉ nằm trên máy đang dùng.
 
 **Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây. Đang ở màn hình ga thì nó tự chuyển, đang học thì hiện nút *Dùng ngay*. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Riêng bộ cài thì không tự thay được; khi nào thật cần bộ cài mới, ứng dụng sẽ nhắc.
 
-**Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Hành trình**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
+**Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
 
-1. Ở máy cũ: mở **Hành trình**, bấm **Chép mã**, rồi gửi mã sang máy mới.
-2. Ở máy mới: mở **Hành trình**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này**, rồi bấm lần nữa để xác nhận.
+1. Ở máy cũ: mở **Cài đặt**, bấm **Chép mã**, rồi gửi mã sang máy mới.
+2. Ở máy mới: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này**, rồi bấm lần nữa để xác nhận.
 
 > [!WARNING]
 > Mã mới **thay hẳn** tiến độ đang có trên máy nhận, không cộng dồn. Nếu máy đó cũng có tiến độ cần giữ, hãy chép mã của nó ra trước.
