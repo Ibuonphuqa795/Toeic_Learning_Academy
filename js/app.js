@@ -1,3 +1,4 @@
+import {dongBo} from './dong-bo.js';
 import * as K from './kho.js';
 import {MOC,moKhoa,phat,dung,tieng,noi,napTruoc} from './am.js';
 import {amCanh} from './am-canh.js';
@@ -55,7 +56,7 @@ const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','T�
 /* ---------- trạng thái ---------- */
 const MB=78;const PB='1.33.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
-let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,sk=null,xem=0,V=null,hen=0;
+let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
 const thuoc=b=>day(15).filter(i=>K.daHoc(b,i)).length,LOI=28,// 28 chủ đề đầu là từ chính, mỗi ga 4 chủ đề. Ga 1 là Hội An (chủ đề 25 đến 28, thêm sau nên giữ nguyên mã cũ để không mất tiến độ)
  ST=2,CU=[0,1,3,4,5,6,7,ST],// ga Sơn Trà thêm sau: chỉ có từ mở rộng, để từ chính của bảy ga cũ giữ nguyên chỗ
@@ -380,7 +381,7 @@ async function veHanh(){const t=tongThuoc(),ch=K.chuoi(),hp=[['Mới học',1,1]
   ${c.length?`<h3>Ngữ pháp Part 5</h3><div class="thanh">${c.map(([l,d,k])=>`<span>${e(l)}</span><i><u style="width:${d/k*100}%"></u></i><span>${d}/${k}</span>`).join('')}</div>`:''}
   <a class="hang" href="#cau-sai"><span>Sổ câu sai<small>${boSai().length} bài đang chờ hỏi lại</small></span>${ic('doc')}</a>
   <h3>Giọng đọc chính</h3><div class="loc" role="group" aria-label="Giọng đọc chính">${['Mỹ','Anh'].map((x,i)=>`<button data-a="giong" data-i="${i}" aria-pressed="${giong()==i}">Giọng ${x}</button>`).join('')}</div>
-  <h3>Mang tiến độ sang máy khác</h3><p>${K.kho.ok?'Tiến độ lưu trong trình duyệt này. Xóa dữ liệu trình duyệt hoặc đổi máy thì cần mã dưới đây.':'<b>Trình duyệt đang chặn lưu trữ</b>, nên tiến độ sẽ mất khi đóng trang. Hãy chép mã dưới đây trước khi đóng.'}</p><div class="ma" id="ma">Đang tạo mã</div><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="chepma">Chép mã</button></div><p class="mo" id="giun">${GB.nhan()}</p>
+  ${DBO.khung()}<h3>Mang tiến độ sang máy khác</h3><p>${K.kho.ok?'Tiến độ lưu trong trình duyệt này. Xóa dữ liệu trình duyệt hoặc đổi máy thì cần mã dưới đây.':'<b>Trình duyệt đang chặn lưu trữ</b>, nên tiến độ sẽ mất khi đóng trang. Hãy chép mã dưới đây trước khi đóng.'}</p><div class="ma" id="ma">Đang tạo mã</div><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="chepma">Chép mã</button></div><p class="mo" id="giun">${GB.nhan()}</p>
   <label for="nap">Dán mã từ máy khác, hoặc chọn tệp đã lưu<textarea class="hop" id="nap" spellcheck="false"></textarea></label><div class="nutnhom"><button class="nut p n" data-a="chontep">Chọn tệp</button><button class="nut p n" data-a="napma">Thay tiến độ ở máy này</button></div><input type="file" id="naptep" accept=".txt,text/plain" hidden>
   <h3>Không nghe thấy tiếng?</h3><p>Trên iPhone, gạt tắt chế độ im lặng rồi tăng âm lượng. Nếu vẫn không có tiếng, tải lại trang.</p>`,{lui:'hom-nay'});const o=$('#ma');const s=await K.maSaoLuu();if(o)o.textContent=s}
 
@@ -434,6 +435,8 @@ NY=ngheY({$,e,ic,K,bang,bao,tron,tieng,dung,noi,phat,docCham,khoMo,TU:()=>TU,coT
 GC=ghepCau({$,e,ic,K,bang,bao,tieng,dung,noi,V:()=>V,dat:v=>{V=v},TU:()=>TU,cauP5:()=>kho7(5).filter(x=>!x.de),vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,GC.HD);
 TC=troChoi({$,$$,e,ic,K,bang,bao,tron,day,w,loaT,giong,tieng,dung,phat,trung,nhieuTu,dam,khuyet,khoMo,TU:()=>TU,cauP5:()=>kho7(5).filter(mo),sapHoc:()=>{const b=baiKe();return b?[b,...day(6).map(k=>b+k+1).filter(x=>x<=TU.length)]:[]},V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,TC.HD);
 GB=giuBan({$,e,ic,K,bao,tongThuoc});Object.assign(HD,GB.HD);
+// có tiến độ từ máy khác về: vẽ lại những trang chỉ để xem, còn bài đang làm thì để yên
+DBO=dongBo({$,e,ic,K,bao,APP,veLai:()=>{const r=location.hash.slice(1)||'ga';if(V||!$('#cai').hidden||$('#nap')?.value)return;if(r=='ga'){if($('.ga')){xem=gaDang();canh(xem);veGa()}}else if(/^(hom-nay|tu|choi|hanh-trinh|cau-sai|thi)$/.test(r)){const o=$('.than'),y=o?.scrollTop;duong();if(o&&$('.than'))$('.than').scrollTop=y}}});Object.assign(HD,DBO.HD);
 DC=diChung({$,e,ic,K,bang,bao,tron,tieng,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,DC.HD);
 HT=hoTu({$,e,ic,K,bang,bao,tron,day,loaiVi,tieng,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,HT.HD);
 document.addEventListener('click',ev=>{const n=ev.target.closest('[data-a]');if(n&&!n.disabled){if(n.closest('summary'))ev.preventDefault();HD[n.dataset.a]?.(n)}});
@@ -468,6 +471,6 @@ addEventListener('pagehide',()=>{PT.luu();DD.luu()});if(!APP)addEventListener('b
   de.forEach((D,i)=>{DB[SODE[i]]=D;for(let p=1;p<8;p++)for(const x of D['p'+p]){x.de=SODE[i];kho7(p).push(x);if(p==3||p==4)DAI[x.id]=x.l.length;if(p<5&&!MOC[x.id])docMay(p,x)}});for(const x of NG.p2)x.hoi=loaiHoi(x.q[0])}
   catch(x){$('.cho h1').textContent='Tàu chưa vào ga được';$('#cho').textContent='Không tải được dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.';return}
   {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,nhac:c.nh??2,toNhac:(c.ton??50)/100})}amCanh.doi=()=>{const o=$('#baihat');if(o)o.textContent=amCanh.baiNhac};window.__am=()=>amCanh.tinh;window.__sk=()=>sk?.so_;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
-  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);veCai();$('#choinut').innerHTML=ic('choi');TC.giu();duong();GB.xin();
+  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);veCai();$('#choinut').innerHTML=ic('choi');TC.giu();duong();GB.xin();DBO.batDau();
   // lần đầu mở ứng dụng, chưa học gì: ngắm cảnh một chút rồi đưa phong bì tới. Lỡ bấm sang chỗ khác trước đó thì để lần mở sau
   {const c=K.kho.d.cd;if(!c.thu&&!c.chao&&!tongThuoc()&&!location.hash&&!/[?&]kiem=1/.test(location.search))setTimeout(()=>{if(!$('.ga')||location.hash&&location.hash!='#ga'||!$('#cai').hidden)return;c.chao=1;K.luu();location.hash='thu'},2600)}})();

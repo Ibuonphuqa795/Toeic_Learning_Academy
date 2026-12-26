@@ -1,0 +1,28 @@
+// Gộp sổ học của hai máy cùng một người. g: sổ lần đồng bộ trước (null nếu máy này chưa đồng bộ lần nào), m: sổ máy này (sửa tại chỗ), k: sổ trên mạng.
+// Cả ba đã qua sach() trong kho.js nên cùng khuôn. Chỗ nào chỉ một bên đổi thì lấy bên đó; cả hai cùng đổi thì theo luật riêng bên dưới, không bên nào mất công học.
+const vat=x=>!!x&&typeof x=='object'&&!Array.isArray(x),nhu=(a,b)=>a===b||JSON.stringify(a)===JSON.stringify(b);
+const CACH=[0,1,2,4,8,16,32],lanOn=o=>o.b>0?o.h-CACH[o.b]:-1;// ngày ôn gần nhất, suy ra từ ngày hẹn
+// số đếm: có gốc chung thì cộng phần thêm của cả hai máy; chưa có gốc thì lấy số lớn hơn, vì hai sổ có thể vốn chép từ nhau
+const cong=(a,b=0,c=0,g)=>g?Math.max(0,b+c-(a||0)):Math.max(b,c);
+const tu=(a,b,c)=>{const x=lanOn(b),y=lanOn(c),n=y>x||y==x&&c.b>b.b?{...c}:{...b};n.x=Math.max(b.x||0,c.x||0);n.s=(b.s||0)==(a?.s||0)?c.s||0:b.s||0;if(n.b)delete n.l;return n};
+const cau=(a,b,c,g)=>{const n=c.n>b.n||c.n==b.n&&c.k&&!b.k?{...c}:{...b};n.n=cong(a?.n,b.n,c.n,g);return n};
+const cap=(a,b,c,g)=>g?[0,1].map(i=>cong(a?.[i],b[i],c[i],1)):c[1]>b[1]?c:b;
+const ds=(b,c)=>[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
+export function gopMay(g,m,k){const co=!!g,G=g||{};
+  // từng mục trong một ngăn; hai: luật khi cả hai máy cùng đổi một mục
+  const ngan=(a,b,c,hai)=>{a=vat(a)?a:{};for(const x of new Set([...Object.keys(b),...Object.keys(c)])){const p=a[x],q=b[x],r=c[x];if(nhu(q,r))continue;
+    if(nhu(r,p))continue;if(nhu(q,p)){if(r===undefined)delete b[x];else b[x]=r;continue}
+    if(q===undefined)b[x]=r;else if(r!==undefined)b[x]=hai(p,q,r)}return b};
+  const dem=(a,b,c)=>{a=vat(a)?a:{};for(const x of new Set([...Object.keys(b),...Object.keys(c)]))b[x]=cong(a[x],b[x],c[x],co);return b},to=(p,q,r)=>Math.max(q,r),giu=(p,q)=>q;
+  ngan(G.tu,m.tu,k.tu,tu);ngan(G.cau,m.cau,k.cau,(p,q,r)=>cau(p,q,r,co));ngan(G.bai,m.bai,k.bai,(p,q,r)=>({toa:Math.max(q.toa,r.toa)}));
+  for(const x of['chep','gs'])ngan(G[x],m[x],k[x],giu);for(const x of['tai','gc'])ngan(G[x],m[x],k[x],(p,q,r)=>cap(p,q,r,co));
+  dem(G.ngay,m.ngay,k.ngay);for(const x of['thi','nd'])m[x]=ds(m[x],k[x]).slice(x=='thi'?-40:-80);
+  // đề 200 câu: bài đang làm dở giữ của máy này, kết quả thì lấy lần nộp sau
+  ngan(G.de,m.de,k.de,(p,q,r)=>ngan(p,{...q},r,(_,y,z)=>y.t&&z.t&&z.t>y.t?z:y));
+  if(!nhu(m.drive,k.drive)&&(nhu(m.drive,G.drive)||!Object.keys(m.drive).length))m.drive=k.drive;
+  // việc trong ngày: cùng ngày thì cộng, khác ngày thì lấy ngày mới hơn
+  if(m.viec.n===k.viec.n){const n=m.viec.n,a=G.viec?.n===n?G.viec:{};const x=Math.max(m.viec.tcm||0,k.viec.tcm||0);dem(a,m.viec,k.viec);if(x)m.viec.tcm=x;if(n!==undefined)m.viec.n=n}else if((k.viec.n||0)>(m.viec.n||0))m.viec=k.viec;
+  const T=G.tc||{};dem(T.ngay,m.tc.ngay,k.tc.ngay);ngan(T.kl,m.tc.kl,k.tc.kl,to);ngan(T.giu,m.tc.giu,k.tc.giu,giu);ngan(T.ch,m.tc.ch,k.tc.ch,giu);m.tc.tieu=cong(T.tieu,m.tc.tieu,k.tc.tieu,co);m.tc.ve=Math.min(2,cong(T.ve,m.tc.ve,k.tc.ve,co));
+  // lựa chọn chung: chưa có gốc thì lựa chọn đã đặt trên mạng được ưu tiên hơn giá trị trống
+  for(const x of Object.keys(k.cd))if(!nhu(m.cd[x],k.cd[x])&&(co?nhu(m.cd[x],G.cd?.[x]):k.cd[x]))m.cd[x]=k.cd[x];m.cd.thu=Math.max(m.cd.thu||0,k.cd.thu||0);
+  return m}

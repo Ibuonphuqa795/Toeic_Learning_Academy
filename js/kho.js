@@ -1,3 +1,4 @@
+import {gopMay} from './gop-may.js';
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
 const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{}},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
 const mo=s=>{const r=rong(),d={...r,...JSON.parse(s||'{}')};d.tc={...r.tc,...d.tc};return d};
@@ -14,7 +15,7 @@ export function gop(g,m,k,cong){for(const x of new Set([...Object.keys(m),...Obj
   else if(x=='viec'&&laVat(b)&&laVat(c)&&b.n!=c.n){if((c.n||0)>(b.n||0))m[x]=c}
   else if(laVat(b)&&laVat(c)&&x!='dang'&&x!='kq')gop(laVat(a)?a:{},b,c)}return m}
 const nhan=s=>{if(s&&s!==goc)try{gop(mo(goc),D,mo(s));goc=s}catch(e){}};
-export const luu=de=>{try{if(de!==true)nhan(localStorage.getItem(K));goc=JSON.stringify(D);localStorage.setItem(K,goc);luuDuoc=true}catch(e){luuDuoc=false}return luuDuoc};
+export const luu=de=>{try{if(de!==true)nhan(localStorage.getItem(K));goc=JSON.stringify(D);localStorage.setItem(K,goc);luuDuoc=true;dispatchEvent(new Event('so-luu'))}catch(e){luuDuoc=false}return luuDuoc};
 const xemLai=()=>{try{nhan(localStorage.getItem(K))}catch(e){}};
 addEventListener('storage',e=>{if(e.key==K)xemLai()});// tin báo có thể tới trễ và mang bản cũ, nên luôn đọc lại sổ hiện tại
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)xemLai()});
@@ -51,9 +52,11 @@ for(const o of Object.values(D.cau))if(o.d===0&&!o.k){o.k=1;o.h=homNay()}
 // mã sao lưu
 const b64=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const ong=async(u,x)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(x)).arrayBuffer());
-export async function maSaoLuu(){const u=new TextEncoder().encode(JSON.stringify(D));try{return'CT1.'+b64(await ong(u,new CompressionStream('deflate-raw')))}catch(e){return'CT0.'+b64(u)}}
-export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!='CT1.'&&l!='CT0.')throw Error('Mã phải bắt đầu bằng CT1 hoặc CT0');let u=un(m.slice(4));if(l=='CT1.')u=await ong(u,new DecompressionStream('deflate-raw'));const o=JSON.parse(new TextDecoder().decode(u));
-  const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
+export const maSaoLuu=()=>dongMa(JSON.stringify(D));
+export async function dongMa(s){const u=new TextEncoder().encode(s);try{return'CT1.'+b64(await ong(u,new CompressionStream('deflate-raw')))}catch(e){return'CT0.'+b64(u)}}
+export async function napMa(m){D=sach(await moMa(m));luu(true)}
+export async function moMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!='CT1.'&&l!='CT0.')throw Error('Mã phải bắt đầu bằng CT1 hoặc CT0');let u=un(m.slice(4));if(l=='CT1.')u=await ong(u,new DecompressionStream('deflate-raw'));return JSON.parse(new TextDecoder().decode(u))}
+function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
   for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s),...(N(v.l)?{l:1}:{})};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
   for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht|dc)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...([0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
@@ -71,4 +74,17 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
     if(g.kq||g.dang)s.de[k]=g}
   const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{})};
   for(const[k,v]of Object.entries(vat(o.viec)))if(/^[a-z]\w{0,11}$/.test(k))s.viec[k]=N(v);
-  s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu(true)}
+  s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};return s}
+/* ---------- đồng bộ nhiều máy (js/dong-bo.js) ---------- */
+// phần sổ đi theo người học; âm lượng, độ nét, lịch nhắc giữ bản thì mỗi máy một kiểu nên ở lại máy
+const THEO=['giong','thu','phut','mt','thi'],phan=o=>{const s=sach(o);s.cd=Object.fromEntries(THEO.map(k=>[k,s.cd[k]]));return s};
+export const xuat=()=>JSON.stringify(phan(D));
+// sửa tại chỗ vì các bài đang mở có thể đang cầm một mảnh của sổ
+const dat=(m,s)=>{for(const k of Object.keys(m))if(!(k in s))delete m[k];for(const[k,v]of Object.entries(s))if(laVat(v)&&laVat(m[k]))dat(m[k],v);else if(!nhu(m[k],v))m[k]=v};
+export const thay=o=>{D=sach(o);luu(true)};
+// thứ tự khóa có thể khác nhau giữa hai máy nên so theo nội dung
+const xep=x=>Array.isArray(x)?x.map(xep):laVat(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,xep(x[k])])):x;
+export const giong=(a,b)=>!!a&&!!b&&JSON.stringify(xep(JSON.parse(a)))===JSON.stringify(xep(JSON.parse(b)));
+// goc: sổ (chuỗi) lần đồng bộ trước, '' nếu chưa có; xa: sổ lấy trên mạng về. Trả về sổ sau khi gộp và sổ này có gì mới cho máy không
+export function gopXa(goc,xa){xemLai();const cu=xuat(),s=gopMay(goc?phan(JSON.parse(goc)):null,JSON.parse(cu),phan(xa)),ra=JSON.stringify(s);if(nhu(s,JSON.parse(cu)))return{ra:cu,moi:false};
+  const{cd,...con}=s;for(const[k,v]of Object.entries(con))if(laVat(v)&&laVat(D[k]))dat(D[k],v);else D[k]=v;Object.assign(D.cd,cd);luu(true);return{ra,moi:true}}

@@ -5,7 +5,7 @@ const fs=require('fs'),path=require('path');
 const GOC=path.join(__dirname,'web'),TEN='Chuyến tàu của Quỳnh';
 const co=n=>{const a=process.argv.find(x=>x.startsWith('--'+n+'='));return a&&a.slice(n.length+3)},CHUP=co('chup');// --chup=tệp.png: tự chụp rồi thoát, dùng khi kiểm thử
 const KIEU={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',webmanifest:'application/manifest+json',mp3:'audio/mpeg',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff2:'font/woff2',txt:'text/plain; charset=utf-8',gz:'application/octet-stream'};
-const CSP="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'";
+const CSP="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; object-src 'none'; base-uri 'none'";
 // --kiem=thư mục --nguon=http://127.0.0.1:...: thử tự cập nhật với trang giả, xem thu-cap-nhat.mjs
 const KIEM=co('kiem'),NGUON=KIEM&&/^http:\/\/127\.0\.0\.1:\d+\/$/.test(co('nguon')||'')?co('nguon'):'https://ibuonphuqa795.github.io/Toeic_Learning_Academy/';
 app.setPath('userData',KIEM||path.join(app.getPath('appData'),'ChuyenTauCuaQuynh'));

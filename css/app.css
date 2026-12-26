@@ -291,3 +291,6 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 @media(max-height:480px){.tcghep,.tcghep>div{gap:6px}.tcghep button{min-height:42px;padding-block:3px}.tcthe{min-height:120px;gap:8px;padding:12px}.tcthe .tu{font-size:32px}.tctren{margin-bottom:6px}}
 /* cửa sổ hẹp trên máy tính, iPad chia đôi: bảy mục trên thanh cần chỗ, nút trò chơi chỉ còn biểu tượng */
 @media(min-width:901px) and (max-width:990px){#choinut{width:46px;padding:0;font-size:0;gap:0;justify-content:center}#choinut::after{content:none}#nav a{padding:0 8px}}
+/* đồng bộ nhiều máy */
+.dbgg{display:inline-flex;align-items:center;gap:12px;color:#1f1f1f}.gg{width:20px;height:20px;flex:none}.dbmo{margin-top:12px}.dbmo summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--tim);font-weight:500}#dbo label{display:block}#dbma{margin-top:6px;max-width:260px;letter-spacing:.08em;text-transform:uppercase;display:block}#dbma::placeholder{letter-spacing:0;text-transform:none}
+.dbghep{background:var(--giay2);border-radius:14px;padding:14px 18px;margin:12px 0}.dbghep b{color:var(--tim)}.dbghep>b{font:400 32px/1.2 var(--tua);letter-spacing:.06em}.dbghep p{margin-top:6px}

@@ -1,0 +1,54 @@
+# Đồng bộ tiến độ giữa các máy
+
+Người học đăng nhập Google một lần, sổ học đi theo tài khoản. Phần này chỉ hiện ra khi `js/cau-hinh.js` có đủ ba mã.
+
+## Cách hoạt động
+
+- **Đăng nhập**: trang chuyển sang Google rồi quay về với thẻ `id_token`. `js/dong-bo.js` đổi thẻ đó lấy phiên Firebase Auth. Không dùng bộ mã Firebase, chỉ gọi REST.
+- **Mã ghép máy**: Google không cho đăng nhập trong ứng dụng máy tính, và có thể chặn cả biểu tượng trên Màn hình chính của iPhone. Máy đã đăng nhập bấm *Thêm máy khác* để lấy mã 10 ký tự, máy mới nhập mã là vào cùng tài khoản. Mã dùng một lần, sống 10 phút. Trên mạng chỉ có dấu băm của mã và thẻ đã khóa bằng chính mã đó.
+- **Sổ trên mạng**: mỗi tài khoản một tệp `so/<uid>`, trường `d` là mã sao lưu `CT1.` (khoảng 16 KB khi đã học 700 từ và 2.000 câu).
+- **Khi nào đồng bộ**: lúc mở, lúc quay lại ứng dụng, 12 giây sau khi học, lúc rời ứng dụng và khi có mạng lại.
+- **Gộp**: `js/gop-may.js` so ba bản: bản lần trước, bản trên máy, bản trên mạng. Hai máy cùng học thì giữ cả hai, số đếm cộng lại. Thử bằng `node tools/thu-gop.mjs`.
+- **Không đi theo tài khoản**: âm lượng, nhạc, độ nét, và đề PDF, audio tự nạp.
+
+## Tạo kho (làm một lần, tài khoản của chủ ứng dụng)
+
+1. Vào https://console.firebase.google.com, tạo dự án mới, tắt Google Analytics. Dùng gói miễn phí Spark, không cần thẻ.
+2. **Authentication**, bật cách đăng nhập **Google**.
+3. **Firestore Database**, tạo cơ sở dữ liệu `(default)` ở chế độ production, vùng Singapore (`asia-southeast1`).
+4. Trong Firestore, mở **Rules**, dán luật bên dưới, thay hai địa chỉ email, bấm Publish.
+5. Vào https://console.cloud.google.com/apis/credentials của cùng dự án, mở *Web client (auto created by Google Service)*:
+   - Authorized JavaScript origins: thêm `https://ibuonphuqa795.github.io`
+   - Authorized redirect URIs: thêm `https://ibuonphuqa795.github.io/Toeic_Learning_Academy/`
+6. Điền `js/cau-hinh.js`: `khoa` là Web API key, `du` là Project ID, `khach` là Client ID ở bước 5. Ba mã này không phải bí mật. **Không** đưa Client secret vào đâu cả.
+
+## Luật bảo mật
+
+Email chỉ nằm trong luật trên Firebase, không ghi vào repo vì repo công khai.
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function duoc() {
+      return request.auth != null && request.auth.token.email_verified == true
+        && request.auth.token.email in ['email-1@gmail.com', 'email-2@gmail.com'];
+    }
+    match /so/{uid} {
+      allow read, delete: if duoc() && request.auth.uid == uid;
+      allow create, update: if duoc() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['d', 'v'])
+        && request.resource.data.d is string && request.resource.data.d.size() < 900000;
+    }
+    match /ghep/{ten} {
+      allow get: if resource.data.han > request.time;
+      allow delete: if true;
+      allow create: if duoc() && ten.size() == 64
+        && request.resource.data.keys().hasOnly(['d', 'han'])
+        && request.resource.data.d is string && request.resource.data.d.size() < 6000
+        && request.resource.data.han is timestamp
+        && request.resource.data.han < request.time + duration.value(15, 'm');
+    }
+  }
+}
+```
