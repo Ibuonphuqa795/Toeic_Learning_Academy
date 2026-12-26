@@ -22,9 +22,10 @@ Mỗi từ học xong thắp một chiếc hoa đăng trên đường tàu từ 
 
 Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở cho mọi người cùng dùng. Mở trang web là học được ngay, không cần tài khoản và không có quảng cáo. Mọi câu hỏi đều có lời giải tiếng Việt: vì sao đáp án đúng, vì sao các đáp án kia sai.
 
-| 5.325 từ vựng | 15 đề 200 câu | 688 câu luyện | 17 mục ngữ pháp | 6 trò chơi |
-| :---: | :---: | :---: | :---: | :---: |
-| 355 chủ đề, có giọng Mỹ và Anh | Bài nghe tự phát như phòng thi | Đủ Part 1 đến Part 7 | Đọc quy tắc rồi luyện ngay | Chơi bằng từ đã học |
+- **5.325 từ vựng** trong 355 chủ đề, có giọng Mỹ và giọng Anh
+- **15 đề 200 câu**, bài nghe tự phát như phòng thi
+- **688 câu luyện** từ Part 1 đến Part 7, thêm 17 mục ngữ pháp
+- **6 trò chơi** dùng chính những từ bạn đã học
 
 ## Dùng trên máy của bạn
 
