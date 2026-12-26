@@ -18,14 +18,15 @@ const NHO_MAY='chuyentau.nhe';
 export function sanKhau(cv,anh,bao,chonHinh=0){
   const nho=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700,cham_=navigator.maxTouchPoints>1&&!nho,Q={net:2048,nhe:0};let nhe=nho,cao=false,GIU=4,DIEM=2.7e6;const camUng=nho||cham_;
   // DIEM là số điểm ảnh tối đa: bậc cao nhất vẽ đủ màn hình Retina của MacBook Pro, iPad và điện thoại bắt đầu ở mức DAU vừa phải rồi tự nhích lên khi máy còn sức
-  const datMuc=()=>{Q.net=nhe?1024:cao?4096:2048;Q.nhe=nhe?1:0;GIU=nhe?2:cao?7:4;DIEM=nhe?nho?1.7e6:1.15e6:cao?8.3e6:cham_?4.4e6:2.7e6;NET.la=cao?2:1};
+  const datMuc=()=>{Q.net=nhe?1024:cao?4096:2048;Q.nhe=nhe?1:0;GIU=nhe?2:cao?8:4;DIEM=nhe?nho?1.7e6:1.15e6:cao?8.3e6:cham_?4.4e6:2.7e6;NET.la=cao?2:1};
   const DAU=()=>nhe?nho?1.15e6:9e9:cham_?2.7e6:9e9,mucDau=m=>Math.min(m,Math.sqrt(DAU()/(W*H)));
   let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0,leo=false,tran=9,ha=null,nen=0,treo=0,day_=0;
   const nang=V(),tam=V();
   let matCard=false;const moLai=()=>{let n=0;try{n=+sessionStorage.getItem('molai')||0;sessionStorage.setItem('molai',n+1)}catch(e){n=9}if(n<3)location.reload()};
   // ảnh chụp bảy ga giải nén sẵn để bấm là hiện; che = lúc ảnh bắt đầu phủ, phủ kín rồi thì ngừng vẽ cảnh cũ để dồn sức cho cảnh mới
-  const anhGa=[],napAnh=i=>anhGa[i]??=(()=>{const a=new Image();a.src='img/nen-'+THU_TU[i][1]+'.webp';a.decode?.().catch(()=>{});return a})();let che=0;
-  const hienAnh=i=>{const n='img/nen-'+THU_TU[i][1]+'.webp',co=anh.classList.contains('hien');napAnh(i);if(co&&anh.getAttribute('src')==n)return;
+  const anhNen=i=>'img/nen-'+THU_TU[i][1]+(innerWidth/innerHeight<.75?'-d.webp':'.webp');// màn hình dọc dùng ảnh dọc, không phải phóng to ảnh ngang
+  const anhGa=[],napAnh=i=>anhGa[i]??=(()=>{const a=new Image();a.src=anhNen(i);a.decode?.().catch(()=>{});return a})();let che=0;
+  const hienAnh=i=>{const n=anhNen(i),co=anh.classList.contains('hien');napAnh(i);if(co&&anh.getAttribute('src')==n)return;
     if(co){const l=anh.cloneNode();l.removeAttribute('id');l.className='lopanh';anh.before(l);anh.style.transition='none';anh.classList.remove('hien');void anh.offsetWidth;anh.style.transition='';setTimeout(()=>l.remove(),450)}else che=performance.now();
     anh.src=n;void anh.offsetWidth;anh.classList.add('hien')},boAnh=()=>{anh.classList.remove('hien');che=0};
   const hong=giu=>{if(!giu)try{r?.forceContextLoss?.()}catch(e){}r=null;c=null;cv.hidden=true;anh.classList.add('hien')};

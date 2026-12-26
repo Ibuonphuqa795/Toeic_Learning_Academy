@@ -1,2 +1,7 @@
 // Đăng ký bộ nhớ ngoại tuyến cho bản web (iPad thêm vào Màn hình chính vẫn mở được khi mất mạng).
-if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{}));
+// Ứng dụng luôn mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm; tải xong thì báo, và dùng từ lần mở sau
+// hoặc ngay khi quay lại ứng dụng lúc đang ở màn hình ga, để không cắt ngang bài đang làm.
+if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){const S=navigator.serviceWorker,cu=!!S.controller;let moi=false,luc=Date.now();
+  S.addEventListener('controllerchange',()=>{if(!cu||moi)return;moi=true;dispatchEvent(new CustomEvent('ban-moi'))});
+  addEventListener('load',()=>S.register('sw.js',{updateViaCache:'none'}).then(r=>document.addEventListener('visibilitychange',()=>{if(document.hidden)return;
+    if(moi&&document.querySelector('.ga')){location.reload();return}if(Date.now()-luc>18e5){luc=Date.now();r.update().catch(()=>{})}})).catch(()=>{}))}

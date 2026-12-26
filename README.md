@@ -13,7 +13,7 @@ Free, no sign-up, works offline.
 
 <a href="#install">On an iPad or iPhone?</a>
 
-<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/hero.webp" alt="Home screen: Hội An Ancient Town at night, today's study ticket and the seven stations" width="860"></a>
+<a href="https://ibuonphuqa795.github.io/Toeic_Learning_Academy/"><img src="docs/anh/github/hero.webp" alt="Home screen: Hội An Ancient Town at night, today's study ticket and the stations" width="860"></a>
 
 </div>
 
@@ -56,9 +56,9 @@ The interface and explanations are in Vietnamese.
 
 ## The route
 
-Seven landmarks from Hội An to Huế, each a live 3D scene with its own music. Every word learned lights a lantern at that station.
+Eight landmarks from Hội An to Huế, each a live 3D scene with its own music. Every word learned lights a lantern at that station.
 
-<img src="docs/anh/github/route.webp" alt="The seven stations: Hội An, Dragon Bridge, Golden Bridge, Hải Vân Pass, Ngọ Môn Gate, Trường Tiền Bridge and Thiên Mụ Pagoda" width="100%">
+<img src="docs/anh/github/route.webp" alt="Seven of the eight stations: Hội An, Dragon Bridge, Golden Bridge, Hải Vân Pass, Ngọ Môn Gate, Trường Tiền Bridge and Thiên Mụ Pagoda" width="100%">
 
 ## Install
 

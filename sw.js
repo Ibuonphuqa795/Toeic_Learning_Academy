@@ -1,6 +1,7 @@
-// Bộ nhớ ngoại tuyến. Trang, mã và dữ liệu: ưu tiên bản mới trên mạng, mất mạng thì dùng bản đã lưu.
-// Âm thanh, ảnh, phông: ưu tiên bản đã lưu. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-d675afee6b',KHO='kho-414d79fcba',BAN='20601dbc0c873e5e';
+// Bộ nhớ ngoại tuyến. Mọi tệp: có bản đã lưu thì dùng ngay, không hỏi mạng, nên mở ứng dụng là vào liền.
+// Bản mới được tải trọn gói vào kho LOI mới ở phía sau, lần mở kế tiếp mới dùng, nên không bao giờ lẫn tệp cũ với tệp mới. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
+const LOI='loi-ad12ce7ffa',KHO='kho-3e01cfcec1',BAN='a0230502494cf59f';
+const NHA=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);// chạy thử trên máy mình thì luôn lấy tệp vừa sửa
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
 // Có bản mới thì mã KHO đổi dù chỉ một tệp nặng khác đi. Tệp nào còn đúng mã sha256 trong data/ban.json thì chuyển từ kho cũ sang,
 // tệp nào đổi thì tải lại, để người đã bấm "Tải hết về máy" vẫn học được khi mất mạng mà không phải tải lại từ đầu.
@@ -14,5 +15,5 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await 
 const cat=async(r,h)=>{const m=/bytes=(\d*)-(\d*)/.exec(h);if(!m||r.status!=200)return r;const b=await r.arrayBuffer(),n=b.byteLength;let a=m[1]?+m[1]:n-+m[2],z=m[1]&&m[2]?+m[2]:n-1;z=Math.min(z,n-1);if(a>z||a<0)return new Response('',{status:416,headers:{'content-range':'bytes */'+n}});return new Response(b.slice(a,z+1),{status:206,headers:{'content-type':r.headers.get('content-type')||'application/octet-stream','content-length':String(z-a+1),'content-range':`bytes ${a}-${z}/${n}`,'accept-ranges':'bytes'}})};
 self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin||!u.href.startsWith(registration.scope))return;const khoa=u.origin+u.pathname,h=q.headers.get('range');
   if(nang(u.pathname))e.respondWith((async()=>{const c=await caches.open(KHO);let r=await c.match(khoa);if(!r){r=await fetch(khoa);if(r.status==200)e.waitUntil(c.put(khoa,r.clone()).catch(()=>{}))}return h?cat(r,h):r})());
-  else e.respondWith((async()=>{const c=await caches.open(LOI),k=q.mode=='navigate'?registration.scope+'index.html':khoa;const mang=fetch(q.mode=='navigate'?q:new Request(khoa,{cache:'no-cache'})).then(r=>{if(r.status==200)e.waitUntil(c.put(k,r.clone()).catch(()=>{}));return r});
-    try{return await Promise.race([mang,new Promise((x,z)=>setTimeout(()=>z(1),4000))])}catch(x){return await c.match(k)||mang}})())});
+  else e.respondWith((async()=>{const c=await caches.open(LOI),k=q.mode=='navigate'?registration.scope+'index.html':khoa;if(!NHA&&!(q.mode=='navigate'&&u.search)){const r=await c.match(k);if(r)return r}
+    const mang=fetch(q.mode=='navigate'?q:new Request(khoa,{cache:'no-cache'}));try{return await Promise.race([mang,new Promise((x,z)=>setTimeout(()=>z(1),4000))])}catch(x){return await c.match(k)||mang}})())});

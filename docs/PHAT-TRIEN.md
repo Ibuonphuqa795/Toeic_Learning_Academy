@@ -25,7 +25,7 @@ node tools/tep.mjs
 | Đường dẫn | Vai trò |
 |---|---|
 | `js/app.js` | Giao diện và các dạng bài |
-| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này |
+| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này. Thư mới thì tăng `so` để ứng dụng lại báo "Có thư cho em", thư cũ chuyển xuống `THU_CU` |
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/luyen-yeu.js` | Đo kỹ năng yếu và ghép lượt luyện 10 phút |
@@ -43,15 +43,15 @@ node tools/tep.mjs
 | `js/may-doc.js` | Bài nghe chưa có tệp thu thì nhờ giọng của máy đọc; `MayNghe` dùng y như thẻ `Audio`. Có tệp `audio/<mã>.mp3` và mốc trong `data/moc.json` thì tự chuyển sang phát tệp |
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; nhạc và âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
-| `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js` | Bảy cảnh 3D |
+| `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js`, `js/canh-sontra.js` | Tám cảnh 3D |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
 | `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
 | `js/vat-lieu.js`, `js/hau-ky.js` | Vật liệu, nước, trời, sương; ánh sáng nở và chuyển cảnh |
 | `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, chọn bậc hình (nhẹ, thường, cao) và tự hạ khi máy chậm |
-| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng |
+| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng, mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm trọn gói, dùng từ lần mở sau. Đừng thêm `modulepreload`: Safari giữ tệp cũ trong bộ nhớ, bản mới sẽ lẫn tệp cũ và không mở được. Chạy ở `localhost` thì luôn lấy tệp vừa sửa |
 | `data/` | Dữ liệu đã gộp, trang web đọc trực tiếp |
 | `tools/` | Văn bản gốc và công cụ tạo dữ liệu, giọng đọc, âm thanh nền |
-| `img/nen-*.webp` | Ảnh dùng khi máy không chạy được 3D; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |
+| `img/nen-*.webp` | Ảnh hiện trong lúc chờ cảnh 3D hoặc khi máy không chạy được 3D, bản `-d` cho màn hình dọc; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |
 | `may-tinh/` | Vỏ Electron cho Mac và Windows |
 | `docs/` | Tài liệu, không nằm trong ứng dụng |
 
@@ -61,7 +61,7 @@ Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào 
 node tools/gop.mjs
 ```
 
-Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau, mỗi chủ đề 15 từ, mỗi dòng 9 ô. Lệnh sau kiểm tra rồi ghép vào `data/tu.json`, giữ nguyên 28 chủ đề đầu; cứ 4 chủ đề mới vào một ga:
+Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau, mỗi chủ đề 15 từ, mỗi dòng 9 ô. Lệnh sau kiểm tra rồi ghép vào `data/tu.json`, giữ nguyên 28 chủ đề đầu; cứ 4 chủ đề mới vào một ga. Ga Sơn Trà chỉ có từ mở rộng:
 
 ```
 python3 tools/tu-moi.py

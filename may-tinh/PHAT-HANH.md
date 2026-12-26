@@ -1,5 +1,13 @@
 **Mới trong bản này**
 
+- **Ga mới: Bán đảo Sơn Trà.** Đứng ở khúc cua trên núi ban đêm, nhìn qua vịnh thấy trọn thành phố Đà Nẵng: cầu Thuận Phước, cầu Sông Hàn, Cầu Rồng, cầu Trần Thị Lý, vòng quay Mặt Trời và cả rừng đèn phố. Tám ga, tám cảnh 3D.
+- **Mở ứng dụng là vào ngay.** Trước đây mỗi lần mở, bản web hỏi lại mạng từng tệp một. Giờ dùng ngay bản đã lưu trong máy, nội dung mới tải ngầm và dùng từ lần mở sau.
+- **Một lá thư mới**, thư cũ vẫn đọc lại được ở bên dưới.
+- **Sửa lỗi trên điện thoại**: từ dài hơn 13 chữ cái như *representative*, *correspondence* và tên những ga dài trước đây không hiện ra.
+- **Ảnh chờ nét hơn trên điện thoại**, và hàng tên trên cùng không còn nằm trong vùng iPhone làm nhòe.
+
+**Từ bản 1.28.0**
+
 - **Nghe hiểu ý**, mở từ trang Nghe: nghe một câu, không nhìn chữ, rồi chọn nghĩa đúng trong bốn nghĩa. Có ba phần: câu hỏi Part 2, câu đơn, lời thoại Part 3 và 4. Câu sai được hỏi lại.
 - **Thêm 165 từ trong 11 chủ đề**, giờ có 5.175 từ trong 345 chủ đề: phần mềm và thiết bị, cụm động từ hằng ngày và trong kinh doanh, nghề ít gặp, xe cộ, đồ quanh nhà, sức khỏe, áo quần, số đếm, sân khấu và âm nhạc, câu nói thường ngày.
 - **Chạm tra từ chính xác hơn** với những cụm hay bị hiểu nhầm.
@@ -156,7 +164,7 @@
 - **Thêm 46 câu Part 5** có giải thích, đủ 200 câu lẻ.
 - **Đề của bạn**: nạp tệp PDF và audio một lần, ứng dụng tự đọc đáp án, tự phát audio và tự chấm. Tệp chỉ nằm trên máy.
 
-Ứng dụng gồm bảy cảnh 3D từ Hội An đến Huế, 2.520 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
+Ứng dụng gồm tám cảnh 3D từ Hội An đến Huế, 2.520 từ vựng, thi thử, và học được khi không có mạng. Đã cài bản cũ thì tải về cài đè lên, tiến độ vẫn còn.
 
 ![Màn hình ga Phố cổ Hội An](https://raw.githubusercontent.com/Ibuonphuqa795/Toeic_Learning_Academy/main/docs/anh/trang-ga.webp)
 

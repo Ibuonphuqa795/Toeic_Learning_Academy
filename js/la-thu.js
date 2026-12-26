@@ -1,6 +1,26 @@
 // Lá thư ở trang #thu. Muốn sửa lời thì chỉ sửa tệp này rồi chạy: node tools/tep.mjs
 // **hai dấu sao** quanh câu nào thì câu đó được tô hồng, gạch chân.
-export const THU={
+// Viết thư mới: chép THU xuống thành THU_CU, sửa THU, rồi tăng `so` thêm 1 để ứng dụng lại báo "Có thư cho em".
+export const THU={so:2,anh:'sontra',taAnh:'Thành phố Đà Nẵng lên đèn, nhìn từ bán đảo Sơn Trà',
+  chao:'Gửi Quỳnh, bé của anh,',
+  doan:[
+    'Lá thư trước em đọc chắc thuộc luôn rồi, nên hôm nay anh viết lá khác. Tàu của mình cũng vừa có thêm một ga mới, và anh muốn dắt em lên đó trước tiên.',
+    {anh:1,chu:'Ga này nằm trên bán đảo Sơn Trà. Tới khúc cua có rào chắn thì mình dừng lại, đứng nhìn qua bên kia vịnh. Nguyên thành phố Đà Nẵng nằm gọn trước mặt em, đèn nhiều tới mức đếm không xuể.'},
+    'Anh thích chỗ này vì một chuyện. Lúc còn ở dưới phố, mình chỉ thấy con đường trước mặt, thấy kẹt xe, thấy đèn đỏ, thấy đi hoài chưa tới. Leo lên cao rồi ngó lại mới biết mình đã đi qua nhiều đường tới vậy.',
+    'Học tiếng Anh cũng y chang. Ngày nào em cũng ở dưới phố hết: năm từ mới, vài câu Part 5, một đoạn nghe chưa kịp hiểu đã hết. Nhìn gần thì thấy chẳng được bao nhiêu. Nhưng mỗi thứ em học là một ngọn đèn, mà đèn thì cứ sáng ở đó, đâu có tắt đi khi em quay sang học cái khác. {hoadang}',
+    '**Hôm nào thấy mình dở, em lên đây ngó xuống một cái nha.**',
+    'Có hôm em sẽ làm đề thấp điểm hơn hôm trước, rồi buồn. Anh nói nhỏ cho nghe: một buổi tối có mây thì thành phố vẫn còn nguyên dưới đó. Điểm xuống một bữa không lấy đi được chữ nào em đã thuộc.',
+    'Em không cần học giỏi để anh tự hào. Anh tự hào từ cái lúc em mệt mà vẫn ngồi vào bàn, từ lúc em sai một câu mà chịu đọc lại coi vì sao sai. Mấy chuyện đó không có trong bảng điểm, nhưng anh thấy hết.',
+    'Nếu bữa nay nặng đầu quá thì khỏi học cũng được. Mở ga này lên, tắt đèn phòng, đeo tai nghe, coi xe chạy qua cầu một chút rồi ngủ. Mai mình học tiếp, tàu có chạy đi đâu mất đâu.',
+    'Còn nếu bữa nay em khỏe thì năm từ thôi, thắp thêm một góc phố nữa cho anh coi.',
+    '**Điểm mấy thì cũng là em, mà là em thì anh thương.**',
+    'Uống nước đi nè. Đừng ngồi khòm lưng. Rồi mình đi tiếp ha bé.'],
+  hoaDang:n=>n?`Tới giờ em thắp được **${n} ngọn** rồi, anh có đếm đó.`:'Ngọn đầu tiên đang chờ em bật lên đó.',
+  ky:['Thương em, sáng hơn cả đống đèn dưới kia,','Anh'],
+  taiBut:['Hai người đứng dưới cây dù ở khúc cua là anh với em đó. Anh chừa chỗ sẵn rồi.','Thư cũ anh không bỏ đâu, nằm ngay dưới lá này. Khi nào nhớ thì kéo xuống đọc lại.'],
+  duoiAnh:'Đà Nẵng nè',nutHoc:'Dạ, em đi thắp đèn đây',nutGap:'Gấp thư lại'};
+
+export const THU_CU={
   chao:'Gửi Quỳnh, em bé của anh,',
   doan:[
     'Nếu em đang đọc thư này thì chắc em vừa học xong một toa, hoặc vừa làm sai mấy câu liền rồi ngồi xị mặt ra đó. Sao cũng được hết. Lại đây, anh thương cái đã.',
