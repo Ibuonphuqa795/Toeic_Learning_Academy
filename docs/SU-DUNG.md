@@ -139,6 +139,19 @@ Mở từ trang **Đọc**. Đọc nghĩa tiếng Việt, rồi chạm từng t�
 - **Gợi ý** đặt giúp từ kế tiếp, nhưng câu đó tính là chưa tự làm được.
 - Câu sai được hỏi lại ở cuối lượt và ở những lượt sau. Ứng dụng so với câu mẫu, nên thỉnh thoảng một cách xếp khác vẫn đúng ngữ pháp mà bị báo sai.
 
+## Trò chơi
+
+Bấm nút tay cầm ở góc trên (trên máy tính là nút **Chơi**). Trò nào cũng dùng những từ em đã học, chơi vài phút là xong một lượt.
+
+- **Ghép đôi thần tốc**: 60 giây, nối từ với nghĩa.
+- **Tai thính**: 75 giây, không thấy chữ, chỉ nghe rồi nối nghĩa.
+- **Đúng hay sai**: 60 giây, từ và nghĩa có khớp không. Quẹt thẻ sang phải là đúng, sang trái là sai.
+- **Xếp chữ**: nhìn nghĩa, xếp từng chữ cái thành từ.
+- **Vượt đèo năm tim**: 15 câu đủ kiểu, câu sai quay lại, hết năm tim là dừng.
+- **Chuyện trên tàu**: hội thoại TOEIC hiện từng câu, vừa nghe vừa đoán.
+
+Mỗi ngày có ba nhiệm vụ, xong cả ba thì mở quà 30 điểm. Đủ 200 điểm đổi được một **vé giữ chuỗi**: lỡ nghỉ một ngày thì vé tự dùng, chuỗi ngày học không đứt. Giữ được nhiều nhất hai vé. Cuối mỗi lượt có danh sách từ vừa nhầm và nút hẹn ôn lại vào ngày mai.
+
 ## Chép chính tả
 
 <img src="anh/chep-chinh-ta.webp" alt="Câu chép chính tả đã chấm, từ nghe sót gạch chân đỏ" width="760">
@@ -210,7 +223,8 @@ Bấm **nút loa** cạnh tên ứng dụng:
 
 - **Âm thanh của ga**: tiếng nước, gió, chim, chuông của từng nơi. Bật, tắt và chỉnh âm lượng.
 - **Nhạc**: *Nhạc êm* là bản nhạc không lời của ga, *Đàn thưa* chỉ vài tiếng đàn sáo, *Tắt* thì chỉ còn tiếng thiên nhiên. Âm lượng chỉnh riêng, bấm **Đổi bài** để nghe bản khác.
-- **Hình ảnh**: *Tự chọn* hợp với đa số máy.
+- **Hình ảnh**: *Tự chọn* hợp với đa số máy. Dòng ngay bên dưới cho biết máy đang chạy bản nào và bao nhiêu hình mỗi giây.
+- **120 hình/giây**: máy tính có màn hình 120 Hz thì tự chạy 120. iPhone Pro và iPad Pro thì Safari mặc định chỉ cho trang web chạy 60; muốn mở thì vào Cài đặt, Ứng dụng, Safari, Nâng cao, Cờ tính năng (Feature Flags), tắt *Prefer Page Rendering Updates near 60fps* rồi đóng hẳn Safari và mở lại. Không chạm vào máy 20 giây thì cảnh về 60 cho đỡ nóng. Bật Tiết kiệm pin thì iPhone chỉ cho 30.
 
   | Máy | Ứng dụng tự chọn |
   |---|---|

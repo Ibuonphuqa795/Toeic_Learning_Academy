@@ -20,7 +20,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   // DIEM là số điểm ảnh tối đa: bậc cao nhất vẽ đủ màn hình Retina của MacBook Pro, iPad và điện thoại bắt đầu ở mức DAU vừa phải rồi tự nhích lên khi máy còn sức
   const datMuc=()=>{Q.net=nhe?1024:cao?4096:2048;Q.nhe=nhe?1:0;GIU=nhe?2:cao?8:4;DIEM=nhe?nho?1.7e6:1.15e6:cao?8.3e6:cham_?4.4e6:2.7e6;NET.la=cao?2:1};
   const DAU=()=>nhe?nho?1.15e6:9e9:cham_?2.7e6:9e9,mucDau=m=>Math.min(m,Math.sqrt(DAU()/(W*H)));
-  let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,luot=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0,leo=false,tran=9,ha=null,nen=0,treo=0,day_=0;
+  let r=null,hk=null,c=null,cam=null,W=0,H=0,dang=-1,so=0,ban=false,t=0,cu=0,kq=0,cham=0,tong=0,dem=0,ro=0,rx=0,ry=0,mx=0,my=0,veLai=true,khung=0,lim=11,thu=0,rf=0,rn=0,rt0=0,chamTay=0,truot=0,soVe=0,cuBo=null,thap_=0,pp=1,ppMax=1,ch=1,vao=0,leo=false,deu=0,tran=9,ha=null,nen=0,treo=0,day_=0;
   const nang=V(),tam=V();
   let matCard=false;const moLai=()=>{let n=0;try{n=+sessionStorage.getItem('molai')||0;sessionStorage.setItem('molai',n+1)}catch(e){n=9}if(n<3)location.reload()};
   // ảnh chụp bảy ga giải nén sẵn để bấm là hiện; che = lúc ảnh bắt đầu phủ, phủ kín rồi thì ngừng vẽ cảnh cũ để dồn sức cho cảnh mới
@@ -59,9 +59,9 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   let nongHK=false;const ca2=s=>{const c=new T.PerspectiveCamera(s.khung.cam.f,1.6,s.khung.gan||.3,4000);c.layers.enable(1);c.position.set(...s.khung.cam.o);c.lookAt(new T.Vector3(...s.khung.cam.n));c.updateMatrixWorld();return c};
   const lay=i=>{let k=kho.get(i);if(k){kho.delete(i);kho.set(i,k);return k.hua}
     k={i,bo:false};kho.set(i,k);const xep=f=>xepCho(i,f);k.hua=(async()=>{const g=await goiTho(i);if(k.bo||!r)return null;
-      const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
+      const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),troi:sc.getObjectByName('troi'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
       const ca=new T.PerspectiveCamera(60,1,.1,5000);ca.layers.set(31);ca.position.set(0,40,200);ca.lookAt(0,0,0);ca.updateMatrixWorld();
-      await xep(()=>{r.setRenderTarget(hk.am);const p=r.compileAsync(s.sc,cam);r.setRenderTarget(null);k.p=p});await k.p;if(k.bo||!r)return null;
+      await xep(()=>{r.setRenderTarget(hk.am);const p=Promise.all([r.compileAsync(s.sc,cam),s.troi?.nong(r)]);r.setRenderTarget(null);k.p=p});await k.p;if(k.bo||!r)return null;
       // làm nóng từng vật một: nạp hình lên card, nối shader cho ảnh chính, ảnh phản chiếu và bóng đổ
       const ds=[];s.sc.traverse(o=>{if(o.isMesh||o.isPoints)ds.push(o)});const am=(o,rt,bong)=>()=>{if(k.bo||!r)return;const m=o.layers.mask,f=o.frustumCulled,n=r.shadowMap.needsUpdate;o.layers.set(31);o.frustumCulled=false;r.shadowMap.needsUpdate=bong;r.setRenderTarget(rt);r.render(s.sc,ca);r.setRenderTarget(null);r.shadowMap.needsUpdate=n;o.layers.mask=m;o.frustumCulled=f};
       await Promise.all(ds.flatMap(o=>[xep(am(o,hk.am2,false)),xep(am(o,hk.am,!!o.castShadow))]));
@@ -81,34 +81,45 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     catch(e){console.error(e)}
     if(i==dang)bao?.(false)}
   const anhU=()=>{const m=c.mt;for(const k of['sun','fa','fb'])U[k].value.copy(m[k]);U.fd.value=m.fd;U.fh.value=m.fh||0;U.fy.value=m.fy||0;U.gio.value=m.gio??1;U.den.value=m.den??1};
-  const ve=dt=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.chay?.(t,dt);c.den?.chay(t,dt);if(c.khung.bongDong&&++khung%c.khung.bongDong==0)r.shadowMap.needsUpdate=true;
-    if(!nhe||luot++%2==0||ch<1)c.nuoc?.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*(nhe?.36:cao?.6:.5))),Math.max(256,Math.round(hk.h*(nhe?.36:cao?.6:.5))));hk.ve(c.sc,cam,c.mt.sac||{},nang,ch<1?ch*ch*(3-2*ch):1)};
+  const ve=dt=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h);c.chay?.(t,dt);c.den?.chay(t,dt);if(c.khung.bongDong&&++khung%c.khung.bongDong==0)r.shadowMap.needsUpdate=true;
+    c.nuoc?.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*(nhe?.36:cao?.6:.5))),Math.max(256,Math.round(hk.h*(nhe?.36:cao?.6:.5))));hk.ve(c.sc,cam,c.mt.sac||{},nang,ch<1?ch*ch*(3-2*ch):1)};
   // máy vẫn chậm dù đã hạ độ nét: dựng lại cảnh bằng bản nhẹ và nhớ cho lần sau
   const haCao=()=>{cao=false;hk.tatAO();datMuc();ppMax=0;co()};
   const haBac=()=>{if(nhe||chonHinh==1)return;nhe=true;datMuc();try{localStorage.setItem(NHO_MAY,'1')}catch(e){}for(const k of[...kho.values()])if(k.c!=c||!k.xong)bo(k);else kho.delete(k.i);cuBo=c;hk.haNhe();const i=dang;dang=-1;chon(i)};
-  const vong=now=>{requestAnimationFrame(vong);if(document.hidden||!r){cu=now;return}if(!c||che&&dang!=c.i&&now-che>420){lam(12);cu=now;return}
+  const vong=now=>{requestAnimationFrame(vong);
+    // màn hình 120 Hz mà trình duyệt chịu gọi đủ 120 lần: bỏ giới hạn 60, giữ được thì chạy 120. Không chạm vào máy 20 giây thì về 60 cho mát
+    {const d=now-rt0;rt0=now;if(d>0&&d<40){rf+=d;if(++rn>=40){const tb=rf/rn;rf=rn=0;const mau_=tb<10&&!ban&&!nhe120()&&now-chamTay<2e4;if(lim==11&&mau_&&thu<2&&!viec.length){lim=5;tong=dem=truot=0}else if(lim==5&&(ban||now-chamTay>=2e4)){lim=11;tong=dem=0}}}}if(document.hidden||!r){cu=now;return}if(!c||che&&dang!=c.i&&now-che>420){lam(12);cu=now;return}
     const that=(now-cu)/1000||.016,dt=Math.min(.1,that),lang=giam.matches;const mt=ban?1:0;if(Math.abs(mt-ro)>.002){ro=lang?mt:ro+(mt-ro)*Math.min(1,dt*4);veLai=true}
     if(lang){lam(8);if(!veLai&&now-kq<1200)return;kq=now;cu=now;veLai=false;dat();ve(0);return}
     // giữ nhịp đều: máy khỏe 60 hình/giây, đang học 30; bản nhẹ 30 và 20 cho mát máy, đỡ ồn quạt
-    if(now-cu<(ch<1?(nhe?20:8):ban?(nhe?46:cao?22:30):nhe&&!nho?30:11)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);if(ch<1)ch=Math.min(1,ch+dt/.55);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
+    if(now-cu<(ch<1?(nhe?20:8):ban?(nhe&&!nho?46:cao?22:30):nhe&&!nho?30:lim)){if(viec.length)lam(4);return}cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);soVe++;if(ch<1)ch=Math.min(1,ch+dt/.55);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt);
     // tự hạ độ nét khi máy yếu; không tính lúc đang nạp cảnh
     if(viec.length){lam(Math.max(ch<1?2:4,dt*220));tong=dem=0;return}
     // trang vừa bị cất đi (chuyển ứng dụng, tắt màn hình) thì khoảng trống đó không phải do máy chậm; chậm thật thì khung nào cũng lâu
     if(that>1.2&&++treo<3){tong=dem=0;return}if(that<=1.2)treo=0;
-    tong+=that;if(tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');hienAnh(dang);hong();return}
+    tong+=that;if(tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){if(doCard()<120){tong=dem=0;return}console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');hienAnh(dang);hong();return}
     if(++dem>=45){const tb=tong/dem;tong=dem=0;if(!ban)canNet(tb)}};
   // Cân độ nét theo tb, số giây trung bình của một khung hình. Điện thoại và iPad chấp nhận 30 hình/giây: chế độ Tiết kiệm pin và lúc máy nóng
   // khóa đúng nhịp đó, hạ độ nét không giúp gì mà cảnh vỡ hạt. Máy khác thì hạ thử một nấc, không nhanh hơn thì trả lại độ nét cũ.
   const san=()=>(devicePixelRatio||1)*(day_>2?.28:.4),SAN=()=>Math.min(ppMax,Math.max(.6,san()));
-  const canNet=tb=>{const s=SAN(),dich=Math.max(nen,camUng?.036:nhe?.042:.026),khoa30=tb>.0322&&tb<.0348;if(tb<.02)nen=0;
-    if(ha){const cu=ha;ha=null;if(tb>cu.tb*.9&&tb<.05){pp=Math.min(ppMax,cu.pp);nen=tb*1.15;co();return}}
+  const nhe120=()=>nhe&&!nho;
+  // số mili giây card thật sự cần cho một khung. Khung hình thưa mà card làm nhanh là do hệ điều hành ghìm nhịp
+  // (Tiết kiệm pin, máy nóng, cửa sổ bị che): hạ độ nét không giúp gì, còn làm hình xấu đi vô cớ
+  const doCard=()=>{const g=r.getContext(),o=new Uint8Array(4),xong=()=>{r.setRenderTarget(null);g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,o)};let m=1e9;try{for(let i=0;i<2;i++){xong();const a=performance.now();ve(0);xong();m=Math.min(m,performance.now()-a)}}catch(e){}return m};
+  const canNet=tb=>{
+    if(lim==5){if(tb>.0097){if(leo){leo=false;tran=pp*.95;pp=Math.max(SAN(),pp/1.12);co()}else if(++truot>1){lim=11;thu++}return}
+      truot=0;leo=false;if(pp<Math.min(ppMax,tran)-.01&&++cham>4){cham=0;leo=true;pp=Math.min(ppMax,tran,pp*1.12);co()}return}const s=SAN(),dich=Math.max(nen,camUng?.036:nhe?.042:.026);if(tb<.02)nen=0;if(tb>(nhe&&!nho?.036:.0182)&&doCard()<Math.min(24,tb*450)){ha=null;leo=false;deu=thap_=0;return}
+    // màn hình cảm ứng rớt lác đác vài khung (khoảng 32 đến 55 hình/giây) thì mắt thấy khựng: hạ đúng một nấc nhỏ, không đều hơn thì phần dưới trả lại
+    if(camUng&&!ha&&deu<3)deu=tb>.0182&&tb<.0315&&pp>ppMax*.7?deu+1:0;if(deu==3&&!ha){deu=4;leo=false;ha={tb,pp};pp=Math.max(s,pp*.86);tran=pp;cham=0;co();return}
+    if(ha){const cu=ha;ha=null;if(tb>cu.tb*.9&&tb>.0175&&tb<.05){pp=Math.min(ppMax,cu.pp);nen=tb*1.15;co();return}}
     if(tb>.042&&pp<=s*1.2&&!nhe){if(++thap_>1){haBac();return}}else thap_=0;
     if(tb>dich&&cao&&pp<=ppMax*.62){haCao();return}
     if(tb>dich){if(pp>s+.01){cham=0;if(leo){leo=false;tran=pp*.95;pp=Math.max(s,pp/1.12);co();return}ha={tb,pp};pp=Math.max(s,pp*(tb>.045?.7:.84));co()}else if(tb>.055&&day_<3)day_++;return}
-    leo=false;if((tb<(nhe&&!nho?.0345:.0175)||camUng&&khoa30)&&pp<Math.min(ppMax,tran)-.01&&++cham>(camUng?4:8)){cham=0;leo=true;pp=Math.min(ppMax,tran,pp*1.12);co()}};
+    leo=false;if((tb<(nhe&&!nho?.0345:.0175))&&pp<Math.min(ppMax,tran)-.01&&++cham>(camUng?4:8)){cham=0;leo=true;pp=Math.min(ppMax,tran,pp*1.12);co()}};
   // quay lại ứng dụng: đo lại từ đầu, và nếu trước đó đã phải hạ thì thử lại mức nét ban đầu
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)return;cu=performance.now();tong=dem=treo=cham=day_=nen=0;ha=null;leo=false;tran=9;if(r&&W&&pp<mucDau(ppMax)-.01){pp=mucDau(ppMax);co()}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)return;cu=performance.now();tong=dem=treo=cham=day_=nen=0;ha=null;leo=false;deu=0;tran=9;lim=11;thu=0;chamTay=cu;if(r&&W&&pp<mucDau(ppMax)-.01){pp=mucDau(ppMax);co()}});
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
+  for(const k of['pointerdown','pointermove','touchmove','keydown','wheel'])addEventListener(k,()=>{chamTay=performance.now()},{passive:true,capture:true});
   co();requestAnimationFrame(vong);
-  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get bac(){return nhe?0:cao?2:1},get so_(){return{bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h}},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,w:hk?.w,h:hk?.h,lim}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

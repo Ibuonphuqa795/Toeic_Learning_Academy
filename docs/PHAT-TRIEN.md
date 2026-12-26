@@ -48,9 +48,10 @@ node tools/tep.mjs
 | `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js`, `js/canh-sontra.js` | Tám cảnh 3D |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
 | `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
+| `js/tro-choi.js` | Sáu trò chơi, nhiệm vụ ngày, điểm và vé giữ chuỗi. Lưu ở `tc`: `ngay` (điểm từng ngày), `kl` (kỷ lục), `ve`, `giu` (ngày đã dùng vé), `tieu` (điểm đã đổi), `ch` (truyện đã đọc). Trạng thái ván đang chơi chỉ nằm trong bộ nhớ |
 | `js/vat-lieu.js`, `js/hau-ky.js` | Vật liệu, nước, trời, sương; ánh sáng nở và chuyển cảnh |
-| `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, chọn bậc hình (nhẹ, thường, cao) và tự hạ khi máy chậm |
-| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng, mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm trọn gói, dùng từ lần mở sau. Đừng thêm `modulepreload`: Safari giữ tệp cũ trong bộ nhớ, bản mới sẽ lẫn tệp cũ và không mở được. Chạy ở `localhost` thì luôn lấy tệp vừa sửa |
+| `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, chọn bậc hình (nhẹ, thường, cao) và tự hạ khi máy chậm. Màn hình 120 Hz thì vẽ 120 hình/giây khi card theo kịp và vừa có người chạm. Trước khi hạ độ nét luôn đo sức card thật (`doCard`), vì nhịp thấp có khi do hệ điều hành ghìm. Trời vẽ vào một tấm nền, mỗi khung chỉ làm mới 1/24 (`XUONG.troi`) |
+| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng, mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm trọn gói, tải xong mà đang ở màn hình ga và chưa chạm gì thì vào bản mới luôn, không thì hiện nút *Dùng ngay*. Đừng thêm `modulepreload`: Safari giữ tệp cũ trong bộ nhớ, bản mới sẽ lẫn tệp cũ và không mở được. Chạy ở `localhost` thì luôn lấy tệp vừa sửa |
 | `data/` | Dữ liệu đã gộp, trang web đọc trực tiếp |
 | `tools/` | Văn bản gốc và công cụ tạo dữ liệu, giọng đọc, âm thanh nền |
 | `img/nen-*.webp` | Ảnh hiện trong lúc chờ cảnh 3D hoặc khi máy không chạy được 3D, bản `-d` cho màn hình dọc; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |

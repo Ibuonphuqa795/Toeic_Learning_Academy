@@ -1,10 +1,11 @@
 // Hậu kỳ: ánh sáng nở (bloom), tia nắng, bóng tiếp xúc, làm nét, chỉnh màu, tối góc, hạt phim, và màn sương tan khi đổi cảnh.
 // bac: 0 bản nhẹ, 1 bản thường, 2 bản cao nhất (chip M, card rời mạnh) có thêm bóng tiếp xúc và tia nắng mịn hơn.
 import {T} from './nen3d.js';
-import {U,NOISE} from './vat-lieu.js';
+import {U,NOISE,NET,KHUON} from './vat-lieu.js';
 const DINH='varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
 export class HauKy{
-  constructor(r,bac){this.r=r;const nhe=bac<1,cao=bac>1;this.ao=cao;const hf=r.extensions.has('EXT_color_buffer_float')||r.extensions.has('EXT_color_buffer_half_float')?T.HalfFloatType:T.UnsignedByteType,rt=(o={})=>new T.WebGLRenderTarget(8,8,{type:hf,depthBuffer:false,...o});
+  constructor(r,bac){this.r=r;const nhe=bac<1,cao=bac>1;this.ao=cao;const hf=r.extensions.has('EXT_color_buffer_float')||r.extensions.has('EXT_color_buffer_half_float')?T.HalfFloatType:T.UnsignedByteType,gon=!cao&&r.extensions.has('EXT_color_buffer_float'),rt=(o={})=>new T.WebGLRenderTarget(8,8,{type:hf,depthBuffer:false,...gon&&!o.type?KHUON:{},...o});
+    NET.gon=gon;// ảnh 32 bit một điểm thay vì 64: khử răng cưa nhẹ hơn hẳn trên iPhone, iPad; không có kênh trong suốt nhưng các ảnh này không cần
     this.A=rt({depthBuffer:true,samples:nhe?2:4,...(cao?{depthTexture:new T.DepthTexture(8,8,T.UnsignedIntType)}:{})});this.cu=rt({type:T.UnsignedByteType});// hai ảnh nhỏ để làm nóng: phải cùng định dạng và số mẫu với ảnh thật thì card mới dùng lại được
     this.am=rt({depthBuffer:true,samples:nhe?2:4});this.am2=rt({depthBuffer:true});this.b=[];this.c=[];for(let i=0;i<5;i++){this.b.push(rt());if(i<4)this.c.push(rt())}
     this.cam=new T.OrthographicCamera(-1,1,1,-1,0,1);this.sc=new T.Scene();this.tam=new T.Mesh(new T.PlaneGeometry(2,2));this.tam.frustumCulled=false;this.sc.add(this.tam);

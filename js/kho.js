@@ -1,6 +1,6 @@
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
-const mo=s=>({...rong(),...JSON.parse(s||'{}')});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{}},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
+const mo=s=>{const r=rong(),d={...r,...JSON.parse(s||'{}')};d.tc={...r.tc,...d.tc};return d};
 let D=rong(),luuDuoc=true,goc='';/* goc: bản đang nằm trong bộ nhớ trình duyệt mà tab này biết */try{const s=localStorage.getItem(K);if(s){D=mo(s);goc=s}}catch(e){luuDuoc=false}
 // Ứng dụng có thể đang mở ở hai tab. Trước khi ghi, gộp phần tab kia vừa ghi vào sổ của tab này: chỗ nào chỉ một bên đổi thì lấy bên đó,
 // hai bên cùng đổi thì giữ bên đang ghi, riêng số đếm trong ngày thì cộng lại. g bản gốc chung, m sổ tab này (sửa tại chỗ), k bản tab kia
@@ -33,7 +33,11 @@ export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o
 export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b&&!o.l)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}
 export const denHan=()=>{const n=homNay();return Object.entries(D.tu).filter(([,o])=>o.b>0&&o.h<=n).sort((a,b)=>a[1].b-b[1].b||a[1].h-b[1].h).map(([k])=>k.split('.').map(Number))};
 export const nhip=(n=1)=>{const h=homNay();D.ngay[h]=(D.ngay[h]||0)+n};
-export const chuoi=()=>{let h=homNay(),n=0;if(!D.ngay[h])h--;while(D.ngay[h]){n++;h--}return n};
+export const chuoi=()=>{let h=homNay(),n=0;if(!D.ngay[h])h--;while(D.ngay[h]||D.tc.giu[h]){if(D.ngay[h])n++;h--}return n};
+// vé giữ chuỗi: những ngày lỡ nghỉ ngay trước hôm nay được bù bằng vé, chỉ khi đủ vé nối lại được với chuỗi cũ. Trả về số vé vừa dùng
+export function giuChuoi(){const L=[];let h=homNay()-1;while(!D.ngay[h]&&!D.tc.giu[h]&&L.length<=D.tc.ve)L.push(h--);if(!L.length||L.length>D.tc.ve||!D.ngay[h]&&!D.tc.giu[h])return 0;for(const x of L)D.tc.giu[x]=1;D.tc.ve-=L.length;luu();return L.length}
+// nhầm trong trò chơi rồi xin ôn lại: hẹn ngày mai, lùi một hộp nhớ chứ không về lại từ đầu
+export function mai(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(1,o.b-1);o.h=homNay()+1;o.x=(o.x||0)+1;delete o.l;D.tu[k]=o}
 // Câu sai vào sổ và được hỏi lại: hôm sau, rồi 3 ngày, rồi 7 ngày. Đúng đủ ba lần thì rời sổ, sai lại thì làm lại từ đầu.
 const LAI=[0,1,3,7];
 // c: đáp án đã chọn khi sai, để biết hay dính kiểu bẫy nào
@@ -59,6 +63,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   if(Array.isArray(o.nd))s.nd=o.nd.slice(-80).map(x=>({t:N(x?.t),p:N(x?.p)==6?6:7,q:N(x?.q),s:N(x?.s),d:N(x?.d)})).filter(x=>x.q>0&&x.s>0);
   for(const[k,v]of Object.entries(vat(o.gc)))if(/^(ngan|vua|dai|p5)$/.test(k)&&Array.isArray(v)&&N(v[1])>0)s.gc[k]=[Math.max(0,Math.min(N(v[0]),N(v[1]))),N(v[1])];
   for(const k of Object.keys(vat(o.gs)))if(/^(\d+\.\d+|p5-\d+)$/.test(k))s.gs[k]=1;
+  {const t=vat(o.tc),so=(x,r,m=1e6)=>Object.fromEntries(Object.entries(vat(x)).filter(([k])=>r.test(k)).map(([k,v])=>[k,Math.max(0,Math.min(m,N(v)))]));s.tc={ngay:so(t.ngay,/^\d+$/),kl:so(t.kl,/^(doi|tai|ds|chu|tim|chuyen)$/),ve:Math.max(0,Math.min(2,N(t.ve))),giu:so(t.giu,/^\d+$/,1),tieu:Math.max(0,N(t.tieu)),ch:so(t.ch,/^p3-\d+$/,1)}}
   for(const[k,v]of Object.entries(vat(o.tai)))if(/^([a-z]{2,5}|c\d{1,3})$/.test(k)&&Array.isArray(v)&&N(v[1])>0)s.tai[k]=[Math.max(0,Math.min(N(v[0]),N(v[1]))),N(v[1])];
   for(const[k,v]of Object.entries(vat(o.de)))if(/^\d+$/.test(k)){const g={},tl=x=>/^[A-D-]{200}$/.test(x)?x:null,kieu=x=>['ca','nghe','doc'].includes(x)?x:'ca',tg=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^[5-7]$/.test(a)).map(([a,b])=>[a,N(b)])),tb=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^(1\d\d|200)$/.test(a)).map(([a,b])=>[a,N(b)]));
     if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg),tb:tb(q.tb)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x]);if(q.tn&&q.td){g.kq.tn=N(q.tn);g.kq.td=N(q.td)}}

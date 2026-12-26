@@ -1,5 +1,12 @@
 **Mới trong bản này**
 
+- **Khu trò chơi**: sáu trò ngắn với từ đã học (ghép đôi, nghe nối nghĩa, đúng hay sai, xếp chữ, vượt đèo năm tim, chuyện trên tàu), ba nhiệm vụ mỗi ngày, điểm, kỷ lục và vé giữ chuỗi ngày học.
+- **Mượt hơn, đỡ nóng máy**: card đồ họa chỉ còn làm khoảng một nửa việc cho mỗi khung hình mà cảnh vẫn như cũ. Màn hình 120 Hz chạy được 120 hình/giây.
+- **Không tự hạ hình oan** khi cửa sổ bị che hoặc máy đang tiết kiệm pin.
+- **Vào bản mới ngay**: tải xong thì ứng dụng tự chuyển sang bản mới, hoặc hiện nút *Dùng ngay* nếu em đang làm dở.
+
+**Từ bản 1.31.1**
+
 - **Hết chớp giật ở bán đảo Sơn Trà**: vệt đèn loang trên mặt vịnh không còn lúc hiện lúc mất.
 - **Hết tắt đen một thoáng** ở mọi ga mỗi khi ứng dụng tự chỉnh độ nét của cảnh.
 
