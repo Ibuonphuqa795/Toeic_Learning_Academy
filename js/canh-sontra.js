@@ -13,8 +13,8 @@ const mayBay=t=>{const u=(t%46)/46;return[V(1500-2700*u,330-190*u,-2700+300*u),u
 
 export function sonTra(q){
   const sc=new T.Scene(),R=ngau(41),nhe=q.nhe;
-  const mt={sun:V(-.1,.035,-1).normalize(),fa:srgb('#0a3044'),fb:srgb('#1f6072'),fd:.00016,fh:0,fy:0,gio:.8,sac:{no:.46,nguong:.74,toi:[0,.006,.02],am:[.97,1.02,1.04],bh:1.16,tp:1.08,vi:.34}};
-  sc.add(troi({dinh:'#04111f',giua:'#082a3d',may:'#2c6c80',mayToi:'#071e2e',doMay:.56,sao:.5,matTroi:0,mayCao:1.5}));
+  const mt={sun:V(.27,.115,-1).normalize(),fa:srgb('#0a3044'),fb:srgb('#1f6072'),fd:.00016,fh:0,fy:0,gio:.8,sac:{no:.46,nguong:.74,toi:[0,.006,.02],am:[.97,1.02,1.04],bh:1.16,tp:1.08,vi:.34}};
+  sc.add(troi({dinh:'#04111f',giua:'#082a3d',may:'#2c6c80',mayToi:'#071e2e',doMay:.46,sao:1.5,saoThap:.05,matTroi:0,mayCao:1.2,trang:{huong:[.27,.115,-1],co:.026,mau:'#fff0cf'}}));
   sc.add(nang({troi:'#3f7f9c',dat:'#16262e',kt:.9,nang:'#8cc4dc',kn:.55,tu:[-40,210,70],den:[0,CAO,0],bong:60,xa:260,net:q.net,phu:{mau:'#ffc06a',k:1.5,tu:[34,CAO+16,10],den:[-14,CAO-4,-20]}}));
   const qs=[],ql=[],vet=[];// quầng đèn lớn, đèn đường li ti, vệt loang trên nước
 

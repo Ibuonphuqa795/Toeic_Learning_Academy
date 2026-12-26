@@ -50,6 +50,10 @@ Trang này chỉ hiện việc trong ngày. Bấm **Xem thêm** ở cuối trang
 
 Trên iPhone và iPad cầm dọc, mở trang này từ vé ở Ga tàu.
 
+### Thả hoa đăng
+
+Học từ ba từ trở lên trong ngày thì trang Hôm nay và cuối mỗi toa có hàng **Thả hoa đăng**. Mỗi từ là một chiếc đèn trên sông Hoài: nhớ thầm nghĩa, bấm **Xem nghĩa**, rồi chọn **Nhớ rồi, thả đèn** hoặc **Chưa nhớ**. Từ chưa nhớ được hỏi lại một lần và quay lại vào ngày mai. Mỗi ngày lượt đầu được 5 điểm thưởng. Làm ngay trước khi ngủ là hợp nhất.
+
 ### Luyện đúng chỗ yếu
 
 Nằm trong **Xem thêm** của trang Hôm nay. Ứng dụng đo 13 kỹ năng (Part 1 đến Part 7, riêng Part 5 chia theo loại ngữ pháp) từ các câu đã làm, rồi ghép một lượt khoảng 10 phút từ ba kỹ năng yếu nhất, luôn có cả nghe và đọc. Người mới thì làm **lượt dò** trước để ứng dụng biết chỗ yếu. Bấm **Xem từng kỹ năng** để thấy tỉ lệ đúng của mỗi phần.

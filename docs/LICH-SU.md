@@ -2,6 +2,11 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.51.0
+
+- **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
+- **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
+
 ## 1.50.0
 
 - **Vũng Tàu mượt hơn trên điện thoại**: máy chỉ vẽ những cây, dù, người nằm trong khung hình, vật ở xa dùng mẫu ít nét, mặt biển thôi soi lại cả bãi cát. Khung hình nặng nhất nhẹ đi gần một nửa, nhìn vẫn y như cũ. Tám ga kia cũng được nhờ.

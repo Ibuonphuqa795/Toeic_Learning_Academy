@@ -258,7 +258,7 @@ XUONG.troi=o=>{const tr=o.trang,mk=()=>new T.WebGLRenderTarget(4,4,{type:T.HalfF
   vec2 ux=cho(v.xz+vec2(dy*uK.x,0.),y),uy=cho(v.xz+vec2(dy*uK.y,0.),y);vec4 t=mix(mem(tx,ux),mem(ty,uy),uK.z);
   // đang hòa giữa chừng hai tấm thì chi tiết nhỏ bị nhạt bớt: thêm nét đúng lúc đó cho đều
   t.rgb+=(mix(texture2D(tx,ux),texture2D(ty,uy),uK.z).rgb-t.rgb)*4.*uK.z*(1.-uK.z)*.55;vec3 c=t.rgb;
-  if(st>0.&&t.a>.01&&y>.08){vec2 g=v.xz/(y+.35)*70.;vec2 ig=floor(g);float h=h21(ig);if(h>=.9){float o=h21(ig+7.);vec2 f=fract(g)-.5-(vec2(h,o)-.5)*.6;c+=t.a*st*smoothstep(.02+.09*o,0.,length(f))*(.5+.5*sin(uT*1.6+h*90.))*smoothstep(.08,.4,y)*mix(vec3(.75,.85,1.),vec3(1.,.9,.7),o)*1.3;}}
+  if(st>0.&&t.a>.01&&y>${(o.saoThap??.08).toFixed(3)}){vec2 g=v.xz/(y+.35)*70.;vec2 ig=floor(g);float h=h21(ig);if(h>=.9){float o=h21(ig+7.);vec2 f=fract(g)-.5-(vec2(h,o)-.5)*.6;c+=t.a*st*smoothstep(.02+.09*o,0.,length(f))*(.5+.5*sin(uT*1.6+h*90.))*smoothstep(${(o.saoThap??.08).toFixed(3)},${o.saoThap?'.2':'.4'},y)*mix(vec3(.75,.85,1.),vec3(1.,.9,.7),o)*1.3;}}
   gl_FragColor=vec4(c+(h21(gl_FragCoord.xy)-.5)/160.,1.);}`});
   const x=new T.Mesh(new T.SphereGeometry(1,48,24),m2);x.frustumCulled=false;x.renderOrder=-10;x.name='troi';
   const tam=new T.Mesh(new T.PlaneGeometry(2,2),m),cn=new T.OrthographicCamera(-1,1,1,-1,0,1),p=V(),DAI=64,NHIP=40,CK=DAI*NHIP/1000;let doi=0,don2=true;const luc3=[0,0,0];tam.frustumCulled=false;x.canh=new T.Scene();x.canh.add(tam);let co=false,dai=0,lanCu=-1e9,w0=0,h0=0;

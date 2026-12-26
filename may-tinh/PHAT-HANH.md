@@ -24,13 +24,18 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
+- **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
+- **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
+
+<details>
+<summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.50.0**
+
 - **Vũng Tàu mượt hơn trên điện thoại**: máy chỉ vẽ những cây, dù, người nằm trong khung hình, vật ở xa dùng mẫu ít nét, mặt biển thôi soi lại cả bãi cát. Khung hình nặng nhất nhẹ đi gần một nửa, nhìn vẫn y như cũ. Tám ga kia cũng được nhờ.
 - **Điện thoại đủ mục như máy tính**: thêm **Hôm nay** và **Sổ từ** ở thanh dưới, hàng ga có tên và số hoa đăng, vuốt ngang để xem các ga, vé tàu có mốc chuỗi ngày kế tiếp.
 - **Kéo nhẹ ngón tay để nhìn quanh cảnh**, như rê chuột trên máy tính. Vuốt mạnh vẫn sang ga khác.
 - **Sửa lỗi**: hai từ “specialist” và “expert” cùng ghi một nghĩa nên ghép đúng vẫn có thể bị tính sai; nút của bài cũ bấm không ăn khi mạng chậm; ô chép chính tả và thanh chuỗi ngày dễ chạm hơn. Đom đóm ở Sơn Trà sáng hơn.
-
-<details>
-<summary><b>Ba bản gần đây</b></summary>
 
 **Từ bản 1.49.0**
 
@@ -47,13 +52,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Phộng và Mai ngồi trên đầu rồng**, máy tính, iPad hay điện thoại đều thấy.
 - **Hết mảng tối trên mặt biển Vũng Tàu**: bóng soi dưới nước trước đây bị lệch, kéo loang màu vỏ tàu ra cả một vùng. Các ga khác có nước cũng được sửa theo. Tàu hàng ngoài khơi được nặn lại.
 - **Mây trôi đều và giữ nguyên độ nét** suốt lúc trôi.
-
-**Từ bản 1.47.0**
-
-- **Mây trôi chậm và mượt** ở cả chín ga: trước đây mây đứng yên rồi nhảy một đoạn sau mỗi hai giây, giờ dời đều ở từng khung hình.
-- **Người đi không còn xuyên qua nhau, qua nhà hay đồ vật**: mỗi chiều đi một làn, đoàn sau nhường đoàn trước, tới cuối đường chờ trống rồi mới quay lại. Lối đi ở từng ga được đo lại cho khỏi đụng tường, cột, bồn cây và hai bé mèo.
-- **Bãi Sau thoáng hơn**: mỗi người tắm, bơi, thả phao có chỗ riêng, không chồng lên nhau.
-- **Máy không nặng hơn**: đo ra tốc độ ngang bản trước.
 
 </details>
 

@@ -33,6 +33,8 @@ export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung
 export function them(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};if(o.b)return;o.b=1;o.h=homNay()+1;delete o.l;D.tu[k]=o;nhip();luu()}
 export function sao(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.s=o.s?0:1;if(!o.s&&!o.b&&!o.l)delete D.tu[k];else D.tu[k]=o;luu();return!!o.s}
 export const denHan=()=>{const n=homNay();return Object.entries(D.tu).filter(([,o])=>o.b>0&&o.h<=n).sort((a,b)=>a[1].b-b[1].b||a[1].h-b[1].h).map(([k])=>k.split('.').map(Number))};
+// những từ vừa học hoặc vừa đưa vào lịch ôn trong hôm nay, suy từ hộp nhớ và ngày hẹn nên không phải lưu gì thêm: [chủ đề, thứ tự, số lần quên]
+export const vuaHoc=()=>{const n=homNay();return Object.entries(D.tu).filter(([,o])=>o.b==1&&o.h==n+1||o.b==2&&o.h==n+2).map(([k,o])=>[...k.split('.').map(Number),o.x||0])};
 export const nhip=(n=1)=>{const h=homNay();D.ngay[h]=(D.ngay[h]||0)+n};
 export function thuong(n){if(!n)return;const h=homNay();D.tc.ngay[h]=(D.tc.ngay[h]||0)+n;luu()}
 export const chuoi=()=>{let h=homNay(),n=0;if(!D.ngay[h])h--;while(D.ngay[h]||D.tc.giu[h]){if(D.ngay[h])n++;h--}return n};
