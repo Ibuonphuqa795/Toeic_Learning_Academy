@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Đề thi 12**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc, có nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có 12 đề, tổng cộng 2.400 câu làm và chấm ngay trong ứng dụng.
+- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.410 từ trong 294 chủ đề. Phần lớn là từ gốc đề nào cũng gặp: động từ như *work, call, get, run*, tính từ, số thứ tự, cơ thể, quần áo, con vật, nơi làm việc và những từ nhỏ như *supposed to, in spite of*.
+- **Chạm tra từ hiểu dạng so sánh**: *larger, busiest, closest, earlier* giờ tra ra từ gốc, cùng *teeth, geese, ran, sat*.
+
+**Từ bản 1.23.0**
+
 - **Thêm 420 từ trong 28 chủ đề**, giờ có 4.200 từ trong 280 chủ đề. Gồm gần 200 từ cơ bản đề nào cũng gặp, cùng quán cà phê, bánh, gia đình và chi tiêu, môi trường, con vật, nghề thủ công, thể thao, phim ảnh, trạng từ Part 5, cụm động từ và động từ tả ảnh.
 - **Nhịp đọc**: luyện một bài Part 6 hoặc Part 7 xong là biết mình làm trong bao lâu so với nhịp phòng thi. Trang Đọc hiện nhịp trung bình mười bài gần nhất và ước tính hết bao nhiêu phút trong đề thật.
 - Chạm tra từ nhận thêm các dạng *stolen, frozen, swung, slid, rang, potatoes*.
