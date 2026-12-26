@@ -274,7 +274,6 @@ Học trên điện thoại, mở iPad hay máy tính là thấy tiếp. Trên *
 - **Ứng dụng cài trên Mac và Windows**: Google không cho đăng nhập ngay trong ứng dụng loại này nên phải ghép bằng mã, một lần cho mỗi máy. Trên điện thoại hoặc trang web đã đăng nhập, mở **Hành trình**, bấm **Lấy mã ghép máy**, rồi nhập mã đó trong **Hành trình** của ứng dụng. Mã dùng một lần, trong 10 phút. Đừng gửi mã cho người khác. Bộ cài cũ hơn 1.34.0 phải tải bộ cài mới trước.
 - **Biểu tượng trên Màn hình chính iPhone, iPad** giữ sổ riêng với Safari nên cũng phải đăng nhập trong đó một lần. Nếu Google không cho đăng nhập ở đây thì dùng mã như trên.
 - **Máy đã có tiến độ riêng**: ứng dụng hỏi trước khi trộn. Cả hai đều của em thì chọn **Gộp cả hai**.
-- **Báo tài khoản chưa được mở quyền lưu**: kho chỉ mở cho những email đã được thêm. Nhờ người gửi ứng dụng thêm email này vào.
 - **Không đi theo tài khoản**: âm lượng, nhạc, độ nét của cảnh, đề PDF và audio tự nạp.
 
 ## Chuyển tiến độ bằng mã, không cần tài khoản

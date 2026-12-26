@@ -16,7 +16,7 @@ Người học đăng nhập Google một lần, sổ học đi theo tài khoả
 1. Vào https://console.firebase.google.com, tạo dự án mới, tắt Google Analytics. Dùng gói miễn phí Spark, không cần thẻ.
 2. **Authentication**, bật cách đăng nhập **Google**.
 3. **Firestore Database**, tạo cơ sở dữ liệu `(default)` ở chế độ production, vùng Singapore (`asia-southeast1`).
-4. Trong Firestore, mở **Rules**, dán luật bên dưới, thay hai địa chỉ email, bấm Publish.
+4. Trong Firestore, mở **Rules**, dán luật bên dưới, bấm Publish.
 5. Vào https://console.cloud.google.com/apis/credentials của cùng dự án, mở *Web client (auto created by Google Service)*:
    - Authorized JavaScript origins: thêm `https://ibuonphuqa795.github.io`
    - Authorized redirect URIs: thêm `https://ibuonphuqa795.github.io/Toeic_Learning_Academy/`
@@ -24,21 +24,22 @@ Người học đăng nhập Google một lần, sổ học đi theo tài khoả
 
 ## Luật bảo mật
 
-Email chỉ nằm trong luật trên Firebase, không ghi vào repo vì repo công khai.
+Ai đăng nhập Google cũng có một sổ riêng và chỉ mở được sổ của mình. Mỗi sổ tối đa 300 KB; sổ đã học hết mọi thứ khoảng 144 KB. Hết lượt miễn phí trong ngày thì đồng bộ chờ sang hôm sau, tiến độ trên máy vẫn còn.
+
+Muốn chỉ cho vài người dùng thì thêm `&& request.auth.token.email in ['...']` vào hàm `duoc()` ngay trên Firebase. Đừng ghi email vào repo vì repo công khai.
 
 ```
 rules_version = '2';
 service cloud.firestore {
   match /databases/{db}/documents {
     function duoc() {
-      return request.auth != null && request.auth.token.email_verified == true
-        && request.auth.token.email in ['email-1@gmail.com', 'email-2@gmail.com'];
+      return request.auth != null && request.auth.token.email_verified == true;
     }
     match /so/{uid} {
       allow read, delete: if duoc() && request.auth.uid == uid;
       allow create, update: if duoc() && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['d', 'v'])
-        && request.resource.data.d is string && request.resource.data.d.size() < 900000;
+        && request.resource.data.keys().hasOnly(['d', 'v']) && request.resource.data.v is int
+        && request.resource.data.d is string && request.resource.data.d.size() < 300000;
     }
     match /ghep/{ten} {
       allow get: if resource.data.han > request.time;
