@@ -36,7 +36,8 @@ export const nhip=(n=1)=>{const h=homNay();D.ngay[h]=(D.ngay[h]||0)+n};
 export const chuoi=()=>{let h=homNay(),n=0;if(!D.ngay[h])h--;while(D.ngay[h]){n++;h--}return n};
 // Câu sai vào sổ và được hỏi lại: hôm sau, rồi 3 ngày, rồi 7 ngày. Đúng đủ ba lần thì rời sổ, sai lại thì làm lại từ đầu.
 const LAI=[0,1,3,7];
-export function cau(id,dung){const o=D.cau[id]||{n:0};o.n++;o.d=dung?1:0;if(!dung){o.k=1;o.h=homNay()+1}else if(o.k&&o.h<=homNay()){if(++o.k>3){delete o.k;delete o.h}else o.h=homNay()+LAI[o.k]}D.cau[id]=o;nhip();luu()}
+// c: đáp án đã chọn khi sai, để biết hay dính kiểu bẫy nào
+export function cau(id,dung,c){const o=D.cau[id]||{n:0};o.n++;o.d=dung?1:0;if(!dung){if(c!=null)o.c=c;else delete o.c;o.k=1;o.h=homNay()+1}else if(o.k&&o.h<=homNay()){if(++o.k>3){delete o.k;delete o.h;delete o.c}else o.h=homNay()+LAI[o.k]}D.cau[id]=o;nhip();luu()}
 export const saiHan=()=>{const n=homNay();return Object.entries(D.cau).filter(([,o])=>o.k).map(([id,o])=>({id,k:o.k,h:o.h,den:o.h<=n}))};
 // đếm việc đã làm trong ngày cho trang Hôm nay
 export function viec(k,n=1){const h=homNay();if(D.viec.n!=h)D.viec={n:h};D.viec[k]=(D.viec[k]||0)+n}
@@ -51,7 +52,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
   for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s),...(N(v.l)?{l:1}:{})};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
-  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
+  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...([0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));

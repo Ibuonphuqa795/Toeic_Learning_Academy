@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Bẫy hay dính ở Part 2**: ứng dụng nhớ mỗi lần chọn sai là vì kiểu bẫy nào trong sáu kiểu, như từ nghe na ná, lặp lại từ, hay bỏ lỡ câu trả lời vòng. Xem kiểu nào hay dính nhất, cách tránh, rồi luyện 10 câu có đúng kiểu đó. Mở từ mục Part 2 ở trang Nghe.
+- **Thêm 420 từ trong 28 chủ đề**, giờ có 3.780 từ trong 252 chủ đề. Gồm gần 300 từ cơ bản có mặt liên tục trong đề, cùng lớp học, giặt giũ, may vá, tiệc mừng, mua quần áo, thời tiết và động từ tả ảnh.
+- **Chạm từ để tra** giờ nhận ra gần như mọi từ trong bài. Chỉ từ đáng học mới có gạch chấm, nên bài đọc vẫn dễ nhìn.
+
+**Từ bản 1.20.0**
+
 - **Đề thi 10**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có mười đề, tổng cộng 2.000 câu.
 
 **Từ bản 1.19.0**

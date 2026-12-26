@@ -16,7 +16,7 @@ for f in sorted((f for f in glob.glob(G+'tools/tu-*.txt') if so(f)>=5),key=so):
         if a[0].lower() in co:loi.append(f"{cho}: trùng chủ đề {co[a[0].lower()]}")
         co[a[0].lower()]=T[-1]['id']
         if not re.search(r'(?<![A-Za-z])'+re.escape(a[0])+r'(?![A-Za-z])',a[6],re.I):loi.append(cho+': câu ví dụ không có đúng từ này')
-        if any(p.strip() not in('n','v','adj','adv','prep','conj') for p in a[1].split(',')):loi.append(cho+': loại từ lạ')
+        if any(p.strip() not in('n','v','adj','adv','pron','prep','conj') for p in a[1].split(',')):loi.append(cho+': loại từ lạ')
         T[-1]['w'].append(a)
 for i,t in enumerate(T,1):
     if t['id']!=i:loi.append(f"chủ đề {t['id']} sai thứ tự")

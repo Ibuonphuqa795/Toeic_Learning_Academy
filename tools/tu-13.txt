@@ -147,7 +147,7 @@ accounts payable|n|əˌkaʊnts ˈpeɪəbl|əˌkaʊnts ˈpeɪəbl|ờ-caonx PÊI-
 accounts receivable|n|əˌkaʊnts rɪˈsiːvəbl|əˌkaʊnts rɪˈsiːvəbl|ờ-caonx ri-XI-vờ-bồl|khoản phải thu|She works in accounts receivable.|Cô làm ở bộ phận theo dõi khoản phải thu.|tiền người khác nợ công ty
 ledger|n|ˈledʒər|ˈledʒə|LE-jờ|sổ cái|Every payment is recorded in the ledger.|Mọi khoản trả đều ghi trong sổ cái.|general ledger
 gross|adj|ɡroʊs|ɡrəʊs|grâux|tổng (chưa trừ)|The company's gross income rose by ten percent.|Tổng thu nhập của công ty tăng mười phần trăm.|trái nghĩa: net
-net|adj, n|net|net|net|ròng (đã trừ hết); lưới|Net profit was higher than expected, and net sales also grew.|Lãi ròng cao hơn dự kiến, doanh thu thuần cũng tăng.|net profit (lãi ròng)
+net|adj, n|net|net|net|ròng (đã trừ hết); lưới|Net profit was higher than expected this year.|Lãi ròng năm nay cao hơn dự kiến.|net profit (lãi ròng)
 reimbursement|n|ˌriːɪmˈbɜːrsmənt|ˌriːɪmˈbɜːsmənt|ri-im-BƠX-mần(t)|khoản hoàn trả chi phí|Submit your receipts for reimbursement.|Nộp biên lai để được hoàn tiền.|travel reimbursement; động từ reimburse
 itemized|adj|ˈaɪtəmaɪzd|ˈaɪtəmaɪzd|AI-tờ-maizd|liệt kê từng khoản|The hotel gave me an itemized bill.|Khách sạn đưa tôi hóa đơn ghi từng khoản.|itemized receipt
 tax return|n|ˈtæks rɪtɜːrn|ˈtæks rɪtɜːn|TEX ri-tơn|tờ khai thuế|The accountant prepares our tax return each spring.|Kế toán làm tờ khai thuế cho chúng tôi mỗi mùa xuân.|file a tax return

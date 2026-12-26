@@ -55,7 +55,7 @@ export function phongThi(T){
   function tiepBuoc(){const P=V(),cu=P.buoc[P.b];P.nghi=0;P.b++;const s=P.buoc[P.b];if(!s)return sangDoc();const theo=s.man!=cu.man&&P.xem==cu.man;if(theo)P.xem=s.man;phat();if(theo)ve()}
   function sangDoc(){const P=V();au.pause();if(P.kieu=='nghe')return nop();P.ph='doc';P.xem=P.dau5;P.con=PHUT*60;P.luc=Date.now();luu();ve();bao('Bắt đầu 75 phút phần Đọc')}
   function nop(){const P=V();clearInterval(vao.h);au.pause();let tl=goi(P.bo),kieu=P.kieu;const o=so(P.n),cu=o.kq;let r=tinh(P.n,tl,P.kieu,P.bo);const nay=r,t=Date.now();
-    P.bo.forEach(B=>B.qs.forEach((q,j)=>{if(q.c!=null)K.cau(idCau(B,j),dungCau(q))}));
+    P.bo.forEach(B=>B.qs.forEach((q,j)=>{if(q.c!=null)K.cau(idCau(B,j),dungCau(q),B.p==2?q.c:null)}));
     // chỉ thi một nửa mà nửa kia đã có kết quả thì ghép lại cho đủ đề, không ghi đè mất
     let tg=P.tg,tb=P.tb,ghep={};if(P.kieu!='ca'&&cu&&(cu.kieu||'ca')!=P.kieu){const n=P.kieu=='nghe';tl=n?tl.slice(0,100)+cu.tl.slice(100):cu.tl.slice(0,100)+tl.slice(100);kieu='ca';nap(P.bo,tl);r=tinh(P.n,tl,kieu,P.bo);if(n){tg=cu.tg||{};tb=cu.tb||{}}ghep={tn:n?t:cu.tn||cu.t,td:n?cu.td||cu.t:t}}
     o.kq={t,tl,kieu,lc:r.lc,rc:r.rc,dl:r.dl,dr:r.dr,tl2:r.tl2,tr2:r.tr2,tg:tron(tg),tb:tron(tb),...ghep};delete o.dang;
