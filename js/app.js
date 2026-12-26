@@ -54,7 +54,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=78;const PB='1.33.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=78;const PB='1.34.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};

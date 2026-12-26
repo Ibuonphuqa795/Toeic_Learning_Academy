@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Học trên máy này, mở máy kia thấy tiếp**: đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì tiến độ tự đồng bộ. Hai máy cùng học thì gộp cả hai. Mở **Hành trình** để bật.
+- **Cần cài lại bộ cài này một lần** để ứng dụng trên Mac và Windows đồng bộ được. Trong ứng dụng thì ghép bằng mã lấy từ điện thoại hoặc trang web đã đăng nhập.
+
+**Từ bản 1.33.0**
+
 - **Lá thư đầu tiên**: lần đầu mở ứng dụng, phong bì tự hiện ra.
 - **Mac và Windows vào bản mới ngay, không cần mở lại**: tải xong thì ứng dụng tự chuyển, hoặc hiện nút *Dùng ngay* nếu em đang học. Bộ cài cũ cũng tự tải nội dung mới, nhưng phải đóng rồi mở lại mới thấy.
 - **Dễ bắt đầu hơn cho người mới**: trang Nghe và trang Trò chơi nói rõ phải bắt đầu từ đâu khi chưa học từ nào.

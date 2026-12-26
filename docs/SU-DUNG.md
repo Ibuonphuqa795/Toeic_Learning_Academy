@@ -20,7 +20,8 @@
 - [Hành trình](#hành-trình)
 - [Âm thanh và hình ảnh](#âm-thanh-và-hình-ảnh)
 - [Phím tắt](#phím-tắt)
-- [Chuyển tiến độ sang máy khác](#chuyển-tiến-độ-sang-máy-khác)
+- [Đồng bộ tiến độ giữa các máy](#đồng-bộ-tiến-độ-giữa-các-máy)
+- [Chuyển tiến độ bằng mã, không cần tài khoản](#chuyển-tiến-độ-bằng-mã-không-cần-tài-khoản)
 
 ## Một buổi học
 
@@ -213,7 +214,7 @@ Mỗi đoạn nghe chỉ phát một lần rồi tự sang câu sau, trong lúc 
 
 ## Hành trình
 
-Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai. Đây cũng là nơi chọn **giọng đọc chính** (Mỹ hoặc Anh) và chép mã tiến độ.
+Mở **Hành trình** ở cuối trang Hôm nay để xem nhịp học 14 ngày gần đây, đường điểm qua các lần thi, số từ đã học, số ngày học liền, độ nhớ của từng nhóm từ và loại ngữ pháp Part 5 hay sai. Đây cũng là nơi chọn **giọng đọc chính** (Mỹ hoặc Anh) và **đồng bộ tiến độ** giữa các máy.
 
 ## Âm thanh và hình ảnh
 
@@ -261,9 +262,24 @@ Biểu tượng thêm trước bản 1.31.0 vẫn dùng bình thường, chỉ l
 3. Mở biểu tượng **mới**, vào **Hành trình**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này** hai lần.
 4. Thấy đủ số từ và hoa đăng rồi mới xóa biểu tượng cũ. Xóa trước là mất tiến độ. Đề PDF và audio tự nạp thì phải nạp lại.
 
-## Chuyển tiến độ sang máy khác
+## Đồng bộ tiến độ giữa các máy
 
-Tiến độ chỉ lưu trên máy đang dùng, và không tự đồng bộ.
+Học trên điện thoại, mở iPad hay máy tính là thấy tiếp. Trên **mỗi máy** làm một lần:
+
+1. Mở **Hành trình**, kéo tới **Đồng bộ nhiều máy**, bấm **Đăng nhập bằng Google**.
+2. Chọn **cùng một tài khoản** trên mọi máy. Từ đó tiến độ tự đồng bộ, không phải làm gì thêm.
+
+Ứng dụng tự đồng bộ lúc mở, sau khi học vài giây và lúc rời ứng dụng. Mất mạng vẫn học bình thường, có mạng lại thì tự gộp. Hai máy cùng học thì giữ cả hai phần. Mỗi người một tài khoản, một sổ riêng, không ai thấy sổ của ai.
+
+- **Ứng dụng cài trên Mac và Windows**: Google không cho đăng nhập ngay trong ứng dụng loại này nên phải ghép bằng mã, một lần cho mỗi máy. Trên điện thoại hoặc trang web đã đăng nhập, mở **Hành trình**, bấm **Lấy mã ghép máy**, rồi nhập mã đó trong **Hành trình** của ứng dụng. Mã dùng một lần, trong 10 phút. Đừng gửi mã cho người khác. Bộ cài cũ hơn 1.34.0 phải tải bộ cài mới trước.
+- **Biểu tượng trên Màn hình chính iPhone, iPad** giữ sổ riêng với Safari nên cũng phải đăng nhập trong đó một lần. Nếu Google không cho đăng nhập ở đây thì dùng mã như trên.
+- **Máy đã có tiến độ riêng**: ứng dụng hỏi trước khi trộn. Cả hai đều của em thì chọn **Gộp cả hai**.
+- **Báo tài khoản chưa được mở quyền lưu**: kho chỉ mở cho những email đã được thêm. Nhờ người gửi ứng dụng thêm email này vào.
+- **Không đi theo tài khoản**: âm lượng, nhạc, độ nét của cảnh, đề PDF và audio tự nạp.
+
+## Chuyển tiến độ bằng mã, không cần tài khoản
+
+Không đăng nhập thì tiến độ chỉ nằm trên máy đang dùng.
 
 **Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây. Đang ở màn hình ga thì nó tự chuyển, đang học thì hiện nút *Dùng ngay*. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Riêng bộ cài thì không tự thay được; khi nào thật cần bộ cài mới, ứng dụng sẽ nhắc.
 
