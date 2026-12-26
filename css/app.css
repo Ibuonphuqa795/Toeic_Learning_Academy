@@ -406,3 +406,7 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 .cn.them{border:0;border-top:1px solid var(--ke)}.cn.them summary{padding:8px 0}.cn.them summary small{display:block;font-weight:400;font-size:14px;color:var(--phu)}.cn.them>div{padding-top:8px}
 @media(max-width:560px){.cmb li{padding:8px 12px;gap:10px}.cmb b{font-size:17px}.keto{padding:16px}}
 @media(max-height:500px) and (min-width:640px){.than:has(#cmh){display:grid;grid-template-columns:1.15fr 1fr;gap:0 16px;align-content:start}.than:has(#cmh)>:is(.luat,.cmt){grid-column:1/-1}.than:has(#cmh) .luat{margin-bottom:10px;padding-block:8px}#cmk,#cmh+.cmx{position:sticky;top:0;align-self:start}.cmb li{min-height:40px;padding-block:6px}}
+/* ngắt cụm trong bài đọc */
+.ng{display:none}.ngat-cum .ng{display:inline;color:var(--sen);font-style:normal;font-weight:700;user-select:none;-webkit-user-select:none}.ngatd{margin:0 0 12px}.ngatd p{display:none;margin:8px 0 0}.ngat-cum .ngatd p{display:block}.ngat-cum .bai p{line-height:1.8}.ngat-cum .bai .dich{line-height:1.5}
+.hang+.phan{border-top:1px solid var(--ke)}.phan .cn.them{border-top:0}.phan .cn.them:last-child{margin-bottom:-10px}.phan>.cn.them+.cn.them{border-top:1px solid var(--ke);margin-top:0}
+.cn.them summary{gap:14px}.cn.them summary::after{flex:none}

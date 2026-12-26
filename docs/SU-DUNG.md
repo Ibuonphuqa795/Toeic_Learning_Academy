@@ -79,7 +79,7 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
 **Lọc nhanh từ đã biết** cũng nằm đầu trang Từ vựng, nên dùng trước khi học. Mỗi lượt 20 từ, mỗi từ chỉ cần chọn nghĩa hoặc bấm *Không biết*. Từ đã biết thì bài học bỏ qua, và quay lại trong lịch ôn sau 4 đến 10 ngày để chắc là không phải đoán trúng. Toa nào biết cả 5 từ thì tính là học xong. Từ chưa biết để dành cho bài học, hoặc bấm một nút để ôn ngay từ ngày mai.
 
-**Nghe từ rảnh tay** nằm đầu trang Từ vựng và trang Nghe. Máy đọc từ, chừa vài giây cho em tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn hôm nay, từ hay sai, từ đánh dấu, từ đã học hoặc một chủ đề, mỗi lượt tối đa 30 từ. Nên để màn hình mở, vì khóa màn hình thì điện thoại ngắt tiếng. Máy không có giọng tiếng Việt thì nghĩa chỉ hiện trên màn hình.
+**Nghe từ rảnh tay** nằm đầu trang Từ vựng và trong mục Bài luyện thêm của trang Nghe. Máy đọc từ, chừa vài giây cho em tự nhớ nghĩa, rồi đọc nghĩa và câu ví dụ, xong tự sang từ khác. Chọn được từ đến hạn hôm nay, từ hay sai, từ đánh dấu, từ đã học hoặc một chủ đề, mỗi lượt tối đa 30 từ. Nên để màn hình mở, vì khóa màn hình thì điện thoại ngắt tiếng. Máy không có giọng tiếng Việt thì nghĩa chỉ hiện trên màn hình.
 
 **Lịch ôn** tự tính cho từng từ:
 
@@ -110,31 +110,32 @@ Số câu lẻ, chưa tính mười lăm đề 200 câu:
 - Câu của mười lăm đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - **Part 2 theo loại câu hỏi**: Who, When, Where, What, Why và How, Yes/No, câu chọn A hay B, câu nhờ hoặc rủ, câu kể. Bấm một loại để luyện 10 câu, kèm quy tắc và bẫy hay gặp của loại đó. Trang Nghe cho biết loại nào đang sai nhiều nhất. Bấm **Trộn 10 câu** thì không báo trước là loại nào, giống phòng thi. Phần lớn câu ở đây do giọng của máy đọc.
 - **Bẫy hay dính**: nằm trong mục Part 2 ở trang Nghe. Mỗi đáp án sai của Part 2 thuộc một kiểu bẫy: từ nghe na ná, lặp lại từ, trả lời cho câu hỏi khác, cùng chủ đề nhưng lạc ý, Yes hay No đặt sai chỗ. Kiểu thứ sáu là bỏ lỡ câu trả lời vòng. Ứng dụng nhớ mình đã chọn nhầm vì kiểu nào, xếp từ hay dính nhất, chỉ cách tránh, và cho luyện 10 câu có đúng kiểu đó. Chọn sai câu nào thì dưới câu đó cũng ghi rõ kiểu bẫy.
-- **Part 3, 4 và 7 theo loại câu hỏi**: mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc. Phần Nghe chia tám loại như ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, việc sắp làm. Part 7 chia bảy loại như suy luận, đúng hay không đúng theo bài, từ gần nghĩa, chèn câu. Mỗi loại có cách làm riêng và cho biết đã đúng bao nhiêu câu. Bấm một loại để làm vài bài có loại đó, câu thuộc loại đang luyện được ghi rõ. Trang kết quả đề 200 câu cũng cho biết loại nào sai nhiều nhất.
+- **Part 3, 4 và 7 theo loại câu hỏi**: mở **Loại câu hỏi** trong mục Bài luyện thêm ở trang Nghe hoặc trang Đọc. Phần Nghe chia tám loại như ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, việc sắp làm. Part 7 chia bảy loại như suy luận, đúng hay không đúng theo bài, từ gần nghĩa, chèn câu. Mỗi loại có cách làm riêng và cho biết đã đúng bao nhiêu câu. Bấm một loại để làm vài bài có loại đó, câu thuộc loại đang luyện được ghi rõ. Trang kết quả đề 200 câu cũng cho biết loại nào sai nhiều nhất.
 - Bài lẻ Part 3 từ số 7 và Part 4 từ số 7 do giọng của máy đọc.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, chạm vào từ để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai. Từ đã đổi dạng như *bought*, *took off*, *looked after* cũng tra ra được từ gốc. Từ đáng học có gạch chấm bên dưới; từ rất cơ bản như *house, week* không gạch cho đỡ rối mắt nhưng vẫn chạm tra được.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
+- **Chỗ ngắt cụm**: trong bài Part 6 và Part 7, bấm **Hiện chỗ ngắt cụm** để đoạn văn được chia bằng dấu gạch. Đọc tới dấu gạch thì dừng, hiểu xong cụm đó rồi đọc tiếp. Ứng dụng tự đoán chỗ ngắt theo dấu câu, từ nối và giới từ, nên đôi chỗ có thể khác cách ngắt của giáo viên. Máy nhớ lựa chọn này cho các bài sau; lúc thi thì không hiện.
 - **Nhịp đọc**: khi luyện từng bài Part 6 và Part 7, ứng dụng bấm giờ ngầm rồi cho biết làm trong bao lâu so với nhịp phòng thi (khoảng 34 giây một câu Part 6, 60 giây một câu Part 7). Làm từ ba bài trở lên, trang Đọc hiện nhịp trung bình của mười bài gần nhất và ước tính hết bao nhiêu phút trong đề thật. Bài làm lại và lúc chuyển sang ứng dụng khác không tính.
 - Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
-- Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
+- Mỗi phần có nút **Làm tiếp** để vào bài chưa làm kế tiếp. Muốn tự chọn thì mở **Chọn theo số bài**: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
 
 ## Cẩm nang
 
-Mở từ trang **Đọc**. Có 17 điểm ngữ pháp Part 5 và mẹo cho từng phần. Mỗi điểm gồm quy tắc, dấu hiệu nhận ra, bẫy, ví dụ, và nút luyện đúng nhóm câu đó.
+Mở trang **Đọc**, bấm **Bài luyện thêm** ở cuối trang. Có 17 điểm ngữ pháp Part 5 và mẹo cho từng phần. Mỗi điểm gồm quy tắc, dấu hiệu nhận ra, bẫy, ví dụ, và nút luyện đúng nhóm câu đó.
 
 ## Cụm đồng nghĩa
 
-Mở từ trang **Đọc**. Đáp án Part 7 thường nói lại ý trong bài bằng từ khác, ví dụ *free of charge* thành *at no cost*. Có 120 cặp như vậy, mỗi lượt 10 câu: đọc câu, chọn cách nói cùng nghĩa với cụm được tô. Cụm sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
+Mở trang **Đọc**, bấm **Bài luyện thêm** ở cuối trang. Đáp án Part 7 thường nói lại ý trong bài bằng từ khác, ví dụ *free of charge* thành *at no cost*. Có 120 cặp như vậy, mỗi lượt 10 câu: đọc câu, chọn cách nói cùng nghĩa với cụm được tô. Cụm sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
 
 ## Họ từ
 
-Mở từ trang **Đọc**. Part 5 hay cho bốn dạng của cùng một từ, ví dụ *decide, decision, decisive, decisively*. Có 120 họ từ kèm nghĩa từng dạng để tra, và 240 câu để luyện, mỗi lượt 10 câu. Chọn xong hiện lý do và cả họ từ; câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
+Mở trang **Đọc**, bấm **Bài luyện thêm** ở cuối trang. Part 5 hay cho bốn dạng của cùng một từ, ví dụ *decide, decision, decisive, decisively*. Có 120 họ từ kèm nghĩa từng dạng để tra, và 240 câu để luyện, mỗi lượt 10 câu. Chọn xong hiện lý do và cả họ từ; câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
 
 ## Từ đi chung
 
-Mở từ trang **Đọc**. Tiếng Anh có những từ luôn đi với nhau, dịch từng chữ thì dễ sai: *make a decision* chứ không phải *do a decision*, *responsible for* chứ không phải *responsible of*. Có 200 câu trong năm nhóm: động từ và danh từ, động từ và giới từ, tính từ và giới từ, danh từ và giới từ, từ dễ lẫn. Mỗi lượt 10 câu, chọn xong hiện cả cụm và lý do. Câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
+Mở trang **Đọc**, bấm **Bài luyện thêm** ở cuối trang. Tiếng Anh có những từ luôn đi với nhau, dịch từng chữ thì dễ sai: *make a decision* chứ không phải *do a decision*, *responsible for* chứ không phải *responsible of*. Có 200 câu trong năm nhóm: động từ và danh từ, động từ và giới từ, tính từ và giới từ, danh từ và giới từ, từ dễ lẫn. Mỗi lượt 10 câu, chọn xong hiện cả cụm và lý do. Câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
 
 ## Dịch theo cụm
 
@@ -149,7 +150,7 @@ Dành cho lúc hiểu từng từ mà chưa dịch được cả câu. Mở từ
 
 ## Ghép câu
 
-Mở từ trang **Đọc**. Đọc nghĩa tiếng Việt, rồi chạm từng từ để xếp thành câu tiếng Anh. Mỗi lượt 10 câu.
+Mở trang **Đọc**, bấm **Bài luyện thêm** ở cuối trang. Đọc nghĩa tiếng Việt, rồi chạm từng từ để xếp thành câu tiếng Anh. Mỗi lượt 10 câu.
 
 - Có bốn mức: câu ngắn, câu vừa, câu dài lấy từ ví dụ của từ vựng (ưu tiên từ đã học), và câu Part 5 kèm quy tắc ngữ pháp.
 - Từ viết hoa đứng đầu câu, từ có dấu chấm đứng cuối. Chạm lại một từ để lấy ra. Trên máy tính, phím Backspace lấy ra từ cuối.
@@ -176,7 +177,7 @@ Mỗi ngày có ba nhiệm vụ, xong cả ba thì mở quà 30 điểm. Học x
 
 <img src="anh/chep-chinh-ta.webp" alt="Câu chép chính tả đã chấm, từ nghe sót gạch chân đỏ" width="760">
 
-Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 4 và câu ví dụ của từ đã học.
+Mở trang **Nghe**, bấm **Bài luyện thêm** ở cuối trang. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 4 và câu ví dụ của từ đã học.
 
 - **Điền từ thiếu** hợp lúc mới bắt đầu, **Chép cả câu** khó hơn.
 - Bấm **Nghe chậm** khi có chỗ không bắt được. Giọng chậm lại nhưng không trầm đi.
@@ -184,7 +185,7 @@ Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 
 
 ## Nghe hiểu ý
 
-Mở từ trang **Nghe**. Nghe một câu, **không nhìn chữ**, rồi chọn nghĩa đúng trong bốn nghĩa. Mỗi lượt 10 câu.
+Mở trang **Nghe**, bấm **Bài luyện thêm** ở cuối trang. Nghe một câu, **không nhìn chữ**, rồi chọn nghĩa đúng trong bốn nghĩa. Mỗi lượt 10 câu.
 
 - **Câu hỏi Part 2**: hiểu câu hỏi hỏi gì là đã loại được hai đáp án.
 - **Câu đơn**: câu ví dụ của từ vựng, nửa lượt là từ đã học.
@@ -194,7 +195,7 @@ Chọn xong mới hiện câu tiếng Anh, chạm vào từ gạch chân để t
 
 ## Luyện tai
 
-Mở từ trang **Nghe**. Mỗi lượt 10 câu, do giọng đọc của máy đọc, đổi qua lại giọng Mỹ, Anh, nam và nữ.
+Mở trang **Nghe**, bấm **Bài luyện thêm** ở cuối trang. Mỗi lượt 10 câu, do giọng đọc của máy đọc, đổi qua lại giọng Mỹ, Anh, nam và nữ.
 
 - **Số và giờ**: nghe một câu có số rồi chọn đúng con số. Có tám loại: 13 hay 30, giờ giấc (*a quarter to nine*), giá tiền (*eighteen fifty*), ngày tháng, số điện thoại, số lớn, năm, phần trăm và phân số. Câu do ứng dụng tự ghép nên làm hoài không hết.
 - **Từ nghe giống nhau**: 92 nhóm như *walk, work* hay *copy, coffee*. Đặt từ nào vào câu cũng hợp nghĩa nên phải nghe thật kỹ. Chọn xong thì nghe lần lượt từng từ để so, kèm mẹo phân biệt. Nhóm nào hay nhầm được hỏi lại trước.

@@ -24,11 +24,16 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
-- **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
+- **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
+- **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.44.0**
+
+- **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
+- **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
 
 **Từ bản 1.43.0**
 
@@ -41,12 +46,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
 - **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
 - **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
-
-**Từ bản 1.41.0**
-
-- **Mở khóa nhịp khung hình tối đa** (60–120 hình/giây) ở mọi chế độ, máy chạy mát hơn, đồ họa giữ nguyên.
-- **Thêm bộ cài riêng cho Mac Intel từ macOS 12 Monterey**, gồm MacBook Air 2015.
-- **Sửa góc dọc ga Vũng Tàu** trên iPhone và iPad.
 
 </details>
 

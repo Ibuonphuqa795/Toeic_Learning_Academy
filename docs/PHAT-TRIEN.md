@@ -39,6 +39,7 @@ node tools/tep.mjs
 | `js/nghe-y.js` | Nghe hiểu ý: nghe một câu, chọn nghĩa. Câu lấy từ Part 2, câu ví dụ của từ vựng, lời thoại Part 3 và 4 (`khoMo`, nên đề chưa nộp thì chưa lộ); `chonSai` tự chọn ba nghĩa sai. Lưu ở `tai` với mã `yhoi`, `ycau`, `ynoi` |
 | `js/di-chung.js` | Từ đi chung: 200 câu trong năm nhóm (`data/di-chung.json`, ghi ra từ `tools/di-chung.txt`). Lưu trong sổ câu với mã `dc-` + số thứ tự tính suốt năm nhóm, nên chỉ sửa chữ tại chỗ hoặc thêm vào cuối nhóm cuối |
 | `js/cum.js` | Dịch theo cụm: 160 câu trong 16 bài (`data/cum.json`, ghi ra từ `tools/cum.txt` bằng `node tools/cum.mjs`). Lưu ở `cu` với khóa `bài.câu`, 2 là làm đúng ngay, 1 là còn sai; chỉ sửa chữ tại chỗ hoặc thêm vào cuối |
+| `js/ngat-cum.js` | Đoán chỗ ngắt cụm trong bài đọc Part 6 và 7 bằng luật, không cần dữ liệu soạn sẵn. Sửa luật xong chạy `node tools/thu-ngat.mjs 40` để đọc lại vài chục câu và chắc rằng chữ của bài không đổi |
 | `js/ghep-cau.js` | Ghép câu: xếp từ rời theo câu ví dụ của từ vựng và Part 5 lẻ. Lưu ở `gc` (mức: [đúng, tổng]) và `gs` (mã câu từng sai: `chủ đề.từ` hoặc `p5-số`) |
 | `js/giu-ban.js` | Nhắc giữ bản tiến độ, lưu và đọc tệp mã, xin trình duyệt đừng xóa dữ liệu. Lưu ở `cd.sl` (ngày giữ), `cd.slh` (hoãn tới ngày) |
 | `js/nghe-tu.js` | Nghe từ rảnh tay: đọc từ, nghĩa, câu ví dụ nối tiếp |

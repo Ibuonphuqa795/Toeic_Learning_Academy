@@ -2,6 +2,11 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.45.0
+
+- **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
+- **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
+
 ## 1.44.0
 
 - **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.

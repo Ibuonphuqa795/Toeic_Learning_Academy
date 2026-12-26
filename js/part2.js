@@ -35,7 +35,7 @@ const bai=k=>kho7(2).filter(d=>mo(d)&&d.hoi==k),ten=k=>LOAI.find(x=>x.k==k).ten;
 const dem=k=>{const ds=bai(k);let d=0,t=0;for(const x of ds){const o=K.kho.d.cau[x.id];if(o){t++;d+=o.d?1:0}}return{k,d,t,n:ds.length}};
 const yeu=()=>LOAI.map(x=>dem(x.k)).filter(x=>x.t>=DU&&x.d<x.t).sort((a,b)=>a.d/a.t-b.d/b.t)[0];
 // danh sách chín loại trên trang Nghe
-const khung=()=>{const y=yeu();return`<div class="nutnhom"><button class="nut n" data-a="p2" data-l="">Trộn 10 câu</button></div>${nutBay()}${y?`<p class="mo">Loại đang sai nhiều nhất: <b>${ten(y.k)}</b>.</p>`:''}`+LOAI.map(x=>{const o=dem(x.k);return`<button class="hang" data-a="p2" data-l="${x.k}"><span>${e(x.ten)}<small>đúng ${o.d}/${o.n} câu</small></span>${ic('phat')}</button>`}).join('')};
+const nut=()=>{const y=yeu();return`<div class="nutnhom"><button class="nut n" data-a="p2" data-l="">Trộn 10 câu</button></div>${nutBay()}${y?`<p class="mo">Loại đang sai nhiều nhất: <b>${ten(y.k)}</b>.</p>`:''}`},loai=()=>LOAI.map(x=>{const o=dem(x.k);return`<button class="hang" data-a="p2" data-l="${x.k}"><span>${e(x.ten)}<small>đúng ${o.d}/${o.n} câu</small></span>${ic('phat')}</button>`}).join('');
 // lần sai gần nhất chọn đáp án nào: lấy trong sổ, bài thi cũ chưa ghi thì lấy từ phiếu trả lời của đề
 const chonSai=x=>{const o=K.kho.d.cau[x.id];if(!o)return-1;if(o.c!=null)return o.c;const tl=!o.d&&x.de&&K.kho.d.de[x.de]?.kq?.tl;return tl?'ABC'.indexOf(tl[5+x.id.split('-')[1]%1000]):-1};
 const bayDinh=(x,i)=>i<0||i==x.a||!x.o[i]?[]:[kieuBay(x.o[i][2]),...VONG.test(x.o[x.a][2])?['vong']:[]];
@@ -60,4 +60,4 @@ function het(P){const y=P.yeu.bay,k=P.yeu.hoi,sai=P.bo.filter(B=>!dungCau(B.qs[0
   {lui:y?'bay':'nghe',chan:`<div class="chan hai"><button class="nut" data-a="${y?'p2bay':'p2'}" data-l="${y||k}">Thêm 10 câu</button><a class="nut p" href="#${y?'bay':'nghe'}">Danh sách</a></div>`})}
 // bẫy dính nhiều nhất trong phần Part 2 của một đề đã nộp
 const theoDe=bo=>{const m=Object.fromEntries(BAY.map(x=>[x.k,0]));let t=0;for(const B of bo)if(B.p==2){const ds=bayDinh(B.d,B.qs[0].c??-1);if(ds.length)t++;for(const k of ds)m[k]++}const ds=BAY.filter(x=>m[x.k]).sort((a,b)=>m[b.k]-m[a.k]).slice(0,3);return t>1?`<h3>Bẫy Part 2 dính nhiều nhất</h3><p>${ds.map(x=>`${e(x.ten)}: <b>${m[x.k]} câu</b>`).join('<br>')}</p><p><a href="#bay">Cách tránh và luyện thêm</a></p>`:''};
-const P2={khung,nhan,nhac,het,veBay,nhacBay,theoDe,HD:{p2:n=>chay(n.dataset.l),p2bay:n=>chayBay(n.dataset.l)}};return P2}
+const P2={nut,loai,nhan,nhac,het,veBay,nhacBay,theoDe,HD:{p2:n=>chay(n.dataset.l),p2bay:n=>chayBay(n.dataset.l)}};return P2}
