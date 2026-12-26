@@ -47,8 +47,8 @@ node tools/tep.mjs
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; nhạc và âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
 | `js/canh-*.js` | Chín cảnh 3D, mỗi cảnh một tệp; `nan-khoi.js`, `thuyen-rong.js` là phần dùng chung |
-| `js/meo.js`, `js/meo-nha.js` | Hai bé mèo trên vé: hình vẽ, tâm trạng theo ngày học |
-| `js/meo3d.js`, `js/meo-canh.js` | Hai bé mèo 3D: mẫu và xương; bệ ngồi, chỗ đặt theo màn hình và cử động ở từng ga (phần uốn lưới chạy trên card đồ họa, trong `js/vat-lieu.js`) |
+| `js/meo.js`, `js/meo-nha.js` | Hai bé mèo trên vé: hình vẽ, tâm trạng theo ngày học, lời nói theo giờ, ngày lễ và từng ga |
+| `js/meo3d.js`, `js/meo-canh.js` | Hai bé mèo 3D: mẫu và xương; bảng chỗ đứng trong cảnh (`CH`, màn ngang và màn dọc), món đồ đi kèm và cử động ở từng ga (phần uốn lưới chạy trên card đồ họa, trong `js/vat-lieu.js`) |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
 | `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
 | `js/tro-choi.js` | Sáu trò chơi, nhiệm vụ ngày, điểm và vé giữ chuỗi. Lưu ở `tc`: `ngay` (điểm từng ngày), `kl` (kỷ lục), `ve`, `giu` (ngày đã dùng vé), `tieu` (điểm đã đổi), `ch` (truyện đã đọc). Trạng thái ván đang chơi chỉ nằm trong bộ nhớ |

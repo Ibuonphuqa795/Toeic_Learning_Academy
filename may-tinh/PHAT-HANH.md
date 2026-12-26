@@ -24,12 +24,18 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
-- **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
-- **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
+- **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
+- **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
+- **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.42.0**
+
+- **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.
+- **Hai bé biết cử động**: thở, chớp mắt, vẫy đuôi, giật tai, ngó quanh, nhìn nhau, có bé đi dạo qua lại. Chạm vào cảnh hoặc học xong một toa thì hai bé nhảy lên.
+- **Vũng Tàu có âm thanh riêng**: sóng Bãi Sau, gió, hải âu, ghe máy, chuông xe kem, còi tàu và bản nhạc *Nắng Bãi Sau*.
 
 **Từ bản 1.41.0**
 
@@ -42,11 +48,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Thêm 975 từ mới trong 65 chủ đề**: nâng kho từ lên **6.300 từ trong 420 chủ đề**, giữ nguyên tiến độ cũ.
 - **Hai bé mèo Phộng (xám) và Mai (vàng trắng)**: đồng hành cổ vũ trong bài học, kèm **Tiệm của Phộng & Mai** đổi cá khô và 6 phụ kiện.
 - **Chuyến tàu 2 phút, mốc chuỗi ngày 3 · 7 · 14 · 30 và đường chặng**; nâng cấp chi tiết 8 cảnh cũ.
-
-**Từ bản 1.39.1**
-
-- **Trăng ở phố cổ Hội An** sáng lại, không còn bị mây che.
-- **Cảnh Vũng Tàu**: hai bé mèo 3D ngồi trên lan can ngắm biển.
 
 </details>
 

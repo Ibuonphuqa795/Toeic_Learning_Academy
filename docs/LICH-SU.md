@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.43.0
+
+- **Phộng và Mai 3D ra đứng xa trong cảnh**: nhỏ như một phần của ga, không còn che khung cảnh. Hai bé ngồi thuyền ở sông Hoài, chèo thúng xem Cầu Rồng và Hải Vân, ngồi trên đầu ngón tay Cầu Vàng, đi dạo trước Ngọ Môn, trải chiếu trên Bãi Sau.
+- **Hai bé nói nhiều hơn**: hơn 110 câu mới, chào theo sáng, trưa, chiều, tối, khuya, theo thứ và ngày lễ, thêm chuyện riêng ở từng ga. Câu ít lặp lại.
+- **Vũng Tàu sát ngoài đời hơn**: Tháp Tam Thắng và công viên mới ven Bãi Sau, tượng Chúa và hải đăng đúng vị trí trên Núi Nhỏ, biển xanh rêu nhiều lớp sóng, bãi cát ướt rộng.
+- **Bố cục**: ca dao ở mỗi ga nằm gọn hai dòng trên màn rộng, không còn chạm hai bé trên vé.
+
 ## 1.42.0
 
 - **Phộng và Mai 3D có mặt ở cả chín ga**: mỗi ga một chỗ ngồi hợp cảnh, từ cầu gỗ bến sông Hoài, ghềnh đá Sơn Trà và Hải Vân, tường gạch Ngọ Môn và Thiên Mụ đến lan can đá bên sông Hàn, sông Hương.

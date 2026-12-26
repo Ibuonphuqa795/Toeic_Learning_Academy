@@ -58,7 +58,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=84;const PB='1.42.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=85;const PB='1.43.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -131,7 +131,7 @@ function veGa(){const g=xem,G=GA[g],b=baiKe(g),n=thuocGa(g),kh=homNayCo(),ch=K.c
   document.body.classList.remove('ban');sk?.ban(false);amCanh.ban(false);m.className='';
   const chuoiThe=`<a class="chuoi-bar${hocNay?'':' chua'}" href="#choi" aria-label="Chuỗi ${ch} ngày học liền, mở Trò chơi và Tiệm của Phộng &amp; Mai"><span class="chuoi-so">${ic('sao')}<b>${ch?`${ch} ngày liền`:'Thắp chuỗi hôm nay'}</b></span><span class="chuoi-moc nho">${mc.hien.map(m=>`<i class="${ch>=m?'d':mc.ke==m?'ke':''}">${m}</i>`).join('')}</span></a>`;
   m.innerHTML=`<section class="ga"><div class="tua"><p>Ga ${g+1}, ${G.noi}</p><h1${G.ten.length>10?' class="dai"':''}>${G.ten}</h1><p class="ca">${G.ca.map(c=>`<span>${c}</span>`).join('')}</p><p class="ke">${G.ke}</p></div>
-  <div class="duoi"><div class="hangve"><div class="vekep">${MN.khung()}${G.sap?`<div class="ve sap"><div><small>Coming soon</small><h2>Ga Vũng Tàu sắp mở</h2><p>Bài học ở đây đang được soạn. Em cứ ngắm biển trước nhé.</p><a class="nut" href="${ke?'#hoc-'+ke:'#tu'}">${ke?`Học tiếp ở ${GA[gaCua(ke)].ten}`:'Chọn chủ đề'}</a></div></div>`:`<div class="ve"><div>${chuoiThe}
+  <div class="duoi"><div class="hangve"><div class="vekep">${MN.khung(xem)}${G.sap?`<div class="ve sap"><div><small>Coming soon</small><h2>Ga Vũng Tàu sắp mở</h2><p>Bài học ở đây đang được soạn. Em cứ ngắm biển trước nhé.</p><a class="nut" href="${ke?'#hoc-'+ke:'#tu'}">${ke?`Học tiếp ở ${GA[gaCua(ke)].ten}`:'Chọn chủ đề'}</a></div></div>`:`<div class="ve"><div>${chuoiThe}
    ${b?`<h2>${e(TU[b-1].vi)}</h2>${lo(b,toa)}<a class="nut" href="#hoc-${b}">${toa?`Học tiếp toa ${toa+1}`:`Lên tàu, học ${day(5).filter(i=>!LO.biet(b,i)).length||5} từ`}</a>`:`<h2>Đã thắp đủ ${n} hoa đăng ở ga này</h2><a class="nut" href="#tu">Chọn chủ đề khác</a>`}</div>
    <div><div><span class="so">${kh.xong}/${kh.tong}</span><small>${kh.ke?'việc hôm nay':'xong việc hôm nay'}</small></div><a class="nut p n" href="#hom-nay">${kh.xong&&kh.ke?'Làm tiếp':'Xem việc'}</a></div></div>`}</div>${loiThu()}</div>
   <div class="tuyen" role="group" aria-label="Các ga từ Hội An đến Vũng Tàu">${GA.map((x,i)=>{const t=thuocGa(i),tg=chuDe(i).length*15;return`<button class="g${dem(chinh(i).length?chinh(i):chuDe(i))>=60?' q':''}" data-a="ga" data-i="${i}"${i==g?' aria-current="true"':''} aria-label="Ga ${i+1}, ${x.ten}, ${x.sap?'sắp mở':`${t} trên ${tg} từ`}">${x.ten}<small>${x.sap?'Sắp mở':`${t}/${tg} hoa đăng`}</small></button>`}).join('')}</div></div></section>`}
