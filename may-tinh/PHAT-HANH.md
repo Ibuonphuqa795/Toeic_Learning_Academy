@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Thêm 150 từ trong 10 chủ đề**, giờ có 5.325 từ trong 355 chủ đề: ngắm cảnh từ trên cao, thành phố về đêm, cầu và thuyền, bảo hiểm, tàu lửa, đám cưới, khóa và an ninh, tự sửa đồ, học việc, câu nói tự nhiên.
+- **iPhone, iPad: hết màn hình trắng lúc mở**. Biểu tượng thêm vào Màn hình chính từ bản này hiện ngay ảnh phố cổ Hội An. Biểu tượng cũ phải thêm lại mới có; xem cách giữ tiến độ trong hướng dẫn sử dụng trước khi làm.
+
+**Từ bản 1.30.0**
+
 - **Đề thi 15**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
 - **Sửa bộ cài cho Mac và Windows**: bản 1.29.0 không đóng được bộ cài, nên bản này gồm cả những thay đổi của bản đó.
 

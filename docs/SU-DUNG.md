@@ -62,7 +62,7 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 5.175 từ và cụm từ trong 345 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 5.325 từ và cụm từ trong 355 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -235,6 +235,17 @@ Bấm **nút loa** cạnh tên ứng dụng:
 | `↓` `↑` khi chép chính tả | Nghe lại, nghe chậm |
 | `⌘1` đến `⌘7` (ứng dụng Mac), `Ctrl+1` đến `Ctrl+7` (ứng dụng Windows) | Sang từng trang |
 | `Esc` | Đóng bảng âm thanh và hình ảnh |
+
+## Biểu tượng ở Màn hình chính iPhone, iPad
+
+Mở trang bằng Safari, đợi vài giây cho cảnh hiện ra, bấm **Chia sẻ**, chọn **Thêm vào Màn hình chính**. Từ đó ứng dụng mở toàn màn hình, và lúc mở hiện ảnh phố cổ Hội An thay cho màn hình trắng.
+
+Biểu tượng thêm trước bản 1.31.0 vẫn dùng bình thường, chỉ là mỗi lần mở có khoảng một giây trắng. Muốn hết thì thêm biểu tượng mới, nhưng **mỗi biểu tượng giữ một sổ học riêng**, nên làm đúng thứ tự này:
+
+1. Mở biểu tượng **cũ**, vào **Hành trình**, bấm **Chép mã**.
+2. Mở trang bằng Safari, thêm biểu tượng mới như trên.
+3. Mở biểu tượng **mới**, vào **Hành trình**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này** hai lần.
+4. Thấy đủ số từ và hoa đăng rồi mới xóa biểu tượng cũ. Xóa trước là mất tiến độ. Đề PDF và audio tự nạp thì phải nạp lại.
 
 ## Chuyển tiến độ sang máy khác
 

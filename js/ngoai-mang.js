@@ -5,3 +5,5 @@ if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){const S=nav
   S.addEventListener('controllerchange',()=>{if(!cu||moi)return;moi=true;dispatchEvent(new CustomEvent('ban-moi'))});
   addEventListener('load',()=>S.register('sw.js',{updateViaCache:'none'}).then(r=>document.addEventListener('visibilitychange',()=>{if(document.hidden)return;
     if(moi&&document.querySelector('.ga')){location.reload();return}if(Date.now()-luc>18e5){luc=Date.now();r.update().catch(()=>{})}})).catch(()=>{}))}
+// vẽ ảnh mở máy lúc rảnh, sau khi cảnh đã lên
+addEventListener('load',()=>setTimeout(()=>import('./anh-mo.js').then(m=>m.anhMo()).catch(()=>{}),2500));
