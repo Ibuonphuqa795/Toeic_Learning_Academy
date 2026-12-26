@@ -126,7 +126,7 @@ export function sonTra(q){
   duong.nuong(dl);rao.nuong(dl);sc.add(duong.luoi(mo({side:HAI_MAT,emissive:'#04080b'},{c:'da',ld:1})),rao.luoi(bong({side:HAI_MAT,specular:'#7fb0c4',shininess:40},{ld:1})),bao.luoi(sang({side:HAI_MAT},{sang:.95}),{bong:false,nhan:false}),cot.luoi(mo()),quang(qs.filter(p=>p[1]>CAO-1&&p[2]>-60),{k:.5}));
   // hoa đăng: mỗi từ đã thuộc thắp một ngọn, xếp dọc chân rào rồi lan ra lề cỏ
   const vt=[],L=ngau(6);for(let i=0;i<60;i++){const h=i%3,a=-PI/2+(i%2?1:-1)*(.05+(i>>1)/30*.98)+(L()-.5)*.02,r=h==0?BK-.5:h==1?BK-.75-L()*.3:BK-10.4-L()*1.2,p=pt(a,r,0);vt.push(V(p[0],(h<2?CAO:caoN(p[0],p[2]))+.03,p[2]))}sc.add(hoaDang(vt,.36,false));
-  return{sc,mt,khung:{cam:{o:[1,CAO+6.3,20],n:[-1,CAO+.8,-60],f:38},doc:{o:[2,CAO+6.6,22],n:[6,CAO-1,-60],f:58},ga:[-.12,-.02],gd:.05,lech:.12,thap:CAO+3}}}
+  return{sc,mt,khung:{cam:{o:[1,CAO+6.3,20],n:[-1,CAO+.8,-60],f:38},doc:{o:[2,CAO+6.6,22],n:[6,CAO-1,-60],f:58},ga:[-.12,-.02],gd:.05,lech:.12,thap:CAO+3,gan:2.5}}}
 
 function dongSonTra(tim){const tau=[0,1,2,3,4,5,6].map(i=>tim('tau'+i)),mb=tim('maybay'),xq=tim('xeq'),phao=tim('phao'),n=xq?xq.geometry.attributes.position.count:0,R=ngau(5);
   // xe chạy: trên bốn cầu, dọc sông và đại lộ

@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Hết chớp giật ở bán đảo Sơn Trà**: vệt đèn loang trên mặt vịnh không còn lúc hiện lúc mất.
+- **Hết tắt đen một thoáng** ở mọi ga mỗi khi ứng dụng tự chỉnh độ nét của cảnh.
+
+**Từ bản 1.31.0**
+
 - **Thêm 150 từ trong 10 chủ đề**, giờ có 5.325 từ trong 355 chủ đề: ngắm cảnh từ trên cao, thành phố về đêm, cầu và thuyền, bảo hiểm, tàu lửa, đám cưới, khóa và an ninh, tự sửa đồ, học việc, câu nói tự nhiên.
 - **iPhone, iPad: hết màn hình trắng lúc mở**. Biểu tượng thêm vào Màn hình chính từ bản này hiện ngay ảnh phố cổ Hội An. Biểu tượng cũ phải thêm lại mới có; xem cách giữ tiến độ trong hướng dẫn sử dụng trước khi làm.
 
