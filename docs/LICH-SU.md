@@ -7,6 +7,7 @@
 - **Mở khóa FPS tối đa & tối ưu phần cứng mát máy hơn (không giảm đồ họa hay tính năng)**: gỡ khóa 30 hình/giây ở chế độ Nhẹ máy và khóa 60 hình/giây trên màn 120 Hz; chuyển bộ đệm hậu kỳ sang HDR 32-bit `R11G11B10F` giảm một nửa băng thông VRAM; giãn nhịp cập nhật mây khối, ảnh phản chiếu mặt nước và bóng đổ động theo thời gian thực; loại bỏ cấp phát bộ nhớ thừa trong vòng vẽ; tối ưu tự động cho Intel HD Graphics 6000 (giữ nguyên độ nét 1440×900, 1 luồng dựng nền cho CPU 2 nhân).
 - **Thêm bản cài riêng cho MacBook Air Early 2015 / Mac Intel chạy macOS 12 Monterey trở lên** (`ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg`): dùng Electron 43.10.1 + bật tăng tốc **Apple Metal**, GPU rasterization và zero-copy, mượt và mát hơn nhiều so với bản macOS 10.13 cũ.
 - **Sửa góc dọc ga Vũng Tàu trên iPhone và iPad**: nâng Phộng và Mai 3D lên đúng khoảng trống giữa màn hình, không còn bị khung vé, nút thư hay bóng thoại che.
+- **Lời của Phộng và Mai trên máy tính** chuyển sang bên phải hai bé, không còn che dòng giới thiệu ga.
 
 ## 1.40.0
 
