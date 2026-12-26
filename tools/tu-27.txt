@@ -1,0 +1,224 @@
+# 309|Lái xe trong thành phố|Driving in the city
+stop sign|n|ˈstɑːp saɪn|ˈstɒp saɪn|X-TÓP xain|biển báo dừng|Turn right at the stop sign.|Tới biển dừng thì quẹo phải.|sign (biển báo)
+toll booth|n|ˈtoʊl buːθ|ˈtəʊl buːð|TÂU buth|trạm thu phí|The line at the toll booth was long.|Hàng xe ở trạm thu phí dài lắm.|toll (phí cầu đường)
+fast lane|n|ˈfæst leɪn|ˈfɑːst leɪn|PHÉT lêin|làn chạy nhanh|Trucks may not use the fast lane.|Xe tải không được chạy làn nhanh.|trái nghĩa: slow lane
+streetlight|n|ˈstriːtlaɪt|ˈstriːtlaɪt|X-TRIT-lait|đèn đường|The streetlight outside is broken.|Đèn đường bên ngoài bị hỏng.|số nhiều: streetlights
+bike lane|n|ˈbaɪk leɪn|ˈbaɪk leɪn|BAIC lêin|làn xe đạp|Please don't park in the bike lane.|Xin đừng đậu xe trên làn xe đạp.|làn xe buýt: bus lane
+bus stop|n|ˈbʌs stɑːp|ˈbʌs stɒp|BẮT x-tóp|trạm xe buýt|Some people are waiting at the bus stop.|Mấy người đang đợi ở trạm xe buýt.|hay gặp ở Part 1
+traffic jam|n|ˈtræfɪk dʒæm|ˈtræfɪk dʒæm|TRÉ-phic jem|kẹt xe|I was stuck in a traffic jam.|Tôi bị kẹt xe.|be stuck in a traffic jam
+one-way street|n|ˌwʌn weɪ ˈstriːt|ˌwʌn weɪ ˈstriːt|uăn uêi X-TRIT|đường một chiều|You can't turn here, it's a one-way street.|Không quẹo ở đây được, đường một chiều mà.|vé một chiều: one-way ticket
+parking ticket|n|ˈpɑːrkɪŋ ˌtɪkɪt|ˈpɑːkɪŋ ˌtɪkɪt|PAC-kinh ti-kịt|giấy phạt đậu xe|There's a parking ticket on your car.|Trên xe bạn có giấy phạt đậu xe kìa.|đây là giấy phạt, không phải vé gửi xe
+parking space|n|ˈpɑːrkɪŋ speɪs|ˈpɑːkɪŋ speɪs|PAC-kinh x-pêix|chỗ đậu xe|Each apartment has one parking space.|Mỗi căn hộ có một chỗ đậu xe.|cả bãi thì gọi parking lot
+windshield wiper|n|ˈwɪndʃiːld ˌwaɪpər|ˈwɪndʃiːld ˌwaɪpə|UYN-siuđ uai-pờ|cần gạt nước|One windshield wiper is missing.|Mất một cần gạt nước rồi.|Anh Anh: windscreen wiper
+airbag|n|ˈerbæɡ|ˈeəbæɡ|E-beg|túi khí|The airbag saved the driver.|Túi khí đã cứu người lái xe.|số nhiều: airbags
+license plate|n|ˈlaɪsns pleɪt|ˈlaɪsns pleɪt|LAI-xừnx plêit|biển số xe|Please write your license plate number here.|Xin ghi biển số xe vào đây.|Anh Anh: number plate
+gas pedal|n|ˈɡæs ˌpedl|ˈɡæs ˌpedl|GÉT pe-đồ|chân ga|Take your foot off the gas pedal.|Nhấc chân khỏi chân ga đi.|chân phanh: brake pedal
+pickup truck|n|ˈpɪkʌp trʌk|ˈpɪkʌp trʌk|PÍC-ắp trắc|xe bán tải|We moved the sofa in a pickup truck.|Chúng tôi chở ghế sofa bằng xe bán tải.|pick up (đón, nhặt) viết rời là động từ
+# 310|Cụm chỉ tình trạng|Phrases for how things stand
+by heart|adv|baɪ ˈhɑːrt|baɪ ˈhɑːt|bai HAT|thuộc lòng|She knows every price by heart.|Cô ấy thuộc lòng mọi giá tiền.|learn by heart, know by heart
+by chance|adv|baɪ ˈtʃæns|baɪ ˈtʃɑːns|bai CHENX|tình cờ|We met by chance at the airport.|Chúng tôi tình cờ gặp nhau ở sân bay.|trái nghĩa: on purpose
+off duty|adj|ˌɔːf ˈduːti|ˌɒf ˈdjuːti|op ĐIU-ti|hết ca, không trực|The guard is off duty after six.|Sau sáu giờ bảo vệ hết ca.|trái nghĩa: on duty
+on strike|adj|ɑːn ˈstraɪk|ɒn ˈstraɪk|on X-TRAIC|đang đình công|The bus drivers are on strike today.|Hôm nay tài xế xe buýt đình công.|go on strike (bắt đầu đình công)
+on loan|adj|ɑːn ˈloʊn|ɒn ˈləʊn|on LÂUN|đang cho mượn|The painting is on loan from Paris.|Bức tranh mượn từ Paris.|loan (khoản vay, sự cho mượn)
+behind schedule|adj, adv|bɪˌhaɪnd ˈskedʒuːl|bɪˌhaɪnd ˈʃedjuːl|bi-hainđ X-KE-jun|trễ tiến độ|The project is two weeks behind schedule.|Dự án trễ hai tuần.|trái nghĩa: ahead of schedule
+out of stock|adj|ˌaʊt əv ˈstɑːk|ˌaʊt əv ˈstɒk|ao-tợp X-TÓC|hết hàng|The blue chairs are out of stock.|Ghế màu xanh hết hàng rồi.|trái nghĩa: in stock
+out of reach|adj, adv|ˌaʊt əv ˈriːtʃ|ˌaʊt əv ˈriːtʃ|ao-tợp RIT-ch|ngoài tầm với|Keep the medicine out of reach of children.|Để thuốc ngoài tầm với của trẻ em.|hay in trên nhãn thuốc
+out of the question|adj|ˌaʊt əv ðə ˈkwestʃən|ˌaʊt əv ðə ˈkwestʃən|ao-tợp đờ QUÉT-chừn|không thể được|A longer break is out of the question.|Nghỉ lâu hơn là chuyện không thể.|không liên quan tới câu hỏi
+in demand|adj|ɪn dɪˈmænd|ɪn dɪˈmɑːnd|in đi-MENĐ|được nhiều người cần|Good welders are always in demand.|Thợ hàn giỏi lúc nào cũng có người cần.|in high demand (rất đắt khách)
+in public|adv|ɪn ˈpʌblɪk|ɪn ˈpʌblɪk|in PÁP-lic|trước đám đông|He hates speaking in public.|Anh ấy ghét nói trước đám đông.|trái nghĩa: in private
+in private|adv|ɪn ˈpraɪvət|ɪn ˈpraɪvət|in PRAI-vợt|riêng tư|Could I talk to you in private?|Tôi nói riêng với bạn được không?|private (riêng, tư nhân)
+in vain|adv|ɪn ˈveɪn|ɪn ˈveɪn|in VÊIN|uổng công|I looked for my keys in vain.|Tôi tìm chìa khóa uổng công.|cùng nghĩa: without success
+at stake|adj|ət ˈsteɪk|ət ˈsteɪk|ợt X-TÊIC|đang gặp nguy, có thể mất|Forty jobs are at stake.|Bốn mươi việc làm có thể mất.|nói về thứ có thể mất nếu thất bại
+under way|adj|ˌʌndər ˈweɪ|ˌʌndə ˈweɪ|ăn-đờ UÊI|đang được tiến hành|Repairs are already under way.|Việc sửa chữa đang được tiến hành.|get under way (bắt đầu)
+# 311|Cụm chỉ mức độ và tần suất|How much and how often
+at most|adv|ət ˈmoʊst|ət ˈməʊst|ợt MÂUXT|nhiều nhất là|It will take an hour at most.|Nhiều nhất là một tiếng.|trái nghĩa: at least
+at times|adv|ət ˈtaɪmz|ət ˈtaɪmz|ợt TAIMZ|đôi lúc|The office can be noisy at times.|Đôi lúc văn phòng hơi ồn.|cùng nghĩa: sometimes
+sooner or later|adv|ˌsuːnər ər ˈleɪtər|ˌsuːnər ɔː ˈleɪtə|xu-nơ ò LÊI-tờ|sớm muộn gì|Sooner or later, the roof will leak.|Sớm muộn gì mái cũng dột.|cùng nghĩa: eventually
+now and then|adv|ˌnaʊ ən ˈðen|ˌnaʊ ən ˈðen|nao ần ĐEN|thỉnh thoảng|We still meet for coffee now and then.|Thỉnh thoảng chúng tôi vẫn đi cà phê.|cùng nghĩa: occasionally
+once in a while|adv|ˌwʌns ɪn ə ˈwaɪl|ˌwʌns ɪn ə ˈwaɪl|uăn-xin ờ OAI-ồ|lâu lâu một lần|She calls me once in a while.|Lâu lâu cô ấy gọi tôi một lần.|cùng nghĩa: now and then
+as a rule|adv|ˌæz ə ˈruːl|ˌæz ə ˈruːl|e-zờ RUL|thường thì, theo lệ|As a rule, we don't work on Sundays.|Thường thì chúng tôi không làm Chủ nhật.|cùng nghĩa: usually
+step by step|adv|ˌstep baɪ ˈstep|ˌstep baɪ ˈstep|x-tép bai X-TÉP|từng bước một|The guide explains it step by step.|Sách hướng dẫn giải thích từng bước.|step-by-step instructions
+little by little|adv|ˌlɪtl baɪ ˈlɪtl|ˌlɪtl baɪ ˈlɪtl|li-tồ bai LI-tồ|từng chút một|Little by little, business improved.|Việc buôn bán khá lên từng chút một.|cùng nghĩa: gradually
+day after day|adv|ˌdeɪ æftər ˈdeɪ|ˌdeɪ ɑːftə ˈdeɪ|đêi ép-tờ ĐÊI|ngày này qua ngày khác|He ate the same lunch day after day.|Ngày này qua ngày khác anh ấy ăn cùng một món trưa.|nói việc lặp lại mãi
+a great deal of|adj|ə ˌɡreɪt ˈdiːl əv|ə ˌɡreɪt ˈdiːl əv|ờ grêit ĐIU-ợp|rất nhiều|The job requires a great deal of patience.|Công việc cần rất nhiều kiên nhẫn.|đi với danh từ không đếm được
+a handful of|adj|ə ˈhændfʊl əv|ə ˈhændfʊl əv|ờ HENĐ-phun ợp|một ít, một nhúm|Only a handful of people came.|Chỉ có một nhúm người tới.|đi với danh từ số nhiều
+a variety of|adj|ə vəˈraɪəti əv|ə vəˈraɪəti əv|ờ vờ-RAI-ơ-ti ợp|nhiều loại|The café sells a variety of teas.|Quán cà phê bán nhiều loại trà.|cùng nghĩa: many different
+plenty of|adj|ˈplenti əv|ˈplenti əv|P-LEN-ti ợp|nhiều, dư dả|Don't rush, we have plenty of time.|Đừng vội, mình còn dư giờ mà.|đi được với cả hai loại danh từ
+from scratch|adv|frəm ˈskrætʃ|frəm ˈskrætʃ|phrờm X-CRÉT-ch|từ đầu, từ con số không|They built the company from scratch.|Họ gây dựng công ty từ con số không.|bake from scratch (tự làm bánh từ đầu)
+face to face|adv|ˌfeɪs tə ˈfeɪs|ˌfeɪs tə ˈfeɪs|phêix tờ PHÊIX|trực tiếp, mặt đối mặt|I'd rather talk face to face.|Tôi thích nói chuyện trực tiếp hơn.|đứng trước danh từ thì có gạch nối: a face-to-face meeting
+# 312|Câu đáp ngắn hay nghe ở Part 2|Short replies you hear in Part 2
+no wonder|adv|ˌnoʊ ˈwʌndər|ˌnəʊ ˈwʌndə|nâu UĂN-đờ|hèn gì|No wonder you're tired, it's midnight.|Hèn gì bạn mệt, nửa đêm rồi còn gì.|dùng khi vừa hiểu ra lý do
+never mind|v|ˌnevər ˈmaɪnd|ˌnevə ˈmaɪnd|ne-vờ MAINĐ|không sao, bỏ qua đi|Never mind, I found it myself.|Thôi khỏi, tôi tự tìm ra rồi.|dùng khi không cần giúp nữa
+my pleasure|n|maɪ ˈpleʒər|maɪ ˈpleʒə|mai P-LE-giờ|không có chi, rất hân hạnh|It was my pleasure to help.|Tôi rất vui được giúp.|đáp lại lời cảm ơn
+fair enough|adj|ˌfer ɪˈnʌf|ˌfeər ɪˈnʌf|phe i-NẮP|cũng phải, hợp lý|Fair enough, I'll pay half.|Cũng phải, tôi trả một nửa.|đồng ý vì thấy có lý
+it depends|v|ɪt dɪˈpendz|ɪt dɪˈpendz|ịt đi-PENĐZ|còn tùy|It depends on the weather.|Còn tùy thời tiết.|depend on (tùy thuộc vào)
+help yourself|v|ˌhelp jərˈself|ˌhelp jɔːˈself|heo-p iờ-XEO-ph|cứ tự nhiên lấy|Help yourself to some tea.|Bạn cứ tự nhiên uống trà.|help yourself to + món
+not at all|adv|ˌnɑːt ə ˈtɔːl|ˌnɒt ə ˈtɔːl|no-tờ TOL|không hề; không có chi|I'm not at all surprised.|Tôi không hề ngạc nhiên.|cũng dùng để đáp lời cảm ơn
+what a shame|n|ˌwʌt ə ˈʃeɪm|ˌwɒt ə ˈʃeɪm|uăt-ờ SÊIM|tiếc quá|What a shame that you can't come.|Tiếc quá, bạn không tới được.|cùng nghĩa: what a pity
+to be honest|adv|tə bi ˈɑːnɪst|tə bi ˈɒnɪst|tờ bi O-nịxt|nói thật là|To be honest, I prefer the old logo.|Nói thật là tôi thích logo cũ hơn.|chữ h trong honest không đọc
+sounds good|v|ˌsaʊndz ˈɡʊd|ˌsaʊndz ˈɡʊd|xaonz GUĐ|nghe được đó|Lunch at noon sounds good to me.|Ăn trưa lúc mười hai giờ thì được đó.|lời đồng ý hay gặp ở Part 2, 3
+same here|adv|ˌseɪm ˈhɪr|ˌseɪm ˈhɪə|xêim HIA|tôi cũng vậy|You're hungry? Same here.|Bạn đói hả? Tôi cũng vậy.|cùng nghĩa: me too
+no problem|n|ˌnoʊ ˈprɑːbləm|ˌnəʊ ˈprɒbləm|nâu P-RÓP-lờm|không thành vấn đề|Parking here is no problem at night.|Ban đêm đậu xe ở đây không thành vấn đề.|đáp lời nhờ hoặc lời cảm ơn
+take your time|v|ˌteɪk jər ˈtaɪm|ˌteɪk jɔː ˈtaɪm|têic iờ TAIM|cứ từ từ|Take your time, the store is open late.|Cứ từ từ, tiệm mở cửa khuya mà.|khuyên đừng vội
+why not|adv|ˌwaɪ ˈnɑːt|ˌwaɪ ˈnɒt|oai NÓT|sao lại không|Why not ask the manager?|Sao không hỏi quản lý?|why not + động từ nguyên mẫu là lời gợi ý
+how come|adv|ˌhaʊ ˈkʌm|ˌhaʊ ˈkʌm|hao CĂM|sao vậy, sao mà|How come the lights are off?|Sao đèn tắt hết vậy?|sau how come giữ trật tự câu thường: how come you are here
+# 313|Cảm xúc, nhóm hai|Feelings, set two
+thrilled|adj|θrɪld|θrɪld|THRIU-đ|vui sướng, phấn khích|We are thrilled to open a second store.|Chúng tôi rất vui được mở tiệm thứ hai.|mạnh hơn happy
+amused|adj|əˈmjuːzd|əˈmjuːzd|ờ-MIUZĐ|thấy buồn cười|The boss was not amused by the joke.|Sếp không thấy câu đùa đó vui.|amusing (gây cười)
+furious|adj|ˈfjʊriəs|ˈfjʊəriəs|PHIU-ri-ợt|giận dữ|A customer was furious about the bill.|Một khách nổi giận vì hóa đơn.|mạnh hơn angry
+confused|adj|kənˈfjuːzd|kənˈfjuːzd|cờn-PHIUZĐ|bối rối, rối trí|Many visitors get confused by the map.|Nhiều khách bị rối vì tấm bản đồ.|confusing (gây rối)
+puzzled|adj|ˈpʌzld|ˈpʌzld|PÁ-zồđ|khó hiểu, thắc mắc|Everyone looked puzzled by his answer.|Ai cũng ngơ ngác vì câu trả lời của anh ấy.|puzzle (câu đố)
+scared|adj|skerd|skeəd|X-KEĐ|sợ|My son is scared of elevators.|Con trai tôi sợ thang máy.|be scared of
+hopeful|adj|ˈhoʊpfl|ˈhəʊpfl|HÂUP-phồ|đầy hy vọng|We are hopeful that sales will rise.|Chúng tôi hy vọng doanh số sẽ tăng.|trái nghĩa: hopeless
+overwhelmed|adj|ˌoʊvərˈwelmd|ˌəʊvəˈwelmd|âu-vờ-UEOM-đ|quá tải, choáng ngợp|New staff often feel overwhelmed.|Nhân viên mới hay thấy choáng ngợp.|overwhelmed by work
+exhausted|adj|ɪɡˈzɔːstɪd|ɪɡˈzɔːstɪd|ig-ZÓT-xtịđ|kiệt sức|The team was exhausted after the move.|Sau đợt dọn nhà cả nhóm kiệt sức.|mạnh hơn tired
+impatient|adj|ɪmˈpeɪʃnt|ɪmˈpeɪʃnt|im-PÊI-sừnt|sốt ruột, nóng nảy|The people in line grew impatient.|Người xếp hàng bắt đầu sốt ruột.|trái nghĩa: patient
+restless|adj|ˈrestləs|ˈrestləs|RÉXT-lợt|bồn chồn, không yên|The audience became restless.|Khán giả bắt đầu nhấp nhổm.|rest (nghỉ) + less (không)
+tempted|adj|ˈtemptɪd|ˈtemptɪd|TEMP-tịđ|bị cám dỗ, thấy muốn|I was tempted to buy both pairs.|Tôi suýt mua cả hai đôi.|be tempted to + động từ
+fascinated|adj|ˈfæsɪneɪtɪd|ˈfæsɪneɪtɪd|PHÉ-xi-nêi-tịđ|bị cuốn hút|The children were fascinated by the robot.|Bọn trẻ mê con robot.|fascinating (cuốn hút)
+inspired|adj|ɪnˈspaɪərd|ɪnˈspaɪəd|in-X-PAI-ờđ|có cảm hứng|I felt inspired after her talk.|Nghe cô ấy nói xong tôi thấy có cảm hứng.|inspire (truyền cảm hứng)
+touched|adj|tʌtʃt|tʌtʃt|TẮT-cht|cảm động|He was touched by the farewell card.|Anh ấy cảm động vì tấm thiệp chia tay.|touching (cảm động, nói về chuyện)
+# 314|Cụm động từ, nhóm chín|Phrasal verbs, set nine
+come down with|v|ˌkʌm ˈdaʊn wɪð|ˌkʌm ˈdaʊn wɪð|căm ĐAON uịđ|mắc bệnh nhẹ|I think I may come down with a cold.|Chắc tôi sắp bị cảm.|đi với cold, flu
+bring back|v|ˌbrɪŋ ˈbæk|ˌbrɪŋ ˈbæk|brinh BÉC|đem trả; làm sống lại|Please bring back the empty bottles.|Xin đem trả vỏ chai.|quá khứ: brought back
+run over|v|ˌrʌn ˈoʊvər|ˌrʌn ˈəʊvə|răn ÂU-vờ|kéo dài quá giờ; cán qua|Meetings often run over by ten minutes.|Các cuộc họp hay lố mười phút.|quá khứ: ran over
+take in|v|ˌteɪk ˈɪn|ˌteɪk ˈɪn|têic IN|bóp áo cho nhỏ; tiếp thu|The tailor can take in the waist.|Thợ may bóp eo lại được.|trái nghĩa khi nói về quần áo: let out
+write off|v|ˌraɪt ˈɔːf|ˌraɪt ˈɒf|rai-T-ÓP|xóa nợ, coi như bỏ|The bank agreed to write off the debt.|Ngân hàng đồng ý xóa nợ.|dùng nhiều trong kế toán
+watch out|v|ˌwɑːtʃ ˈaʊt|ˌwɒtʃ ˈaʊt|uót-ch AOT|coi chừng|Watch out for ice on the steps.|Coi chừng bậc thang đóng băng.|watch out for + thứ cần tránh
+add up|v|ˌæd ˈʌp|ˌæd ˈʌp|e-Đ-ẮP|cộng lại; hợp lý|Small costs add up quickly.|Chi phí nhỏ cộng lại thành nhiều nhanh lắm.|it doesn't add up (nghe không hợp lý)
+fall through|v|ˌfɔːl ˈθruː|ˌfɔːl ˈθruː|phol THRU|đổ bể, không thành|The deal may fall through.|Thỏa thuận có thể đổ bể.|quá khứ: fell through
+follow through|v|ˌfɑːloʊ ˈθruː|ˌfɒləʊ ˈθruː|pho-lâu THRU|làm tới cùng|Good managers follow through on promises.|Quản lý giỏi thì hứa là làm tới cùng.|follow through on + việc
+get across|v|ˌɡet əˈkrɔːs|ˌɡet əˈkrɒs|ghét ờ-CRÓT|làm cho người khác hiểu|He couldn't get across his main point.|Anh ấy không làm cho người ta hiểu ý chính.|get a message across
+get ahead|v|ˌɡet əˈhed|ˌɡet əˈhed|ghét ờ-HEĐ|tiến thân, vượt lên|She works hard to get ahead.|Cô ấy làm chăm để tiến thân.|get ahead of (vượt trước)
+get away|v|ˌɡet əˈweɪ|ˌɡet əˈweɪ|ghét ờ-UÊI|đi nghỉ; thoát ra|I need to get away for a few days.|Tôi cần đi đâu đó vài hôm.|danh từ: getaway (chuyến nghỉ ngắn)
+mix up|v|ˌmɪks ˈʌp|ˌmɪks ˈʌp|míc-x ẮP|nhầm lẫn|People always mix up the twins.|Ai cũng nhầm hai đứa sinh đôi.|danh từ: mix-up (sự nhầm lẫn)
+move on|v|ˌmuːv ˈɑːn|ˌmuːv ˈɒn|muv ON|chuyển sang việc khác|Let's move on to the next item.|Mình chuyển sang mục kế tiếp nhé.|move on to + mục kế
+put aside|v|ˌpʊt əˈsaɪd|ˌpʊt əˈsaɪd|pút ờ-XAIĐ|để dành; gác lại|I put aside ten dollars a week.|Mỗi tuần tôi để dành mười đô.|cùng nghĩa: set aside
+# 315|Cụm động từ, nhóm mười|Phrasal verbs, set ten
+rule out|v|ˌruːl ˈaʊt|ˌruːl ˈaʊt|rul AOT|loại trừ|We can't rule out a delay.|Không loại trừ khả năng bị trễ.|rule out a possibility
+save up|v|ˌseɪv ˈʌp|ˌseɪv ˈʌp|xêiv ẮP|dành dụm|They want to save up for a car.|Họ muốn dành dụm mua xe.|save up for + thứ muốn mua
+scale back|v|ˌskeɪl ˈbæk|ˌskeɪl ˈbæk|x-kêiu BÉC|thu hẹp, giảm bớt|The firm will scale back production.|Công ty sẽ giảm sản xuất.|cùng nghĩa: reduce, cut back
+see off|v|ˌsiː ˈɔːf|ˌsiː ˈɒf|xi ÓP|tiễn|We went to the station to see off our guests.|Chúng tôi ra ga tiễn khách.|hay chen giữa: see someone off
+sign off|v|ˌsaɪn ˈɔːf|ˌsaɪn ˈɒf|xain ÓP|duyệt, ký chấp thuận|The director must sign off on every order.|Giám đốc phải duyệt mọi đơn hàng.|sign off on + thứ được duyệt
+stand in for|v|ˌstænd ˈɪn fər|ˌstænd ˈɪn fə|x-tenđ IN phờ|làm thay cho|Can you stand in for me on Monday?|Thứ Hai bạn làm thay tôi được không?|cùng nghĩa: fill in for
+stock up|v|ˌstɑːk ˈʌp|ˌstɒk ˈʌp|x-tóc ẮP|mua trữ sẵn|Shoppers stock up before the storm.|Người ta mua trữ đồ trước bão.|stock up on + món cần trữ
+sum up|v|ˌsʌm ˈʌp|ˌsʌm ˈʌp|xăm ẮP|tóm tắt|Let me sum up the main points.|Để tôi tóm tắt các ý chính.|cùng nghĩa: summarize
+switch off|v|ˌswɪtʃ ˈɔːf|ˌswɪtʃ ˈɒf|x-uýt-ch ÓP|tắt|Please switch off the lights at night.|Ban đêm xin tắt đèn.|trái nghĩa: switch on
+take up|v|ˌteɪk ˈʌp|ˌteɪk ˈʌp|têic ẮP|bắt đầu một thú vui; chiếm chỗ|My father wants to take up golf.|Ba tôi muốn bắt đầu chơi golf.|take up space (chiếm chỗ)
+team up|v|ˌtiːm ˈʌp|ˌtiːm ˈʌp|tim ẮP|hợp tác, bắt tay nhau|The two firms will team up on the project.|Hai công ty sẽ hợp tác trong dự án.|team up with + ai
+tidy up|v|ˌtaɪdi ˈʌp|ˌtaɪdi ˈʌp|tai-đi ẮP|dọn dẹp cho gọn|Please tidy up before the visitors come.|Xin dọn gọn trước khi khách tới.|cùng nghĩa: clean up
+tie up|v|ˌtaɪ ˈʌp|ˌtaɪ ˈʌp|tai ẮP|buộc lại; làm bận|Use this string to tie up the boxes.|Dùng sợi dây này buộc mấy cái thùng.|be tied up (đang bận)
+turn around|v|ˌtɜːrn əˈraʊnd|ˌtɜːn əˈraʊnd|tơn ờ-RAONĐ|quay lại; vực dậy|You'll have to turn around at the gate.|Tới cổng bạn phải quay xe lại.|turn a business around (vực dậy công ty)
+win over|v|ˌwɪn ˈoʊvər|ˌwɪn ˈəʊvə|uyn ÂU-vờ|thuyết phục được|The free samples helped win over customers.|Hàng dùng thử giúp chinh phục khách.|quá khứ: won over
+# 316|Đau ốm thường gặp|Common aches and illnesses
+runny nose|n|ˌrʌni ˈnoʊz|ˌrʌni ˈnəʊz|ră-ni NÂUZ|sổ mũi|She has a cough and a runny nose.|Cô ấy bị ho và sổ mũi.|nghẹt mũi: stuffy nose
+stomachache|n|ˈstʌməkeɪk|ˈstʌməkeɪk|X-TĂ-mờ-kêic|đau bụng|Too much ice cream gave him a stomachache.|Ăn nhiều kem quá nên anh ấy đau bụng.|ache đọc là êic
+backache|n|ˈbækeɪk|ˈbækeɪk|BÉC-kêic|đau lưng|A better chair can prevent backache.|Ghế tốt hơn giúp tránh đau lưng.|back (lưng) + ache (đau)
+flu|n|fluː|fluː|PH-LU|bệnh cúm|Half of the office has the flu.|Nửa văn phòng bị cúm.|chích ngừa cúm: flu shot
+rash|n|ræʃ|ræʃ|RÉS|phát ban|The new soap gave me a rash.|Xà phòng mới làm tôi nổi ban.|số nhiều: rashes
+blister|n|ˈblɪstər|ˈblɪstə|B-LÍT-tờ|vết phồng rộp|These shoes gave me a blister.|Đôi giày này làm chân tôi phồng rộp.|số nhiều: blisters
+bruise|n, v|bruːz|bruːz|B-RUZ|vết bầm; làm bầm|He has a bruise on his knee.|Đầu gối anh ấy có vết bầm.|ui đọc là u dài
+stitches|n|ˈstɪtʃɪz|ˈstɪtʃɪz|X-TÍT-chịz|mũi khâu|The cut needed three stitches.|Vết cắt phải khâu ba mũi.|số ít: stitch
+ointment|n|ˈɔɪntmənt|ˈɔɪntmənt|OINT-mờnt|thuốc mỡ bôi da|Apply the ointment twice a day.|Bôi thuốc mỡ mỗi ngày hai lần.|động từ đi kèm: apply
+eye drops|n|ˈaɪ drɑːps|ˈaɪ drɒps|AI đrópx|thuốc nhỏ mắt|Do not wear contacts while using eye drops.|Đừng đeo kính áp tròng khi dùng thuốc nhỏ mắt.|luôn ở số nhiều
+injection|n|ɪnˈdʒekʃn|ɪnˈdʒekʃn|in-JÉC-sừn|mũi tiêm|The injection takes only a second.|Mũi tiêm chỉ mất một giây.|cùng nghĩa, thân mật: shot
+heart rate|n|ˈhɑːrt reɪt|ˈhɑːt reɪt|HAT rêit|nhịp tim|This watch measures your heart rate.|Đồng hồ này đo nhịp tim của bạn.|rate (mức, tốc độ)
+jet lag|n|ˈdʒet læɡ|ˈdʒet læɡ|JÉT leg|mệt do lệch múi giờ|It took me a week to get over the jet lag.|Tôi mất một tuần mới hết mệt vì lệch giờ.|suffer from jet lag
+first aid kit|n|ˌfɜːrst ˈeɪd kɪt|ˌfɜːst ˈeɪd kɪt|phớt ÊIĐ kít|hộp sơ cứu|The first aid kit is under the counter.|Hộp sơ cứu nằm dưới quầy.|first aid (sơ cứu)
+motion sickness|n|ˈmoʊʃn ˌsɪknəs|ˈməʊʃn ˌsɪknəs|MÂU-sừn xíc-nợt|say tàu xe|Take this pill for motion sickness.|Uống viên này cho khỏi say xe.|say sóng: seasickness
+# 317|Công nghệ quanh ta|Everyday technology
+chatbot|n|ˈtʃætbɑːt|ˈtʃætbɒt|CHÉT-bót|máy trả lời tự động|A chatbot answers simple questions at night.|Ban đêm máy tự động trả lời câu hỏi dễ.|chat + robot
+drone|n|droʊn|drəʊn|Đ-RÂUN|thiết bị bay không người lái|The farmer checks his fields with a drone.|Bác nông dân kiểm tra ruộng bằng máy bay nhỏ.|số nhiều: drones
+router|n|ˈraʊtər|ˈruːtə|RAO-tờ|bộ phát wifi|Turn the router off and on again.|Tắt bộ phát wifi rồi bật lại.|Anh Anh đọc RU-tờ
+touchscreen|n|ˈtʌtʃskriːn|ˈtʌtʃskriːn|TẮT-ch-x-crin|màn hình cảm ứng|Order on the touchscreen by the door.|Gọi món trên màn hình cảm ứng cạnh cửa.|touch (chạm) + screen (màn hình)
+thumbnail|n|ˈθʌmneɪl|ˈθʌmneɪl|THĂM-nêiu|ảnh thu nhỏ|Click on a thumbnail to see the full photo.|Bấm vào ảnh nhỏ để xem ảnh lớn.|chữ b không đọc
+QR code|n|ˌkjuː ˈɑːr koʊd|ˌkjuː ˈɑː kəʊd|kiu-A câuđ|mã QR|Scan the QR code to see the menu.|Quét mã QR để xem thực đơn.|đi với động từ scan
+automation|n|ˌɔːtəˈmeɪʃn|ˌɔːtəˈmeɪʃn|o-tờ-MÊI-sừn|sự tự động hóa|Automation has changed the factory.|Tự động hóa đã thay đổi nhà máy.|tính từ: automated
+sensor|n|ˈsensər|ˈsensə|XEN-xờ|cảm biến|A sensor turns on the light.|Cảm biến tự bật đèn.|motion sensor (cảm biến chuyển động)
+virtual meeting|n|ˌvɜːrtʃuəl ˈmiːtɪŋ|ˌvɜːtʃuəl ˈmiːtɪŋ|vơ-chu-ồ MI-tinh|cuộc họp qua mạng|Can we have a virtual meeting instead?|Mình họp qua mạng được không?|cùng nghĩa: online meeting
+voice assistant|n|ˈvɔɪs əˌsɪstənt|ˈvɔɪs əˌsɪstənt|VOIX ờ-xít-tờnt|trợ lý giọng nói|Ask the voice assistant for the weather.|Hỏi trợ lý giọng nói về thời tiết đi.|assistant (người phụ việc)
+drop-down menu|n|ˌdrɑːp daʊn ˈmenjuː|ˌdrɒp daʊn ˈmenjuː|đróp-đaon ME-niu|danh sách xổ xuống|Choose your country from the drop-down menu.|Chọn quốc gia trong danh sách xổ xuống.|gặp khi điền mẫu trên mạng
+tab|n|tæb|tæb|TÉP|thẻ trình duyệt; hóa đơn quán|I have thirty browser tabs open, and this tab is playing music.|Tôi đang mở ba mươi thẻ, và thẻ này đang phát nhạc.|pick up the tab (trả tiền cả bàn)
+backup copy|n|ˈbækʌp ˌkɑːpi|ˈbækʌp ˌkɒpi|BÉC-ắp co-pi|bản sao dự phòng|Keep a backup copy in a safe place.|Giữ một bản dự phòng ở chỗ an toàn.|động từ viết rời: back up
+cloud storage|n|ˈklaʊd ˌstɔːrɪdʒ|ˈklaʊd ˌstɔːrɪdʒ|C-LAOĐ x-to-rịj|lưu trữ đám mây|Our files are in cloud storage.|Tệp của chúng tôi nằm trên mạng.|store (cất giữ) thành storage
+high-tech|adj|ˌhaɪ ˈtek|ˌhaɪ ˈtek|hai TÉC|công nghệ cao|The hospital has a high-tech laboratory.|Bệnh viện có phòng thí nghiệm công nghệ cao.|viết tắt của high technology
+# 318|Đồ trong nhà, nhóm hai|Around the house, set two
+doorknob|n|ˈdɔːrnɑːb|ˈdɔːnɒb|ĐO-nóp|tay nắm cửa tròn|The doorknob came off in my hand.|Tay nắm cửa rơi ra trong tay tôi.|chữ k không đọc
+doormat|n|ˈdɔːrmæt|ˈdɔːmæt|ĐO-mét|thảm chùi chân|Leave the key under the doormat.|Để chìa khóa dưới thảm chùi chân.|mat (tấm thảm nhỏ)
+light switch|n|ˈlaɪt swɪtʃ|ˈlaɪt swɪtʃ|LAIT x-uýt-ch|công tắc đèn|Where is the light switch?|Công tắc đèn ở đâu?|switch on, switch off
+light bulb|n|ˈlaɪt bʌlb|ˈlaɪt bʌlb|LAIT bâu-b|bóng đèn|He's changing a light bulb.|Anh ấy đang thay bóng đèn.|hay gặp ở Part 1
+lampshade|n|ˈlæmpʃeɪd|ˈlæmpʃeɪd|LEMP-sêiđ|chụp đèn|The lampshade is covered with dust.|Chụp đèn phủ đầy bụi.|shade (bóng râm, đồ che)
+nightstand|n|ˈnaɪtstænd|ˈnaɪtstænd|NAIT-x-tenđ|tủ đầu giường|Her glasses are on the nightstand.|Kính của cô ấy trên tủ đầu giường.|cũng gọi: bedside table
+dresser|n|ˈdresər|ˈdresə|Đ-RE-xờ|tủ ngăn kéo đựng quần áo|A mirror hangs above the dresser.|Trên tủ quần áo có treo gương.|có ngăn kéo; tủ treo là wardrobe
+pillowcase|n|ˈpɪloʊkeɪs|ˈpɪləʊkeɪs|PÍ-lâu-kêix|áo gối|Each room gets a clean pillowcase daily.|Mỗi ngày phòng nào cũng được thay áo gối sạch.|pillow (gối)
+quilt|n|kwɪlt|kwɪlt|QUIU-t|chăn chần|My grandmother made this quilt.|Bà tôi may cái chăn này.|chăn ghép từ nhiều mảnh vải
+blinds|n|blaɪndz|blaɪndz|B-LAINĐZ|mành che cửa sổ|The blinds have been closed.|Mành cửa đã được đóng lại.|hay gặp ở Part 1, luôn số nhiều
+rocking chair|n|ˈrɑːkɪŋ tʃer|ˈrɒkɪŋ tʃeə|RÓC-kinh che|ghế đu, ghế bập bênh|There's a rocking chair on the porch.|Ngoài hiên có cái ghế bập bênh.|rock (đung đưa)
+bunk bed|n|ˈbʌŋk bed|ˈbʌŋk bed|BĂNH-c beđ|giường tầng|The boys sleep in a bunk bed.|Hai cậu bé ngủ giường tầng.|số nhiều: bunk beds
+hair dryer|n|ˈher ˌdraɪər|ˈheə ˌdraɪə|HE đrai-ờ|máy sấy tóc|Every bathroom has a hair dryer.|Phòng tắm nào cũng có máy sấy tóc.|động từ: dry one's hair
+laundry basket|n|ˈlɔːndri ˌbæskɪt|ˈlɔːndri ˌbɑːskɪt|LON-đri bét-kịt|giỏ đựng đồ giặt|Put your socks in the laundry basket.|Bỏ vớ vào giỏ đồ giặt đi.|laundry không đếm được
+trash can|n|ˈtræʃ kæn|ˈtræʃ kæn|TRÉS ken|thùng rác|A woman is emptying a trash can.|Người phụ nữ đang đổ thùng rác.|Anh Anh: bin
+# 319|Quần áo, nhóm hai|Clothes, set two
+high heels|n|ˌhaɪ ˈhiːlz|ˌhaɪ ˈhiːlz|hai HIUZ|giày cao gót|You can't hike in high heels.|Không leo núi bằng giày cao gót được đâu.|heel (gót)
+cardigan|n|ˈkɑːrdɪɡən|ˈkɑːdɪɡən|CA-đi-gờn|áo len cài nút|She left her cardigan on the chair.|Cô ấy để quên áo len trên ghế.|áo len chui đầu: sweater
+hoodie|n|ˈhʊdi|ˈhʊdi|HÚ-đi|áo nỉ có mũ|Staff may not wear a hoodie at work.|Nhân viên không được mặc áo nỉ có mũ khi làm.|hood (mũ liền áo)
+blouse|n|blaʊs|blaʊz|B-LAOX|áo kiểu nữ|This blouse comes in four colors.|Áo kiểu này có bốn màu.|áo sơ mi nam: shirt
+polo shirt|n|ˈpoʊloʊ ʃɜːrt|ˈpəʊləʊ ʃɜːt|PÂU-lâu sớt|áo thun có cổ|The uniform is a green polo shirt.|Đồng phục là áo thun có cổ màu xanh.|áo thun không cổ: T-shirt
+shorts|n|ʃɔːrts|ʃɔːts|SÓT-x|quần ngắn|He wears shorts even in winter.|Mùa đông anh ấy cũng mặc quần ngắn.|luôn số nhiều: a pair of shorts
+swimsuit|n|ˈswɪmsuːt|ˈswɪmsuːt|X-UYM-xut|đồ bơi|Don't forget to pack a swimsuit.|Đừng quên đem đồ bơi.|suit (bộ đồ)
+bathrobe|n|ˈbæθroʊb|ˈbɑːθrəʊb|BÉTH-râup|áo choàng tắm|A clean bathrobe is hanging on the door.|Trên cửa có treo áo choàng tắm sạch.|robe (áo choàng)
+necktie|n|ˈnektaɪ|ˈnektaɪ|NÉC-tai|cà vạt|A man is adjusting his necktie.|Người đàn ông đang chỉnh cà vạt.|hay nói gọn: tie
+tote bag|n|ˈtoʊt bæɡ|ˈtəʊt bæɡ|TÂUT beg|túi vải lớn|Members receive a free tote bag.|Hội viên được tặng một túi vải.|quà hay gặp trong Part 7
+earrings|n|ˈɪrɪŋz|ˈɪərɪŋz|IA-rinhz|bông tai|These earrings are made of glass.|Đôi bông tai này làm bằng thủy tinh.|ear (tai) + ring (vòng)
+crease|n, v|kriːs|kriːs|C-RIX|nếp gấp, nếp nhăn; làm nhăn|There's a crease down the middle of the map.|Giữa tấm bản đồ có một nếp gấp.|cùng nghĩa: fold line, wrinkle
+baggy|adj|ˈbæɡi|ˈbæɡi|BÉ-ghi|rộng thùng thình|Baggy trousers are in fashion again.|Quần rộng thùng thình lại thành mốt.|trái nghĩa: tight
+tight|adj|taɪt|taɪt|TAIT|chật; khít; sát sao|The jacket is too tight across the back.|Áo khoác chật ở phần lưng.|a tight schedule (lịch kín mít)
+machine-washable|adj|məˌʃiːn ˈwɑːʃəbl|məˌʃiːn ˈwɒʃəbl|mờ-sin UÓT-sờ-bồ|giặt máy được|The curtains are machine-washable.|Rèm này giặt máy được.|trái lại: dry-clean only (chỉ giặt khô)
+# 320|Cây cối trong vườn|Plants and gardens
+seedling|n|ˈsiːdlɪŋ|ˈsiːdlɪŋ|XÍĐ-linh|cây con|Water each seedling every morning.|Sáng nào cũng tưới từng cây con.|seed (hạt giống)
+stem|n|stem|stem|X-TEM|thân, cuống|Cut the stem at an angle.|Cắt cuống xéo một góc.|stem from (bắt nguồn từ)
+twig|n|twɪɡ|twɪɡ|TUÍC|cành con|The nest is made of mud and one long twig.|Tổ làm bằng bùn và một cành con dài.|cành to: branch
+bark|n, v|bɑːrk|bɑːk|BAC|vỏ cây; sủa|The bark of this tree is white.|Vỏ cây này màu trắng.|chó sủa cũng là bark
+thorn|n|θɔːrn|θɔːn|THON|cái gai|Be careful, there's a thorn on that stem.|Cẩn thận, cuống đó có gai.|số nhiều: thorns
+weed|n, v|wiːd|wiːd|UYIĐ|cỏ dại; nhổ cỏ|Pull out every weed by the root.|Nhổ từng cây cỏ dại tận gốc.|số nhiều: weeds
+vine|n|vaɪn|vaɪn|VAIN|cây leo, cây nho|A vine covers the old wall.|Cây leo phủ kín bức tường cũ.|vườn nho: vineyard
+hedge|n|hedʒ|hedʒ|HÉT-j|hàng rào cây|A man is trimming a hedge.|Người đàn ông đang tỉa hàng rào cây.|hay gặp ở Part 1
+pine|n|paɪn|paɪn|PAIN|cây thông|The table is made of pine.|Cái bàn làm bằng gỗ thông.|pineapple (trái thơm) không phải họ thông
+oak|n|oʊk|əʊk|ÂUC|cây sồi, gỗ sồi|An oak shades the whole yard.|Một cây sồi che mát cả sân.|chữ oa đọc là âu
+bamboo|n|ˌbæmˈbuː|ˌbæmˈbuː|bem-BU|tre|The floor is made of bamboo.|Sàn làm bằng tre.|không đếm được khi nói về vật liệu
+sunflower|n|ˈsʌnflaʊər|ˈsʌnflaʊə|XĂN-phlao-ờ|hoa hướng dương|The tallest sunflower is over three meters.|Cây hướng dương cao nhất hơn ba mét.|sun (mặt trời) + flower (hoa)
+blossom|n, v|ˈblɑːsəm|ˈblɒsəm|B-LÓ-xờm|hoa trên cây; nở rộ|The cherry blossom lasts only a week.|Hoa anh đào chỉ nở được một tuần.|cherry blossoms (hoa anh đào)
+lawn mower|n|ˈlɔːn ˌmoʊər|ˈlɔːn ˌməʊə|LON mâu-ờ|máy cắt cỏ|My neighbor borrowed my lawn mower.|Hàng xóm mượn máy cắt cỏ của tôi.|mow the lawn (cắt cỏ)
+flower bed|n|ˈflaʊər bed|ˈflaʊə bed|PH-LAO-ờ beđ|luống hoa|Please don't step on the flower bed.|Xin đừng giẫm lên luống hoa.|bed ở đây là luống đất
+# 321|Người và nghề, nhóm hai|People and jobs, set two
+senior|adj, n|ˈsiːniər|ˈsiːniə|XI-ni-ờ|cấp cao, lâu năm; người lớn tuổi|She is a senior engineer at the plant.|Cô ấy là kỹ sư cấp cao của nhà máy.|senior discount (giá cho người lớn tuổi)
+ancestor|n|ˈænsestər|ˈænsestə|EN-xét-tờ|tổ tiên|An ancestor of mine built this house.|Một vị tổ tiên của tôi xây căn nhà này.|số nhiều: ancestors
+beekeeper|n|ˈbiːkiːpər|ˈbiːkiːpə|BI-ki-pờ|người nuôi ong|The beekeeper sells honey at the market.|Người nuôi ong bán mật ở chợ.|bee (ong) + keeper (người giữ)
+grocer|n|ˈɡroʊsər|ˈɡrəʊsə|G-RÂU-xờ|người bán tạp hóa|The grocer knows all of us by name.|Ông bán tạp hóa nhớ tên từng người chúng tôi.|hàng hóa: groceries
+diplomat|n|ˈdɪpləmæt|ˈdɪpləmæt|ĐÍP-lờ-mét|nhà ngoại giao|The diplomat speaks five languages.|Nhà ngoại giao nói được năm thứ tiếng.|tính từ: diplomatic (khéo léo)
+cartoonist|n|kɑːrˈtuːnɪst|kɑːˈtuːnɪst|ca-TU-nịxt|họa sĩ biếm, họa sĩ truyện tranh|The newspaper is looking for a cartoonist.|Tờ báo đang tìm họa sĩ biếm.|cartoon (tranh vui, phim hoạt hình)
+street vendor|n|ˈstriːt ˌvendər|ˈstriːt ˌvendə|X-TRIT ven-đờ|người bán hàng rong|A street vendor is selling hats.|Người bán hàng rong đang bán nón.|hay gặp ở Part 1
+tour operator|n|ˈtʊr ˌɑːpəreɪtər|ˈtʊər ˌɒpəreɪtə|TUA o-pờ-rêi-tờ|công ty tổ chức tour|The tour operator will arrange the visas.|Công ty du lịch sẽ lo thị thực.|operator (bên điều hành)
+usher|n|ˈʌʃər|ˈʌʃə|Ắ-sờ|người dẫn khách vào chỗ|An usher will show you to your seat.|Người dẫn chỗ sẽ đưa bạn tới ghế.|làm ở rạp hát, đám cưới
+flight attendant|n|ˈflaɪt əˌtendənt|ˈflaɪt əˌtendənt|PH-LAIT ờ-ten-đừnt|tiếp viên hàng không|The flight attendant brought me a blanket.|Tiếp viên đem cho tôi cái mền.|attend (phục vụ, tham dự)
+bellhop|n|ˈbelhɑːp|ˈbelhɒp|BEO-hóp|nhân viên xách hành lý|The bellhop carried our bags upstairs.|Nhân viên xách hành lý lên lầu cho chúng tôi.|làm ở khách sạn
+window cleaner|n|ˈwɪndoʊ ˌkliːnər|ˈwɪndəʊ ˌkliːnə|UYN-đâu cli-nờ|thợ lau cửa kính|The window cleaner comes on Mondays.|Thứ Hai thợ lau kính tới.|cũng là nước lau kính
+weather forecaster|n|ˈweðər ˌfɔːrkæstər|ˈweðə ˌfɔːkɑːstə|UE-đờ pho-két-tờ|người dự báo thời tiết|The weather forecaster promised sun.|Người dự báo thời tiết hứa có nắng.|forecast (dự báo)
+proofreader|n|ˈpruːfriːdər|ˈpruːfriːdə|P-RUP-ri-đờ|người soát lỗi chính tả|A good proofreader finds every mistake.|Người soát lỗi giỏi tìm ra mọi lỗi.|động từ: proofread
+illustrator|n|ˈɪləstreɪtər|ˈɪləstreɪtə|Í-lờ-x-trêi-tờ|họa sĩ vẽ minh họa|The illustrator drew every page by hand.|Họa sĩ vẽ tay từng trang.|illustrate (vẽ minh họa)
+# 322|Con số và hình khối|Numbers and shapes
+billion|n|ˈbɪljən|ˈbɪljən|BIU-lìờn|tỉ|The bridge cost over a billion dollars.|Cây cầu tốn hơn một tỉ đô.|số đứng trước thì không thêm s: two billion
+digit|n|ˈdɪdʒɪt|ˈdɪdʒɪt|ĐÍ-jịt|chữ số|The code has four numbers, and the first digit is seven.|Mã có bốn số, chữ số đầu là bảy.|digital (thuộc về số)
+fraction|n|ˈfrækʃn|ˈfrækʃn|PH-RÉC-sừn|phân số; phần nhỏ|It costs a fraction of the old price.|Giá chỉ bằng một phần nhỏ giá cũ.|a fraction of (một phần nhỏ của)
+odd number|n|ˌɑːd ˈnʌmbər|ˌɒd ˈnʌmbə|ođ NĂM-bờ|số lẻ|Every house on this side has an odd number.|Nhà bên này đều số lẻ.|odd còn nghĩa là kỳ lạ
+even number|n|ˌiːvn ˈnʌmbər|ˌiːvn ˈnʌmbə|i-vừn NĂM-bờ|số chẵn|We need an even number of players.|Chúng ta cần số người chơi chẵn.|trái nghĩa: odd number
+ratio|n|ˈreɪʃioʊ|ˈreɪʃiəʊ|RÊI-si-âu|tỉ lệ|The ratio of rice to water is one to two.|Tỉ lệ gạo và nước là một trên hai.|the ratio of A to B
+subtotal|n|ˈsʌbtoʊtl|ˈsʌbtəʊtl|XẮP-tâu-tồ|tổng chưa cộng thuế, phí|The subtotal does not include tax.|Tổng tạm chưa gồm thuế.|hay gặp trên hóa đơn Part 7
+circle|n, v|ˈsɜːrkl|ˈsɜːkl|XƠ-cồ|hình tròn; khoanh tròn|Please circle the correct answer.|Xin khoanh tròn đáp án đúng.|tính từ: circular
+triangle|n|ˈtraɪæŋɡl|ˈtraɪæŋɡl|TRAI-eng-gồ|hình tam giác|Fold the napkin into a triangle.|Gấp khăn ăn thành hình tam giác.|tri- (ba)
+rectangle|n|ˈrektæŋɡl|ˈrektæŋɡl|RÉC-teng-gồ|hình chữ nhật|The garden is a long rectangle.|Khu vườn là hình chữ nhật dài.|tính từ: rectangular
+arrow|n|ˈæroʊ|ˈærəʊ|E-râu|mũi tên|Follow the red arrow to the exit.|Đi theo mũi tên đỏ ra lối thoát.|số nhiều: arrows
+dot|n|dɑːt|dɒt|ĐÓT|dấu chấm|Each dot on the map is a store.|Mỗi chấm trên bản đồ là một cửa hàng.|on the dot (đúng giờ)
+curve|n, v|kɜːrv|kɜːv|CƠV|đường cong; uốn cong|Slow down before the curve.|Giảm tốc trước khúc cua.|tính từ: curved
+diagonal|adj, n|daɪˈæɡənl|daɪˈæɡənl|đai-E-gờ-nồ|chéo; đường chéo|He wore a tie with diagonal stripes.|Anh ấy đeo cà vạt sọc chéo.|trạng từ: diagonally across from (chéo đối diện)
+slope|n, v|sloʊp|sləʊp|X-LÂUP|con dốc; dốc xuống|Beginners should start on the gentle slope.|Người mới nên bắt đầu ở dốc thoải.|ski slope (dốc trượt tuyết)

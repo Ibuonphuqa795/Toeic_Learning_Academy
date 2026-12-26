@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Đề thi 13**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
+- **Ghép câu**, mở từ trang Đọc: xếp các từ rời thành câu đúng trật tự, từ câu ngắn tới câu Part 5 kèm quy tắc ngữ pháp. Câu sai được hỏi lại.
+- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.830 từ trong 322 chủ đề: lái xe, đau ốm, cảm xúc, câu đáp ngắn Part 2, cụm như out of stock, behind schedule, công nghệ, đồ trong nhà, quần áo, cây cối, con số và hình khối.
+
+**Từ bản 1.25.0**
+
 - **Luyện tai**, mở từ trang Nghe. Phần *Số và giờ* tập nghe fifteen hay fifty, a quarter to nine, giá tiền, ngày tháng, số điện thoại; câu tự ghép nên làm hoài không hết. Phần *Từ nghe giống nhau* có 92 nhóm như walk và work, copy và coffee, kèm mẹo phân biệt.
 - **Nhắc giữ bản tiến độ**: hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ, và lấy lại được từ tệp đó.
 - **Thêm 210 từ trong 14 chủ đề**, giờ có 4.620 từ trong 308 chủ đề: cụm động từ, tính cách, mùi vị, rau củ, trái cây, món ăn, dụng cụ bếp, cử động, con vật, điện thoại và những từ còn sót trong đề.

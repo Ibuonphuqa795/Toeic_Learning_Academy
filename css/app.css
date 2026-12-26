@@ -265,3 +265,7 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 /* nhịp đọc Part 6, 7: mỗi cột là một bài, vạch ngang là nhịp phòng thi */
 .nhipk{margin:0 0 14px}.nhipdo{position:relative;grid-template-columns:repeat(10,1fr);max-width:420px;box-sizing:content-box;height:86px}.nhipdo i:last-child{background:var(--tim)}.nhipdo i.cham{background:var(--sai)}.nhipdo::after{content:"";position:absolute;left:0;right:0;bottom:calc(4px + 86px*var(--ch));border-top:2px dashed var(--phu)}
 .nut+button.hang{margin-top:10px}button.hang{text-align:left}
+/* ghép câu: khay trên là câu đang xếp, khay dưới là các từ còn lại */
+.gcvi{font-size:20px;line-height:1.4;margin:0 0 14px}.gctra,.gckho{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}.gctra{min-height:120px;padding:12px;border:2px dashed var(--ke);border-radius:16px;margin-bottom:18px}.gctra .mo{align-self:center;margin:auto}
+.manh{min-height:46px;min-width:46px;padding:6px 14px;border-radius:12px;background:#fff;box-shadow:0 0 0 1.6px var(--ke);color:var(--muc);font-size:18px}.manh:hover{box-shadow:0 0 0 2px var(--tim)}.gctra .manh{background:var(--tim);color:#fff;box-shadow:none}.manh-het{visibility:hidden}.gckho+*{margin-top:14px}.than>.vd+.loa.to{margin-top:12px}.gcem{font-size:18px;line-height:1.5;margin:0 0 6px}.gcem s{color:var(--sai);text-decoration-thickness:2px}
+@media(max-height:700px){.manh-het{display:none}.gctra{min-height:66px;padding:8px;margin-bottom:12px}.gcvi{font-size:18px;margin-bottom:10px}.manh{padding:6px 11px;font-size:17px}}

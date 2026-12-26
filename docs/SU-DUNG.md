@@ -10,6 +10,7 @@
 - [Cẩm nang](#cẩm-nang)
 - [Cụm đồng nghĩa](#cụm-đồng-nghĩa)
 - [Họ từ](#họ-từ)
+- [Ghép câu](#ghép-câu)
 - [Chép chính tả](#chép-chính-tả)
 - [Luyện tai](#luyện-tai)
 - [Sổ câu sai](#sổ-câu-sai)
@@ -24,7 +25,7 @@
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
 2. Làm từ trên xuống. Việc cần làm tiếp luôn nằm trong ô màu tím.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
-4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có mười hai đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có mười ba đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 
@@ -52,14 +53,14 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 44 chủ đề, 660 từ: 4 chủ đề từ chính và 40 chủ đề từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có từ 44 đến 48 chủ đề, ít nhất 660 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 4.620 từ và cụm từ trong 308 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 4.830 từ và cụm từ trong 322 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -85,7 +86,7 @@ Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
 <img src="anh/giai-doc.webp" alt="Câu Part 5 đã chấm với lý do đúng, lý do loại và quy tắc nhanh" width="760">
 
-Số câu lẻ, chưa tính mười hai đề 200 câu:
+Số câu lẻ, chưa tính mười ba đề 200 câu:
 
 | Phần | Số câu | Ghi chú |
 |---|---|---|
@@ -97,8 +98,8 @@ Số câu lẻ, chưa tính mười hai đề 200 câu:
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
 | Part 7, đọc hiểu | 99 | 26 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
-- Bài nghe của đề 4 đến đề 12 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
-- Câu của mười hai đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
+- Bài nghe của đề 4 đến đề 13 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
+- Câu của mười ba đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - **Part 2 theo loại câu hỏi**: Who, When, Where, What, Why và How, Yes/No, câu chọn A hay B, câu nhờ hoặc rủ, câu kể. Bấm một loại để luyện 10 câu, kèm quy tắc và bẫy hay gặp của loại đó. Trang Nghe cho biết loại nào đang sai nhiều nhất. Bấm **Trộn 10 câu** thì không báo trước là loại nào, giống phòng thi. Phần lớn câu ở đây do giọng của máy đọc.
 - **Bẫy hay dính**: nằm trong mục Part 2 ở trang Nghe. Mỗi đáp án sai của Part 2 thuộc một kiểu bẫy: từ nghe na ná, lặp lại từ, trả lời cho câu hỏi khác, cùng chủ đề nhưng lạc ý, Yes hay No đặt sai chỗ. Kiểu thứ sáu là bỏ lỡ câu trả lời vòng. Ứng dụng nhớ mình đã chọn nhầm vì kiểu nào, xếp từ hay dính nhất, chỉ cách tránh, và cho luyện 10 câu có đúng kiểu đó. Chọn sai câu nào thì dưới câu đó cũng ghi rõ kiểu bẫy.
 - **Part 3, 4 và 7 theo loại câu hỏi**: mở **Loại câu hỏi** ở trang Nghe hoặc trang Đọc. Phần Nghe chia tám loại như ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, việc sắp làm. Part 7 chia bảy loại như suy luận, đúng hay không đúng theo bài, từ gần nghĩa, chèn câu. Mỗi loại có cách làm riêng và cho biết đã đúng bao nhiêu câu. Bấm một loại để làm vài bài có loại đó, câu thuộc loại đang luyện được ghi rõ. Trang kết quả đề 200 câu cũng cho biết loại nào sai nhiều nhất.
@@ -122,6 +123,15 @@ Mở từ trang **Đọc**. Đáp án Part 7 thường nói lại ý trong bài 
 ## Họ từ
 
 Mở từ trang **Đọc**. Part 5 hay cho bốn dạng của cùng một từ, ví dụ *decide, decision, decisive, decisively*. Có 120 họ từ kèm nghĩa từng dạng để tra, và 240 câu để luyện, mỗi lượt 10 câu. Chọn xong hiện lý do và cả họ từ; câu sai được hỏi lại ở cuối lượt và ưu tiên ở những ngày sau.
+
+## Ghép câu
+
+Mở từ trang **Đọc**. Đọc nghĩa tiếng Việt, rồi chạm từng từ để xếp thành câu tiếng Anh. Mỗi lượt 10 câu.
+
+- Có bốn mức: câu ngắn, câu vừa, câu dài lấy từ ví dụ của từ vựng (ưu tiên từ đã học), và câu Part 5 kèm quy tắc ngữ pháp.
+- Từ viết hoa đứng đầu câu, từ có dấu chấm đứng cuối. Chạm lại một từ để lấy ra. Trên máy tính, phím Backspace lấy ra từ cuối.
+- **Gợi ý** đặt giúp từ kế tiếp, nhưng câu đó tính là chưa tự làm được.
+- Câu sai được hỏi lại ở cuối lượt và ở những lượt sau. Ứng dụng so với câu mẫu, nên thỉnh thoảng một cách xếp khác vẫn đúng ngữ pháp mà bị báo sai.
 
 ## Chép chính tả
 
@@ -152,7 +162,7 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 
 | Đề | Số câu | Thời gian | Dùng khi |
 |---|---|---|---|
-| **Đề 1 đến đề 12** | 200 | gần 2 giờ | Thi như thật |
+| **Đề 1 đến đề 13** | 200 | gần 2 giờ | Thi như thật |
 | **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
 | **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
 | **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |
