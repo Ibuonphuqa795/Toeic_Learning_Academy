@@ -7,7 +7,7 @@ const DEM=[[-.55,.95,.55,5,'#ffc98a',1.5],[2.6,1.5,1.4,6,'#ffb070',1.5],[1.2,2.2
 // mỗi bé: [dáng, chỗ đứng màn ngang, chỗ đứng màn dọc nếu khác]. Chỗ đứng: p vị trí, r hướng nhìn, s cỡ, di quãng đi dạo dọc trục x, cha vật chở bé (thuyền thì bé nhấp nhô theo)
 const CH={
   hoiAn:{den:DEM,xam:['nam',{cha:'thuyen0',p:[0,.47,1.95],r:1.6,s:1.75},{p:[3.9,6.36,.1],r:-.2,s:2.9}],cam:['ngoi',{cha:'thuyen0',p:[0,.47,2.95],r:1.95,s:1.6},{p:[6.1,6.12,.1],r:-.3,s:2.8}]},
-  cauRong:{den:DEM.map(x=>[...x.slice(0,5),x[5]*1.8]),xam:['ngoi',{cha:'thungmeo',p:[-1.35,.95,0],r:-.2,s:5.4}],cam:['nguaco',{cha:'thungmeo',p:[1.35,.95,.1],r:-.6,s:5.2}]},
+  cauRong:{den:DEM.map(x=>[...x.slice(0,5),x[5]*1.8]),xam:['ngoi',{p:[134.7,26.62,1.25],r:.45,s:4.2}],cam:['nguaco',{p:[136.35,26.6,.95],r:.7,s:4}]},
   sonTra:{den:DEM,xam:['ngoi',{p:[4.95,119.97,-5.6],r:-.2,s:2.3},{p:[2.5,119.97,-5.7],r:.2,s:3}],cam:['nguaco',{p:[3.85,119.97,-5.6],r:.1,s:2.2},{p:[4.4,119.97,-5.7],r:-.25,s:2.9}]},
   cauVang:{cam:['ngoi',{p:[5.75,6.98,-1.35],r:.5,s:3}],xam:['dung',{p:[9.2,.03,10],r:-.8,s:2.3,di:[-1,.8]}]},
   haiVan:{xam:['ngoi',{cha:'thungmeo',p:[-1.35,.95,0],r:-.5,s:5.4}],cam:['nguaco',{cha:'thungmeo',p:[1.35,.95,.1],r:-.9,s:5.2}]},
@@ -23,7 +23,7 @@ const thungMeo=(sc,p,s,den)=>{const k=new Khoi(),g=new T.Group();k.them(new T.Sp
     if(den)k.nuong(den);g.add(k.luoi(mo({side:HAI_MAT})));g.position.set(...p);g.scale.setScalar(s);g.rotation.y=.2;sc.add(ten(g,'thungmeo'))};
 const DO={
   hoiAn(sc){const k=new Khoi();for(let i=0;i<5;i++)k.hop((i-2)*.15,.445,2.42,.14,.045,1.42-abs(i-2)*.1,loang(i%2?'#7d583d':'#8a6446',.25,2.4));k.nuong([[0,1.6,1.4,4,'#ffc98a',1.3],[0,1.2,3.4,3,'#ff8a5a',.8]]);sc.getObjectByName('thuyen0')?.add(k.luoi(mo({},{ld:1}),{bong:false}))},
-  haiVan:sc=>thungMeo(sc,[-3,0,-1],1),cauRong:sc=>thungMeo(sc,[141.5,0,118],.44,[[0,2.6,.5,7,'#ffc98a',1.6]]),
+  haiVan:sc=>thungMeo(sc,[-3,0,-1],1),
   vungTau(sc){const k=new Khoi();for(let i=0;i<8;i++)k.hop(3.5+i*.38,.62,2,.38,.06,2.2,i%2?'#f6efe2':'#e4574a');sc.add(k.luoi(mo(),{bong:false}))}};
 
 export function datMeo(tenCanh,c,q){const C=CH[tenCanh];if(!C)return c;DO[tenCanh]?.(c.sc);

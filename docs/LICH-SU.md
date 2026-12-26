@@ -2,6 +2,14 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.48.0
+
+- **Cầu Rồng dựng lại sát ngoài đời**: năm ống thép ghép từng đoạn, khung móng ngựa, cáp treo từng cặp, vây lưng, và cái đầu ghép từ nhiều lớp tấm thép với mắt hình trái tim. Lửa phun ra đúng màu lửa.
+- **Quang cảnh quanh cầu**: mép cầu uốn sóng, vỉa hè gạch cam, lan can xanh, cột đèn treo cờ phướn, ô tô, xe buýt, xe tải và xe máy chạy theo làn bên phải, người đứng xem rồng dọc vỉa hè, Cầu Tình Yêu, tượng Cá Chép Hóa Rồng phun nước, thuyền câu neo bên sông.
+- **Phộng và Mai ngồi trên đầu rồng**, máy tính, iPad hay điện thoại đều thấy.
+- **Hết mảng tối trên mặt biển Vũng Tàu**: bóng soi dưới nước trước đây bị lệch, kéo loang màu vỏ tàu ra cả một vùng. Các ga khác có nước cũng được sửa theo. Tàu hàng ngoài khơi được nặn lại.
+- **Mây trôi đều và giữ nguyên độ nét** suốt lúc trôi.
+
 ## 1.47.0
 
 - **Mây trôi chậm và mượt** ở cả chín ga: trước đây mây đứng yên rồi nhảy một đoạn sau mỗi hai giây, giờ dời đều ở từng khung hình.

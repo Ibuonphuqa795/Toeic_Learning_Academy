@@ -24,13 +24,21 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
+- **Cầu Rồng dựng lại sát ngoài đời**: năm ống thép ghép từng đoạn, khung móng ngựa, cáp treo từng cặp, vây lưng, và cái đầu ghép từ nhiều lớp tấm thép với mắt hình trái tim. Lửa phun ra đúng màu lửa.
+- **Quang cảnh quanh cầu**: mép cầu uốn sóng, vỉa hè gạch cam, lan can xanh, cột đèn treo cờ phướn, ô tô, xe buýt, xe tải và xe máy chạy theo làn bên phải, người đứng xem rồng dọc vỉa hè, Cầu Tình Yêu, tượng Cá Chép Hóa Rồng phun nước, thuyền câu neo bên sông.
+- **Phộng và Mai ngồi trên đầu rồng**, máy tính, iPad hay điện thoại đều thấy.
+- **Hết mảng tối trên mặt biển Vũng Tàu**: bóng soi dưới nước trước đây bị lệch, kéo loang màu vỏ tàu ra cả một vùng. Các ga khác có nước cũng được sửa theo. Tàu hàng ngoài khơi được nặn lại.
+- **Mây trôi đều và giữ nguyên độ nét** suốt lúc trôi.
+
+<details>
+<summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.47.0**
+
 - **Mây trôi chậm và mượt** ở cả chín ga: trước đây mây đứng yên rồi nhảy một đoạn sau mỗi hai giây, giờ dời đều ở từng khung hình.
 - **Người đi không còn xuyên qua nhau, qua nhà hay đồ vật**: mỗi chiều đi một làn, đoàn sau nhường đoàn trước, tới cuối đường chờ trống rồi mới quay lại. Lối đi ở từng ga được đo lại cho khỏi đụng tường, cột, bồn cây và hai bé mèo.
 - **Bãi Sau thoáng hơn**: mỗi người tắm, bơi, thả phao có chỗ riêng, không chồng lên nhau.
 - **Máy không nặng hơn**: đo ra tốc độ ngang bản trước.
-
-<details>
-<summary><b>Ba bản gần đây</b></summary>
 
 **Từ bản 1.46.0**
 
@@ -42,11 +50,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 - **Trang Đọc và trang Nghe gọn hơn**: mỗi Part có một nút **Làm tiếp**. Danh sách bài, từng loại câu và các bài luyện thêm gấp lại, cần thì mở. Mục đang mở vẫn mở khi làm xong bài rồi quay lại.
 - **Chỗ ngắt cụm trong bài đọc Part 6 và 7**: bấm **Hiện chỗ ngắt cụm**, đoạn văn được chia bằng dấu gạch để đọc và dịch theo từng cụm. Trong phòng thi thì không có.
-
-**Từ bản 1.44.0**
-
-- **Bài mới Dịch theo cụm**: 160 câu tách sẵn thành cụm, từ câu ngắn tới câu dài kiểu Part 7. Chọn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. Mỗi ngày 5 câu, nằm sẵn trong việc hôm nay.
-- **Trang Hôm nay gọn hẳn**: một việc tiếp theo ở trên cùng, danh sách trong ngày ở dưới, mọi mục khác gom vào **Xem thêm**.
 
 </details>
 

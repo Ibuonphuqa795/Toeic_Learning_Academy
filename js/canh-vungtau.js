@@ -34,7 +34,7 @@ function raiSong(sc,k,ds,R,{bong=false,lop}={}){if(!ds.length)return;const g=k.h
 function giot(n){const k=new Khoi(),bp=k.bp=[];for(let i=0;i<n;i++){k.them(new T.TetrahedronGeometry(.04+.04*((i*7)%5)/4,0),'#f4fbff');while(bp.length<k.p.length/3)bp.push((i+.5)/n)}return k}
 function phao(a,b){const k=new Khoi();k.them(new T.TorusGeometry(.42,.15,8,20).rotateX(PI/2),v=>mau(floor((Math.atan2(v.z,v.x)+PI)/PI*4)%2?a:b),M(0,.06,0));return k}
 // thuyền câu Vũng Tàu: vỏ xanh, be đỏ, cabin nhỏ
-function thuyen(){const k=new Khoi(),L=9,n=14,w=t=>1.35*pow(max(0,1-pow(abs(t),2.4)),.6)+.04,y0=t=>-.5+.9*pow(abs(t),3),y1=t=>.75+(t>0?1.0:.45)*pow(abs(t),2.2);
+export function thuyen(){const k=new Khoi(),L=9,n=14,w=t=>1.35*pow(max(0,1-pow(abs(t),2.4)),.6)+.04,y0=t=>-.5+.9*pow(abs(t),3),y1=t=>.75+(t>0?1.0:.45)*pow(abs(t),2.2);
   for(let i=0;i<n;i++){const a=i/n*2-1,b=(i+1)/n*2-1;for(const e of[-1,1]){const P=(t,h,q)=>[e*w(t)*q,mix(y0(t),y1(t),h),t*L/2],F=(h0,h1,q0,q1,c)=>e>0?k.tam(P(a,h0,q0),P(b,h0,q0),P(b,h1,q1),P(a,h1,q1),c):k.tam(P(a,h1,q1),P(b,h1,q1),P(b,h0,q0),P(a,h0,q0),c);F(0,.5,.45,.9,'#b8352a');F(.5,.86,.9,1,'#2a6fc0');F(.86,1,1,1.03,'#f2efe4')}k.tam([-w(a),y1(a)-.3,a*L/2],[-w(b),y1(b)-.3,b*L/2],[w(b),y1(b)-.3,b*L/2],[w(a),y1(a)-.3,a*L/2],'#a9794c')}
   k.hop(0,1.35,-2.1,1.5,1.5,2,'#eef0ea');k.hop(0,2.16,-2.1,1.9,.12,2.5,'#2f8f8a');for(const s of[-1,1])k.hop(s*.76,1.55,-2.1,.03,.5,1.3,'#22405a');k.hop(0,1.55,-1.08,1.1,.5,.03,'#22405a');k.thanh(V(0,.5,.7),V(0,4.6,.7),.05,'#7a5a40');for(const z of[4.2,-3])k.thanh(V(0,4.5,.7),V(0,1.3,z),.014,'#4a4038',3);k.tam([.02,4.5,.7],[.02,3.8,.7],[.02,3.8,-.4],[.02,4.5,-.4],'#e0302a');for(const s of[-1,1]){k.them(new T.SphereGeometry(.15,8,6),'#fff',M(s*.62,.95,3.1,0,0,0,.6,1,1.5));k.them(new T.SphereGeometry(.07,6,5),'#111',M(s*.7,.95,3.2))}return k}
 // Tượng Chúa Kitô Vua: hai tay dang ngang, áo choàng rủ nhiều nếp, đứng trên bệ
@@ -140,7 +140,11 @@ export function vungTau(q){
   {const X=-210,Z=-720,RG=300,DA=800,nx=nhe?192:320,nz=nhe?384:640,S=5.2,d=new Uint8Array(nx*nz);for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const x=X+(i+.5)/nx*RG,z=Z+(j+.5)/nz*DA,s=x-bo(z);d[j*nx+i]=255*clamp(s>0?0:-caoCat(x,z)/S)}
     sc.add(nuoc({sau:'#176c88',nong:'#54ad9c',can:'#d3cfa6',song:1.15,guong:.1,lapLanh:'#fff4d4',nang:.9,coSong:.85,keo:.6,bot:1,nhipSong:1,bo:{x:X,z:Z,rong:RG,dai:DA,nx,nz,sau:S,d}}))}
   {const g=thuyen().hinh();THUYEN.forEach(([x,z,r,s],i)=>{const m=new T.Mesh(g,mo({side:HAI_MAT}));m.position.set(x,0,z);m.rotation.y=r;m.scale.setScalar(s);m.castShadow=false;sc.add(ten(m,'thuyen'+i))});
-    const k=new Khoi();for(const[x,z,s,m]of[[-820,-1500,1,'#8f3a34'],[-420,-1650,.8,'#33527a'],[-1200,-1300,1.1,'#3f5f6a']]){k.hop(x,5*s,z,150*s,12*s,20*s,m);k.hop(x,12*s,z,146*s,2*s,20*s,'#b9a48c');k.hop(x+58*s,22*s,z,18*s,20*s,18*s,'#f3f1ea');k.hop(x+60*s,36*s,z,6*s,8*s,6*s,'#e2763a')}sc.add(k.luoi(mo(),{bong:false}))}
+    // tàu hàng thả neo ngoài khơi: mũi vát nhọn, boong chất thùng hàng, buồng lái ở đuôi
+    const k=new Khoi(),R=ngau(41);for(const[x,z,s,ry,m]of[[-1225,-1900,.8,.16,'#7d4a48'],[-560,-2050,.7,-.3,'#4a6078']]){const t=new Khoi(),L=[[-82,.6,15],[-70,6,13.4],[-52,9.4,12],[-30,10,11.4],[62,10,11.4],[74,8.6,12.4]];
+      for(let i=0;i<5;i++){const[a,w,h]=L[i],[b,v,g]=L[i+1];for(const e of[-1,1]){const A=[a+(i?0:9),-1,e*w*.7],B=[b,-1,e*v*.8],C=[b,g,e*v],D=[a,h,e*w],q=p=>mau(p.y<3?'#8a5a52':m);e>0?t.tam(A,B,C,D,q):t.tam(B,A,D,C,q)}t.tam([a,h,w],[b,g,v],[b,g,-v],[a,h,-w],'#a89a8c')}
+      t.tam([74,-1,7],[74,-1,-7],[74,12.4,-8.6],[74,12.4,8.6],m);for(let i=0;i<7;i++)for(let j=0;j<3;j++){const n=2+floor(R()*3);for(let u=0;u<n;u++)t.hop(-48+i*13.4,12.6+u*2.7,-6+j*6,12.4,2.6,5.6,['#b9705c','#6f8fa8','#c9a066','#7f9a88','#c4c0b8'][floor(R()*5)])}
+      t.hop(58,20,0,11,16,17,'#e6e6e2');t.hop(57,29.4,0,9,3,20,'#d9dcdc');t.hop(52.4,29.6,0,.4,1.3,19,'#54697a');t.hop(65,32,0,5,8,5,'#c98a66');t.thanh(V(57,31,0),V(57,41,0),.5,'#c9ccd0',5);t.thanh(V(-66,13,0),V(-66,26,0),.5,'#c9ccd0',5);k.gop(t,M(x,0,z,0,ry,0,s))}sc.add(k.luoi(mo(),{bong:false}))}
 
   /* ----- người tắm biển, người dạo cát ----- */
   {const d=khachDi();dungDoan(sc,d,{bong:{huong:[.74,-.3],dai:1.1,mau:'#4a3a28',k:.4}});
