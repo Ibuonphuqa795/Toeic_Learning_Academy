@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Nghe hiểu ý**, mở từ trang Nghe: nghe một câu, không nhìn chữ, rồi chọn nghĩa đúng trong bốn nghĩa. Có ba phần: câu hỏi Part 2, câu đơn, lời thoại Part 3 và 4. Câu sai được hỏi lại.
+- **Thêm 165 từ trong 11 chủ đề**, giờ có 5.175 từ trong 345 chủ đề: phần mềm và thiết bị, cụm động từ hằng ngày và trong kinh doanh, nghề ít gặp, xe cộ, đồ quanh nhà, sức khỏe, áo quần, số đếm, sân khấu và âm nhạc, câu nói thường ngày.
+- **Chạm tra từ chính xác hơn** với những cụm hay bị hiểu nhầm.
+
+**Từ bản 1.27.1**
+
 - **Cảnh trên iPhone và iPad không còn bị mờ, vỡ hạt**: trước đây ứng dụng tự giảm độ nét mỗi khi bạn chuyển sang ứng dụng khác rồi quay lại, và khi máy bật chế độ Tiết kiệm pin. Giờ cảnh giữ nguyên độ nét trong cả hai trường hợp, và nét hơn trước khi máy còn sức.
 
 **Từ bản 1.27.0**

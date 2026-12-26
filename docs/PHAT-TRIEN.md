@@ -33,6 +33,7 @@ node tools/tep.mjs
 | `js/tu-sai.js` | Từ trong câu sai: tìm từ của kho có trong câu đã sai mà chưa học, xếp theo số câu gặp, đưa vào lịch ôn. Dùng chung cách nhận từ với `luyen-them.js` (`tim`) |
 | `js/nhip-doc.js` | Nhịp đọc Part 6, 7: bấm giờ ngầm khi luyện từng bài, so với nhịp phòng thi. Lưu ở `nd` trong sổ, tối đa 80 bài |
 | `js/luyen-tai.js` | Luyện tai: số, giờ, giá, ngày (câu tự ghép trong `LOAI`) và cặp từ nghe giống (`data/tai.json`: khuôn câu, dịch, các từ, mẹo). Lưu ở `tai` trong sổ: mã loại hoặc `c` + số thứ tự nhóm, giá trị [đúng, tổng]. Chỉ thêm nhóm mới vào cuối tệp |
+| `js/nghe-y.js` | Nghe hiểu ý: nghe một câu, chọn nghĩa. Câu lấy từ Part 2, câu ví dụ của từ vựng, lời thoại Part 3 và 4 (`khoMo`, nên đề chưa nộp thì chưa lộ); `chonSai` tự chọn ba nghĩa sai. Lưu ở `tai` với mã `yhoi`, `ycau`, `ynoi` |
 | `js/di-chung.js` | Từ đi chung: 200 câu trong năm nhóm (`data/di-chung.json`, ghi ra từ `tools/di-chung.txt`). Lưu trong sổ câu với mã `dc-` + số thứ tự tính suốt năm nhóm, nên chỉ sửa chữ tại chỗ hoặc thêm vào cuối nhóm cuối |
 | `js/ghep-cau.js` | Ghép câu: xếp từ rời theo câu ví dụ của từ vựng và Part 5 lẻ. Lưu ở `gc` (mức: [đúng, tổng]) và `gs` (mã câu từng sai: `chủ đề.từ` hoặc `p5-số`) |
 | `js/giu-ban.js` | Nhắc giữ bản tiến độ, lưu và đọc tệp mã, xin trình duyệt đừng xóa dữ liệu. Lưu ở `cd.sl` (ngày giữ), `cd.slh` (hoãn tới ngày) |

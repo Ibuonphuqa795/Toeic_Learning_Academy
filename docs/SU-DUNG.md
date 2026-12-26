@@ -13,6 +13,7 @@
 - [Từ đi chung](#từ-đi-chung)
 - [Ghép câu](#ghép-câu)
 - [Chép chính tả](#chép-chính-tả)
+- [Nghe hiểu ý](#nghe-hiểu-ý)
 - [Luyện tai](#luyện-tai)
 - [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
@@ -54,14 +55,14 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có từ 46 đến 48 chủ đề, ít nhất 690 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có từ 48 đến 52 chủ đề, ít nhất 720 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 5.010 từ và cụm từ trong 334 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 5.175 từ và cụm từ trong 345 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -147,6 +148,16 @@ Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 
 - **Điền từ thiếu** hợp lúc mới bắt đầu, **Chép cả câu** khó hơn.
 - Bấm **Nghe chậm** khi có chỗ không bắt được. Giọng chậm lại nhưng không trầm đi.
 - Từ gạch chân đỏ là từ nghe sót. Nghe lại đúng chỗ đó rồi đọc to theo một lần.
+
+## Nghe hiểu ý
+
+Mở từ trang **Nghe**. Nghe một câu, **không nhìn chữ**, rồi chọn nghĩa đúng trong bốn nghĩa. Mỗi lượt 10 câu.
+
+- **Câu hỏi Part 2**: hiểu câu hỏi hỏi gì là đã loại được hai đáp án.
+- **Câu đơn**: câu ví dụ của từ vựng, nửa lượt là từ đã học.
+- **Lời thoại Part 3 và 4**: từng lượt nói, dài và nhanh hơn. Lời của đề 200 câu chỉ có mặt sau khi đã nộp đề đó.
+
+Chọn xong mới hiện câu tiếng Anh, chạm vào từ gạch chân để tra. Câu chọn sai được hỏi lại ở cuối lượt.
 
 ## Luyện tai
 

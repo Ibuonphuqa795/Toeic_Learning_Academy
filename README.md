@@ -21,7 +21,7 @@ Free, no sign-up, works offline.
 
 | Full tests | Practice questions | Vocabulary | Grammar guide |
 | :---: | :---: | :---: | :---: |
-| **14 × 200 questions** | **688** | **5,010 words** | **17 topics** |
+| **14 × 200 questions** | **688** | **5,175 words** | **17 topics** |
 
 - **Full tests** run like the real exam: audio plays by itself, then a 75-minute Reading section. The estimated score appears as soon as you submit.
 - **Every question is explained**: why the answer is right, and why each other option is wrong.
@@ -33,6 +33,7 @@ Free, no sign-up, works offline.
 - **Part 2 traps**: the app remembers which wrong answers you picked, tells you which of six trap types catches you most, and drills that type.
 - **Parts 3, 4 and 7 by question type**: gist, inference, graphics, implied meaning, sentence insertion. The app tells you which type you miss most and gives you sets that contain it.
 - **Reading pace**: each Part 6 and 7 passage is timed quietly and compared with the pace you need in the exam.
+- **Listening for meaning**: hear one sentence with no text on screen, then pick what it means.
 - **Ear training**: numbers, times, prices, dates, and 92 sets of words that sound alike (walk or work, copy or coffee).
 - **Progress backup**: a gentle reminder every two weeks to save a small file.
 - **Word partners**: 200 questions on words that go together, such as *make a decision* or *responsible for*, and on pairs that are easy to mix up.
