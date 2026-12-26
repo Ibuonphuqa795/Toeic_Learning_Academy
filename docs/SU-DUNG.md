@@ -51,14 +51,14 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có 36 chủ đề, 540 từ: 4 chủ đề từ chính và 32 chủ đề từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 40 chủ đề, 600 từ: 4 chủ đề từ chính và 36 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 3.780 từ và cụm từ trong 252 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 4.200 từ và cụm từ trong 280 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -106,6 +106,7 @@ Số câu lẻ, chưa tính mười một đề 200 câu:
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, chạm vào từ để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai. Từ đã đổi dạng như *bought*, *took off*, *looked after* cũng tra ra được từ gốc. Từ đáng học có gạch chấm bên dưới; từ rất cơ bản như *house, week* không gạch cho đỡ rối mắt nhưng vẫn chạm tra được.
 - Bài Nghe có lời thoại và bản dịch. Bấm loa để nghe lại từng câu, đổi tốc độ hoặc lùi 5 giây.
+- **Nhịp đọc**: khi luyện từng bài Part 6 và Part 7, ứng dụng bấm giờ ngầm rồi cho biết làm trong bao lâu so với nhịp phòng thi (khoảng 34 giây một câu Part 6, 60 giây một câu Part 7). Làm từ ba bài trở lên, trang Đọc hiện nhịp trung bình của mười bài gần nhất và ước tính hết bao nhiêu phút trong đề thật. Bài làm lại và lúc chuyển sang ứng dụng khác không tính.
 - Trên màn hình rộng, bài đọc hoặc phần nghe nằm bên trái, câu hỏi hoặc lời thoại nằm bên phải, mỗi bên cuộn riêng.
 - Trong danh sách bài: ô xanh là đúng hết, ô vàng là đúng một phần, ô đỏ là cần làm lại.
 

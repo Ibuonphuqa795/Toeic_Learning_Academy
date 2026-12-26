@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Thêm 420 từ trong 28 chủ đề**, giờ có 4.200 từ trong 280 chủ đề. Gồm gần 200 từ cơ bản đề nào cũng gặp, cùng quán cà phê, bánh, gia đình và chi tiêu, môi trường, con vật, nghề thủ công, thể thao, phim ảnh, trạng từ Part 5, cụm động từ và động từ tả ảnh.
+- **Nhịp đọc**: luyện một bài Part 6 hoặc Part 7 xong là biết mình làm trong bao lâu so với nhịp phòng thi. Trang Đọc hiện nhịp trung bình mười bài gần nhất và ước tính hết bao nhiêu phút trong đề thật.
+- Chạm tra từ nhận thêm các dạng *stolen, frozen, swung, slid, rang, potatoes*.
+
+**Từ bản 1.22.0**
+
 - **Đề thi 11**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc. Câu nào cũng có giải thích vì sao đúng; Part 1, 2 và 5 có cả lý do loại các câu còn lại. Bài đọc và lời thoại đều có nghĩa tiếng Việt.
 - Giờ có 11 đề, tổng cộng 2.200 câu làm và chấm ngay trong ứng dụng.
 

@@ -262,3 +262,5 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 .ngt{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;gap:6px}.ngt .ipa{font-size:20px}.ngt .nghia{min-height:62px;display:grid;place-items:center;margin:12px 0 4px;font-size:25px}.ngt .nghia .mo{font-weight:400;font-size:20px}.ngt .cau{max-width:34em}.ngt .cau small{display:block;font-size:16px;color:var(--phu);margin-top:4px}
 .chan.ngtnut{display:flex;gap:10px}.ngtnut .nut{min-height:58px}.ngtnut .nut.p{flex:0 0 64px;padding:0}.ngtnut .nut:not(.p){flex:1;font-size:18px}.ngtnut .tiep .i{transform:scaleX(-1)}
 .loc button:disabled{opacity:.45;cursor:default}
+/* nhịp đọc Part 6, 7: mỗi cột là một bài, vạch ngang là nhịp phòng thi */
+.nhipk{margin:0 0 14px}.nhipdo{position:relative;grid-template-columns:repeat(10,1fr);max-width:420px;box-sizing:content-box;height:86px}.nhipdo i:last-child{background:var(--tim)}.nhipdo i.cham{background:var(--sai)}.nhipdo::after{content:"";position:absolute;left:0;right:0;bottom:calc(4px + 86px*var(--ch));border-top:2px dashed var(--phu)}

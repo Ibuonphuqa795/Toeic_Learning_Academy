@@ -1,5 +1,5 @@
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
 const mo=s=>({...rong(),...JSON.parse(s||'{}')});
 let D=rong(),luuDuoc=true,goc='';/* goc: bản đang nằm trong bộ nhớ trình duyệt mà tab này biết */try{const s=localStorage.getItem(K);if(s){D=mo(s);goc=s}}catch(e){luuDuoc=false}
 // Ứng dụng có thể đang mở ở hai tab. Trước khi ghi, gộp phần tab kia vừa ghi vào sổ của tab này: chỗ nào chỉ một bên đổi thì lấy bên đó,
@@ -10,7 +10,7 @@ export function gop(g,m,k,cong){for(const x of new Set([...Object.keys(m),...Obj
   if((x=='ngay'||x=='viec'&&b?.n==c?.n)&&laVat(b)&&laVat(c)){gop(laVat(a)&&a.n==b.n?a:{},b,c,1);continue}// hai bên đếm ra cùng một số vẫn phải cộng
   if(nhu(b,c)||!nhu(b,a)&&nhu(c,a))continue;
   if(nhu(b,a)){if(c===undefined)delete m[x];else m[x]=c}
-  else if(x=='thi'&&Array.isArray(b)&&Array.isArray(c))m[x]=[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
+  else if((x=='thi'||x=='nd')&&Array.isArray(b)&&Array.isArray(c))m[x]=[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
   else if(x=='viec'&&laVat(b)&&laVat(c)&&b.n!=c.n){if((c.n||0)>(b.n||0))m[x]=c}
   else if(laVat(b)&&laVat(c)&&x!='dang'&&x!='kq')gop(laVat(a)?a:{},b,c)}return m}
 const nhan=s=>{if(s&&s!==goc)try{gop(mo(goc),D,mo(s));goc=s}catch(e){}};
@@ -56,6 +56,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
+  if(Array.isArray(o.nd))s.nd=o.nd.slice(-80).map(x=>({t:N(x?.t),p:N(x?.p)==6?6:7,q:N(x?.q),s:N(x?.s),d:N(x?.d)})).filter(x=>x.q>0&&x.s>0);
   for(const[k,v]of Object.entries(vat(o.de)))if(/^\d+$/.test(k)){const g={},tl=x=>/^[A-D-]{200}$/.test(x)?x:null,kieu=x=>['ca','nghe','doc'].includes(x)?x:'ca',tg=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^[5-7]$/.test(a)).map(([a,b])=>[a,N(b)])),tb=x=>Object.fromEntries(Object.entries(vat(x)).filter(([a])=>/^(1\d\d|200)$/.test(a)).map(([a,b])=>[a,N(b)]));
     if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg),tb:tb(q.tb)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x]);if(q.tn&&q.td){g.kq.tn=N(q.tn);g.kq.td=N(q.td)}}
     if(tl(v.dang?.tl)){const q=v.dang;g.dang={kieu:kieu(q.kieu),ph:q.ph=='doc'?'doc':'nghe',tl:q.tl,q:N(q.q),co:Array.isArray(q.co)?q.co.map(N).slice(0,200):[],con:Math.min(4500,N(q.con)),tg:tg(q.tg),tb:tb(q.tb),xem:N(q.xem)}}

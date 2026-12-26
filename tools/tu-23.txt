@@ -1,0 +1,112 @@
+# 266|Đồ uống ở quán cà phê|Drinks at the café
+caffeine|n|kæˈfiːn|ˈkæfiːn|ke-PHIN|chất cà phê in|This tea has no caffeine.|Trà này không có caffeine.|tính từ: caffeinated
+cappuccino|n|ˌkæpəˈtʃiːnoʊ|ˌkæpəˈtʃiːnəʊ|ke-pờ-CHI-nâu|cà phê sữa bọt kiểu Ý|I'd like a cappuccino to go.|Cho tôi một ly cappuccino đem đi.|to go (mua mang đi)
+coaster|n|ˈkoʊstər|ˈkəʊstə|CÂUX-tờ|miếng lót ly|Put your glass on a coaster.|Đặt ly lên miếng lót nhé.|roller coaster (tàu lượn siêu tốc)
+decaf|n, adj|ˈdiːkæf|ˈdiːkæf|ĐI-kép|cà phê không caffeine|Is this decaf or regular?|Đây là loại không caffeine hay loại thường?|viết tắt của decaffeinated
+espresso|n|eˈspresoʊ|eˈspresəʊ|e-X-PRÉ-xâu|cà phê đậm kiểu Ý|He drinks an espresso after lunch.|Ăn trưa xong ông ấy uống một ly espresso.|không viết là expresso
+herbal|adj|ˈɜːrbl|ˈhɜːbl|Ơ-bồ|thuộc thảo mộc|She offered us herbal tea.|Cô ấy mời chúng tôi trà thảo mộc.|người Mỹ không đọc chữ h
+iced|adj|aɪst|aɪst|AIXT|có đá, ướp lạnh|An iced coffee, please.|Cho một cà phê đá.|iced tea (trà đá)
+latte|n|ˈlɑːteɪ|ˈlɑːteɪ|LAA-têi|cà phê sữa nóng|The latte comes in three sizes.|Latte có ba cỡ.|gốc tiếng Ý, nghĩa là sữa
+mug|n|mʌɡ|mʌɡ|MẮC|cốc có quai|She is holding a mug in both hands.|Cô ấy cầm cốc bằng hai tay.|to hơn cup, không có đĩa lót
+refill|n, v|ˈriːfɪl|ˈriːfɪl|RI-phiu|phần rót thêm; rót đầy lại|The second refill is free.|Lần rót thêm thứ hai miễn phí.|động từ nhấn âm sau; refill a prescription (lấy thêm thuốc theo toa)
+saucer|n|ˈsɔːsər|ˈsɔːsə|XO-xờ|đĩa lót tách|The spoon is on the saucer.|Cái muỗng để trên đĩa lót.|a cup and saucer (tách và đĩa)
+sip|v, n|sɪp|sɪp|XÍP|nhấp từng ngụm|A man is about to sip his coffee.|Người đàn ông sắp nhấp cà phê.|take a sip (uống một ngụm)
+sweetener|n|ˈswiːtnər|ˈswiːtnə|XUÝT-nờ|chất tạo ngọt|This drink has no added sweetener.|Đồ uống này không thêm chất tạo ngọt.|động từ: sweeten (làm ngọt)
+syrup|n|ˈsɪrəp|ˈsɪrəp|XÍ-rợp|si rô|Pancakes are served with maple syrup.|Bánh kếp ăn kèm si rô cây phong.|cough syrup (si rô ho)
+teapot|n|ˈtiːpɑːt|ˈtiːpɒt|TI-pót|ấm trà|The teapot is still hot.|Ấm trà còn nóng.|ấm đun nước là kettle
+# 267|Bánh và món giòn ngọt|Baking and sweet treats
+whipped cream|n|ˌwɪpt ˈkriːm|ˌwɪpt ˈkriːm|uýpt CRIM|kem tươi đánh bông|Do you want whipped cream on top?|Bạn có muốn thêm kem tươi lên trên không?|động từ: whip (đánh bông)
+roast|v, adj|roʊst|rəʊst|RÂUXT|rang, quay|We roast our own coffee beans.|Chúng tôi tự rang cà phê.|roast chicken (gà quay)
+grind|v|ɡraɪnd|ɡraɪnd|GRAINĐ|xay, nghiền|Would you like us to grind the beans?|Bạn có muốn chúng tôi xay hạt không?|quá khứ: ground, trùng với ground (mặt đất)
+aroma|n|əˈroʊmə|əˈrəʊmə|ờ-RÂU-mờ|mùi thơm|The aroma of fresh bread filled the street.|Mùi bánh mì mới thơm cả con đường.|tính từ: aromatic
+croissant|n|krəˈsɑːnt|ˈkwæsɒ̃|cờ-XAANT|bánh sừng bò|A butter croissant costs three dollars.|Bánh sừng bò bơ giá ba đô.|gốc tiếng Pháp
+cereal|n|ˈsɪriəl|ˈsɪəriəl|XI-ri-ồ|ngũ cốc ăn sáng|He eats cereal every morning.|Sáng nào anh ấy cũng ăn ngũ cốc.|nghe giống serial (theo loạt)
+grape|n|ɡreɪp|ɡreɪp|GRÊIP|quả nho|This juice is made from one kind of grape.|Nước ép này làm từ một giống nho.|a bunch of grapes (một chùm nho)
+oat|n|oʊt|əʊt|ÂUT|yến mạch|Can I have oat milk in my coffee?|Cho sữa yến mạch vào cà phê giúp tôi nhé?|oatmeal (cháo yến mạch)
+batter|n|ˈbætər|ˈbætə|BÉ-tờ|bột nhão làm bánh|Pour the batter into the pan.|Đổ bột vào chảo.|khác dough (bột đặc nhào tay)
+topping|n|ˈtɑːpɪŋ|ˈtɒpɪŋ|TÓ-ping|đồ phủ lên trên|Choose one topping for your pizza.|Chọn một loại phủ cho bánh pizza.|extra topping (thêm đồ phủ)
+sprinkle|v|ˈsprɪŋkl|ˈsprɪŋkl|X-PRING-cồ|rắc|Next, sprinkle sugar over the cake.|Tiếp theo, rắc đường lên bánh.|sprinkler (vòi phun nước)
+crumb|n|krʌm|krʌm|CRĂM|vụn bánh|There wasn't a single crumb left.|Không còn một mẩu vụn nào.|chữ b câm
+crispy|adj|ˈkrɪspi|ˈkrɪspi|CRÍX-pi|giòn rụm|The potatoes are crispy and golden.|Khoai giòn và vàng.|cùng gốc: crisp
+creamy|adj|ˈkriːmi|ˈkriːmi|CRI-mi|béo mịn|The soup is thick and creamy.|Món súp sánh và béo.|danh từ: cream
+crunchy|adj|ˈkrʌntʃi|ˈkrʌntʃi|CRĂN-chi|giòn, nhai rôm rốp|The salad has crunchy nuts in it.|Món rau trộn có hạt giòn.|động từ: crunch
+# 268|Gia đình và chi tiêu|Family and spending
+breadwinner|n|ˈbredwɪnər|ˈbredwɪnə|BRÉT-uy-nờ|người kiếm tiền chính|She is the breadwinner in her family.|Cô ấy là người kiếm tiền chính trong nhà.|nghĩa đen: người đem bánh mì về
+chore|n|tʃɔːr|tʃɔː|CHO|việc nhà|Washing dishes is my least favorite chore.|Rửa bát là việc nhà tôi ghét nhất.|household chores (việc nhà)
+errand|n|ˈerənd|ˈerənd|É-rần|việc vặt phải ra ngoài|I have an errand to run at the bank.|Tôi có chút việc phải ra ngân hàng.|run errands (đi làm việc vặt)
+frugal|adj|ˈfruːɡl|ˈfruːɡl|PHRU-gồ|tiết kiệm|They live a frugal life.|Họ sống tiết kiệm.|trái nghĩa: wasteful
+piggy bank|n|ˈpɪɡi bæŋk|ˈpɪɡi bæŋk|PÍ-ghi beng-c|heo đất|He broke his piggy bank to buy a bike.|Cậu bé đập heo đất để mua xe đạp.|nghĩa đen: ngân hàng heo con
+thrifty|adj|ˈθrɪfti|ˈθrɪfti|THRÍPH-ti|tằn tiện, khéo chi tiêu|Being thrifty helped them buy a house.|Nhờ khéo chi tiêu mà họ mua được nhà.|thrift store (tiệm đồ cũ)
+squander|v|ˈskwɑːndər|ˈskwɒndə|X-QUON-đờ|phung phí|Don't squander your savings on toys.|Đừng phung phí tiền tiết kiệm vào đồ chơi.|squander an opportunity (bỏ phí cơ hội)
+groceries|n|ˈɡroʊsəriz|ˈɡrəʊsəriz|GRÂU-xờ-riz|đồ ăn, đồ dùng đi chợ|She is carrying a bag of groceries.|Cô ấy đang xách túi đồ đi chợ.|grocery store (tiệm tạp hóa)
+living expenses|n|ˈlɪvɪŋ ɪkˌspensɪz|ˈlɪvɪŋ ɪkˌspensɪz|LÍ-ving ịc-XPEN-xịz|chi phí sinh hoạt|The scholarship covers living expenses.|Học bổng lo cả chi phí sinh hoạt.|cost of living (giá sinh hoạt)
+sibling|n|ˈsɪblɪŋ|ˈsɪblɪŋ|XÍP-ling|anh chị em ruột|Each sibling owns part of the shop.|Mỗi anh chị em sở hữu một phần tiệm.|gọi chung cả brother và sister
+in-laws|n|ˈɪn lɔːz|ˈɪn lɔːz|IN-loz|gia đình bên chồng hoặc vợ|My in-laws are visiting this weekend.|Cuối tuần này ba mẹ chồng tôi tới chơi.|mother-in-law (mẹ chồng, mẹ vợ)
+grandparent|n|ˈɡrænperənt|ˈɡrænpeərənt|GREN-pe-rần|ông hoặc bà|A grandparent can sign the form.|Ông hoặc bà ký giấy cũng được.|số nhiều: grandparents (ông bà)
+toddler|n|ˈtɑːdlər|ˈtɒdlə|TÓT-lờ|trẻ mới biết đi|The toddler fell asleep on the bus.|Em bé ngủ quên trên xe buýt.|khoảng một tới ba tuổi
+twins|n|twɪnz|twɪnz|TUYNZ|cặp sinh đôi|The twins run a bakery together.|Hai anh em sinh đôi mở chung tiệm bánh.|twin beds (hai giường đơn)
+newborn|adj, n|ˈnuːbɔːrn|ˈnjuːbɔːn|NIU-bon|mới sinh; trẻ sơ sinh|He took a month off for his newborn daughter.|Anh ấy nghỉ một tháng vì con gái mới sinh.|newborn clothes (quần áo sơ sinh)
+# 269|Động tác trong ảnh, nhóm năm|Actions in photos, part five
+crawl|v|krɔːl|krɔːl|CROL|bò, trườn|The baby has just learned to crawl.|Em bé vừa biết bò.|traffic crawls (xe nhích từng chút)
+squat|v|skwɑːt|skwɒt|X-QUÓT|ngồi xổm|He had to squat to reach the plug.|Anh ấy phải ngồi xổm mới với tới ổ điện.|squatting hay gặp ở Part 1
+nod|v, n|nɑːd|nɒd|NÓT|gật đầu|The guests nod and smile at each other.|Các vị khách gật đầu và cười với nhau.|trái nghĩa: shake one's head (lắc đầu)
+juggle|v|ˈdʒʌɡl|ˈdʒʌɡl|JẮC-gồ|tung hứng; xoay xở nhiều việc|She has to juggle two jobs.|Cô ấy phải xoay xở hai công việc.|juggler (người tung hứng)
+clap|v|klæp|klæp|C-LÉP|vỗ tay|People began to clap when the music ended.|Nhạc vừa dứt mọi người bắt đầu vỗ tay.|cùng nghĩa: applaud
+yawn|v, n|jɔːn|jɔːn|DON|ngáp|I tried not to yawn during the talk.|Tôi cố không ngáp trong buổi nói chuyện.|dấu hiệu buồn ngủ hoặc chán
+sneeze|v, n|sniːz|sniːz|X-NIZ|hắt hơi|The dust made him sneeze.|Bụi làm anh ấy hắt hơi.|người nghe thường nói Bless you
+hop|v|hɑːp|hɒp|HÓP|nhảy lò cò; nhảy lên|Hop in, and I'll drive you home.|Lên xe đi, tôi chở về.|hop on a bus (nhảy lên xe buýt)
+skip|v|skɪp|skɪp|X-KÍP|bỏ qua; nhảy chân sáo|Don't skip breakfast.|Đừng bỏ bữa sáng.|skip a question (bỏ qua một câu)
+slide|v, n|slaɪd|slaɪd|X-LAIĐ|trượt; cầu trượt; trang chiếu|The door can slide open.|Cửa này trượt để mở.|slide show (trình chiếu); quá khứ: slid
+swing|v, n|swɪŋ|swɪŋ|XUYNG|đung đưa; xích đu|A child is sitting on a swing.|Một em bé đang ngồi xích đu.|quá khứ: swung
+dive|v, n|daɪv|daɪv|ĐAIV|lặn, lao đầu xuống nước|Swimmers may not dive at this end.|Người bơi không được lao xuống ở đầu này.|scuba diving (lặn có bình khí)
+blink|v|blɪŋk|blɪŋk|BLING-c|chớp mắt; nhấp nháy|The light will blink three times.|Đèn sẽ nhấp nháy ba lần.|in the blink of an eye (trong chớp mắt)
+shrug|v, n|ʃrʌɡ|ʃrʌɡ|SRẮC|nhún vai|All he did was shrug and walk away.|Anh ta chỉ nhún vai rồi bỏ đi.|tỏ ý không biết hoặc không quan tâm
+tiptoe|v, n|ˈtɪptoʊ|ˈtɪptəʊ|TÍP-tâu|đi nhón chân|We had to tiptoe past the baby's room.|Mình phải nhón chân đi qua phòng em bé.|stand on tiptoe (đứng nhón chân)
+# 270|Nét mặt và âm thanh của người|Faces and human sounds
+sniff|v|snɪf|snɪf|X-NÍPH|ngửi, hít|The dog stopped to sniff every tree.|Con chó dừng lại ngửi từng gốc cây.|sniffer dog (chó nghiệp vụ)
+jog|v, n|dʒɑːɡ|dʒɒɡ|JÓC|chạy bộ chậm|They jog along the river at six.|Sáu giờ họ chạy bộ dọc bờ sông.|go jogging (đi chạy bộ)
+salute|v, n|səˈluːt|səˈluːt|xờ-LÚT|chào kiểu nhà binh|The guards salute at noon.|Lính gác chào lúc giữa trưa.|a salute to (lời tri ân dành cho)
+grin|v, n|ɡrɪn|ɡrɪn|GRIN|cười toe toét|He answered with a big grin.|Anh ấy trả lời bằng nụ cười toe toét.|cười tươi hơn smile
+frown|v, n|fraʊn|fraʊn|PHRAON|cau mày|Why did you frown at the menu?|Sao bạn nhìn thực đơn mà cau mày vậy?|frown on (không tán thành)
+peek|v, n|piːk|piːk|PÍC|nhìn lén, ngó qua|Don't peek at the answers.|Đừng nhìn lén đáp án.|take a peek (ngó một cái); nghe giống peak (đỉnh)
+wander|v|ˈwɑːndər|ˈwɒndə|UON-đờ|đi lang thang|You can wander around the old town.|Bạn có thể đi lang thang quanh phố cổ.|khác wonder (tự hỏi) đọc UĂN-đờ
+chase|v, n|tʃeɪs|tʃeɪs|CHÊIX|đuổi theo|I saw a man chase his hat down the street.|Tôi thấy một ông đuổi theo cái mũ dọc đường.|chase a dream (theo đuổi ước mơ)
+scream|v, n|skriːm|skriːm|X-CRIM|hét lên|The ride made everyone scream.|Trò chơi làm ai cũng hét lên.|to và gấp hơn shout
+whistle|v, n|ˈwɪsl|ˈwɪsl|UÝT-xồ|huýt sáo; cái còi|The conductor blew his whistle.|Trưởng tàu thổi còi.|chữ t câm
+cheer|v, n|tʃɪr|tʃɪə|CHIA|reo hò; tiếng reo|The fans cheer for both teams.|Người hâm mộ reo hò cho cả hai đội.|cheer up (vui lên)
+giggle|v, n|ˈɡɪɡl|ˈɡɪɡl|GHÍC-gồ|cười khúc khích|The children giggle at his funny hat.|Bọn trẻ cười khúc khích vì cái mũ ngộ của ông.|cười nhỏ, khó nín
+sigh|v, n|saɪ|saɪ|XAI|thở dài|She gave a sigh and started again.|Cô ấy thở dài rồi làm lại từ đầu.|breathe a sigh of relief (thở phào)
+snore|v|snɔːr|snɔː|X-NO|ngáy|My roommate says that I snore.|Bạn cùng phòng nói tôi ngáy.|danh từ người: snorer
+obey|v|əˈbeɪ|əˈbeɪ|ờ-BÊI|tuân theo|Drivers must obey the speed limit.|Tài xế phải tuân theo giới hạn tốc độ.|cùng nghĩa: follow, comply with
+# 271|Môi trường, nhóm mới|More on the environment
+compost|n, v|ˈkɑːmpoʊst|ˈkɒmpɒst|COM-pâuxt|phân ủ từ rác hữu cơ|Coffee grounds make good compost.|Bã cà phê làm phân ủ rất tốt.|compost bin (thùng ủ phân)
+conservation|n|ˌkɑːnsərˈveɪʃn|ˌkɒnsəˈveɪʃn|con-xờ-VÊI-shần|sự bảo tồn|The park is part of a conservation project.|Công viên thuộc một dự án bảo tồn.|động từ: conserve; nhìn giống conversation (cuộc trò chuyện)
+pollutant|n|pəˈluːtənt|pəˈluːtənt|pờ-LU-tần|chất gây ô nhiễm|The filter removes every known pollutant.|Bộ lọc loại hết các chất ô nhiễm đã biết.|động từ: pollute; danh từ: pollution
+recyclable|adj|ˌriːˈsaɪkləbl|ˌriːˈsaɪkləbl|ri-XAI-clờ-bồ|tái chế được|All of our boxes are recyclable.|Tất cả hộp của chúng tôi đều tái chế được.|động từ: recycle
+carbon footprint|n|ˌkɑːrbən ˈfʊtprɪnt|ˌkɑːbən ˈfʊtprɪnt|CAA-bần PHÚT-print|lượng khí thải tạo ra|The company wants to cut its carbon footprint.|Công ty muốn giảm lượng khí thải.|reduce one's carbon footprint
+ecosystem|n|ˈiːkoʊsɪstəm|ˈiːkəʊsɪstəm|I-câu-xíx-tầm|hệ sinh thái|The lake is a delicate ecosystem.|Cái hồ là một hệ sinh thái mong manh.|eco- = sinh thái
+extinct|adj|ɪkˈstɪŋkt|ɪkˈstɪŋkt|ịc-X-TINGCT|tuyệt chủng; đã tắt|The bird was thought to be extinct.|Người ta tưởng loài chim đó đã tuyệt chủng.|extinct volcano (núi lửa đã tắt)
+deforestation|n|ˌdiːˌfɔːrɪˈsteɪʃn|ˌdiːˌfɒrɪˈsteɪʃn|đi-pho-rịt-XTÊI-shần|nạn phá rừng|New laws have slowed deforestation.|Luật mới làm chậm nạn phá rừng.|gốc: forest (rừng)
+rainforest|n|ˈreɪnfɔːrɪst|ˈreɪnfɒrɪst|RÊIN-pho-rịxt|rừng mưa nhiệt đới|This medicine comes from a rainforest plant.|Thuốc này lấy từ một cây ở rừng mưa.|tropical rainforest
+wetland|n|ˈwetlənd|ˈwetlənd|UÉT-lần|vùng đất ngập nước|Thousands of birds visit the wetland each fall.|Mùa thu nào cũng có hàng ngàn con chim tới vùng ngập nước.|số nhiều: wetlands
+coral reef|n|ˌkɔːrəl ˈriːf|ˌkɒrəl ˈriːf|CO-rồ RIPH|rạn san hô|Divers are helping to repair the coral reef.|Thợ lặn đang giúp phục hồi rạn san hô.|reef (rạn đá ngầm)
+greenhouse gas|n|ˌɡriːnhaʊs ˈɡæs|ˌɡriːnhaʊs ˈɡæs|GRIN-haox GHÉT|khí nhà kính|Methane is a powerful greenhouse gas.|Mêtan là khí nhà kính mạnh.|số nhiều: greenhouse gases
+energy-efficient|adj|ˌenərdʒi ɪˈfɪʃnt|ˌenədʒi ɪˈfɪʃnt|É-nờ-ji i-PHÍ-shần|tiết kiệm điện|They replaced the old lights with energy-efficient ones.|Họ thay đèn cũ bằng đèn tiết kiệm điện.|energy-efficient appliances (đồ điện tiết kiệm)
+rainwater|n|ˈreɪnwɔːtər|ˈreɪnwɔːtə|RÊIN-uo-tờ|nước mưa|We collect rainwater for the garden.|Chúng tôi hứng nước mưa tưới vườn.|collect rainwater
+tap water|n|ˈtæp wɔːtər|ˈtæp wɔːtə|TÉP uo-tờ|nước máy|Is the tap water safe to drink?|Nước máy uống được không?|người Mỹ gọi vòi nước là faucet
+# 272|Con vật và chăm thú|Animals and their care
+giraffe|n|dʒəˈræf|dʒəˈrɑːf|jờ-RÉPH|hươu cao cổ|The giraffe is eating leaves from a tall tree.|Hươu cao cổ đang ăn lá trên cây cao.|nhấn âm hai
+monkey|n|ˈmʌŋki|ˈmʌŋki|MĂNG-ki|con khỉ|A monkey took my sandwich.|Con khỉ lấy mất bánh mì của tôi.|số nhiều: monkeys
+elephant|n|ˈelɪfənt|ˈelɪfənt|É-li-phần|con voi|The baby elephant weighs a hundred kilos.|Voi con nặng một trăm ký.|ph đọc là ph
+squirrel|n|ˈskwɜːrəl|ˈskwɪrəl|X-QUƠ-rồ|con sóc|A squirrel is running along the fence.|Con sóc đang chạy dọc hàng rào.|hai chữ r, một chữ l cuối
+parrot|n|ˈpærət|ˈpærət|PE-rợt|con vẹt|The parrot says good morning to customers.|Con vẹt chào buổi sáng khách hàng.|giống chim biết nói
+rooster|n|ˈruːstər|ˈruːstə|RUX-tờ|gà trống|The rooster wakes the whole street at five.|Con gà trống đánh thức cả phố lúc năm giờ.|gà mái là hen
+puppy|n|ˈpʌpi|ˈpʌpi|PẮ-pi|chó con|The puppy needs three meals a day.|Chó con cần ăn ngày ba bữa.|số nhiều: puppies
+kitten|n|ˈkɪtn|ˈkɪtn|KÍT-tần|mèo con|We found a kitten under the car.|Chúng tôi thấy một con mèo con dưới gầm xe.|mèo lớn là cat
+hedgehog|n|ˈhedʒhɔːɡ|ˈhedʒhɒɡ|HÉTJ-hoc|con nhím|A hedgehog lives behind the shed.|Có con nhím sống sau nhà kho.|hedge (hàng rào cây)
+feather|n|ˈfeðər|ˈfeðə|PHÉ-đờ|lông vũ|The hat has a blue feather on it.|Cái mũ có gắn lông chim xanh.|light as a feather (nhẹ như lông)
+paw|n|pɔː|pɔː|PO|bàn chân thú|The cat has hurt its paw.|Con mèo bị đau chân.|nghe giống poor ở giọng Anh
+tail|n|teɪl|teɪl|THÊIL|cái đuôi|The dog hit the vase with its tail.|Con chó quất đuôi trúng bình hoa.|nghe giống tale (câu chuyện)
+zookeeper|n|ˈzuːkiːpər|ˈzuːkiːpə|ZU-ki-pờ|người chăm thú ở sở thú|The zookeeper feeds the seals at two.|Người chăm thú cho hải cẩu ăn lúc hai giờ.|keep (giữ, chăm)
+beak|n|biːk|biːk|BÍC|mỏ chim|The bird was carrying a key in its beak.|Con chim ngậm chìa khóa trong mỏ.|số nhiều: beaks
+owl|n|aʊl|aʊl|AOL|con cú|An owl was sitting on the church roof.|Một con cú đậu trên nóc nhà thờ.|night owl (người hay thức khuya)
