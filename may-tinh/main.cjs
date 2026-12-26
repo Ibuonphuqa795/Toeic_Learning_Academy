@@ -35,7 +35,7 @@ function mo(){
   moTrang(cua);
 }
 // Chạy bản nội dung đã tải. Sau 60 giây chưa lên được màn hình ga thì quay về bản có sẵn trong bộ cài.
-let daNhac=false;
+let daNhac=false,luc=Date.now();// quay lại cửa sổ thì hỏi bản mới, cách nhau ít nhất 10 phút; để mở mãi thì nửa giờ một lần
 async function moTrang(c){
   const nap=async()=>{if(CN.vuaDoi())await session.defaultSession.clearCodeCaches({}).catch(()=>{});if(!c.isDestroyed())c.loadURL('tau://app/index.html'+(KIEM?'?kiem=1':'')).catch(()=>{})};CN.chon();await nap();if(c.isDestroyed())return;
   // từng lượt một: máy chậm có thể mất vài giây mới trả lời; máy ngủ thì mỗi lượt chỉ tính tối đa 6 giây
@@ -44,7 +44,7 @@ async function moTrang(c){
     if(roi===true){CN.on();if(KIEM)kiem(c,lui);return}
     if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();await nap()}
     else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));return app.exit(3)}}}
-async function xemMoi(){const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k==='moi'?'moi-ngay':k}'}))`).catch(()=>{})}return k}
+async function xemMoi(){luc=Date.now();const k=await CN.xem();if((k==='moi'||k==='vo')&&cua&&!daNhac){daNhac=true;cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('ban-moi',{detail:'${k==='moi'?'moi-ngay':k}'}))`).catch(()=>{})}return k}
 async function kiem(c,lui){const k=await CN.xem();
   // --doi: thử nút Dùng ngay, đổi sang bản vừa tải mà không phải mở lại ứng dụng
   if(k==='moi'&&process.argv.includes('--doi')){const cu=CN.dang();c.webContents.executeJavaScript(`location.href='tau://app/doi-ban'`).catch(()=>{});for(let i=0;i<40&&CN.dang()===cu;i++)await new Promise(x=>setTimeout(x,250));return}
@@ -95,7 +95,7 @@ app.whenReady().then(()=>{
   if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',(q,x)=>{const k=vet(q.url,lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
   else protocol.handle('tau',q=>{const k=vet(q.url,lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
   session.defaultSession.setPermissionRequestHandler((w,q,x)=>x(q==='clipboard-sanitized-write'||q==='fullscreen'));
-  thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,5000);setInterval(xemMoi,6*36e5)}
+  thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,5000);setInterval(xemMoi,18e5);app.on('browser-window-focus',()=>{if(Date.now()-luc>6e5)xemMoi()})}
   app.on('activate',()=>{if(!cua)mo()})});
 app.on('second-instance',()=>{if(cua){if(cua.isMinimized())cua.restore();cua.focus()}});
 app.on('before-quit',()=>CN.on());

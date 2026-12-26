@@ -77,7 +77,7 @@ Ba đề 200 câu và audio đã nằm trong đó. Đề tự nạp từ Drive c
 
 ## Cập nhật
 
-- **Web, iPad, iPhone**: mở khi có mạng là nhận bản mới. Nếu vẫn thấy bản cũ, đóng hẳn rồi mở lại.
+- **Web, iPad, iPhone**: mở khi có mạng là nhận bản mới, có bảng báo đã cập nhật những gì. Nếu vẫn thấy bản cũ, đóng hẳn rồi mở lại.
 - **Mac, Windows, từ bản 1.3.1**: có mạng thì ứng dụng tự tải câu hỏi, nhạc, cảnh và giao diện mới, chỉ tải phần đã đổi, rồi dùng từ lần mở sau. Đang học hay đang thi không bị đổi giữa chừng. Bản mới mà không mở được thì ứng dụng tự quay về bản trong bộ cài.
 - **Mac, Windows, bản 1.3.0 trở về trước**: tải tệp mới ở [trang phát hành](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest) và cài đè lên một lần. Tiến độ được giữ nguyên.
 

@@ -1,5 +1,10 @@
 **Mới trong bản này**
 
+- **Có bản mới là ứng dụng báo ngay**: bảng thông báo hiện ra, cho biết có gì mới. Đang làm bài thì đợi xong bài mới hiện. Xem lại trong **Cài đặt**, nút **Có gì mới**.
+- **Hỏi bản mới thường xuyên hơn**: mỗi khi quay lại ứng dụng và nửa giờ một lần, trước đây sáu giờ một lần.
+
+**Từ bản 1.36.0**
+
 - **Đăng nhập Google ngay từ ứng dụng Mac và Windows**: bấm nút, trình duyệt mở ra để đăng nhập, xong quay lại ứng dụng là vào luôn, không phải gõ mã.
 - **Mỗi tài khoản một sổ**: đăng nhập tài khoản nào thì máy mở đúng sổ của tài khoản đó, không hỏi gộp nữa. Hai người dùng chung một máy cũng không lẫn sổ.
 

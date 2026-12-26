@@ -1,3 +1,4 @@
+import {coMoi} from './co-moi.js';
 import {dongBo} from './dong-bo.js';
 import * as K from './kho.js';
 import {MOC,moKhoa,phat,dung,tieng,noi,napTruoc} from './am.js';
@@ -54,7 +55,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich','rong'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','tu','rong']];
 
 /* ---------- trạng thái ---------- */
-const MB=78;const PB='1.36.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=78;const PB='1.37.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -71,8 +72,7 @@ const bao=s=>{const o=$('#bao');o.textContent=s;o.classList.add('hien');clearTim
 // Mở ứng dụng luôn vào bản đã lưu cho nhanh. Bản mới tải xong mà đang ở màn hình ga, chưa chạm gì thì vào bản mới luôn; đang làm dở thì để nút cho tự chọn.
 let daCham=false;for(const k of['pointerdown','keydown'])addEventListener(k,()=>{daCham=true},{capture:true,once:true});
 // Bản máy tính chọn bản lúc mở cửa sổ nên tải lại trang không đổi được gì: vỏ mới gửi 'moi-ngay' thì nhờ vỏ đổi, vỏ cũ gửi 'moi' thì phải mở lại ứng dụng.
-addEventListener('ban-moi',e=>{const k=e.detail,ngay=k=='moi-ngay'||!k,doi=()=>k?location.assign('tau://app/doi-ban'):location.reload();if(ngay&&!daCham&&$('.ga')&&!document.hidden)return doi();if(/^#(lam-|thi-dang)/.test(location.hash))return;
-  bao(k=='vo'?'Có bộ cài mới, tải ở trang GitHub của ứng dụng.':ngay?'Đã có bản mới.':'Đã tải bản mới, đóng ứng dụng rồi mở lại là dùng.');if(!ngay)return;const o=$('#bao'),n=document.createElement('button');n.textContent='Dùng ngay';n.onclick=doi;o.append(' ',n);clearTimeout(hen);hen=setTimeout(()=>o.classList.remove('hien'),12e3)});
+addEventListener('ban-moi',e=>{const k=e.detail,ngay=k=='moi-ngay'||!k,doi=()=>k?location.assign('tau://app/doi-ban'):location.reload();if(ngay&&!daCham&&$('.ga')&&!document.hidden&&!$('#moi'))return doi();CM.toi(k,doi)});
 const canh=g=>{document.body.dataset.ga=g;amCanh.canh(GA[g].am||GA[g].anh);try{localStorage['chuyentau.anh']=GA[g].anh}catch(x){}veCai();sk?.chon(g);sk?.den(thuocGa(g))};
 const bien=s=>new RegExp('(^|[^A-Za-z])('+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![A-Za-z])','i');
 const dam=(c,t)=>e(c).replace(bien(e(t)),'$1<mark>$2</mark>');
@@ -94,6 +94,7 @@ const chiTiet=x=>`<div class="am3">${loa(x.b,x.i,0,'Giọng Mỹ',x.us)}${loa(x.
 /* ---------- âm thanh, hình ảnh, tải về máy ---------- */
 const APP=location.protocol=='tau:',TIENG=['Nước sông Hoài vỗ mạn thuyền, dế đêm, mái chèo, chuông gió','Sóng sông Hàn, phố đêm xa xa, còi thuyền','Sóng vỗ, phố đêm xa xa, còi thuyền dưới vịnh','Gió núi qua rừng thông, chim hót, chuông chùa Linh Ứng','Sóng vỗ ghềnh đá, ve rừng, chim bìm bịp, đoàn tàu chạy xa','Gió sân chầu, chim sẻ, sáo diều, tiếng cu gáy','Sông Hương chiều tím, dế bờ sông, mái chèo khua','Chim sớm, gió qua rặng tre, chuông Thiên Mụ'];
 const gat=(a,ten,phu,b)=>`<button class="gat" role="switch" aria-checked="${b}" data-a="${a}"><span>${ten}<small>${phu}</small></span><i></i></button>`;
+const CM=coMoi({$,PB,APP,ranh:()=>!V&&$('#cai').hidden&&!$('.cho')&&!/^#(lam-|thi-dang|phong-thi|dd-|hoc-|thu$)/.test(location.hash)});
 // đo ngay trong bảng cài đặt để biết máy này đang chạy bao nhiêu hình mỗi giây, bằng bản nào
 let nhipHen=0;function doNhip(){clearTimeout(nhipHen);if($('#cai').hidden||!sk?.co3d)return;const a=sk.soVe,t=performance.now();nhipHen=setTimeout(()=>{const o=$('#donhip'),s=sk.so_,f=Math.round((sk.soVe-a)/(performance.now()-t)*1000);if(o)o.textContent=`Bản ${PB}, đang chạy ${f} hình/giây, nét ${s.w} × ${s.h}`;doNhip()},1000)}
 // phần âm thanh vẽ lại mỗi lần bấm; các phần khác giữ nguyên để không mất mã đang dán hay chỗ đang cuộn
@@ -106,7 +107,7 @@ async function moCai(muc){const c=K.kho.d.cd,o=$('#cai');
   o.innerHTML=`<div class="caidau"><h2>Cài đặt</h2><button class="tron" data-a="caidong" aria-label="Đóng cài đặt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>${DBO.khung()}
   <h3>Giọng đọc chính</h3>${chonNut('giong','Giọng đọc chính',[[0,'Giọng Mỹ'],[1,'Giọng Anh']],giong())}<details class="dbmo"><summary>Không nghe thấy tiếng?</summary><p>Trên iPhone, gạt tắt chế độ im lặng rồi tăng âm lượng. Nếu vẫn không có tiếng, tải lại trang.</p></details>
   <div id="caiam"></div>
-  <h3 id="caihinh">Hình ảnh</h3>${chonNut('hinh','Hình ảnh',[[0,'Tự chọn'],[1,'Đẹp nhất'],[2,'Nhẹ máy']],c.hinh||0)}<p class="mo" id="donhip">Bản ${PB}</p>${sk?.nhe&&!c.hinh?'<p class="mo">Máy này đang dùng bản nhẹ để chạy mượt.</p>':sk?.bac==2?`<p class="mo">Máy này đang chạy bậc cao nhất, vẽ ${sk.so_.w} × ${sk.so_.h} điểm ảnh${sk.so_.p3?', dải màu rộng P3':''}.</p>`:''}
+  <h3 id="caihinh">Hình ảnh</h3>${chonNut('hinh','Hình ảnh',[[0,'Tự chọn'],[1,'Đẹp nhất'],[2,'Nhẹ máy']],c.hinh||0)}<p class="mo" id="donhip">Bản ${PB}</p><button class="nut p n" data-a="comoi">Có gì mới</button>${sk?.nhe&&!c.hinh?'<p class="mo">Máy này đang dùng bản nhẹ để chạy mượt.</p>':sk?.bac==2?`<p class="mo">Máy này đang chạy bậc cao nhất, vẽ ${sk.so_.w} × ${sk.so_.h} điểm ảnh${sk.so_.p3?', dải màu rộng P3':''}.</p>`:''}
   <h3>Mỗi ngày học được</h3><div class="loc" role="group" aria-label="Số phút mỗi ngày">${[20,40,60].map(x=>`<button data-a="phut" data-n="${x}" aria-pressed="${(c.phut||40)==x}">${x} phút</button>`).join('')}</div>
   ${APP||!('serviceWorker'in navigator)?'':`<h3>Học khi không có mạng</h3><p class="mo">Trên iPhone, iPad: mở bằng Safari, bấm Chia sẻ, chọn Thêm vào Màn hình chính, rồi mở từ đó và bấm nút dưới.</p><button class="nut p n" data-a="taihet">Tải hết về máy (${MB} MB)</button><p class="mo">Dùng Mac hoặc Windows? <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest" target="_blank" rel="noopener">Tải ứng dụng</a></p>`}
   <h3>Sao lưu tiến độ</h3><p>${K.kho.ok?'Tiến độ lưu ngay trên máy này. Giữ thêm một tệp hoặc một đoạn mã phòng khi đổi máy hay lỡ xóa dữ liệu.':'<b>Trình duyệt đang chặn lưu trữ</b>, nên tiến độ sẽ mất khi đóng trang. Hãy chép mã dưới đây trước khi đóng.'}</p><div class="ma" id="ma">Đang tạo mã</div><div class="nutnhom"><button class="nut n" data-a="giutep">Lưu tệp</button><button class="nut p n" data-a="chepma">Chép mã</button></div><p class="mo" id="giun">${GB.nhan()}</p>
@@ -405,7 +406,7 @@ function duong(){const r=(location.hash.slice(1)||'ga'),P=V;clearTimeout(tuSang)
   {const g={nghe:4,chep:4,bay:4,'nghe-y':4,doc:5,'dong-nghia':5,'ho-tu':5,'di-chung':5,'ghep-cau':5,'cau-sai':5,'cho-yeu':5,'loai-cau':5,thi:7,'phong-thi':7,so:6,'nghe-tu':6,'loc-tu':6,'hanh-trinh':6,thu:0}[r];if(g!=null&&innerWidth>900)canh(g);else if(sk&&sk.dang<0||r=='tu')canh(xem)}
   ({'hom-nay':veHomNay,'cau-sai':veSai,'cho-yeu':()=>LY.ve(),'loai-cau':()=>LC.ve(),bay:()=>P2.veBay(),chep:moChep,'dong-nghia':()=>LT.mo(),'ho-tu':()=>HT.ve(),'di-chung':()=>DC.ve(),'luyen-tai':()=>TA.ve(),'nghe-y':()=>NY.ve(),'ghep-cau':()=>GC.ve(),'nghe-tu':()=>NT.mo(),'loc-tu':()=>LO.ve(),tu:veTu,on:onTap,so:veSo,nghe:()=>veMuc(1),doc:()=>veMuc(0),thi:trangThi,'phong-thi':vePhong,'hanh-trinh':veHanh,choi:()=>TC.ve(),thu:()=>veThu()}[r]||(()=>{nav('ga');canh(xem);veGa()}))();if(r=='cai-dat')moCai()}
 const HD={
-  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},mothu:moThu,cai:()=>{$('#cai').hidden?moCai():dongCai()},caidong:()=>{dongCai();$('#amnut').focus({preventScroll:true})},
+  ga:n=>{xem=+n.dataset.i;canh(xem);veGa()},mothu:moThu,cai:()=>{$('#cai').hidden?moCai():dongCai()},comoi:()=>CM.xem(),caidong:()=>{dongCai();$('#amnut').focus({preventScroll:true})},
   batam:()=>{const c=K.kho.d.cd;c.am=c.am===0?1:0;K.luu();amCanh.dat({bat:c.am});veCai()},nhac:n=>{const c=K.kho.d.cd;c.nh=+n.dataset.i;if(c.nh==1)c.am=1;K.luu();amCanh.dat({nhac:c.nh,bat:c.am});veCai()},doibai:()=>amCanh.sau().then(veCai),hinh:n=>{K.kho.d.cd.hinh=+n.dataset.i;K.luu();try{sessionStorage.setItem('mocai','#caihinh')}catch(x){}location.reload()},taihet:taiHet,
   doc:n=>doc(+n.dataset.b,+n.dataset.i,+n.dataset.k,n),doan:async n=>{au.pause();$$('.keu').forEach(x=>x.classList.remove('keu'));n.classList.add('keu');await phat(n.dataset.id,+n.dataset.k,n.dataset.c);n.classList.remove('keu')},
   sao:n=>{const s=K.sao(+n.dataset.b,+n.dataset.i);n.setAttribute('aria-pressed',s);bao(s?'Đã đánh dấu, xem lại trong Sổ từ':'Đã bỏ đánh dấu')},
@@ -452,7 +453,7 @@ document.addEventListener('click',ev=>{const n=ev.target.closest('[data-a]');if(
 for(const s of['pointerover','pointerdown','focusin'])document.addEventListener(s,ev=>{const n=ev.target.closest?.('.tuyen [data-a=ga]');if(n)sk?.moi(+n.dataset.i)},{passive:true});
 // trình duyệt chỉ cho phát tiếng sau một lần chạm hoặc gõ phím
 for(const s of['click','keydown','touchend'])document.addEventListener(s,()=>{moKhoa();setTimeout(amCanh.xet,60);setTimeout(amCanh.xet,500)},true);
-document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#cai,#amnut,#tknut,#bao'))dongCai()});
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#cai,#amnut,#tknut,#bao,#moi'))dongCai()});
 let thoat=0;document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a)return;if(V?.loai=='thi'&&Date.now()-thoat>6000){ev.preventDefault();thoat=Date.now();return bao('Đang thi. Bấm lần nữa để thoát, bài làm sẽ mất.')}if(a.getAttribute('href')==(location.hash||'#ga')){ev.preventDefault();duong()}});
 document.addEventListener('click',ev=>{if(ev.target.matches('.ga,.duoi'))sk?.vui()});// chạm vào cảnh thì rồng phun lửa
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f=='chep'){const o=$$('.lotrong'),i=o.indexOf(document.activeElement);if(i>=0&&i<o.length-1&&!o[i+1].value)return o[i+1].focus();return chamChep()}if(ev.target.dataset.f=='go'){const v=chuan($('#nhap').value);if(!v)return $('#nhap').focus();const s=V.hang[V.n];traLoi(v==chuan(w(s.b,s.i).en),{go:v})}});
@@ -466,7 +467,7 @@ document.addEventListener('keydown',ev=>{if(V?.loai=='dd'){if(!ev.target.matches
   else if(k=='enter'&&!ev.target.matches('button,a')){ev.preventDefault();$('.chan .nut:not(.p):not(:disabled)')?.click()}
   else if(V.loai=='bai'&&B.p<5&&k==' '&&!ev.target.matches('button,a')){ev.preventDefault();HD.pl()}else if(V.loai=='bai'&&B.p<5&&k=='arrowleft')HD.lui5()});
 document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,select')||ev.ctrlKey||ev.metaKey||ev.altKey)return;const k=ev.key;
-  if(!$('#cai').hidden){if(k=='Escape')HD.caidong();return}
+  if($('#moi'))return;if(!$('#cai').hidden){if(k=='Escape')HD.caidong();return}
   if(V?.loai=='tc'){if(TC.phim(ev))ev.preventDefault();return}
   if(V?.loai=='gc'&&k=='Backspace'){ev.preventDefault();GC.lui();return}
   if(/^[1-4]$/.test(k)&&(V?.loai=='hoc'||V?.loai=='on'||V?.loai=='dn'||V?.loai=='ht'||V?.loai=='dc'||V?.loai=='lt'||V?.loai=='tai'||V?.loai=='ny')){$$('.lc button')[k-1]?.click();return}
@@ -479,7 +480,7 @@ addEventListener('pagehide',()=>{PT.luu();DD.luu()});if(!APP)addEventListener('b
   de.forEach((D,i)=>{DB[SODE[i]]=D;for(let p=1;p<8;p++)for(const x of D['p'+p]){x.de=SODE[i];kho7(p).push(x);if(p==3||p==4)DAI[x.id]=x.l.length;if(p<5&&!MOC[x.id])docMay(p,x)}});for(const x of NG.p2)x.hoi=loaiHoi(x.q[0])}
   catch(x){$('.cho h1').textContent='Tàu chưa vào ga được';$('#cho').textContent='Không tải được dữ liệu bài học. Kiểm tra mạng rồi tải lại trang.';return}
   {const c=K.kho.d.cd;amCanh.dat({bat:c.am??1,to:(c.to??60)/100,nhac:c.nh??2,toNhac:(c.ton??50)/100})}amCanh.doi=()=>{const o=$('#baihat');if(o)o.textContent=amCanh.baiNhac};window.__am=()=>amCanh.tinh;window.__sk=()=>sk?.so_;if(APP){moKhoa();setTimeout(amCanh.xet,400)}
-  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);veCai();$('#amnut').innerHTML=ic('cai');$('#choinut').innerHTML=ic('choi');TC.giu();duong();GB.xin();DBO.batDau();
+  xem=gaDang();try{sk=sanKhau($('#canh'),$('#anhnen'),b=>document.body.classList.toggle('dungcanh',b),K.kho.d.cd.hinh||0)}catch(x){sk=null}addEventListener('hashchange',duong);veCai();$('#amnut').innerHTML=ic('cai');$('#choinut').innerHTML=ic('choi');TC.giu();duong();GB.xin();DBO.batDau();if(!/[?&]kiem=1/.test(location.search))setTimeout(()=>CM.batDau(),1200);
   try{const x=sessionStorage.getItem('mocai');if(x){sessionStorage.removeItem('mocai');moCai(x)}}catch(x){}
   // lần đầu mở ứng dụng, chưa học gì: ngắm cảnh một chút rồi đưa phong bì tới. Lỡ bấm sang chỗ khác trước đó thì để lần mở sau
   {const c=K.kho.d.cd;if(!c.thu&&!c.chao&&!tongThuoc()&&!location.hash&&!/[?&]kiem=1/.test(location.search))setTimeout(()=>{if(!$('.ga')||location.hash&&location.hash!='#ga'||!$('#cai').hidden)return;c.chao=1;K.luu();location.hash='thu'},2600)}})();

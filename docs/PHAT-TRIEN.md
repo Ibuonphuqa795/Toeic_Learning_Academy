@@ -52,7 +52,7 @@ node tools/tep.mjs
 | `js/tro-choi.js` | Sáu trò chơi, nhiệm vụ ngày, điểm và vé giữ chuỗi. Lưu ở `tc`: `ngay` (điểm từng ngày), `kl` (kỷ lục), `ve`, `giu` (ngày đã dùng vé), `tieu` (điểm đã đổi), `ch` (truyện đã đọc). Trạng thái ván đang chơi chỉ nằm trong bộ nhớ |
 | `js/vat-lieu.js`, `js/hau-ky.js` | Vật liệu, nước, trời, sương; ánh sáng nở và chuyển cảnh |
 | `js/san-khau.js` | Quản lý cảnh: dựng trước ga kế bên, nạp dần lên card đồ họa, chọn bậc hình (nhẹ, thường, cao) và tự hạ khi máy chậm. Màn hình 120 Hz thì vẽ 120 hình/giây khi card theo kịp và vừa có người chạm. Trước khi hạ độ nét luôn đo sức card thật (`doCard`), vì nhịp thấp có khi do hệ điều hành ghìm. Trời vẽ vào một tấm nền, mỗi khung chỉ làm mới 1/24 (`XUONG.troi`) |
-| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng, mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm trọn gói, tải xong mà đang ở màn hình ga và chưa chạm gì thì vào bản mới luôn, không thì hiện nút *Dùng ngay*. Đừng thêm `modulepreload`: Safari giữ tệp cũ trong bộ nhớ, bản mới sẽ lẫn tệp cũ và không mở được. Chạy ở `localhost` thì luôn lấy tệp vừa sửa |
+| `sw.js`, `js/ngoai-mang.js` | Học không cần mạng, mở bằng bản đã lưu cho nhanh. Bản mới tải ngầm trọn gói, tải xong mà đang ở màn hình ga và chưa chạm gì thì vào bản mới luôn, không thì hiện bảng mời *Cập nhật ngay* (`js/co-moi.js`). Đừng thêm `modulepreload`: Safari giữ tệp cũ trong bộ nhớ, bản mới sẽ lẫn tệp cũ và không mở được. Chạy ở `localhost` thì luôn lấy tệp vừa sửa |
 | `data/` | Dữ liệu đã gộp, trang web đọc trực tiếp |
 | `tools/` | Văn bản gốc và công cụ tạo dữ liệu, giọng đọc, âm thanh nền |
 | `img/nen-*.webp` | Ảnh hiện trong lúc chờ cảnh 3D hoặc khi máy không chạy được 3D, bản `-d` cho màn hình dọc; các ảnh còn lại trong `img/` là ảnh câu hỏi Part 1 |
@@ -119,7 +119,9 @@ Bản Mac Intel dùng Electron 26 vì đây là dòng cuối chạy được tr�
 2. Cài, mở thử ứng dụng, đổi một ga và báo lỗi nếu có. Trên máy chip M còn đo số hình mỗi giây ở độ nét Retina.
 3. Riêng nhánh `main`: đưa ba tệp cùng `SHA256.txt` lên trang phát hành, kèm ghi chú trong `may-tinh/PHAT-HANH.md`.
 
-**Nội dung tự cập nhật.** Bản đã cài so `data/ban.json` trong máy với bản trên trang web sau khi mở 5 giây, rồi mỗi 6 giờ. Tệp nào đổi mã băm thì tải về, kiểm lại mã. Bản nội dung chỉ được chọn lúc mở cửa sổ, nên tải lại trang không đổi được gì: vỏ từ 1.33.0 gửi `ban-moi` với `moi-ngay`, trang mở `tau://app/doi-ban` để vỏ đổi bản tại chỗ (tự đổi khi đang ở màn hình ga và chưa chạm gì, còn lại hiện nút *Dùng ngay*). Vỏ cũ gửi `moi`, trang nhắc đóng rồi mở lại ứng dụng. Mã ở `may-tinh/cap-nhat.cjs`, bài thử ở `may-tinh/thu-cap-nhat.mjs`.
+**Bảng báo cập nhật.** Mỗi bản thêm một dòng ở đầu `MOI` trong `js/co-moi.js`, số bản trùng `may-tinh/package.json`; thiếu thì `tools/tep.mjs` báo lỗi và dừng.
+
+**Nội dung tự cập nhật.** Bản đã cài so `data/ban.json` trong máy với bản trên trang web sau khi mở 5 giây, mỗi khi quay lại cửa sổ (cách nhau ít nhất 10 phút), rồi mỗi nửa giờ. Tệp nào đổi mã băm thì tải về, kiểm lại mã. Bản nội dung chỉ được chọn lúc mở cửa sổ, nên tải lại trang không đổi được gì: vỏ từ 1.33.0 gửi `ban-moi` với `moi-ngay`, trang mở `tau://app/doi-ban` để vỏ đổi bản tại chỗ (tự đổi khi đang ở màn hình ga và chưa chạm gì, còn lại hiện nút *Dùng ngay*). Vỏ cũ gửi `moi`, trang nhắc đóng rồi mở lại ứng dụng. Mã ở `may-tinh/cap-nhat.cjs`, bài thử ở `may-tinh/thu-cap-nhat.mjs`.
 
 - Sửa câu hỏi, nhạc, giao diện: chạy `node tools/tep.mjs` rồi đẩy lên `main`. Máy đã cài tự nhận, không cần bản phát hành mới.
 - Nội dung cần vỏ mới (ví dụ dùng tính năng mới trong `main.cjs`): tăng `VO` ở cả `tools/ban.mjs` và `may-tinh/cap-nhat.cjs`. Máy cũ sẽ giữ bản đang có và báo cần tải bộ cài.

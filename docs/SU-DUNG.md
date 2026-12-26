@@ -286,7 +286,7 @@ Học trên điện thoại, mở iPad hay máy tính là thấy tiếp. Trên *
 
 Không đăng nhập thì tiến độ chỉ nằm trên máy đang dùng.
 
-**Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây. Đang ở màn hình ga thì nó tự chuyển, đang học thì hiện nút *Dùng ngay*. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Riêng bộ cài thì không tự thay được; khi nào thật cần bộ cài mới, ứng dụng sẽ nhắc.
+**Bản mới trên Mac và Windows.** Có mạng thì ứng dụng tự tải nội dung mới (đề, từ vựng, trò chơi, giao diện, cảnh) sau khi mở vài giây, mỗi lần quay lại ứng dụng và nửa giờ một lần. Vừa mở, chưa chạm gì thì nó tự chuyển rồi hiện bảng *Đã cập nhật* kèm danh sách có gì mới. Đang dùng thì hiện bảng *Có bản mới* với nút *Cập nhật ngay*; đang làm bài thì đợi xong bài mới hiện. Xem lại danh sách trong **Cài đặt**, nút **Có gì mới**. Bộ cài cũ hơn 1.33.0 cũng tự tải, nhưng phải đóng rồi mở lại ứng dụng mới thấy. Riêng bộ cài thì không tự thay được; khi nào thật cần bộ cài mới, ứng dụng sẽ nhắc.
 
 **Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Cài đặt**, **Nạp lại từ mã hoặc tệp đã lưu**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
 
