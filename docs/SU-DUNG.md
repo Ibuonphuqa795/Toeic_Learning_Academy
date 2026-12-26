@@ -11,6 +11,7 @@
 - [Cụm đồng nghĩa](#cụm-đồng-nghĩa)
 - [Họ từ](#họ-từ)
 - [Chép chính tả](#chép-chính-tả)
+- [Luyện tai](#luyện-tai)
 - [Sổ câu sai](#sổ-câu-sai)
 - [Thi thử](#thi-thử)
 - [Hành trình](#hành-trình)
@@ -51,14 +52,14 @@ Ngay dưới danh sách việc. Ứng dụng đo 13 kỹ năng (Part 1 đến Pa
 
 - **Vé** cho biết chủ đề đang học, toa đang dở và số việc đã xong hôm nay.
 - **Hàng ga** phía dưới là bảy danh thắng. Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad, vuốt trái hoặc phải để đổi ga.
-- **Hoa đăng** là số từ đã học. Mỗi ga có từ 40 đến 44 chủ đề, ít nhất 600 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
+- **Hoa đăng** là số từ đã học. Mỗi ga có 44 chủ đề, 660 từ: 4 chủ đề từ chính và 40 chủ đề từ mở rộng.
 - **Phong bì hồng** cạnh vé là một lá thư. Chạm để mở, và mở lại lúc nào cũng được.
 
 ## Từ vựng
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 4.410 từ và cụm từ trong 294 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 4.620 từ và cụm từ trong 308 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -131,6 +132,13 @@ Mở từ trang **Nghe**. Mỗi lượt 5 câu, lấy từ các bài Part 2, 3, 
 - **Điền từ thiếu** hợp lúc mới bắt đầu, **Chép cả câu** khó hơn.
 - Bấm **Nghe chậm** khi có chỗ không bắt được. Giọng chậm lại nhưng không trầm đi.
 - Từ gạch chân đỏ là từ nghe sót. Nghe lại đúng chỗ đó rồi đọc to theo một lần.
+
+## Luyện tai
+
+Mở từ trang **Nghe**. Mỗi lượt 10 câu, do giọng đọc của máy đọc, đổi qua lại giọng Mỹ, Anh, nam và nữ.
+
+- **Số và giờ**: nghe một câu có số rồi chọn đúng con số. Có tám loại: 13 hay 30, giờ giấc (*a quarter to nine*), giá tiền (*eighteen fifty*), ngày tháng, số điện thoại, số lớn, năm, phần trăm và phân số. Câu do ứng dụng tự ghép nên làm hoài không hết.
+- **Từ nghe giống nhau**: 92 nhóm như *walk, work* hay *copy, coffee*. Đặt từ nào vào câu cũng hợp nghĩa nên phải nghe thật kỹ. Chọn xong thì nghe lần lượt từng từ để so, kèm mẹo phân biệt. Nhóm nào hay nhầm được hỏi lại trước.
 
 ## Sổ câu sai
 
@@ -205,6 +213,8 @@ Bấm **nút loa** cạnh tên ứng dụng:
 ## Chuyển tiến độ sang máy khác
 
 Tiến độ chỉ lưu trên máy đang dùng, và không tự đồng bộ.
+
+**Giữ một bản dự phòng.** Hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ. Trên iPhone, iPad thì chọn chỗ lưu trong bảng chia sẻ; trên máy tính thì tệp nằm trong thư mục Tải về. Nên làm, vì Safari có thể tự xóa dữ liệu của trang web lâu ngày không mở. Thêm ứng dụng vào Màn hình chính cũng giúp tránh việc này. Muốn lấy lại: mở **Hành trình**, bấm **Chọn tệp**, rồi bấm **Thay tiến độ ở máy này** hai lần.
 
 1. Ở máy cũ: mở **Hành trình**, bấm **Chép mã**, rồi gửi mã sang máy mới.
 2. Ở máy mới: mở **Hành trình**, dán mã vào khung **Dán mã từ máy khác**, bấm **Thay tiến độ ở máy này**, rồi bấm lần nữa để xác nhận.

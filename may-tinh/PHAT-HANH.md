@@ -1,5 +1,11 @@
 **Mới trong bản này**
 
+- **Luyện tai**, mở từ trang Nghe. Phần *Số và giờ* tập nghe fifteen hay fifty, a quarter to nine, giá tiền, ngày tháng, số điện thoại; câu tự ghép nên làm hoài không hết. Phần *Từ nghe giống nhau* có 92 nhóm như walk và work, copy và coffee, kèm mẹo phân biệt.
+- **Nhắc giữ bản tiến độ**: hai tuần một lần, trang Hôm nay nhắc lưu tiến độ thành một tệp nhỏ, và lấy lại được từ tệp đó.
+- **Thêm 210 từ trong 14 chủ đề**, giờ có 4.620 từ trong 308 chủ đề: cụm động từ, tính cách, mùi vị, rau củ, trái cây, món ăn, dụng cụ bếp, cử động, con vật, điện thoại và những từ còn sót trong đề.
+
+**Từ bản 1.24.0**
+
 - **Đề thi 12**, đủ 200 câu: 100 câu Nghe và 100 câu Đọc, có nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có 12 đề, tổng cộng 2.400 câu làm và chấm ngay trong ứng dụng.
 - **Thêm 210 từ trong 14 chủ đề**, giờ có 4.410 từ trong 294 chủ đề. Phần lớn là từ gốc đề nào cũng gặp: động từ như *work, call, get, run*, tính từ, số thứ tự, cơ thể, quần áo, con vật, nơi làm việc và những từ nhỏ như *supposed to, in spite of*.
 - **Chạm tra từ hiểu dạng so sánh**: *larger, busiest, closest, earlier* giờ tra ra từ gốc, cùng *teeth, geese, ran, sat*.

@@ -264,3 +264,4 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
 .loc button:disabled{opacity:.45;cursor:default}
 /* nhịp đọc Part 6, 7: mỗi cột là một bài, vạch ngang là nhịp phòng thi */
 .nhipk{margin:0 0 14px}.nhipdo{position:relative;grid-template-columns:repeat(10,1fr);max-width:420px;box-sizing:content-box;height:86px}.nhipdo i:last-child{background:var(--tim)}.nhipdo i.cham{background:var(--sai)}.nhipdo::after{content:"";position:absolute;left:0;right:0;bottom:calc(4px + 86px*var(--ch));border-top:2px dashed var(--phu)}
+.nut+button.hang{margin-top:10px}button.hang{text-align:left}
