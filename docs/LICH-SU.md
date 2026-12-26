@@ -2,6 +2,12 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.39.0
+
+- **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.
+- **Hai bé mèo Xám và Cam** ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.
+- **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.
+
 ## 1.38.1
 
 - **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.

@@ -46,7 +46,8 @@ node tools/tep.mjs
 | `js/may-doc.js` | Bài nghe chưa có tệp thu thì nhờ giọng của máy đọc; `MayNghe` dùng y như thẻ `Audio`. Có tệp `audio/<mã>.mp3` và mốc trong `data/moc.json` thì tự chuyển sang phát tệp |
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; nhạc và âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
-| `js/canh-hoian.js`, `js/canh-danang.js`, `js/canh-hue.js`, `js/canh-sontra.js` | Tám cảnh 3D |
+| `js/canh-*.js` | Chín cảnh 3D, mỗi cảnh một tệp; `nan-khoi.js`, `thuyen-rong.js` là phần dùng chung |
+| `js/meo.js`, `js/meo-nha.js`, `js/meo3d.js` | Hai bé mèo: hình vẽ, tâm trạng theo ngày học, mẫu 3D ở cảnh Vũng Tàu |
 | `js/nen3d.js`, `js/tho.js` | Bộ dựng hình, chạy ở luồng riêng |
 | `js/nguoi.js` | Người đi dạo: mẫu người, chia đoàn, lối đi, dáng bước |
 | `js/tro-choi.js` | Sáu trò chơi, nhiệm vụ ngày, điểm và vé giữ chuỗi. Lưu ở `tc`: `ngay` (điểm từng ngày), `kl` (kỷ lục), `ve`, `giu` (ngày đã dùng vé), `tieu` (điểm đã đổi), `ch` (truyện đã đọc). Trạng thái ván đang chơi chỉ nằm trong bộ nhớ |

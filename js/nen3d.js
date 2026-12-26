@@ -65,7 +65,7 @@ export const loang=(h,k=.12,s=.35,h2)=>{const a=mau(h),b=h2?mau(h2):null;return 
 /* ---------- lá, hoa, cỏ ----------
    Mỗi cụm lá là một tấm nhỏ luôn quay về máy quay, pháp tuyến hướng ra ngoài tán để sáng tối tròn khối.
    Ô hình trong tập vẽ lá (vat-lieu.js): xem hằng O */
-export const O={LA:0,LA2:1,THONG:2,HOA:3,TRE:4,DUA:5,CO:6,CHUOI:7,LAU:8,CANH:9,LATHUA:10,GIAY:11,SEN:12,LASEN:13};
+export const O={LA:0,LA2:1,THONG:2,HOA:3,TRE:4,DUA:5,CO:6,CHUOI:7,LAU:8,CANH:9,LATHUA:10,GIAY:11,SEN:12,LASEN:13,BANG:14,XI:15};
 export class La{
   constructor(){this.p=[];this.n=[];this.c=[];this.u=[];this.g=[]}
   // tấm quay về máy quay: tâm, pháp tuyến, màu, ô hình, cỡ, góc xoay, độ lay
@@ -82,11 +82,11 @@ export const layLa=k=>k.la??=new La();
 const CAU=new T.IcosahedronGeometry(1,1),CAU0=new T.IcosahedronGeometry(1,0);
 // Một bồng lá tròn quanh (x,y,z); tc là tâm cả tán để ánh sáng ăn khớp giữa các bồng
 export function bong_(k,x,y,z,r,o){const R=o.R,l=layLa(k),t1=o.t1,t2=o.t2,tc=o.tc||V(x,y,z),n=o.sl||20,det=o.det??.8;
-  if(o.loi!==false)k.them(o.tho?CAU0:CAU,t1.map(c=>c*.42),M(x,y,z,0,R()*6,0,r*(o.nh||.7),r*(o.nh||.7)*det,r*(o.nh||.7)));
-  for(let i=0;i<n;i++){const fy=1-(i+.5)/n*1.72,fr=sqrt(max(0,1-fy*fy)),a=i*2.39996+R()*.7,dx=cos(a)*fr,dz=sin(a)*fr,q=r*(.74+R()*.3),px=x+dx*q,py=y+fy*q*det,pz=z+dz*q;
-    const N=V(dx*.8+(px-tc.x)/(o.rt||r)*.5,fy*.8+.32+(py-tc.y)/(o.rt||r)*.3,dz*.8+(pz-tc.z)/(o.rt||r)*.5).normalize(),s=clamp((fy*.5+.5)*.72+(R()-.35)*.42);
-    let c=tron2(t1,t2,s);let oo=o.o??(R()<.5?O.LA:O.LA2);if(o.hoa&&R()<o.tyHoa*(fy>-.2?1:.25)){oo=o.oHoa??O.HOA;c=tron2(mau(o.hoa),mau(o.hoa2||o.hoa),R())}
-    l.tam(px,py,pz,N.x,N.y,N.z,c,oo,r*(o.co||.95)*(.8+R()*.45),R()*6.28,(o.lay??.05)*(1+fy))}}
+  if(o.loi!==false)k.them(o.tho?CAU0:CAU,t1.map(c=>c*.3),M(x,y,z,0,R()*6,0,r*(o.nh||.58),r*(o.nh||.58)*det,r*(o.nh||.58)));const cr=r*(o.co||.95);
+  for(let i=0;i<n;i++){const fy=1-(i+.5)/n*1.72,fr=sqrt(max(0,1-fy*fy)),a=i*2.39996+R()*.7,dx=cos(a)*fr,dz=sin(a)*fr,q=r*(.6+R()*.5),px=x+dx*q,py=y+fy*q*det,pz=z+dz*q;
+    const N=V(dx*.8+(px-tc.x)/(o.rt||r)*.5,fy*.8+.32+(py-tc.y)/(o.rt||r)*.3,dz*.8+(pz-tc.z)/(o.rt||r)*.5).normalize(),s=clamp((fy*.5+.5)*.72+(R()-.4)*.26+(q/r-.85)*.3);
+    let c=tron2(t1,t2,s);let oo=o.o??(R()<clamp(1.15-cr*.45,0,.62)?O.LA:O.LA2);if(o.hoa&&R()<o.tyHoa*(fy>-.2?1:.25)){oo=o.oHoa??O.HOA;c=tron2(mau(o.hoa),mau(o.hoa2||o.hoa),R())}
+    l.tam(px,py,pz,N.x,N.y,N.z,c,oo,cr*(.72+R()*.5),R()*6.28,(o.lay??.05)*(1+fy))}}
 // Cây tán tròn: thân cong, cành và vài bồng lá
 export function cay(k,x,y,z,h,r,o={}){const R=o.R||ngau(floor(x*31+z*17)),t1=mau(o.la||'#33662f'),t2=mau(o.la2||'#9cc052'),n=o.n||5,cx=x+(R()-.5)*h*.12,cz=z+(R()-.5)*h*.12,goc=V(x,y-.5,z),giua=V(mix(x,cx,.4)+(R()-.5)*r*.12,y+h*.42,mix(z,cz,.4)),ng=V(cx,y+h*.74,cz),th=o.than||'#4d392c',w=r*.075+.05,tc=V(cx,y+h*.82,cz);
   if(!o.xa){k.thanh(goc,giua,w*1.25,loang(th,.2,2),7,w);k.thanh(giua,ng,w,loang(th,.2,2),6,w*.6)}else k.thanh(goc,ng,w,th,4);

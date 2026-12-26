@@ -23,10 +23,16 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.
+- **Ga cuối: Vũng Tàu, sắp mở.** Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.
+- **Hai bé mèo Xám và Cam** ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.
+- **Mây, nước và lá cây** ở các cảnh cũ đẹp hơn.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.38.1**
+
+- **Cài đặt gọn hơn**: đã đăng nhập Google thì phần sao lưu bằng tay thu lại thành một dòng, trang Hôm nay cũng không nhắc lưu tệp nữa.
 
 **Từ bản 1.38.0**
 
@@ -37,11 +43,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 - **Có bản mới là ứng dụng báo ngay**: bảng thông báo hiện ra, cho biết có gì mới. Đang làm bài thì đợi xong bài mới hiện. Xem lại trong **Cài đặt**, nút **Có gì mới**.
 - **Hỏi bản mới thường xuyên hơn**: mỗi khi quay lại ứng dụng và nửa giờ một lần, trước đây sáu giờ một lần.
-
-**Từ bản 1.36.0**
-
-- **Đăng nhập Google ngay từ ứng dụng Mac và Windows**: bấm nút, trình duyệt mở ra để đăng nhập, xong quay lại ứng dụng là vào luôn, không phải gõ mã.
-- **Mỗi tài khoản một sổ**: đăng nhập tài khoản nào thì máy mở đúng sổ của tài khoản đó, không hỏi gộp nữa. Hai người dùng chung một máy cũng không lẫn sổ.
 
 </details>
 

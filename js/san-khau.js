@@ -3,7 +3,7 @@
 // dựng sẵn các ga khác. Bấm sang ga chưa dựng xong thì hiện ngay ảnh chụp của ga đó, xong mới hòa sang cảnh 3D.
 // Hỏng WebGL thì dùng ảnh tĩnh.
 import {T,V} from './nen3d.js';
-import {U,moGoi,NET} from './vat-lieu.js';
+import {U,moGoi,NET,nuongNhieu} from './vat-lieu.js';
 import {HauKy} from './hau-ky.js';
 import {THU_TU,DONG} from './canh.js';
 const giam=matchMedia('(prefers-reduced-motion: reduce)');
@@ -56,9 +56,9 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   let rao=null,raoLuc=0,dot=3;const xongDot=()=>{if(!rao)return true;const g=r.getContext(),tre=performance.now()-raoLuc;if(g.getSyncParameter(rao,g.SYNC_STATUS)!=g.SIGNALED&&tre<15000)return false;g.deleteSync(rao);rao=null;dot=tre>70?1:tre>38?Math.max(1,dot>>1):Math.min(24,dot*2);return true};
   const lam=ms=>{if(!viec.length||!r||!xongDot())return;const t0=performance.now();let n=0;while(viec.length&&n<dot&&performance.now()-t0<ms){viec.splice(Math.max(0,viec.findIndex(v=>v.i==dang)),1)[0].f();n++}if(r){const g=r.getContext();rao=g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE,0);raoLuc=performance.now();g.flush()}};
   const xepCho=(i,f)=>new Promise((x,z)=>viec.push({i,f:()=>{try{x(f())}catch(e){z(e)}}}));// việc của ga đang bấm luôn làm trước
-  let nongHK=false;const ca2=s=>{const c=new T.PerspectiveCamera(s.khung.cam.f,1.6,s.khung.gan||.3,4000);c.layers.enable(1);c.position.set(...s.khung.cam.o);c.lookAt(new T.Vector3(...s.khung.cam.n));c.updateMatrixWorld();return c};
+  let nongHK=false,nhieu3=null;const ca2=s=>{const c=new T.PerspectiveCamera(s.khung.cam.f,1.6,s.khung.gan||.3,4000);c.layers.enable(1);c.position.set(...s.khung.cam.o);c.lookAt(new T.Vector3(...s.khung.cam.n));c.updateMatrixWorld();return c};
   const lay=i=>{let k=kho.get(i);if(k){kho.delete(i);kho.set(i,k);return k.hua}
-    k={i,bo:false};kho.set(i,k);const xep=f=>xepCho(i,f);k.hua=(async()=>{const g=await goiTho(i);if(k.bo||!r)return null;
+    k={i,bo:false};kho.set(i,k);const xep=f=>xepCho(i,f);k.hua=(async()=>{nhieu3??=nuongNhieu(r);const g=await goiTho(i);await nhieu3;if(k.bo||!r)return null;
       const s=await xep(()=>{const sc=moGoi(g),x={i,sc,mt:g.mt,khung:g.khung,nuoc:sc.getObjectByName('nuoc'),troi:sc.getObjectByName('troi'),den:sc.getObjectByName('den'),bong:[]};sc.traverse(o=>{if(o.isLight){o.layers.enable(31);if(o.castShadow)x.bong.push(o)}});sc.updateMatrixWorld(true);Object.assign(x,DONG[THU_TU[i][0]]?.(n=>sc.getObjectByName(n),sc)||{});return x});k.c=s;
       const ca=new T.PerspectiveCamera(60,1,.1,5000);ca.layers.set(31);ca.position.set(0,40,200);ca.lookAt(0,0,0);ca.updateMatrixWorld();
       await xep(()=>{r.setRenderTarget(hk.am);const p=Promise.all([r.compileAsync(s.sc,cam),s.troi?.nong(r)]);r.setRenderTarget(null);k.p=p});await k.p;if(k.bo||!r)return null;

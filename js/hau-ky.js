@@ -15,13 +15,14 @@ export class HauKy{
       if(ng>0.){float l=max(e.r,max(e.g,e.b));e*=smoothstep(ng,ng+.5,l)*.85+max(l-1.,0.)/max(l,.001);}gl_FragColor=vec4(e,1.);}`);
     this.len=sm({t:{value:null},t2:{value:null},px:{value:new T.Vector2()},k:{value:1}},`uniform sampler2D t,t2;uniform vec2 px;uniform float k;vec3 s(float x,float y){return texture2D(t,u+vec2(x,y)*px).rgb;}
       void main(){vec3 e=s(0.,0.)*4.+(s(-1.,0.)+s(1.,0.)+s(0.,-1.)+s(0.,1.))*2.+s(-1.,-1.)+s(1.,-1.)+s(-1.,1.)+s(1.,1.);gl_FragColor=vec4(e/16.*k+texture2D(t2,u).rgb,1.);}`);
-    this.gh=sm({tA:{value:null},tB:{value:null},tN:{value:null},tCu:{value:null},uT:U.t,kb:{value:.6},kr:{value:0},nang:{value:new T.Vector2()},mN:{value:new T.Vector3(1,1,1)},ti:{value:1.6},toi:{value:new T.Vector3()},am:{value:new T.Vector3(1,1,1)},bh:{value:1.06},tp:{value:1.05},vi:{value:.32},ch:{value:1},hat:{value:1},cuoi:{value:1},px:{value:new T.Vector2()},net:{value:0},p3:{value:0},tO:{value:null},kO:{value:0}},
-      `uniform sampler2D tA,tB,tN,tCu;uniform float uT,kb,kr,ti,bh,tp,vi,ch,hat,cuoi,net,p3,kO;uniform sampler2D tO;uniform vec2 nang,px;uniform vec3 mN,toi,am;${NOISE}
+    this.gh=sm({tA:{value:null},tB:{value:null},tN:{value:null},tCu:{value:null},uT:U.t,kb:{value:.6},kr:{value:0},nang:{value:new T.Vector2()},mN:{value:new T.Vector3(1,1,1)},ti:{value:1.6},toi:{value:new T.Vector3()},am:{value:new T.Vector3(1,1,1)},bh:{value:1.06},tp:{value:1.05},vi:{value:.32},ch:{value:1},hat:{value:1},cuoi:{value:1},px:{value:new T.Vector2()},net:{value:0},p3:{value:0},tO:{value:null},kO:{value:0},ph:{value:0}},
+      `uniform sampler2D tA,tB,tN,tCu;uniform float uT,kb,kr,ti,bh,tp,vi,ch,hat,cuoi,net,p3,kO,ph;uniform sampler2D tO;uniform vec2 nang,px;uniform vec3 mN,toi,am;${NOISE}
       void main(){vec3 c=texture2D(tA,u).rgb;
       if(net>.001){vec3 a=texture2D(tA,u+vec2(px.x,0.)).rgb,b=texture2D(tA,u-vec2(px.x,0.)).rgb,d=texture2D(tA,u+vec2(0.,px.y)).rgb,e=texture2D(tA,u-vec2(0.,px.y)).rgb;vec3 thap=min(c,min(min(a,b),min(d,e))),cao=max(c,max(max(a,b),max(d,e)));c=clamp(c+(c*4.-a-b-d-e)*net,thap,cao);}
       ${cao?`if(kO>0.){float o=texture2D(tO,u).r,sg=smoothstep(.75,1.25,max(c.r,max(c.g,c.b)));c*=mix(vec3(1.),mix(vec3(o),vec3(1.),vec3(.02,.05,.13)*(1.-o)),kO*(1.-sg));}`:''}
       c+=texture2D(tB,u).rgb*kb;
       ${nhe?'':`if(kr>.001){vec2 d=(nang-u)/${cao?32:22}.;vec2 p=u+d*h21(gl_FragCoord.xy+fract(uT)*31.);float s=0.,w=1.;for(int i=0;i<${cao?30:20};i++){vec3 e=texture2D(tN,p).rgb;s+=max(0.,max(e.r,max(e.g,e.b))-.02)*w;w*=${cao?.952:.93};p+=d;}c+=mN*min(s*${cao?.041:.06},1.)*kr;}`}
+      if(ph>0.){vec3 x=pow(max(c,0.),vec3(2.2))*1.12;x=x*(2.51*x+.03)/(x*(2.43*x+.59)+.14);c=mix(c,pow(clamp(x,0.,1.),vec3(1./2.2)),ph);}// đường cong của phim chụp: chỗ sáng dịu dần, chỗ tối có chiều sâu
       float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l),c,bh);c+=toi*(1.-smoothstep(0.,.55,l));c*=mix(vec3(1.),am,smoothstep(.35,1.,l));c=(c-.45)*tp+.45;
       c=max(c,0.);vec3 q=max(c-.74,0.);c=min(c,.74)+.27*(1.-exp(-q/.27));
       vec2 g=(u-.5)*vec2(1.,.86);c*=1.-vi*smoothstep(.18,.86,dot(g,g)*2.);
@@ -52,7 +53,7 @@ export class HauKy{
   ve(sc,cam,sac,nang,ch=1){const r=this.r,x=this.xuong.uniforms,l=this.len.uniforms,g=this.gh.uniforms;r.setRenderTarget(this.A);r.render(sc,cam);if(this.ao)this.veAO(cam,sac.xa);
     let t=this.A;for(let i=0;i<5;i++){x.t.value=t.texture;x.px.value.set(1/t.width,1/t.height);x.ng.value=i?0:sac.nguong??.78;this.tamve(this.xuong,this.b[i]);t=this.b[i]}
     for(let i=3;i>=0;i--){l.t.value=t.texture;l.t2.value=this.b[i].texture;l.px.value.set(1/t.width,1/t.height);l.k.value=.86;this.tamve(this.len,this.c[i]);t=this.c[i]}
-    g.tA.value=this.A.texture;g.tB.value=t.texture;g.tN.value=this.b[1].texture;g.tCu.value=this.cu.texture;g.kb.value=sac.no??.34;g.kr.value=this.it?0:(sac.tia??0)*nang.z;g.nang.value.set(nang.x,nang.y);g.mN.value.copy(U.fb.value);g.toi.value.set(...(sac.toi||[0,0,0]));g.am.value.set(...(sac.am||[1,1,1]));g.bh.value=sac.bh??1.06;g.tp.value=sac.tp??1.05;g.vi.value=sac.vi??.32;g.ti.value=this.w/this.h;g.px.value.set(1/this.w,1/this.h);g.kO.value=this.ao?sac.ao??.9:0;g.ch.value=ch;g.cuoi.value=1;this.tamve(this.gh,null)}
+    g.tA.value=this.A.texture;g.tB.value=t.texture;g.tN.value=this.b[1].texture;g.tCu.value=this.cu.texture;g.kb.value=sac.no??.34;g.kr.value=this.it?0:(sac.tia??0)*nang.z;g.nang.value.set(nang.x,nang.y);g.mN.value.copy(U.fb.value);g.toi.value.set(...(sac.toi||[0,0,0]));g.am.value.set(...(sac.am||[1,1,1]));g.bh.value=sac.bh??1.06;g.tp.value=sac.tp??1.05;g.vi.value=sac.vi??.32;g.ph.value=sac.phim??0;g.ti.value=this.w/this.h;g.px.value.set(1/this.w,1/this.h);g.kO.value=this.ao?sac.ao??.9:0;g.ch.value=ch;g.cuoi.value=1;this.tamve(this.gh,null)}
   // giữ lại khung hình cuối của cảnh cũ để tan dần sang cảnh mới
   chup(){const g=this.gh.uniforms,k=g.ch.value;g.ch.value=1;g.cuoi.value=0;g.tCu.value=null;this.tamve(this.gh,this.cu);g.ch.value=k;this.r.setRenderTarget(null)}
 }

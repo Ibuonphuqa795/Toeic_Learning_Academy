@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.39.0',['Ga cuối: Vũng Tàu, sắp mở. Bãi Sau dựng 3D với sóng, dù che nắng, diều, Núi Nhỏ có tượng Chúa và hải đăng. Bài học sẽ có sau, giờ ngắm cảnh được rồi.','Hai bé mèo Xám và Cam ngồi trên vé ở màn hình ga. Quỳnh học thì vui, nghỉ một ngày thì dỗi, nghỉ từ hai ngày thì giận, học lại một toa là hết giận. Chạm vào để vuốt.','Mây, nước và lá cây ở các cảnh cũ đẹp hơn.']],
 ['1.38.1',['Cài đặt gọn hơn: đăng nhập Google rồi thì phần sao lưu bằng tay thu lại thành một dòng.']],
 ['1.38.0',['Ứng dụng Mac và Windows tự cập nhật trọn vẹn: bấm Cập nhật ngay, ứng dụng tải bản mới, thoát rồi tự mở lại.']],
 ['1.37.0',['Có bản mới là ứng dụng báo ngay, kèm danh sách có gì mới. Xem lại lúc nào cũng được trong Cài đặt.']],
