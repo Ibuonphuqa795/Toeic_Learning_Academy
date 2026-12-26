@@ -1,12 +1,17 @@
 **Mới trong bản này**
 
+- **Đăng nhập Google ngay từ ứng dụng Mac và Windows**: bấm nút, trình duyệt mở ra để đăng nhập, xong quay lại ứng dụng là vào luôn, không phải gõ mã.
+- **Mỗi tài khoản một sổ**: đăng nhập tài khoản nào thì máy mở đúng sổ của tài khoản đó, không hỏi gộp nữa. Hai người dùng chung một máy cũng không lẫn sổ.
+
+**Từ bản 1.35.0**
+
 - **Nút Đăng nhập ngay đầu trang**: đăng nhập rồi thì nút hiện tên em.
 - **Mục Cài đặt riêng**, mở bằng nút bánh răng: đồng bộ nhiều máy, giọng đọc, nhạc, tiếng phong cảnh, hình ảnh, số phút mỗi ngày, tải về máy và sao lưu tiến độ nằm chung một chỗ. Đang học vẫn mở được, đóng lại thì bài còn nguyên.
 
 **Từ bản 1.34.0**
 
 - **Học trên máy này, mở máy kia thấy tiếp**: đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì tiến độ tự đồng bộ. Hai máy cùng học thì gộp cả hai. Bấm **Đăng nhập** ở đầu trang để bật.
-- **Bộ cài cũ hơn 1.34.0 cần cài lại một lần** để ứng dụng trên Mac và Windows đồng bộ được. Trong ứng dụng thì ghép bằng mã lấy từ điện thoại hoặc trang web đã đăng nhập.
+- **Bộ cài cũ hơn 1.34.0 cần cài lại một lần** để ứng dụng trên Mac và Windows đồng bộ được.
 
 **Từ bản 1.33.0**
 

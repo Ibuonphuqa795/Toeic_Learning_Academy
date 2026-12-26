@@ -6,6 +6,8 @@ Người học đăng nhập Google một lần, sổ học đi theo tài khoả
 
 - **Đăng nhập**: trang chuyển sang Google rồi quay về với thẻ `id_token`. `js/dong-bo.js` đổi thẻ đó lấy phiên Firebase Auth. Không dùng bộ mã Firebase, chỉ gọi REST.
 - **Mã ghép máy**: Google không cho đăng nhập trong ứng dụng máy tính, và có thể chặn cả biểu tượng trên Màn hình chính của iPhone. Máy đã đăng nhập bấm *Lấy mã ghép máy* để lấy mã 10 ký tự, máy mới nhập mã là vào cùng tài khoản. Mã dùng một lần, sống 10 phút. Trên mạng chỉ có dấu băm của mã và thẻ đã khóa bằng chính mã đó.
+- **Ứng dụng Mac, Windows**: ứng dụng tự tạo một mã 20 chữ, mở `vao.html` ở trình duyệt kèm mã đó sau dấu `#`. Đăng nhập xong, `js/vao-may.js` khóa thẻ bằng mã rồi gửi qua `ghep/`, ứng dụng hỏi vài giây một lần và lấy về. Trang chỉ cho đăng nhập khi người dùng xác nhận bốn chữ đầu của mã giống trong ứng dụng, để người khác không gửi đường dẫn lừa lấy sổ được. Google trả về trang chính (địa chỉ đã khai), `js/mo-dau.js` chuyển tiếp sang `vao.html`.
+- **Mỗi tài khoản một sổ trên máy**: đổi tài khoản thì sổ cũ cất ở `chuyentau.db.<uid>`, đăng nhập lại thì lấy ra gộp tiếp.
 - **Sổ trên mạng**: mỗi tài khoản một tệp `so/<uid>`, trường `d` là mã sao lưu `CT1.` (khoảng 16 KB khi đã học 700 từ và 2.000 câu).
 - **Khi nào đồng bộ**: lúc mở, lúc quay lại ứng dụng, 12 giây sau khi học, lúc rời ứng dụng và khi có mạng lại.
 - **Gộp**: `js/gop-may.js` so ba bản: bản lần trước, bản trên máy, bản trên mạng. Hai máy cùng học thì giữ cả hai, số đếm cộng lại. Thử bằng `node tools/thu-gop.mjs`.
