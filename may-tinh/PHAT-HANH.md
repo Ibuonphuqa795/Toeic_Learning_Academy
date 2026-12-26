@@ -1,5 +1,9 @@
 **Mới trong bản này**
 
+- **Đề thi 10**: 200 câu mới, đủ bài nghe, nghĩa tiếng Việt và lý do đúng sai từng câu. Giờ có mười đề, tổng cộng 2.000 câu.
+
+**Từ bản 1.19.0**
+
 - **Thêm 420 từ trong 28 chủ đề**, giờ có 3.360 từ trong 224 chủ đề. Có động từ và tính từ hay gặp ở Part 5, 45 trạng từ, tính từ đi với giới từ, cụm động từ hằng ngày, đồ vật trong ảnh Part 1, pháp lý và bảo hiểm, xuất bản, xe cộ, nha khoa, điện trong nhà.
 - **Gõ từ và chép chính tả** không còn bắt lỗi dấu trên chữ mượn: gõ *cafe* cho *café*, *entree* cho *entrée* là đúng. Gõ *best seller* cho *best-seller* cũng được.
 
