@@ -46,7 +46,7 @@ async function moTrang(c){
   const ngu=ms=>new Promise(x=>setTimeout(x,ms)),len=()=>Promise.race([c.webContents.executeJavaScript(`!!document.querySelector('.tuyen')`).catch(()=>false),ngu(5000)]);let giay=0,lui=false;
   for(;;){const t=Date.now();await ngu(1000);if(c.isDestroyed())return;const roi=await len();if(c.isDestroyed())return;giay+=Math.min(6,(Date.now()-t)/1000);
     if(roi===true){CN.on();if(KIEM)kiem(c,lui);else guiBC();return}
-    if(CN.dang()&&giay>=(KIEM?20:60)){lui=true;giay=0;CN.hong();await nap()}
+    if(CN.dang()&&giay>=(KIEM?45:60)){lui=true;giay=0;CN.hong();await nap()}
     else if(KIEM&&giay>60){console.log('CAPNHAT '+JSON.stringify({hong:'không lên'}));return app.exit(3)}}}
 // báo cho trang về bộ cài mới: có bản mới, đang tải bao nhiêu, đang cài, hỏng
 let hongBC=null;const noi=d=>{if(cua&&!cua.isDestroyed())cua.webContents.executeJavaScript(`dispatchEvent(new CustomEvent('bo-cai',{detail:${JSON.stringify(d)}}))`).catch(()=>{})};
