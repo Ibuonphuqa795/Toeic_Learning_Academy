@@ -52,7 +52,7 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
   const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
   for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s),...(N(v.l)?{l:1}:{})};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
-  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...([0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
+  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht|dc)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...([0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
@@ -66,4 +66,4 @@ export async function napMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!
     if(g.kq||g.dang)s.de[k]=g}
   const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{})};
   for(const[k,v]of Object.entries(vat(o.viec)))if(/^[a-z]\w{0,11}$/.test(k))s.viec[k]=N(v);
-  s.cd={...rong().cd,am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu(true)}
+  s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};D=s;luu(true)}

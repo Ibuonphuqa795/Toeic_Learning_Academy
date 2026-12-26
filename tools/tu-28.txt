@@ -1,0 +1,192 @@
+# 323|Con số và phép đếm|Numbers and Counting
+eleven|n, adj|ɪˈlevən|ɪˈlevən|i-LE-vần|số mười một|The bakery is open until eleven tonight.|Tối nay tiệm bánh mở tới mười một giờ.|thứ mười một: eleventh
+twelve|n, adj|twelv|twelv|TUEO(V)|số mười hai|There are twelve chairs in the meeting room.|Phòng họp có mười hai cái ghế.|thứ mười hai: twelfth, viết f thay cho ve; twelve cái là a dozen
+thirteen|n, adj|ˌθɜːrˈtiːn|ˌθɜːˈtiːn|thơ-TIN|số mười ba|Children under thirteen pay half price.|Trẻ dưới mười ba tuổi trả nửa giá.|Dễ nghe nhầm với thirty (THƠ-ti): số -teen nhấn ở cuối
+sixteen|n, adj|ˌsɪkˈstiːn|ˌsɪkˈstiːn|xịch-X-TIN|số mười sáu|The tour group has sixteen members.|Đoàn du lịch có mười sáu người.|Nghe nhầm hay gặp ở Part 3: sixteen và sixty
+eighteen|n, adj|ˌeɪˈtiːn|ˌeɪˈtiːn|ây-TIN|số mười tám|You must be at least eighteen to rent a car here.|Phải đủ mười tám tuổi mới thuê được xe ở đây.|Chỉ có một chữ t: eighteen
+forty|n, adj|ˈfɔːrti|ˈfɔːti|PHO-ti|số bốn mươi|About forty people signed up for the class.|Khoảng bốn mươi người ghi danh vào lớp.|Viết forty, không có chữ u như four
+seventy|n, adj|ˈsevənti|ˈsevənti|XE-vần-ti|số bảy mươi|The factory employs seventy people.|Nhà máy có bảy mươi nhân viên.|in her seventies (ngoài bảy mươi tuổi)
+trillion|n|ˈtrɪljən|ˈtrɪljən|TRIU-liần|ngàn tỷ|The country spends more than a trillion dollars on health care.|Nước này chi hơn một ngàn tỷ đô cho y tế.|million (triệu), billion (tỷ), trillion (ngàn tỷ)
+decimal|n, adj|ˈdesɪml|ˈdesɪml|ĐE-xi-mồ|số thập phân|Round the price to two decimal places.|Làm tròn giá tới hai chữ số thập phân.|decimal point (dấu thập phân), đọc là "point"
+one-third|n|ˌwʌn ˈθɜːrd|ˌwʌn ˈθɜːd|uân-THƠĐ|một phần ba|Only one-third of the seats are still available.|Chỉ còn một phần ba số ghế.|two-thirds (hai phần ba) có s
+twofold|adj, adv|ˈtuːfoʊld|ˈtuːfəʊld|TU-phâuđ|gấp đôi; gồm hai phần|We saw a twofold increase in online orders.|Đơn đặt trên mạng tăng gấp đôi.|threefold, tenfold (gấp ba, gấp mười)
+tenfold|adj, adv|ˈtenfoʊld|ˈtenfəʊld|TEN-phâuđ|gấp mười lần|Visitor numbers have grown tenfold in five years.|Lượng khách tăng gấp mười trong năm năm.|grow tenfold (tăng gấp mười)
+remainder|n|rɪˈmeɪndər|rɪˈmeɪndə|ri-MÂYN-đờ|phần còn lại|Pay half now and the remainder on delivery.|Trả một nửa bây giờ, phần còn lại lúc giao hàng.|the remainder of the year (phần còn lại của năm); động từ: remain
+per capita|adj, adv|pər ˈkæpɪtə|pə ˈkæpɪtə|pờ KE-pi-tờ|tính trên đầu người|The report compares per capita income in ten cities.|Báo cáo so thu nhập đầu người ở mười thành phố.|per capita spending (chi tiêu trên đầu người)
+tally|n, v|ˈtæli|ˈtæli|TE-li|số đếm; cộng lại|Please keep a tally of the visitors at the front gate.|Xin đếm số khách ở cổng trước.|tally up the votes (cộng số phiếu)
+# 324|Tháng trong năm|Months of the Year
+January|n|ˈdʒænjueri|ˈdʒænjuəri|JE-niu-e-ri|tháng Một|The new prices take effect in January.|Giá mới áp dụng từ tháng Một.|in + tháng, on + ngày; viết tắt Jan.
+February|n|ˈfebrueri|ˈfebruəri|PHE-bru-e-ri|tháng Hai|The course runs from February to May.|Khóa học kéo dài từ tháng Hai tới tháng Năm.|Có chữ r ở giữa: Feb-ru-ary; viết tắt Feb.
+March|n|mɑːrtʃ|mɑːtʃ|MARCH|tháng Ba|The bridge will reopen at the end of March.|Cầu sẽ mở lại cuối tháng Ba.|march viết thường = diễu hành, đi đều bước
+April|n|ˈeɪprəl|ˈeɪprəl|ÂY-prồ|tháng Tư|It rains a lot here in April.|Tháng Tư ở đây mưa nhiều.|viết tắt Apr.
+June|n|dʒuːn|dʒuːn|JUN|tháng Sáu|Applications must arrive by June 15.|Đơn phải tới trước ngày 15 tháng 6.|Dễ nghe nhầm với July: June kết thúc bằng âm n
+July|n|dʒʊˈlaɪ|dʒʊˈlaɪ|ju-LAI|tháng Bảy|Our busiest month is July.|Tháng bận nhất của chúng tôi là tháng Bảy.|nhấn âm hai: ju-LY
+August|n|ˈɔːɡəst|ˈɔːɡəst|O-gợt|tháng Tám|Most of the staff take their vacation in August.|Đa số nhân viên đi nghỉ vào tháng Tám.|viết tắt Aug.
+September|n|sepˈtembər|sepˈtembə|xép-TEM-bờ|tháng Chín|The school year begins in September.|Năm học bắt đầu vào tháng Chín.|viết tắt Sept. hoặc Sep.
+October|n|ɑːkˈtoʊbər|ɒkˈtəʊbə|óc-TÂU-bờ|tháng Mười|The conference has been moved to October.|Hội nghị được dời sang tháng Mười.|viết tắt Oct.
+November|n|noʊˈvembər|nəʊˈvembə|nâu-VEM-bờ|tháng Mười Một|Sales usually rise in November.|Doanh số thường tăng vào tháng Mười Một.|viết tắt Nov.
+December|n|dɪˈsembər|dɪˈsembə|đi-XEM-bờ|tháng Mười Hai|The lease ends on the last day of December.|Hợp đồng thuê hết hạn ngày cuối tháng Mười Hai.|viết tắt Dec.
+leap year|n|ˈliːp jɪr|ˈliːp jɪə|LÍP dia|năm nhuận|A leap year has 366 days.|Năm nhuận có 366 ngày.|cứ bốn năm có một năm nhuận, thêm ngày 29 tháng 2
+midday|n|ˌmɪdˈdeɪ|ˌmɪdˈdeɪ|mịt-ĐÂY|giữa trưa|Checkout is at midday.|Trả phòng lúc giữa trưa.|đồng nghĩa: noon; trái nghĩa: midnight
+midweek|adv, adj|ˌmɪdˈwiːk|ˌmɪdˈwiːk|mịt-UÍC|giữa tuần|Flights are cheaper if you travel midweek.|Bay giữa tuần thì rẻ hơn.|a midweek meeting (cuộc họp giữa tuần)
+belated|adj|bɪˈleɪtɪd|bɪˈleɪtɪd|bi-LÂY-tịt|muộn, trễ|He sent me a belated birthday card.|Anh ấy gửi tôi tấm thiệp sinh nhật muộn.|Happy belated birthday! (Chúc mừng sinh nhật muộn)
+# 325|Ngày trong tuần và khoảng thời gian|Days and Stretches of Time
+Monday|n|ˈmʌndeɪ|ˈmʌndeɪ|MÂN-đây|thứ Hai|The museum is closed every Monday.|Bảo tàng đóng cửa mỗi thứ Hai.|on Monday (vào thứ Hai); on Mondays (thứ Hai hằng tuần)
+Tuesday|n|ˈtuːzdeɪ|ˈtjuːzdeɪ|TIU-zờ-đây|thứ Ba|Your package will arrive on Tuesday.|Gói hàng của bạn sẽ tới vào thứ Ba.|Dễ nghe nhầm với Thursday: Tuesday bắt đầu bằng âm t
+Wednesday|n|ˈwenzdeɪ|ˈwenzdeɪ|UEN-zờ-đây|thứ Tư|We hold a staff meeting on Wednesday mornings.|Sáng thứ Tư chúng tôi họp nhân viên.|chữ d đầu không đọc
+Thursday|n|ˈθɜːrzdeɪ|ˈθɜːzdeɪ|THƠ-zờ-đây|thứ Năm|The store stays open late on Thursday.|Thứ Năm cửa hàng mở tới khuya.|đầu lưỡi đặt giữa hai hàm răng để ra âm th
+Friday|n|ˈfraɪdeɪ|ˈfraɪdeɪ|PHRAI-đây|thứ Sáu|Please return the form by Friday.|Xin nộp lại mẫu đơn trước thứ Sáu.|by Friday (chậm nhất là thứ Sáu); until Friday (cho tới thứ Sáu)
+dinnertime|n|ˈdɪnərtaɪm|ˈdɪnətaɪm|ĐI-nờ-tham|giờ ăn tối|The restaurant is always full at dinnertime.|Nhà hàng lúc nào cũng đông vào giờ ăn tối.|lunchtime (giờ ăn trưa)
+lifetime|n|ˈlaɪftaɪm|ˈlaɪftaɪm|LAIPH-tham|cả đời, tuổi thọ|The knives come with a lifetime guarantee.|Bộ dao được bảo hành trọn đời.|once in a lifetime (cả đời mới có một lần)
+daylight|n|ˈdeɪlaɪt|ˈdeɪlaɪt|ĐÂY-lait|ánh sáng ban ngày|The office gets plenty of natural daylight.|Văn phòng có nhiều ánh sáng tự nhiên.|daylight saving time (giờ mùa hè)
+last-minute|adj|ˌlæst ˈmɪnɪt|ˌlɑːst ˈmɪnɪt|LÉT MI-nịt|phút chót|She made a few last-minute changes to the speech.|Cô ấy sửa vài chỗ trong bài nói vào phút chót.|at the last minute (vào phút chót), không có gạch nối
+off-season|n, adj|ˌɔːf ˈsiːzn|ˌɒf ˈsiːzn|ÓP XI-zần|mùa vắng khách|Hotel rooms are half price in the off-season.|Mùa vắng khách phòng khách sạn giảm nửa giá.|trái nghĩa: peak season
+peak season|n|ˈpiːk siːzn|ˈpiːk siːzn|PÍC xi-zần|mùa cao điểm|We hire extra staff during peak season.|Chúng tôi thuê thêm người trong mùa cao điểm.|peak hours (giờ cao điểm)
+long weekend|n|ˌlɔːŋ ˈwiːkend|ˌlɒŋ wiːkˈend|LONG UÍC-en|kỳ nghỉ cuối tuần dài|Traffic is heavy before a long weekend.|Trước kỳ nghỉ cuối tuần dài đường rất đông.|cuối tuần nối thêm ngày lễ, thường ba ngày
+half an hour|n|ˌhæf ən ˈaʊər|ˌhɑːf ən ˈaʊə|HÉP ần AO-ờ|nửa tiếng|The ferry leaves every half an hour.|Cứ nửa tiếng có một chuyến phà.|chữ h trong hour không đọc; half-hour dùng trước danh từ
+around the clock|adv|əˌraʊnd ðə ˈklɑːk|əˌraʊnd ðə ˈklɒk|ờ-RAO-ần đờ CLÓC|suốt ngày đêm|Our support team works around the clock.|Nhóm hỗ trợ của chúng tôi làm việc suốt ngày đêm.|đồng nghĩa: 24 hours a day
+in no time|adv|ɪn ˌnoʊ ˈtaɪm|ɪn ˌnəʊ ˈtaɪm|in NÂU THAM|rất nhanh, chốc lát|With your help, we will finish in no time.|Có bạn giúp thì loáng cái là xong.|đừng nhầm với at no time (không lúc nào)
+# 326|Hình khối và kiểu dáng|Forms and Outlines
+cube|n|kjuːb|kjuːb|KIUB|khối vuông|Drop one cube of sugar into the tea.|Thả một viên đường vuông vào trà.|ice cube (viên đá lạnh)
+oval|adj, n|ˈoʊvl|ˈəʊvl|ÂU-vồ|hình bầu dục|They bought an oval table for the dining room.|Họ mua cái bàn hình bầu dục cho phòng ăn.|an oval mirror (gương bầu dục)
+circular|adj, n|ˈsɜːrkjələr|ˈsɜːkjələ|XƠ-kiu-lờ|hình tròn; tờ rơi|A circular path goes around the lake.|Có con đường vòng quanh hồ.|danh từ: circle (hình tròn)
+rectangular|adj|rekˈtæŋɡjələr|rekˈtæŋɡjələ|réc-TENG-ghiu-lờ|hình chữ nhật|The parcel is flat and rectangular.|Gói hàng dẹp và hình chữ nhật.|danh từ: rectangle
+symmetrical|adj|sɪˈmetrɪkl|sɪˈmetrɪkl|xi-ME-tri-cồ|đối xứng|The garden has a symmetrical design.|Khu vườn có thiết kế đối xứng.|danh từ: symmetry (sự đối xứng)
+sphere|n|sfɪr|sfɪə|X-PHIA|khối cầu; lĩnh vực|The lamp is a glass sphere on a metal stand.|Cái đèn là một quả cầu thủy tinh trên chân kim loại.|in the public sphere (trong đời sống công chúng)
+cylinder|n|ˈsɪlɪndər|ˈsɪlɪndə|XI-lin-đờ|khối trụ; bình khí|Store each gas cylinder in an upright position.|Bình khí nào cũng phải để đứng.|a gas cylinder (bình ga)
+spiral|n, adj|ˈspaɪrəl|ˈspaɪrəl|X-PAI-rồ|hình xoắn ốc|A spiral staircase leads to the roof.|Cầu thang xoắn ốc dẫn lên mái.|spiral notebook (vở gáy lò xo)
+zigzag|n, v, adj|ˈzɪɡzæɡ|ˈzɪɡzæɡ|ZÍCH-zéc|đường chữ chi|The trail climbs the hill in a zigzag.|Đường mòn chữ chi leo lên đồi.|zigzag through traffic (lạng lách qua dòng xe)
+curved|adj|kɜːrvd|kɜːvd|CƠVĐ|cong|The new phone has a curved screen.|Điện thoại mới có màn hình cong.|trái nghĩa: flat, straight
+pointed|adj|ˈpɔɪntɪd|ˈpɔɪntɪd|POI-tịt|nhọn|The tower has a tall, pointed roof.|Tòa tháp có mái cao và nhọn.|a pointed question (câu hỏi xoáy)
+checkered|adj|ˈtʃekərd|ˈtʃekəd|CHE-cợt|kẻ ô vuông|She spread a checkered cloth over the picnic table.|Cô ấy trải tấm khăn kẻ ô lên bàn dã ngoại.|Anh viết chequered
+rim|n|rɪm|rɪm|RIM|vành, miệng ly|There is a small crack on the rim of the cup.|Miệng tách có vết nứt nhỏ.|the rim of a wheel (vành bánh xe)
+loop|n, v|luːp|luːp|LÚP|vòng; quấn vòng|The bus runs in a loop around downtown.|Xe buýt chạy một vòng quanh trung tâm.|keep someone in the loop (cho ai nắm thông tin)
+cluster|n, v|ˈklʌstər|ˈklʌstə|CLÁT-xtờ|cụm, chùm; tụ lại|A cluster of small shops surrounds the station.|Một cụm cửa hàng nhỏ nằm quanh nhà ga.|a cluster of + danh từ số nhiều
+# 327|Nhạc cụ và đêm diễn|Instruments and Showtime
+saxophone|n|ˈsæksəfoʊn|ˈsæksəfəʊn|XÉC-xờ-phâun|kèn saxophone|A man is playing the saxophone on the corner.|Một người đàn ông đang thổi saxophone ở góc đường.|play the + nhạc cụ
+harmonica|n|hɑːrˈmɑːnɪkə|hɑːˈmɒnɪkə|ha-MO-ni-cờ|kèn harmonica|His harmonica fits in his shirt pocket.|Cây harmonica của anh ấy bỏ vừa túi áo.|còn gọi là mouth organ
+ukulele|n|ˌjuːkəˈleɪli|ˌjuːkəˈleɪli|iu-cờ-LÂY-li|đàn ukulele|The hotel gives free ukulele lessons on the beach.|Khách sạn dạy đàn ukulele miễn phí trên bãi biển.|đàn bốn dây của Hawaii
+drummer|n|ˈdrʌmər|ˈdrʌmə|ĐRÂ-mờ|người chơi trống|The band is looking for a new drummer.|Ban nhạc đang tìm tay trống mới.|drum (trống)
+pianist|n|ˈpiːənɪst|ˈpiːənɪst|PI-ờ-nít|nghệ sĩ dương cầm|A pianist plays in the lobby every evening.|Tối nào cũng có nghệ sĩ chơi piano ở sảnh.|đuôi -ist chỉ người: violinist, guitarist
+violinist|n|ˌvaɪəˈlɪnɪst|ˌvaɪəˈlɪnɪst|vai-ờ-LI-nít|nghệ sĩ vĩ cầm|The young violinist won first prize.|Nghệ sĩ vĩ cầm trẻ đoạt giải nhất.|violin (đàn vĩ cầm)
+composer|n|kəmˈpoʊzər|kəmˈpəʊzə|cờm-PÂU-zờ|nhà soạn nhạc|The composer wrote the song in one night.|Nhà soạn nhạc viết bài hát trong một đêm.|động từ: compose (sáng tác)
+chorus|n|ˈkɔːrəs|ˈkɔːrəs|CO-rợt|điệp khúc; dàn hợp xướng|The audience joined in for the chorus.|Khán giả hát theo đoạn điệp khúc.|chữ ch đọc là k
+duet|n|duˈet|djuˈet|đu-ÉT|bài song ca|The two sisters sang a duet at the wedding.|Hai chị em song ca ở đám cưới.|solo (đơn ca), trio (tam ca)
+encore|n|ˈɑːnkɔːr|ˈɒŋkɔː|ON-co|tiết mục diễn thêm|The crowd clapped until she returned for an encore.|Đám đông vỗ tay tới khi cô ấy trở ra diễn thêm.|gốc tiếng Pháp, nghĩa là "nữa"
+spotlight|n, v|ˈspɑːtlaɪt|ˈspɒtlaɪt|X-PÓT-lait|đèn rọi; sự chú ý|A single spotlight lit the stage.|Một ngọn đèn rọi chiếu sáng sân khấu.|in the spotlight (được mọi người chú ý)
+backstage|adv, adj|ˌbækˈsteɪdʒ|ˌbækˈsteɪdʒ|béc-X-TÂYJ|ở hậu trường|The winners were taken backstage to meet the band.|Người trúng giải được đưa vào hậu trường gặp ban nhạc.|backstage pass (thẻ vào hậu trường)
+sound check|n|ˈsaʊnd tʃek|ˈsaʊnd tʃek|XAO-N chéc|buổi thử âm thanh|The sound check begins two hours before the concert.|Buổi thử âm thanh bắt đầu hai tiếng trước giờ diễn.|do a sound check (thử âm thanh)
+standing ovation|n|ˌstændɪŋ oʊˈveɪʃn|ˌstændɪŋ əʊˈveɪʃn|X-TEN-đing âu-VÂY-shần|tràng vỗ tay đứng|The cast received a standing ovation.|Cả đoàn diễn được khán giả đứng dậy vỗ tay.|give someone a standing ovation
+sheet music|n|ˈʃiːt mjuːzɪk|ˈʃiːt mjuːzɪk|SHÍT miu-zích|bản nhạc in|She keeps her sheet music inside the piano bench.|Cô ấy cất bản nhạc trong ghế đàn piano.|không đếm được: a piece of sheet music
+# 328|Động tác tay chân|Pulling, Pushing, and Falling
+stumble|v|ˈstʌmbl|ˈstʌmbl|X-TÂM-bồ|vấp, loạng choạng|Mind the step, or you may stumble.|Coi chừng bậc thềm, không thì vấp.|stumble upon (tình cờ thấy)
+snap|v, n|snæp|snæp|X-NÉP|bẻ gãy; chụp nhanh|Tourists stop to snap pictures of the old bridge.|Du khách dừng lại chụp hình cây cầu cổ.|snap a photo (chụp nhanh một tấm)
+poke|v, n|poʊk|pəʊk|PÂUC|chọc, thò ra|Use a fork to poke holes in the potatoes.|Dùng nĩa chọc lỗ trên khoai tây.|poke your head out (thò đầu ra)
+leap|v, n|liːp|liːp|LÍP|nhảy vọt|Dolphins sometimes leap out of the water here.|Ở đây đôi khi cá heo nhảy vọt khỏi mặt nước.|quá khứ: leaped hoặc leapt; by leaps and bounds (tiến rất nhanh)
+drown|v|draʊn|draʊn|ĐRAO-N|chết đuối; át tiếng|The music was loud enough to drown our voices.|Nhạc to tới mức át cả tiếng chúng tôi.|drown out the noise (át tiếng ồn)
+spin|v, n|spɪn|spɪn|X-PIN|quay, xoay|Watch the potter spin the clay on the wheel.|Xem người thợ gốm xoay đất trên bàn quay.|quá khứ: spun
+tip over|v|ˌtɪp ˈoʊvər|ˌtɪp ˈəʊvə|típ ÂU-vờ|đổ nghiêng, lật|Tall vases tip over easily.|Bình cao dễ bị đổ.|tip something over (làm đổ cái gì)
+drag|v, n|dræɡ|dræɡ|ĐRÉC|kéo lê|Do not drag the chairs across the wooden floor.|Đừng kéo lê ghế trên sàn gỗ.|drag and drop (kéo rồi thả bằng chuột)
+haul|v, n|hɔːl|hɔːl|HO-L|chở, kéo nặng|These trucks haul fruit from the farm to the market.|Mấy xe tải này chở trái cây từ nông trại ra chợ.|long-haul flight (chuyến bay đường dài)
+shove|v, n|ʃʌv|ʃʌv|SHAV|xô, đẩy mạnh|Please do not shove other passengers.|Xin đừng xô đẩy hành khách khác.|mạnh hơn push
+tug|v, n|tʌɡ|tʌɡ|TÁC|giật nhẹ, kéo|Give the rope a gentle tug to ring the bell.|Giật nhẹ sợi dây để chuông kêu.|tug at one's sleeve (kéo tay áo ai)
+twist|v, n|twɪst|twɪst|TUÍT-X|vặn, xoắn|Push down and twist the cap to open the bottle.|Nhấn xuống rồi vặn nắp để mở chai.|twist one's ankle (trật cổ chân)
+bend over|v|ˌbend ˈoʊvər|ˌbend ˈəʊvə|ben ÂU-vờ|cúi người|He had to bend over to pick up the coin.|Anh ấy phải cúi xuống nhặt đồng xu.|Part 1: He's bending over. (Anh ấy đang cúi người)
+lean over|v|ˌliːn ˈoʊvər|ˌliːn ˈəʊvə|lin ÂU-vờ|nhoài người qua|Do not lean over the railing.|Đừng nhoài người qua lan can.|Part 1: She's leaning over a counter. (Cô ấy nhoài người qua quầy)
+steam|n, v|stiːm|stiːm|X-TIM|hơi nước; hấp|You can steam the vegetables in five minutes.|Bạn hấp rau năm phút là xong.|steamed rice (cơm trắng)
+# 329|Con vật gần xa|Creatures Near and Far
+sparrow|n|ˈspæroʊ|ˈspærəʊ|X-PE-râu|chim sẻ|A sparrow has built a nest under our roof.|Một con chim sẻ làm tổ dưới mái nhà chúng tôi.|số nhiều: sparrows
+peacock|n|ˈpiːkɑːk|ˈpiːkɒk|PI-cóc|con công|A peacock walks freely around the hotel garden.|Một con công đi lại tự do trong vườn khách sạn.|con mái: peahen
+calf|n|kæf|kɑːf|KÉP|con bê; bắp chân|The farmer is feeding a calf with a bottle.|Người nông dân đang cho con bê bú bình.|số nhiều: calves; chữ l không đọc
+pony|n|ˈpoʊni|ˈpəʊni|PÂU-ni|ngựa con giống nhỏ|Children can ride a pony at the fair.|Trẻ con được cưỡi ngựa nhỏ ở hội chợ.|số nhiều: ponies; ponytail (tóc đuôi ngựa)
+hamster|n|ˈhæmstər|ˈhæmstə|HEM-xtờ|chuột cảnh|The class takes turns caring for the hamster.|Cả lớp thay phiên chăm con chuột cảnh.|hamster wheel (bánh xe cho chuột chạy)
+bat|n|bæt|bæt|BÉT|con dơi; gậy bóng chày|A bat flew out of the old barn.|Một con dơi bay ra từ kho cũ.|baseball bat (gậy bóng chày)
+octopus|n|ˈɑːktəpəs|ˈɒktəpəs|ÓC-tờ-pợt|bạch tuộc|The aquarium has a very clever octopus.|Thủy cung có con bạch tuộc rất khôn.|số nhiều: octopuses
+jellyfish|n|ˈdʒelifɪʃ|ˈdʒelifɪʃ|JE-li-phịt-sh|con sứa|Swimmers should watch out for jellyfish.|Người bơi nên coi chừng sứa.|số nhiều thường giữ nguyên: jellyfish
+dragonfly|n|ˈdræɡənflaɪ|ˈdræɡənflaɪ|ĐRE-gần-phlai|chuồn chuồn|A blue dragonfly landed on her hat.|Một con chuồn chuồn xanh đậu lên nón của cô ấy.|số nhiều: dragonflies
+zebra|n|ˈziːbrə|ˈzebrə|ZI-brờ|ngựa vằn|Every zebra has its own pattern of stripes.|Mỗi con ngựa vằn có kiểu sọc riêng.|zebra crossing (vạch sang đường, tiếng Anh Anh)
+kangaroo|n|ˌkæŋɡəˈruː|ˌkæŋɡəˈruː|keng-gờ-RU|chuột túi|The sign warns drivers about a kangaroo on the road.|Biển báo nhắc tài xế coi chừng chuột túi trên đường.|con non: joey
+crocodile|n|ˈkrɑːkədaɪl|ˈkrɒkədaɪl|CRO-cờ-đai-ồ|cá sấu|Do not swim where you see a crocodile sign.|Đừng bơi ở chỗ có biển báo cá sấu.|khác alligator: mõm cá sấu crocodile nhọn hơn
+donkey|n|ˈdɔːŋki|ˈdɒŋki|ĐONG-ki|con lừa|A donkey carried our bags up the hill.|Một con lừa chở túi của chúng tôi lên đồi.|số nhiều: donkeys
+ostrich|n|ˈɑːstrɪtʃ|ˈɒstrɪtʃ|Ó-xtrích|đà điểu|One ostrich egg can feed ten people.|Một quả trứng đà điểu đủ cho mười người ăn.|số nhiều: ostriches
+starfish|n|ˈstɑːrfɪʃ|ˈstɑːfɪʃ|X-TA-phịt-sh|sao biển|We found an orange starfish on the beach.|Chúng tôi thấy một con sao biển màu cam trên bãi biển.|số nhiều thường giữ nguyên: starfish
+# 330|Hoa và cây quanh nhà|Flowers and Trees
+maple|n|ˈmeɪpl|ˈmeɪpl|MÂY-pồ|cây phong|The maple in front of the library turns red in fall.|Cây phong trước thư viện đỏ lá vào mùa thu.|maple syrup (si rô cây phong)
+moss|n|mɔːs|mɒs|MÓT-X|rêu|The steps are slippery because of the moss.|Bậc thềm trơn vì có rêu.|không đếm được
+fern|n|fɜːrn|fɜːn|PHƠN|cây dương xỉ|This fern grows well in the shade.|Cây dương xỉ này lớn tốt trong bóng râm.|số nhiều: ferns
+daisy|n|ˈdeɪzi|ˈdeɪzi|ĐÂY-zi|hoa cúc nhỏ|She put a daisy behind her ear.|Cô ấy cài bông cúc sau tai.|số nhiều: daisies
+tulip|n|ˈtuːlɪp|ˈtjuːlɪp|TIU-lịp|hoa tu líp|Each tulip in the park was planted by hand.|Mỗi bông tu líp trong công viên đều trồng bằng tay.|tulip bulb (củ tu líp)
+lily|n|ˈlɪli|ˈlɪli|LI-li|hoa ly|The smell of a single lily filled the room.|Mùi của chỉ một bông ly đã đầy cả phòng.|số nhiều: lilies; water lily (hoa súng)
+orchid|n|ˈɔːrkɪd|ˈɔːkɪd|O-kịt|hoa lan|Water the orchid only once a week.|Mỗi tuần chỉ tưới hoa lan một lần.|chữ ch đọc là k
+lavender|n, adj|ˈlævəndər|ˈlævəndə|LE-vần-đờ|hoa oải hương|The soap is made with lavender from local farms.|Xà phòng làm từ hoa oải hương của nông trại quanh đây.|cũng là màu tím nhạt
+ivy|n|ˈaɪvi|ˈaɪvi|AI-vi|cây thường xuân|The front wall is covered with ivy.|Bức tường trước phủ đầy thường xuân.|be covered with ivy (hay gặp trong tranh Part 1)
+palm tree|n|ˈpɑːm triː|ˈpɑːm triː|PAM tri|cây cọ|He tied the hammock to a palm tree.|Anh ấy cột cái võng vào cây cọ.|chữ l không đọc; palm (lòng bàn tay)
+evergreen|adj, n|ˈevərɡriːn|ˈevəɡriːn|E-vờ-grin|xanh quanh năm|The hotel is surrounded by evergreen forest.|Khách sạn nằm giữa rừng xanh quanh năm.|evergreen content (nội dung không bao giờ cũ)
+pollen|n|ˈpɑːlən|ˈpɒlən|PO-lần|phấn hoa|The pollen count is high this morning.|Sáng nay lượng phấn hoa cao.|be allergic to pollen (dị ứng phấn hoa)
+bud|n|bʌd|bʌd|BẤT|nụ hoa, chồi|There is a new bud on the rosebush.|Bụi hồng có một nụ mới.|taste buds (nụ vị giác trên lưỡi)
+wreath|n|riːθ|riːθ|RITH|vòng hoa, vòng lá|They hung a wreath on the front door.|Họ treo một vòng lá trên cửa trước.|chữ w không đọc
+jasmine|n|ˈdʒæzmɪn|ˈdʒæzmɪn|JÉT-zờ-min|hoa nhài|Would you like a cup of jasmine tea?|Bạn uống một tách trà nhài không?|jasmine rice (gạo thơm)
+# 331|Tâm trạng khi nghe tin|Reactions and Moods
+irritated|adj|ˈɪrɪteɪtɪd|ˈɪrɪteɪtɪd|I-ri-tây-tịt|bực mình; bị rát|Passengers were irritated by the long wait.|Hành khách bực mình vì đợi lâu.|irritating (gây bực mình)
+astonished|adj|əˈstɑːnɪʃt|əˈstɒnɪʃt|ờ-X-TO-nịsh-t|kinh ngạc|We were astonished at how low the price was.|Chúng tôi kinh ngạc vì giá quá thấp.|mạnh hơn surprised; be astonished at/by
+terrified|adj|ˈterɪfaɪd|ˈterɪfaɪd|TE-ri-phai-đ|sợ hãi tột độ|My brother is terrified of spiders.|Em trai tôi sợ nhện kinh khủng.|be terrified of (rất sợ)
+pessimistic|adj|ˌpesɪˈmɪstɪk|ˌpesɪˈmɪstɪk|pe-xi-MÍT-xtích|bi quan|Experts are pessimistic about next year's sales.|Chuyên gia bi quan về doanh số năm tới.|trái nghĩa: optimistic
+envious|adj|ˈenviəs|ˈenviəs|EN-vi-ợt|ganh tị|I am envious of your new office with a view.|Tôi ganh tị với văn phòng mới có cảnh đẹp của bạn.|be envious of; danh từ và động từ: envy
+sympathetic|adj|ˌsɪmpəˈθetɪk|ˌsɪmpəˈθetɪk|xim-pờ-THE-tích|cảm thông|The clerk was sympathetic when I lost my passport.|Nhân viên rất cảm thông khi tôi mất hộ chiếu.|danh từ: sympathy (sự cảm thông)
+speechless|adj|ˈspiːtʃləs|ˈspiːtʃləs|X-PÍCH-lợt|không nói nên lời|The surprise party left her speechless.|Bữa tiệc bất ngờ làm cô ấy không nói nên lời.|leave someone speechless
+moody|adj|ˈmuːdi|ˈmuːdi|MU-đi|tính khí thất thường|He gets moody when he has not slept well.|Ngủ không ngon là anh ấy hay cáu.|in a good mood (đang vui)
+offended|adj|əˈfendɪd|əˈfendɪd|ờ-PHEN-địt|bị xúc phạm, tự ái|Please do not be offended if I leave early.|Nếu tôi về sớm xin đừng tự ái.|offensive (gây xúc phạm)
+guilty|adj|ˈɡɪlti|ˈɡɪlti|GHIU-ti|có lỗi, áy náy|I feel guilty about missing your call.|Tôi áy náy vì lỡ cuộc gọi của bạn.|chữ u không đọc; feel guilty about
+suspicious|adj|səˈspɪʃəs|səˈspɪʃəs|xợt-X-PI-shợt|nghi ngờ; đáng ngờ|Report any suspicious e-mail to the IT team.|Thấy email đáng ngờ xin báo nhóm kỹ thuật.|be suspicious of (nghi ngờ)
+indifferent|adj|ɪnˈdɪfrənt|ɪnˈdɪfrənt|in-ĐI-phrần|thờ ơ|Customers seem indifferent to the new logo.|Khách hàng có vẻ thờ ơ với logo mới.|be indifferent to; không phải trái nghĩa của different
+passionate|adj|ˈpæʃənət|ˈpæʃənət|PE-shờ-nợt|say mê|Our chef is passionate about fresh food.|Bếp trưởng của chúng tôi say mê đồ ăn tươi.|be passionate about; danh từ: passion
+intrigued|adj|ɪnˈtriːɡd|ɪnˈtriːɡd|in-TRIG-đ|tò mò thích thú|Reporters were intrigued by the empty box.|Phóng viên tò mò vì cái hộp rỗng.|be intrigued by; intriguing (gây tò mò)
+flattered|adj|ˈflætərd|ˈflætəd|PHLE-tợt|hãnh diện vì được khen|I am flattered that you asked for my advice.|Tôi hãnh diện vì bạn hỏi ý kiến tôi.|flatter (nịnh, làm ai hãnh diện)
+# 332|Cụm động từ khi làm việc chung|Phrasal Verbs for Teamwork
+chip in|v|ˌtʃɪp ˈɪn|ˌtʃɪp ˈɪn|chíp IN|góp tiền, góp sức|Everyone will chip in for her farewell gift.|Mọi người sẽ góp tiền mua quà chia tay cô ấy.|chip in ten dollars (góp mười đô)
+iron out|v|ˌaɪərn ˈaʊt|ˌaɪən ˈaʊt|ai-ần AO-T|giải quyết nốt vướng mắc|We still need to iron out a few details.|Chúng tôi còn phải gỡ nốt vài chi tiết.|iron out problems (gỡ vướng mắc)
+jot down|v|ˌdʒɑːt ˈdaʊn|ˌdʒɒt ˈdaʊn|jót ĐAO-N|ghi nhanh|Let me jot down your phone number.|Để tôi ghi nhanh số điện thoại của bạn.|jot down an idea (ghi nhanh ý tưởng)
+brush up on|v|ˌbrʌʃ ˈʌp ɑːn|ˌbrʌʃ ˈʌp ɒn|brất-sh ÁP on|ôn lại cho khá hơn|I need to brush up on my French before the trip.|Tôi cần ôn lại tiếng Pháp trước chuyến đi.|brush up on + kỹ năng đã từng học
+burn out|v|ˌbɜːrn ˈaʊt|ˌbɜːn ˈaʊt|bơn AO-T|kiệt sức; cháy hết|Take regular breaks so that you do not burn out.|Nghỉ giải lao đều đặn để khỏi kiệt sức.|danh từ: burnout (sự kiệt sức)
+call in|v|ˌkɔːl ˈɪn|ˌkɔːl ˈɪn|co-L IN|gọi điện tới; mời tới|Listeners can call in with their questions.|Thính giả có thể gọi điện tới đặt câu hỏi.|call in sick (gọi xin nghỉ bệnh)
+get around to|v|ˌɡet əˈraʊnd tə|ˌɡet əˈraʊnd tə|ghét ờ-RAO-N tờ|cuối cùng cũng làm|I hope to get around to painting the fence this month.|Tôi mong tháng này rảnh để sơn hàng rào.|get around to + V-ing
+hear back|v|ˌhɪr ˈbæk|ˌhɪə ˈbæk|hia BÉC|nhận được trả lời|You should hear back from us within a week.|Trong vòng một tuần bạn sẽ nhận được trả lời.|hear back from + người
+make do|v|ˌmeɪk ˈduː|ˌmeɪk ˈduː|mâyc ĐU|xoay xở tạm|We will have to make do with one projector.|Chúng ta đành dùng tạm một máy chiếu.|make do with + danh từ
+piece together|v|ˌpiːs təˈɡeðər|ˌpiːs təˈɡeðə|pít tờ-GHE-đờ|chắp nối, ghép lại|Police are trying to piece together what happened.|Cảnh sát đang cố chắp nối chuyện đã xảy ra.|piece together the facts
+plan ahead|v|ˌplæn əˈhed|ˌplæn əˈhed|plen ờ-HÉT|lên kế hoạch trước|Seats sell out fast, so plan ahead.|Ghế hết nhanh, nên hãy tính trước.|think ahead (nghĩ xa)
+settle for|v|ˈsetl fɔːr|ˈsetl fɔː|XE-tồ pho|đành chấp nhận|They wanted a sea view but had to settle for a garden view.|Họ muốn phòng nhìn ra biển nhưng đành lấy phòng nhìn ra vườn.|settle for less (chấp nhận kém hơn)
+smooth over|v|ˌsmuːð ˈoʊvər|ˌsmuːð ˈəʊvə|x-mu-đ ÂU-vờ|dàn xếp êm|The manager tried to smooth over the disagreement.|Người quản lý cố dàn xếp êm vụ bất đồng.|smooth things over (làm dịu mọi chuyện)
+boil down to|v|ˌbɔɪl ˈdaʊn tə|ˌbɔɪl ˈdaʊn tə|boi-ồ ĐAO-N tờ|rốt cuộc là do|Most complaints boil down to slow delivery.|Phần lớn lời than phiền rốt cuộc là do giao chậm.|It boils down to money. (Rốt cuộc là chuyện tiền)
+stay behind|v|ˌsteɪ bɪˈhaɪnd|ˌsteɪ bɪˈhaɪnd|x-tây bi-HAI-N|ở lại sau|Two volunteers will stay behind to lock the hall.|Hai tình nguyện viên sẽ ở lại khóa sảnh.|stay behind after class (ở lại sau giờ học)
+# 333|Cụm động từ trong nhà|Phrasal Verbs around the House
+wash up|v|ˌwɑːʃ ˈʌp|ˌwɒʃ ˈʌp|uót-sh ÁP|rửa tay mặt; rửa chén|Please wash up before dinner is served.|Xin rửa tay trước khi dọn bữa tối.|Mỹ: rửa tay, rửa mặt; Anh: rửa chén
+wipe out|v|ˌwaɪp ˈaʊt|ˌwaɪp ˈaʊt|uai-p AO-T|xóa sạch, quét sạch|One storm can wipe out a whole year's harvest.|Một cơn bão có thể quét sạch mùa màng cả năm.|wipe off (lau sạch bề mặt)
+print out|v|ˌprɪnt ˈaʊt|ˌprɪnt ˈaʊt|prin AO-T|in ra giấy|Remember to print out your boarding pass.|Nhớ in thẻ lên máy bay ra giấy.|danh từ: printout (bản in)
+lock out|v|ˌlɑːk ˈaʊt|ˌlɒk ˈaʊt|lóc AO-T|khóa không cho vào|The system will lock out users after three wrong passwords.|Sai mật khẩu ba lần là hệ thống khóa người dùng lại.|be locked out of the house (bị nhốt ngoài nhà)
+knock over|v|ˌnɑːk ˈoʊvər|ˌnɒk ˈəʊvə|nóc ÂU-vờ|làm đổ|Be careful not to knock over the paint can.|Cẩn thận kẻo làm đổ lon sơn.|chữ k đầu không đọc
+dry off|v|ˌdraɪ ˈɔːf|ˌdraɪ ˈɒf|đrai ÓP|lau khô, hong khô|Let the dog dry off before it comes inside.|Để con chó khô rồi hãy cho vào nhà.|dry off with a towel (lau khô bằng khăn)
+clean out|v|ˌkliːn ˈaʊt|ˌkliːn ˈaʊt|clin AO-T|dọn sạch bên trong|I plan to clean out the garage this weekend.|Cuối tuần này tôi định dọn sạch nhà xe.|clean out a drawer (dọn ngăn kéo)
+sleep in|v|ˌsliːp ˈɪn|ˌsliːp ˈɪn|x-líp IN|ngủ nướng|On holidays, the whole family likes to sleep in.|Ngày nghỉ cả nhà thích ngủ nướng.|khác oversleep: ngủ quên ngoài ý muốn
+do without|v|ˌduː wɪˈðaʊt|ˌduː wɪˈðaʊt|đu uy-ĐAO-T|xoay xở khi thiếu|Can you do without your car for two days?|Bạn có xoay xở được hai ngày không có xe không?|do without + danh từ
+fade away|v|ˌfeɪd əˈweɪ|ˌfeɪd əˈweɪ|phâyđ ờ-UÂY|mờ dần, tắt dần|The smell of paint will fade away in a few days.|Vài ngày nữa mùi sơn sẽ hết dần.|fade (phai màu)
+die down|v|ˌdaɪ ˈdaʊn|ˌdaɪ ˈdaʊn|đai ĐAO-N|dịu dần, lắng xuống|We waited for the wind to die down.|Chúng tôi đợi gió dịu bớt.|die down: gió, tiếng ồn, sự ồn ào
+go off|v|ˌɡoʊ ˈɔːf|ˌɡəʊ ˈɒf|gâu ÓP|reo lên; nổ; hỏng (đồ ăn)|The alarm will go off if you open this door.|Mở cửa này là chuông báo động reo.|quá khứ: went off
+keep away|v|ˌkiːp əˈweɪ|ˌkiːp əˈweɪ|kíp ờ-UÂY|tránh xa|Children should keep away from the stove.|Trẻ con nên tránh xa cái bếp.|keep away from + danh từ
+sit in|v|ˌsɪt ˈɪn|ˌsɪt ˈɪn|xít IN|dự thính|New staff may sit in on the meeting.|Nhân viên mới được dự thính cuộc họp.|sit in on + buổi họp, lớp học
+head back|v|ˌhed ˈbæk|ˌhed ˈbæk|hét BÉC|quay về|It is getting dark, so we should head back.|Trời sắp tối rồi, mình nên quay về.|head back to the office (quay về văn phòng)
+# 334|Câu nói thường ngày|Everyday Expressions
+no kidding|n|ˌnoʊ ˈkɪdɪŋ|ˌnəʊ ˈkɪdɪŋ|nâu KI-đing|thật hả, không đùa|"The tickets were free." "No kidding!"|"Vé được miễn phí." "Thật hả!"|dùng khi ngạc nhiên hoặc đồng tình
+good for you|n|ˌɡʊd fər ˈjuː|ˌɡʊd fə ˈjuː|gút phờ IU|giỏi lắm, mừng cho bạn|You passed the test? Good for you!|Bạn thi đậu hả? Giỏi lắm!|khen người khác làm được việc
+after you|n|ˌæftər ˈjuː|ˌɑːftə ˈjuː|ép-tờ IU|mời bạn đi trước|"After you," he said, and held the door open.|"Mời bạn đi trước," anh ấy nói và giữ cửa.|nói khi nhường ai vào trước
+way to go|n|ˌweɪ tə ˈɡoʊ|ˌweɪ tə ˈɡəʊ|uây tờ GÂU|làm tốt lắm|You finished on time. Way to go!|Bạn xong đúng hạn. Làm tốt lắm!|lời khen thân mật, chủ yếu ở Mỹ
+break a leg|v|ˌbreɪk ə ˈleɡ|ˌbreɪk ə ˈleɡ|brâyc ờ LÉC|chúc diễn thành công|Your show starts in five minutes. Break a leg!|Năm phút nữa bạn diễn rồi. Chúc thành công!|lời chúc người sắp lên sân khấu, không có nghĩa gãy chân
+believe it or not|adv|bɪˌliːv ɪt ər ˈnɑːt|bɪˌliːv ɪt ə ˈnɒt|bi-LIV ít o NÓT|tin hay không thì tùy|Believe it or not, this chair is made of paper.|Tin hay không thì tùy, cái ghế này làm bằng giấy.|đứng đầu câu, trước chuyện lạ
+as far as I know|adv|əz ˌfɑːr əz aɪ ˈnoʊ|əz ˌfɑː əz aɪ ˈnəʊ|ợt PHA ợt ai NÂU|theo tôi biết|As far as I know, the office is open tomorrow.|Theo tôi biết thì mai văn phòng mở cửa.|Part 2: câu trả lời không chắc chắn
+in my opinion|adv|ɪn ˌmaɪ əˈpɪnjən|ɪn ˌmaɪ əˈpɪnjən|in mai ờ-PI-niần|theo ý tôi|In my opinion, the blue design looks better.|Theo ý tôi, mẫu màu xanh đẹp hơn.|đừng nói according to me
+I doubt it|v|aɪ ˈdaʊt ɪt|aɪ ˈdaʊt ɪt|ai ĐAO-T ít|tôi nghĩ là không|"Will the rain stop soon?" "I doubt it."|"Mưa sắp tạnh chưa?" "Tôi nghĩ là chưa."|Part 2 hay dùng thay cho No; chữ b không đọc
+keep in touch|v|ˌkiːp ɪn ˈtʌtʃ|ˌkiːp ɪn ˈtʌtʃ|kíp in TÁCH|giữ liên lạc|Let's keep in touch after the course ends.|Hết khóa học mình giữ liên lạc nhé.|keep in touch with + người
+make yourself at home|v|ˌmeɪk jərself ət ˈhoʊm|ˌmeɪk jɔːself ət ˈhəʊm|mâyc do-XEO ợt HÂUM|cứ tự nhiên như ở nhà|Please make yourself at home while you wait.|Trong lúc đợi xin cứ tự nhiên như ở nhà.|nói với khách tới nhà
+neither do I|adv|ˌniːðər də ˈaɪ|ˌnaɪðə də ˈaɪ|NI-đờ đu AI|tôi cũng không|"I don't like the new schedule." "Neither do I."|"Tôi không thích lịch mới." "Tôi cũng không."|câu khẳng định thì đáp So do I
+that reminds me|v|ˌðæt rɪˈmaɪndz mi|ˌðæt rɪˈmaɪndz mi|đét ri-MAI-Nz mi|nhắc mới nhớ|That reminds me, I have to call the bank.|Nhắc mới nhớ, tôi phải gọi ngân hàng.|chuyển sang chuyện vừa nhớ ra
+just in case|adv|ˌdʒʌst ɪn ˈkeɪs|ˌdʒʌst ɪn ˈkeɪs|jớt in KÂY-X|phòng khi cần|Take an umbrella, just in case.|Đem dù theo phòng khi mưa.|in case + mệnh đề: in case it rains
+better late than never|adv|ˌbetər ˌleɪt ðən ˈnevər|ˌbetə ˌleɪt ðən ˈnevə|be-tờ LÂYT đần NE-vờ|thà trễ còn hơn không|The refund took a year, but better late than never.|Tiền hoàn mất một năm, nhưng thà trễ còn hơn không.|câu tục ngữ, dùng nguyên câu

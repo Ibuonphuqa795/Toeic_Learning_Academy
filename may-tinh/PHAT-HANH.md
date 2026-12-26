@@ -1,5 +1,13 @@
 **Mới trong bản này**
 
+- **Đề thi 14**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
+- **Từ đi chung**, mở từ trang Đọc: 200 câu về những từ luôn đi với nhau như *make a decision*, *responsible for*, và những cặp dễ lẫn như *affect* với *effect*. Câu sai được hỏi lại.
+- **Thêm 180 từ trong 12 chủ đề**, giờ có 5.010 từ trong 334 chủ đề: con số, tháng và thứ, hình khối, nhạc cụ, động tác, con vật, hoa cây, tâm trạng, cụm động từ và câu nói thường ngày.
+- **Chạm tra từ chính xác hơn**: tên người như *Mr. Price, Ms. Bell* không còn bị hiểu là giá, chuông.
+- Sửa lỗi mất các lựa chọn của Nghe từ rảnh tay khi nạp mã tiến độ.
+
+**Từ bản 1.26.0**
+
 - **Đề thi 13**: thêm một đề 200 câu tự soạn, đủ bảy phần, có lời thoại, bản dịch và lý do từng đáp án.
 - **Ghép câu**, mở từ trang Đọc: xếp các từ rời thành câu đúng trật tự, từ câu ngắn tới câu Part 5 kèm quy tắc ngữ pháp. Câu sai được hỏi lại.
 - **Thêm 210 từ trong 14 chủ đề**, giờ có 4.830 từ trong 322 chủ đề: lái xe, đau ốm, cảm xúc, câu đáp ngắn Part 2, cụm như out of stock, behind schedule, công nghệ, đồ trong nhà, quần áo, cây cối, con số và hình khối.

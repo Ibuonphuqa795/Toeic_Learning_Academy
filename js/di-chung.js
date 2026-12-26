@@ -1,0 +1,27 @@
+// Từ đi chung: make a decision, comply with, eligible for, và các từ dễ lẫn như affect, effect. Năm nhóm, mỗi lượt 10 câu kiểu Part 5.
+// Dữ liệu ở data/di-chung.json, mỗi câu [cụm, nghĩa, câu, đúng, [ba đáp án sai], dịch, mẹo]. Tiến độ lưu ở sổ câu, mã dc- + số thứ tự câu tính suốt năm nhóm.
+export function diChung(c){const{$,e,ic,K,bang,bao,tron,tieng}=c;
+let G=null,C=[];const MOI=10,nho=i=>K.kho.d.cau['dc-'+(i+1)];
+const nap=async()=>{if(G)return true;try{const r=await fetch('data/di-chung.json');if(!r.ok)throw 0;const g=await r.json();C=g.flatMap((x,n)=>x.c.map(y=>({n,y})));G=g;return true}catch(x){bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.');return false}};
+const dem=()=>Object.entries(K.kho.d.cau).filter(([k,o])=>k.startsWith('dc-')&&o.d).length;
+const nhan=()=>{const d=dem();return`make a decision, comply with, affect hay effect${d?`, đã đúng ${d} trên 200`:''}`};
+const loa=(chu,ten)=>`<button class="loa t" data-a="doan" data-id="dc" data-k="0" data-c="${e(chu)}" aria-label="${e(ten)}">${ic('loa')}</button>`;
+const dien=y=>e(y[2]).replace('___',`<b>${e(y[3])}</b>`),day=y=>y[2].replace('___',y[3]);
+/* ---------- trang mục lục ---------- */
+async function ve(){const h=location.hash;if(!await nap()||location.hash!=h)return;c.dat(null);const n=K.homNay(),han=C.filter((_,i)=>{const o=nho(i);return o?.k&&o.h<=n}).length;
+  bang('Từ đi chung',`<p class="luat">Trong tiếng Anh, nhiều từ chỉ đi với một bạn nhất định: <b lang="en">make a decision</b>, không phải <span lang="en">do a decision</span>. Học cả cụm thì gặp Part 5 là chọn được ngay, khỏi dịch.</p><button class="nut" style="width:100%" data-a="dclam" data-n="-1">Trộn 10 câu</button><p class="mo" style="margin:10px 0 18px">Đã đúng ${dem()} trên ${C.length} câu.${han?` ${han} câu sai đã tới lúc hỏi lại.`:''}</p>
+  ${G.map((x,g)=>{const ds=C.map((a,i)=>[a,i]).filter(([a])=>a.n==g),d=ds.filter(([,i])=>nho(i)?.d).length;return`<section class="phan"><h2>${e(x.t)}<small>đúng ${d}/${ds.length}</small></h2><p>${e(x.m)}</p><button class="nut p n" data-a="dclam" data-n="${g}">Luyện 10 câu</button><details class="cn" data-dc="${g}"><summary><span>Xem ${ds.length} cụm</span></summary><div></div></details></section>`}).join('')}`,{lui:'doc'})}
+// danh sách cụm chỉ dựng khi mở, để trang mở nhanh
+document.addEventListener('toggle',ev=>{const n=ev.target;if(!n.matches?.('details[data-dc]')||!n.open||n.dataset.x)return;n.dataset.x=1;n.lastElementChild.innerHTML=`<ul class="dstu ho">${G[+n.dataset.dc].c.map(y=>`<li><div><b lang="en">${e(y[0])}</b> <small>${e(y[1])}</small><br><small lang="en">${dien(y)}</small>${y[6]?`<br><small>${e(y[6])}</small>`:''}</div>${loa(day(y),'Nghe câu ví dụ')}</li>`).join('')}</ul>`},true);
+/* ---------- lượt luyện ---------- */
+// câu sai đến hạn trước, rồi câu chưa gặp, câu sai chưa đến hạn, sau cùng là câu gặp ít nhất
+const chonCau=g=>{const n=K.homNay(),bac=o=>!o?1:o.k&&o.h<=n?0:o.k?2:3;return tron(C.map((_,i)=>i).filter(i=>g<0||C[i].n==g)).sort((a,b)=>bac(nho(a))-bac(nho(b))||(nho(a)?.n||0)-(nho(b)?.n||0)).slice(0,MOI)};
+async function lam(n){if(!await nap())return;const g=+(n?.dataset.n??-1);c.dat({loai:'dc',g,hang:tron(chonCau(g)).map(i=>({i,o:tron([C[i].y[3],...C[i].y[4]])})),n:0,dung:0,goc:MOI,kq:null});veCau()}
+function veCau(){const P=c.V(),q=P.hang[P.n];if(!q)return het();const y=C[q.i].y,xong=P.kq!=null,d=q.o[P.kq]==y[3],pc=Math.round(P.n/P.hang.length*100);
+  bang(`Từ đi chung<small>${q.lai?'Hỏi lại câu sai':`Câu ${P.n+1} trên ${P.goc}`}</small>`,`<div class="vd" style="border:0;margin:0 0 12px;padding:0">${xong?loa(day(y),'Nghe câu này'):''}<p class="cau" lang="en">${e(y[2]).replace('___',`<span class="trong">${xong?e(y[3]):'&nbsp;'}</span>`)}${xong?`<small lang="vi">${e(y[5])}</small>`:''}</p></div>
+  <div class="lc">${q.o.map((t,n)=>`<button data-a="dcchon" data-i="${n}"${xong?' disabled':''} class="${xong?t==y[3]?'d':P.kq==n?'s':'':''}"><span class="k">${n+1}</span><span lang="en">${e(t)}</span></button>`).join('')}</div>`,
+  {lam:1,lui:'di-chung',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan:xong?`<div class="chan ${d?'d':'s'}"><b class="kq">${ic(d?'dungr':'sair')}${d?'Đúng':'Chưa đúng'}</b><div class="gt"><b lang="en">${e(y[0])}</b>: ${e(y[1])}.${y[6]?` ${e(y[6])}`:''}</div><button class="nut" data-a="dctiep">Tiếp tục</button></div>`:''});
+  $(xong?'.chan .nut':'.than')?.focus({preventScroll:true})}
+function chon(n){const P=c.V(),q=P.hang[P.n];if(P.kq!=null)return;P.kq=+n.dataset.i;const d=q.o[P.kq]==C[q.i].y[3];if(!q.lai){K.viec('dc');K.cau('dc-'+(q.i+1),d);if(d)P.dung++}if(!d)P.hang.push({i:q.i,o:tron(q.o),lai:1});d?tieng.dung():tieng.sai();veCau()}
+function het(){const P=c.V(),ds=P.hang.slice(0,P.goc);c.vui();bang('Từ đi chung',`<h2>Đúng ngay ${P.dung} trên ${P.goc} câu</h2><p>${P.dung==P.goc?'Không sai câu nào.':'Câu sai sẽ được hỏi trước ở những ngày sau.'}</p><ul class="dstu ho">${ds.map(({i})=>{const y=C[i].y;return`<li><div><b lang="en">${e(y[0])}</b> <small>${e(y[1])}</small><br><small lang="en">${dien(y)}</small></div>${loa(day(y),'Nghe câu này')}</li>`}).join('')}</ul>`,{lui:'di-chung',chan:`<div class="chan hai"><button class="nut" data-a="dclam" data-n="${P.g}">Thêm 10 câu</button><a class="nut p" href="#di-chung">Danh sách</a></div>`});c.dat(null)}
+return{ve,nhan,HD:{dclam:lam,dcchon:chon,dctiep:()=>{const P=c.V();P.n++;P.kq=null;veCau()}}}}

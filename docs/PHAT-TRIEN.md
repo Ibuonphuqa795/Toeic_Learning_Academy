@@ -33,6 +33,7 @@ node tools/tep.mjs
 | `js/tu-sai.js` | Từ trong câu sai: tìm từ của kho có trong câu đã sai mà chưa học, xếp theo số câu gặp, đưa vào lịch ôn. Dùng chung cách nhận từ với `luyen-them.js` (`tim`) |
 | `js/nhip-doc.js` | Nhịp đọc Part 6, 7: bấm giờ ngầm khi luyện từng bài, so với nhịp phòng thi. Lưu ở `nd` trong sổ, tối đa 80 bài |
 | `js/luyen-tai.js` | Luyện tai: số, giờ, giá, ngày (câu tự ghép trong `LOAI`) và cặp từ nghe giống (`data/tai.json`: khuôn câu, dịch, các từ, mẹo). Lưu ở `tai` trong sổ: mã loại hoặc `c` + số thứ tự nhóm, giá trị [đúng, tổng]. Chỉ thêm nhóm mới vào cuối tệp |
+| `js/di-chung.js` | Từ đi chung: 200 câu trong năm nhóm (`data/di-chung.json`, ghi ra từ `tools/di-chung.txt`). Lưu trong sổ câu với mã `dc-` + số thứ tự tính suốt năm nhóm, nên chỉ sửa chữ tại chỗ hoặc thêm vào cuối nhóm cuối |
 | `js/ghep-cau.js` | Ghép câu: xếp từ rời theo câu ví dụ của từ vựng và Part 5 lẻ. Lưu ở `gc` (mức: [đúng, tổng]) và `gs` (mã câu từng sai: `chủ đề.từ` hoặc `p5-số`) |
 | `js/giu-ban.js` | Nhắc giữ bản tiến độ, lưu và đọc tệp mã, xin trình duyệt đừng xóa dữ liệu. Lưu ở `cd.sl` (ngày giữ), `cd.slh` (hoãn tới ngày) |
 | `js/nghe-tu.js` | Nghe từ rảnh tay: đọc từ, nghĩa, câu ví dụ nối tiếp |
@@ -53,7 +54,7 @@ node tools/tep.mjs
 | `may-tinh/` | Vỏ Electron cho Mac và Windows |
 | `docs/` | Tài liệu, không nằm trong ứng dụng |
 
-Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Bài lẻ thêm sau của Part 3, 4, 7 ở `tools/de/de-0-*.txt`, cùng cách viết với đề 200 câu, chạy `node tools/de.mjs` để ghi ra `data/them.json`; cũng chỉ thêm vào cuối tệp. Cách xếp loại câu hỏi Part 3, 4, 7 nằm trong `js/loai-cau.js`, Part 2 trong `js/part2.js`. Câu lẻ Part 2 ở `tools/p2.txt` (thêm vào **cuối** tệp, chạy `node tools/p2.mjs`; loại câu hỏi do `js/part2.js` tự xếp). Họ từ ở `tools/ho-tu.txt` (họ mới thêm vào **cuối** tệp), rồi chạy `node tools/ho-tu.mjs`. Cụm đồng nghĩa ở `tools/dong-nghia.txt` (cũng thêm vào cuối phần danh sách). Rồi gộp lại:
+Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào **cuối** tệp vì mã câu tính theo thứ tự dòng), Part 6 và 7 ở `tools/doc-hieu.mjs`. Bài lẻ thêm sau của Part 3, 4, 7 ở `tools/de/de-0-*.txt`, cùng cách viết với đề 200 câu, chạy `node tools/de.mjs` để ghi ra `data/them.json`; cũng chỉ thêm vào cuối tệp. Cách xếp loại câu hỏi Part 3, 4, 7 nằm trong `js/loai-cau.js`, Part 2 trong `js/part2.js`. Câu lẻ Part 2 ở `tools/p2.txt` (thêm vào **cuối** tệp, chạy `node tools/p2.mjs`; loại câu hỏi do `js/part2.js` tự xếp). Họ từ ở `tools/ho-tu.txt` (họ mới thêm vào **cuối** tệp), rồi chạy `node tools/ho-tu.mjs`. Từ đi chung ở `tools/di-chung.txt`, chạy `node tools/di-chung.mjs`. Cụm đồng nghĩa ở `tools/dong-nghia.txt` (cũng thêm vào cuối phần danh sách). Rồi gộp lại:
 
 ```bash
 node tools/gop.mjs
