@@ -12,7 +12,7 @@ v|run low on|have very little left|sắp hết|We are starting to run low on pri
 v|look into|investigate|xem xét, điều tra|I will look into the billing error today.|Hôm nay tôi sẽ xem xét lỗi hóa đơn.
 v|get in touch with|contact|liên hệ|You can get in touch with us by e-mail.|Bạn có thể liên hệ với chúng tôi qua email.
 v|sign up for|register for|đăng ký|Employees may sign up for the course online.|Nhân viên có thể đăng ký khóa học trên mạng.
-v|cut back on|reduce|cắt giảm|The office wants to cut back on energy use.|Văn phòng muốn giảm dùng điện.
+v|cut back on|reduce|cắt giảm|The office wants to cut back on energy use.|Văn phòng muốn giảm sử dụng năng lượng.
 v|turn down|reject|từ chối|He decided to turn down the offer.|Anh ấy quyết định từ chối lời đề nghị.
 v|call off|cancel|hủy|They had to call off the outdoor concert.|Họ phải hủy buổi hòa nhạc ngoài trời.
 v|relocate|move to a new place|chuyển địa điểm|The company will relocate in the spring.|Công ty sẽ chuyển địa điểm vào mùa xuân.

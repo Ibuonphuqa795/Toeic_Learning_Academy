@@ -12,7 +12,7 @@ The hotel = Khách sạn | offers = có phục vụ | free breakfast. = bữa s�
 Our team = Nhóm chúng tôi | finished = đã làm xong | the report. = bản báo cáo => Nhóm chúng tôi đã làm xong báo cáo.
 The airline = Hãng bay | canceled = đã hủy | two flights. = hai chuyến bay => Hãng bay đã hủy hai chuyến.
 This store = Cửa hàng này | accepts = nhận | credit cards. = thẻ tín dụng => Cửa hàng này nhận thẻ tín dụng.
-#Thêm ở đâu, khi nào | Cụm chỉ nơi chốn và thời gian đứng cuối câu tiếng Anh. Gặp in, on, at, by thì cắt một nhát ngay trước nó.
+#Thêm ở đâu, khi nào | Cụm chỉ nơi chốn và thời gian thường đứng cuối câu tiếng Anh. Khi in, on, at, by mở đầu các cụm này thì cắt ngay trước chúng.
 The meeting = Cuộc họp | will start = sẽ bắt đầu | at nine o'clock. = lúc chín giờ => Cuộc họp sẽ bắt đầu lúc chín giờ.
 Mr. Lee = Ông Lee | works = làm việc | in the sales department. = ở phòng kinh doanh => Ông Lee làm việc ở phòng kinh doanh.
 Please submit = Vui lòng nộp | the form = mẫu đơn | by Friday. = chậm nhất là thứ Sáu => Vui lòng nộp mẫu đơn chậm nhất là thứ Sáu.
@@ -34,8 +34,8 @@ A well-known local chef = Một đầu bếp nổi tiếng trong vùng | designe
 The monthly sales figures = Số liệu bán hàng hằng tháng | look = trông | very good. = rất tốt => Số liệu bán hàng hằng tháng trông rất tốt.
 She = Cô ấy | is writing = đang viết | a detailed project plan. = một kế hoạch dự án chi tiết => Cô ấy đang viết một kế hoạch dự án chi tiết.
 The city's oldest bookstore = Hiệu sách lâu đời nhất thành phố | will reopen = sẽ mở lại | in June. = vào tháng Sáu => Hiệu sách lâu đời nhất thành phố sẽ mở lại vào tháng Sáu.
-#Cụm có of, for, with | of nghĩa là của, for là cho, with là có hoặc với. Chúng nối thêm ý cho danh từ đứng trước.
-The cost = Chi phí | of the repairs = của việc sửa chữa | was = là | higher than expected. = cao hơn dự kiến => Chi phí sửa chữa cao hơn dự kiến.
+#Cụm có of, for, with | of thường dịch là của, for thường là cho, with thường là có hoặc với. Chúng nối thêm ý cho danh từ đứng trước.
+The cost = Chi phí | of the repairs = của việc sửa chữa | was = (động từ nối ở quá khứ, không cần dịch riêng) | higher than expected. = cao hơn dự kiến => Chi phí sửa chữa cao hơn dự kiến.
 This is = Đây là | the schedule = lịch trình | for tomorrow's training. = cho buổi đào tạo ngày mai => Đây là lịch trình cho buổi đào tạo ngày mai.
 We = Chúng tôi | rented = đã thuê | an apartment = một căn hộ | with a balcony. = có ban công => Chúng tôi đã thuê một căn hộ có ban công.
 The owner = Người chủ | of the restaurant = của nhà hàng | greets = chào | every guest. = từng vị khách => Chủ nhà hàng chào từng vị khách.
@@ -45,7 +45,7 @@ Please keep = Vui lòng giữ | a copy = một bản sao | of the receipt. = c�
 Candidates = Ứng viên | with sales experience = có kinh nghiệm bán hàng | will be contacted = sẽ được liên hệ | first. = trước => Ứng viên có kinh nghiệm bán hàng sẽ được liên hệ trước.
 The reason = Lý do | for the delay = của sự chậm trễ | is = là | bad weather. = thời tiết xấu => Lý do chậm trễ là thời tiết xấu.
 Half = Một nửa | of the employees = số nhân viên | work = làm việc | from home. = tại nhà => Một nửa số nhân viên làm việc tại nhà.
-#Phải, nên, có thể | will, can, must, should luôn dính với động từ ngay sau nó. Đừng tách đôi, dịch chung một cụm.
+#Phải, nên, có thể | will, can, must, should đứng trước động từ chính và có thể có từ khác xen giữa. Đừng tách đôi, dịch chung một cụm.
 All visitors = Mọi khách đến | must sign = phải ký tên | at the front desk. = tại quầy lễ tân => Mọi khách đến phải ký tên tại quầy lễ tân.
 You = Bạn | should check = nên kiểm tra | your order = đơn hàng của bạn | carefully. = thật kỹ => Bạn nên kiểm tra thật kỹ đơn hàng của mình.
 Members = Hội viên | can borrow = có thể mượn | up to five books. = tối đa năm quyển sách => Hội viên có thể mượn tối đa năm quyển sách.
@@ -56,7 +56,7 @@ The shipment = Lô hàng | might arrive = có thể sẽ tới | a day late. = t
 Drivers = Tài xế | have to wear = phải đeo | seat belts = dây an toàn | at all times. = mọi lúc => Tài xế phải luôn đeo dây an toàn.
 Could you send = Bạn gửi giúp | me = cho tôi | the latest version? = bản mới nhất được không => Bạn gửi giúp tôi bản mới nhất được không?
 The museum = Bảo tàng | cannot accept = không thể nhận | large groups = đoàn đông người | without a reservation. = nếu không đặt trước => Bảo tàng không thể nhận đoàn đông người nếu không đặt trước.
-#Câu bị động | be + V3 dịch là được hoặc bị. Cụm by sau đó cho biết ai làm.
+#Câu bị động | Trong câu bị động, be + V3 thường dịch với được hoặc bị. Cụm by có thể chỉ người hoặc vật thực hiện hành động.
 The report = Bản báo cáo | was written = được viết | by an outside expert. = bởi một chuyên gia bên ngoài => Bản báo cáo do một chuyên gia bên ngoài viết.
 All rooms = Tất cả các phòng | are cleaned = được dọn | twice a day. = hai lần mỗi ngày => Tất cả các phòng được dọn hai lần mỗi ngày.
 The event = Sự kiện | has been postponed = đã bị hoãn | until next month. = tới tháng sau => Sự kiện đã bị hoãn tới tháng sau.
@@ -81,8 +81,8 @@ The director = Giám đốc | wants to discuss = muốn bàn về | the results 
 #There is, It is | There is, There are dịch là có. It is + tính từ + to dịch thẳng tính từ trước: thật là khó để…
 There is = Có | a problem = một vấn đề | with the elevator. = với thang máy => Thang máy đang có vấn đề.
 There are = Có | several good restaurants = vài nhà hàng ngon | near the station. = gần nhà ga => Có vài nhà hàng ngon gần nhà ga.
-It is = Điều này là | important = quan trọng | to arrive = phải đến | on time. = đúng giờ => Đến đúng giờ là điều quan trọng.
-There will be = Sẽ có | a short break = một giờ nghỉ ngắn | after the first talk. = sau bài nói đầu tiên => Sẽ có một giờ nghỉ ngắn sau bài nói đầu tiên.
+It is = (không cần dịch riêng) | important = quan trọng | to arrive = việc đến | on time. = đúng giờ => Đến đúng giờ là điều quan trọng.
+There will be = Sẽ có | a short break = một quãng nghỉ ngắn | after the first talk. = sau bài nói đầu tiên => Sẽ có một quãng nghỉ ngắn sau bài nói đầu tiên.
 It takes = Mất | about two hours = khoảng hai tiếng | to get there = để tới đó | by bus. = bằng xe buýt => Đi xe buýt tới đó mất khoảng hai tiếng.
 There were = Đã có | not enough chairs = không đủ ghế | for all the guests. = cho tất cả khách => Đã không có đủ ghế cho tất cả khách.
 It is = Thật là | difficult = khó | to find = để tìm được | parking downtown. = chỗ đỗ xe ở trung tâm => Thật khó tìm được chỗ đỗ xe ở trung tâm.
@@ -133,7 +133,7 @@ Mr. Diaz, = Ông Diaz, | who founded the company, = người sáng lập công t
 The article = Bài báo | that you wrote = mà bạn viết | was read = đã được đọc | by thousands of people. = bởi hàng nghìn người => Bài báo bạn viết đã được hàng nghìn người đọc.
 She = Cô ấy | is = là | the only person = người duy nhất | who knows the code. = biết mật mã => Cô ấy là người duy nhất biết mật mã.
 The conference room, = Phòng họp lớn, | which seats sixty, = có sáu mươi chỗ ngồi, | is = nằm | on the third floor. = ở tầng ba => Phòng họp lớn có sáu mươi chỗ, nằm ở tầng ba.
-#V-ing và V3 đứng sau danh từ | Đây là câu who, which đã rút gọn. V-ing là đang hoặc có, V3 là được. Cả cụm vẫn tả danh từ đứng trước.
+#V-ing và V3 đứng sau danh từ | Đây thường là mệnh đề quan hệ rút gọn. V-ing thường mang nghĩa chủ động, V3 thường mang nghĩa bị động. Cả cụm vẫn tả danh từ đứng trước.
 The man = Người đàn ông | standing by the door = đang đứng cạnh cửa | is = là | my supervisor. = cấp trên của tôi => Người đàn ông đứng cạnh cửa là cấp trên của tôi.
 The products = Các sản phẩm | made in this factory = được làm ở nhà máy này | are sold = được bán | worldwide. = khắp thế giới => Sản phẩm làm ở nhà máy này được bán khắp thế giới.
 Anyone = Bất kỳ ai | interested in the position = quan tâm tới vị trí này | should contact = nên liên hệ | Ms. Kim. = cô Kim => Ai quan tâm tới vị trí này nên liên hệ cô Kim.
@@ -149,7 +149,7 @@ The manager said = Người quản lý nói | that = rằng | the project = dự
 I think = Tôi nghĩ | we = chúng ta | should hire = nên thuê | another designer. = thêm một nhà thiết kế => Tôi nghĩ chúng ta nên thuê thêm một nhà thiết kế.
 The company announced = Công ty thông báo | that = rằng | it = họ | would build a new store. = sẽ xây một cửa hàng mới => Công ty thông báo sẽ xây một cửa hàng mới.
 Please make sure = Vui lòng bảo đảm | that = rằng | all doors = mọi cánh cửa | are locked. = đã được khóa => Vui lòng bảo đảm mọi cánh cửa đã khóa.
-We are pleased = Chúng tôi vui mừng | to inform you = báo cho bạn | that = rằng | your application was accepted. = đơn của bạn đã được nhận => Chúng tôi vui mừng báo rằng đơn của bạn đã được nhận.
+We are pleased = Chúng tôi vui mừng | to inform you = báo cho bạn | that = rằng | your application was accepted. = đơn của bạn đã được chấp nhận => Chúng tôi vui mừng báo rằng đơn của bạn đã được chấp nhận.
 Do you know = Bạn có biết | where = ở đâu | the nearest bank = ngân hàng gần nhất | is? = nằm => Bạn có biết ngân hàng gần nhất ở đâu không?
 The label shows = Nhãn cho thấy | how = cách | the shirt = chiếc áo | should be washed. = nên được giặt => Nhãn cho thấy nên giặt chiếc áo thế nào.
 Mr. Ito believes = Ông Ito tin | that = rằng | training = việc đào tạo | improves = cải thiện | customer service. = dịch vụ khách hàng => Ông Ito tin rằng đào tạo giúp dịch vụ khách hàng tốt hơn.
@@ -161,7 +161,7 @@ Taking the train = Đi tàu | is = thì | much faster = nhanh hơn nhiều | tha
 This is = Đây là | the most popular dish = món được ưa thích nhất | on the menu. = trong thực đơn => Đây là món được ưa thích nhất trong thực đơn.
 Our prices = Giá của chúng tôi | are as low as = thấp bằng | those of larger stores. = giá của các cửa hàng lớn hơn => Giá của chúng tôi thấp bằng giá các cửa hàng lớn hơn.
 We sold = Chúng tôi đã bán | more tickets = nhiều vé hơn | than we expected. = so với chúng tôi mong đợi => Chúng tôi đã bán được nhiều vé hơn mong đợi.
-The new system = Hệ thống mới | uses = dùng | less energy = ít điện hơn | than before. = so với trước đây => Hệ thống mới dùng ít điện hơn trước.
+The new system = Hệ thống mới | uses = dùng | less energy = ít năng lượng hơn | than before. = so với trước đây => Hệ thống mới dùng ít năng lượng hơn trước.
 Ms. Reed = Cô Reed | is = là | one of the most experienced lawyers = một trong những luật sư giàu kinh nghiệm nhất | in the firm. = trong hãng luật => Cô Reed là một trong những luật sư giàu kinh nghiệm nhất hãng.
 The sooner you apply, = Bạn nộp đơn càng sớm, | the better = càng tốt | your chances will be. = cơ hội của bạn sẽ => Nộp đơn càng sớm, cơ hội của bạn càng cao.
 The second floor = Tầng hai | is = thì | not as noisy = không ồn bằng | as the first. = tầng một => Tầng hai không ồn bằng tầng một.

@@ -1,7 +1,7 @@
 # 25.0 Chuyến đi một mình
 Linh took a weekend *excursion* to Hội An.|Linh đi chơi Hội An một chuyến ngắn cuối tuần.
 The *brochure* in her hand showed an old bridge, a famous *landmark*.|Tờ giới thiệu trên tay cô in hình một cây cầu cổ, công trình nổi tiếng ở đây.
-The whole town is a world *heritage* site.|Cả khu phố là di sản thế giới.
+The whole town is a world *heritage* site.|Cả thị trấn là di sản thế giới.
 She bought a small lantern as a *souvenir*.|Cô mua một chiếc lồng đèn nhỏ làm quà lưu niệm.
 When she turned around, two cats were sitting on her bag.|Lúc quay lại, cô thấy hai con mèo đang ngồi trên túi của mình.
 # 25.1 Hai tên trộm có đuôi
@@ -104,7 +104,7 @@ After her *training*, Linh took the evening *shift*.|Học việc xong, Linh nh�
 At nine o'clock, she heard a noise in Mr. Bình's room.|Chín giờ, cô nghe có tiếng động trong phòng ông Bình.
 It was Mai, asleep on the red notebook, and the notebook was open.|Là Mai, đang ngủ trên cuốn sổ đỏ, mà cuốn sổ thì đang mở.
 # 3.0 Con mèo và máy photocopy
-Mai woke up and jumped onto the *copier* with the notebook.|Mai giật mình, kéo theo cuốn sổ nhảy lên máy photocopy.
+Mai woke up and jumped onto the *copier* with the notebook.|Mai tỉnh giấc, kéo theo cuốn sổ nhảy lên máy photocopy.
 Twenty pages flew over the office *supplies*.|Hai mươi trang giấy bay tung trên đống văn phòng phẩm.
 One was an official *document* from the bank.|Trong đó có một tài liệu chính thức của ngân hàng.
 It gave a *deadline*: December 31.|Trên đó ghi hạn chót: ngày 31 tháng 12.
@@ -299,7 +299,7 @@ Linh had sold her motorbike, and now she walked to work.|Linh đã bán xe máy,
 At the bank *branch*, the manager read their *statement* slowly.|Ở chi nhánh ngân hàng, bà giám đốc đọc chậm rãi bản sao kê.
 "Your *debt* is large, but people trust you, and that is good *credit*."|"Món nợ của các bạn lớn, nhưng người ta tin các bạn, đó là uy tín tốt."
 The bank had a small *fund* for projects that keep history alive.|Ngân hàng có một quỹ nhỏ dành cho các dự án gìn giữ lịch sử.
-"Show me your numbers by Monday," she said.|"Thứ Hai cho tôi xem số liệu nhé," bà nói.
+"Show me your numbers by Monday," she said.|"Cho tôi xem số liệu chậm nhất là thứ Hai nhé," bà nói.
 # 14.0 Lợi nhuận giống con mèo
 Linh wrote the *budget* on the back of a calendar.|Linh viết ngân sách lên mặt sau tờ lịch.
 Every *expense* was there: paint, rice, oil.|Chi phí nào cũng có: sơn, gạo, dầu.
@@ -320,7 +320,7 @@ Then the man from the bank coughed. "About your *tax*," he said.|Rồi anh nhân
 Linh wrote the new *figure* on the wall, in green for the first time.|Linh viết con số mới lên tường, lần đầu tiên bằng màu xanh.
 # 15.0 Ông Bình cầm bút
 The director of Skyline Tours came with a *contract*.|Giám đốc Skyline Tours mang tới một bản hợp đồng.
-"Sell us the train, and we will pay your debt," he said.|"Bán chuyến tàu cho chúng tôi, chúng tôi trả nợ thay," ông ta nói.
+"Sell us the train, and we will pay your debt," he said.|"Bán đoàn tàu cho chúng tôi, chúng tôi trả nợ thay," ông ta nói.
 Linh tried to *negotiate*, but every *term* was good only for Skyline.|Linh cố đàm phán, nhưng điều khoản nào cũng chỉ có lợi cho Skyline.
 The *agreement* needed just one *signature*.|Bản thỏa thuận chỉ cần một chữ ký.
 Mr. Bình picked up the pen.|Ông Bình cầm cây bút lên.
@@ -333,9 +333,9 @@ He used it to scratch Phộng's ear.|Ông dùng nó để gãi tai cho Phộng.
 # 15.2 Người lái thứ hai
 The *policy* was clear: an old train needed two drivers.|Chính sách ghi rõ: tàu cũ phải có hai người lái.
 Only the railway office could *authorize* the second one.|Chỉ văn phòng đường sắt mới được cho phép người thứ hai.
-"This is *confidential*, but they *terminate* most old trains," said the director.|"Chuyện này là bảo mật, nhưng họ cho ngừng hầu hết tàu cũ," vị giám đốc nói.
+"This is *confidential*, but they *terminate* service on most old trains," said the director.|"Chuyện này là bảo mật, nhưng họ cho ngừng hầu hết tàu cũ," vị giám đốc nói.
 Each *party* left the room without shaking hands.|Hai bên rời phòng mà không bắt tay nhau.
-Ms. Hoa took off her apron. "I learned to drive that train in 1994," she said.|Cô Hoa cởi tạp dề. "Tôi học lái chuyến tàu đó từ năm 1994," cô nói.
+Ms. Hoa took off her apron. "I learned to drive that train in 1994," she said.|Cô Hoa cởi tạp dề. "Tôi học lái đoàn tàu đó vào năm 1994," cô nói.
 # 16.0 Cá nhỏ và cá mập
 A letter came from the *headquarters* of Skyline Tours.|Một lá thư gửi tới từ trụ sở chính của Skyline Tours.
 They wanted to *expand* and *acquire* every small company on the coast.|Họ muốn mở rộng và mua lại mọi công ty nhỏ dọc bờ biển.
@@ -423,7 +423,7 @@ Now they needed a scientist to prove it.|Giờ họ cần một nhà khoa học 
 # 20.2 Hai con vật trên tàu
 A university *laboratory* agreed to do an *experiment*.|Phòng thí nghiệm của một trường đại học nhận làm thí nghiệm.
 They put *solar* panels on the roof of the train.|Họ gắn tấm pin mặt trời lên nóc tàu.
-Energy *consumption* fell by half, and there was no *pollution*.|Lượng điện tiêu thụ giảm một nửa, và không gây ô nhiễm.
+Energy *consumption* fell by half, and there was no *pollution*.|Lượng năng lượng tiêu thụ giảm một nửa, và không gây ô nhiễm.
 The office changed one line on the permit: "Two animals on board."|Văn phòng sửa một dòng trên giấy phép: "Hai con vật trên tàu."
 That night, Mr. Bình began to cough.|Đêm đó, ông Bình bắt đầu ho.
 # 21.0 Bệnh nhân khó bảo

@@ -7,7 +7,7 @@ decisively|The new manager acted ___ to solve the problem.|Quản lý mới hàn
 applicant|Every ___ must bring two forms of identification.|Mỗi người nộp đơn phải mang hai loại giấy tờ tùy thân.|Người mới mang giấy tờ được, nên chọn danh từ chỉ người.
 application|Your ___ will be reviewed within five days.|Đơn của bạn sẽ được xem xét trong năm ngày.|Thứ được xem xét là lá đơn, không phải người.
 # v:employ:thuê, tuyển|n:employment:việc làm|n:employer:người thuê, công ty|n:employee:nhân viên
-employees|All ___ are invited to the holiday party.|Mọi nhân viên được mời dự tiệc cuối năm.|All đi với danh từ số nhiều, và người được mời là nhân viên.
+employees|All ___ are invited to the holiday party.|Mọi nhân viên được mời dự tiệc cuối năm.|Are invited cho thấy cần danh từ số nhiều, và người được mời là nhân viên.
 employment|She is looking for full-time ___ in Da Nang.|Cô đang tìm việc toàn thời gian ở Đà Nẵng.|Tính từ full-time cần danh từ theo sau; tìm việc là look for employment.
 # v:produce:sản xuất|n:production:việc sản xuất|n:product:sản phẩm|adj:productive:năng suất|adv:productively:một cách năng suất
 productive|The staff is more ___ in the morning.|Nhân viên làm việc năng suất hơn vào buổi sáng.|Sau is more cần tính từ tả chủ ngữ.
@@ -65,12 +65,12 @@ extensive|The library has an ___ collection of maps.|Thư viện có bộ sưu t
 extension|He asked for an ___ of the deadline.|Anh xin gia hạn.|Sau an cần danh từ; gia hạn là an extension.
 # v:reserve:đặt trước|n:reservation:việc đặt chỗ|adj:reserved:đã đặt, kín đáo|adv:reservedly:một cách dè dặt
 reservation|I'd like to make a ___ for two.|Tôi muốn đặt bàn cho hai người.|Cụm make a reservation, sau a cần danh từ.
-reserved|These seats are ___ for members.|Mấy ghế này dành cho thành viên.|Sau are cần tính từ; be reserved for là dành cho.
+reserved|These seats are ___ for members.|Mấy ghế này dành cho thành viên.|Dùng reserved trong cụm be reserved for, nghĩa là dành cho.
 # v:promote:thăng chức, quảng bá|n:promotion:sự thăng chức, khuyến mãi|adj:promotional:để quảng bá|adv:promotionally:về mặt quảng bá
 promotional|The store is handing out ___ flyers.|Cửa hàng đang phát tờ rơi quảng cáo.|Đứng trước danh từ flyers nên cần tính từ.
 promotion|She received a ___ after only one year.|Cô được thăng chức chỉ sau một năm.|Sau a cần danh từ.
 # n:efficiency:hiệu suất|adj:efficient:hiệu quả|adv:efficiently:một cách hiệu quả
-efficiently|The new machine uses energy more ___.|Máy mới dùng điện tiết kiệm hơn.|Bổ nghĩa cho động từ uses nên cần trạng từ.
+efficiently|The new machine uses energy more ___.|Máy mới sử dụng năng lượng hiệu quả hơn.|Bổ nghĩa cho động từ uses nên cần trạng từ.
 efficiency|The changes will improve the ___ of the office.|Thay đổi này sẽ nâng hiệu suất văn phòng.|Đứng giữa the và of nên cần danh từ.
 # v:contribute:đóng góp|n:contribution:sự đóng góp|n:contributor:người đóng góp|adj:contributory:góp phần
 contributions|Thank you for your generous ___ to the hospital.|Cảm ơn những đóng góp hào phóng của bạn cho bệnh viện.|Sau tính từ generous cần danh từ; thứ được cảm ơn là khoản đóng góp.
@@ -98,7 +98,7 @@ renewable|The town now gets its power from ___ energy.|Thị trấn giờ dùng 
 renewal|Your membership is due for ___.|Thẻ thành viên của bạn tới hạn gia hạn.|Sau giới từ for cần danh từ.
 # v:inspect:kiểm tra|n:inspection:cuộc kiểm tra|n:inspector:thanh tra viên
 inspector|The ___ checked every fire exit.|Thanh tra viên kiểm tra mọi lối thoát hiểm.|Người mới kiểm tra được, nên chọn danh từ chỉ người.
-inspection|The restaurant passed its safety ___.|Nhà hàng đạt cuộc kiểm tra an toàn.|Cụm safety inspection là cuộc kiểm tra an toàn.
+inspection|The restaurant passed its safety ___.|Nhà hàng vượt qua cuộc kiểm tra an toàn.|Cụm safety inspection là cuộc kiểm tra an toàn.
 # v:confirm:xác nhận|n:confirmation:sự xác nhận|adj:confirmed:đã xác nhận|adj:confirmatory:để xác nhận
 confirmation|A ___ will be sent to your e-mail address.|Thư xác nhận sẽ được gửi tới email của bạn.|Sau A và trước động từ cần danh từ.
 confirm|I am calling to ___ your appointment.|Tôi gọi để xác nhận lịch hẹn của bạn.|Sau to và trước tân ngữ your appointment cần động từ.
@@ -152,7 +152,7 @@ popularity|The ___ of electric bikes keeps growing.|Xe đạp điện ngày càn
 popular|This is the most ___ dish on the menu.|Đây là món được ưa chuộng nhất trong thực đơn.|Đứng giữa the most và danh từ dish nên cần tính từ.
 # v:please:làm hài lòng|n:pleasure:niềm vui|adj:pleasant:dễ chịu|adj:pleased:vui, hài lòng|adv:pleasantly:một cách dễ chịu
 pleased|We are ___ to announce the opening of our new store.|Chúng tôi vui mừng thông báo khai trương cửa hàng mới.|Người cảm thấy vui thì dùng be pleased to.
-pleasant|The guide made our trip very ___.|Hướng dẫn viên làm chuyến đi rất dễ chịu.|Chuyến đi đem lại cảm giác dễ chịu nên dùng pleasant; pleased chỉ người.
+pleasant|The guide made our trip very ___.|Hướng dẫn viên làm chuyến đi rất dễ chịu.|Chuyến đi đem lại cảm giác dễ chịu nên dùng pleasant; pleased diễn tả cảm giác hài lòng.
 # v:impress:gây ấn tượng|n:impression:ấn tượng|adj:impressive:ấn tượng|adv:impressively:một cách ấn tượng
 impressive|The candidate has an ___ work history.|Ứng viên có quá trình làm việc ấn tượng.|Đứng giữa an và cụm danh từ work history nên cần tính từ.
 impression|A clean lobby makes a good ___ on visitors.|Sảnh sạch tạo ấn tượng tốt với khách.|Cụm make a good impression, sau good cần danh từ.
@@ -170,7 +170,7 @@ analysis|A careful ___ of the data took two weeks.|Việc phân tích kỹ số 
 analytical|The job requires strong ___ skills.|Công việc cần kỹ năng phân tích tốt.|Đứng trước danh từ skills nên cần tính từ.
 # v:manage:quản lý|n:management:ban quản lý, việc quản lý|n:manager:người quản lý|adj:manageable:xoay xở được|adj:managerial:thuộc về quản lý
 manageable|Break the project into smaller, more ___ tasks.|Hãy chia dự án thành những việc nhỏ, dễ xoay xở hơn.|Sau more và trước tasks cần tính từ nghĩa là xoay xở được; managerial là thuộc về quản lý.
-management|The building is under new ___.|Tòa nhà có ban quản lý mới.|Cụm under new management nghĩa là đổi chủ quản lý.
+management|The building is under new ___.|Tòa nhà có ban quản lý mới.|Cụm under new management nghĩa là có ban quản lý mới.
 # v:economize:tiết kiệm|n:economy:nền kinh tế|n:economist:nhà kinh tế học|adj:economic:thuộc kinh tế|adj:economical:tiết kiệm|adv:economically:một cách tiết kiệm
 economical|Small cars are more ___ than large ones.|Xe nhỏ tiết kiệm hơn xe lớn.|Tiết kiệm là economical, còn economic là thuộc về kinh tế.
 economy|Tourism is important to the local ___.|Du lịch quan trọng với kinh tế địa phương.|Sau the local cần danh từ.
@@ -266,7 +266,7 @@ beneficial|A short walk after lunch is ___ to your health.|Đi bộ một chút 
 benefits|Health insurance is one of the ___ that we offer.|Bảo hiểm y tế là một trong những phúc lợi chúng tôi có.|Sau one of the cần danh từ số nhiều; bảo hiểm là một phúc lợi.
 # v:calculate:tính toán|n:calculation:phép tính|n:calculator:máy tính bỏ túi
 calculate|This program can ___ your monthly payment.|Chương trình này tính được khoản trả hằng tháng của bạn.|Sau can cần động từ nguyên mẫu.
-calculations|The accountant checked all of the ___ twice.|Kế toán kiểm tra mọi phép tính hai lần.|Sau all of the cần danh từ số nhiều; thứ được kiểm tra là phép tính.
+calculations|The accountant checked all of the ___ twice.|Kế toán kiểm tra mọi phép tính hai lần.|All of the dùng được với danh từ số nhiều như calculations; thứ được kiểm tra là phép tính.
 # v:caution:cảnh báo|n:caution:sự thận trọng|adj:cautious:thận trọng|adv:cautiously:một cách thận trọng
 cautiously|Drive ___ because the road is wet.|Hãy lái xe cẩn thận vì đường ướt.|Bổ nghĩa cho động từ Drive nên cần trạng từ.
 cautious|Investors are ___ about the new market.|Nhà đầu tư thận trọng với thị trường mới.|Sau are cần tính từ tả chủ ngữ.
@@ -340,13 +340,13 @@ invest|The city plans to ___ two million dollars in new parks.|Thành phố đ�
 observe|Visitors can ___ the bakers through a large window.|Khách có thể nhìn thợ bánh làm việc qua cửa kính lớn.|Sau can cần động từ nguyên mẫu.
 observant|An ___ guard noticed that the door was open.|Một bảo vệ tinh ý nhận ra cửa đang mở.|Đứng giữa An và danh từ guard nên cần tính từ.
 # v:operate:vận hành|n:operation:sự vận hành, ca mổ|n:operator:người vận hành|adj:operational:hoạt động được
-operational|The new factory will be fully ___ by March.|Tháng Ba nhà máy mới sẽ hoạt động đầy đủ.|Sau be fully cần tính từ tả chủ ngữ.
+operational|The new factory will be fully ___ by March.|Chậm nhất vào tháng Ba, nhà máy mới sẽ hoạt động đầy đủ.|Sau be fully cần tính từ tả chủ ngữ.
 operators|All machine ___ must wear ear protection.|Mọi người vận hành máy phải đeo đồ bảo vệ tai.|Người mới đeo đồ bảo vệ, nên chọn danh từ chỉ người.
 # v:organize:tổ chức, sắp xếp|n:organization:tổ chức|n:organizer:người tổ chức|adj:organized:ngăn nắp
 organizers|The festival ___ thanked the volunteers.|Ban tổ chức lễ hội cảm ơn các tình nguyện viên.|Người mới nói lời cảm ơn, nên chọn danh từ chỉ người.
 organized|A good secretary must be ___.|Thư ký giỏi phải ngăn nắp.|Sau must be cần tính từ tả người thư ký.
 # v:perform:biểu diễn, thực hiện|n:performance:buổi diễn, thành tích|n:performer:người biểu diễn
-performance|Tonight's ___ starts at eight o'clock.|Buổi diễn tối nay bắt đầu lúc tám giờ.|Thứ bắt đầu lúc tám giờ là buổi diễn, không phải người.
+performance|Tonight's ___ of the play starts at eight o'clock.|Buổi diễn vở kịch tối nay bắt đầu lúc tám giờ.|Thứ bắt đầu lúc tám giờ là buổi diễn, không phải người.
 performers|The street ___ will sing in front of the station.|Các nghệ sĩ đường phố sẽ hát trước nhà ga.|Người mới hát được, nên chọn danh từ chỉ người.
 # v:predict:dự đoán|n:prediction:lời dự đoán|adj:predictable:đoán trước được|adv:predictably:đúng như dự đoán
 predict|Experts ___ that prices will fall next year.|Chuyên gia dự đoán năm sau giá sẽ giảm.|Sau chủ ngữ Experts cần động từ chính.
