@@ -39,7 +39,7 @@ let lai=false;
 async function chayMot(){if(!co||!vao())return;if(dang){lai=true;return}clearTimeout(hen);hen=0;dang=true;tt='dang';veTT();
   try{const f=()=>{S={...S,...(doc(O)||{})};return vao()?chay():'xong'};tt=await(navigator.locks?navigator.locks.request('chuyentau-db',f):f())}
   catch(x){tt=x.message=='hetphien'?'het':x.ma==403?'cam':x.ma==429||x.message=='RESOURCE_EXHAUSTED'?'day':x.ma?'loi':'mang'}
-  dang=false;veKhung();if(lai){lai=false;hoan(3000)}}
+  dang=false;veKhung();if(tt=='xong')c.xong?.();if(lai){lai=false;hoan(3000)}}
 const hoan=(ms=12000)=>{if(!co||!vao())return;clearTimeout(hen);hen=setTimeout(chayMot,ms)};
 if(co){addEventListener('so-luu',()=>{if(!dang)hoan();else lai=true});addEventListener('online',()=>hoan(500));
   document.addEventListener('visibilitychange',()=>{if(!vao())return;if(!document.hidden)hoan(300);else if(hen)chayMot()})}
@@ -85,4 +85,5 @@ const HD={dbvao:vaoGoogle,dbmay:moMay,dbthoi:thoiMay,dbngay:()=>{chayMot()},
   dbra:n=>{if(!hoi(n,'Bấm lần nữa để đăng xuất'))return;thoat();tt='';veKhung();bao('Đã đăng xuất. Tiến độ vẫn còn trên máy này.')},
   dbtao:async n=>{n.disabled=true;try{if(ghep)boMa(ghep.m);await taoMa()}catch(x){bao('Chưa tạo được mã. Kiểm tra mạng rồi thử lại.')}veKhung();$('.dbghep')?.scrollIntoView({block:'nearest'})},
   dbdung:async n=>{const o=$('#dbma'),m=o.value.toUpperCase().replace(/[^0-9A-Z]/g,'');if(m.length!=10)return bao('Mã có 10 chữ và số.');n.disabled=true;try{await dungMa(m);o.blur();veKhung();if(vao()&&tt=='xong')bao('Đã ghép và đồng bộ')}catch(x){n.disabled=false;bao(x.ma==404||x.ma==403?'Mã sai hoặc đã hết hạn. Lấy mã mới ở máy kia.':'Chưa ghép được. Kiểm tra mạng rồi thử lại.')}}};
-return{co,khung,HD,yen:()=>!!co&&yen(),batDau:()=>{if(!co)return;veNut();if(ve)xuLyVe();else if(vao())hoan(1500)}}}
+// sổ ở máy này có chắc là sổ mới nhất không: chưa đăng nhập thì chỉ có sổ này, đăng nhập rồi thì phải vừa đồng bộ xong
+return{co,khung,HD,moi:()=>!co||!vao()||Date.now()-(S.luc||0)<6e5,yen:()=>!!co&&yen(),batDau:()=>{if(!co)return;veNut();if(ve)xuLyVe();else if(vao())hoan(1500)}}}

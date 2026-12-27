@@ -24,12 +24,19 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.
-- Điện thoại dựng sẵn hai ga mỗi bên thay vì chỉ một ga kế tiếp, máy Mac chip M và card rời dựng sẵn đủ chín ga. Bấm ga ở xa thì cảnh cũ vẫn chuyển động cho tới khi cảnh mới sẵn sàng.
-- Đổi ga chỉ vẽ lại phần thay đổi, không xóa cả màn hình rồi dựng lại như trước, nên hết khựng ngay lúc chạm.
+- **Hộp thư của Quỳnh**: đi xong mỗi chặng là có một lá thư mới. Có 15 lá trên đường: toa đầu tiên, trọn một chủ đề, từng ga trong tám ga, đủ cả tám ga, chuỗi 7 và 30 ngày, lần thi thử đầu, điểm nhích lên, ngọn đèn thứ 1.000. Hộp thư cho biết còn bao nhiêu toa nữa là tới lá kế tiếp.
+- **Thư hỏi thăm**: nghỉ từ 3 ngày, học thưa hẳn so với tuần trước, có nhiều từ quên tới quên lui, hay điểm thi thử chưa nhích thì có thư động viên. Mỗi ngày nhiều nhất một lá.
+- **Hôm nay em hơi nản**: một nút trong hộp thư, bấm lúc nào có thư lúc đó.
+- Thư đi theo tài khoản: mở ở điện thoại rồi thì máy tính cũng biết là đã đọc.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.52.0**
+
+- **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.
+- Điện thoại dựng sẵn hai ga mỗi bên thay vì chỉ một ga kế tiếp, máy Mac chip M và card rời dựng sẵn đủ chín ga. Bấm ga ở xa thì cảnh cũ vẫn chuyển động cho tới khi cảnh mới sẵn sàng.
+- Đổi ga chỉ vẽ lại phần thay đổi, không xóa cả màn hình rồi dựng lại như trước, nên hết khựng ngay lúc chạm.
 
 **Từ bản 1.51.0**
 
@@ -42,14 +49,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Điện thoại đủ mục như máy tính**: thêm **Hôm nay** và **Sổ từ** ở thanh dưới, hàng ga có tên và số hoa đăng, vuốt ngang để xem các ga, vé tàu có mốc chuỗi ngày kế tiếp.
 - **Kéo nhẹ ngón tay để nhìn quanh cảnh**, như rê chuột trên máy tính. Vuốt mạnh vẫn sang ga khác.
 - **Sửa lỗi**: hai từ “specialist” và “expert” cùng ghi một nghĩa nên ghép đúng vẫn có thể bị tính sai; nút của bài cũ bấm không ăn khi mạng chậm; ô chép chính tả và thanh chuỗi ngày dễ chạm hơn. Đom đóm ở Sơn Trà sáng hơn.
-
-**Từ bản 1.49.0**
-
-- **Truyện dài kỳ “Ghế số 41”**: 84 tập, mỗi toa từ chính học xong mở một tập viết bằng đúng 5 từ vừa học. Điền từ vào truyện, đọc lại, nghe đọc cả tập, chạm vào câu để xem bản dịch. Phộng với Mai cũng có trong truyện.
-- **Nhớ lâu hơn**: đầu mỗi toa hỏi lại ba từ cũ còn nhớ yếu. Trả lời sai thì thấy ngay từ đó trong câu ví dụ, từ quên nhiều lần có thêm cách dùng. Ôn xong được mời đọc lại tập truyện có từ vừa quên.
-- **Đầu rồng ở Cầu Rồng nặn lại theo ảnh thật**: mõm cuộn, bờm lửa, mắt trái tim, râu nhiều lớp, cổ ngắn và dựng.
-- **Hết chập chờn**: mặt nước, nền gạch và đường kẻ ở xa không còn nhấp nháy ở cả chín ga.
-- **Cảnh mềm hơn**: biển mây bồng bềnh dưới Cầu Vàng, sao băng ở Hội An và Sơn Trà, đom đóm trên đèo, bánh xe đạp lăn và chân đạp thật ở Huế, tán cây không còn lõi đen.
 
 </details>
 

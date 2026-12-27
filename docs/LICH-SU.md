@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.53.0
+
+- **Hộp thư của Quỳnh**: đi xong mỗi chặng là có một lá thư mới. Có 15 lá trên đường: toa đầu tiên, trọn một chủ đề, từng ga trong tám ga, đủ cả tám ga, chuỗi 7 và 30 ngày, lần thi thử đầu, điểm nhích lên, ngọn đèn thứ 1.000. Hộp thư cho biết còn bao nhiêu toa nữa là tới lá kế tiếp.
+- **Thư hỏi thăm**: nghỉ từ 3 ngày, học thưa hẳn so với tuần trước, có nhiều từ quên tới quên lui, hay điểm thi thử chưa nhích thì có thư động viên. Mỗi ngày nhiều nhất một lá.
+- **Hôm nay em hơi nản**: một nút trong hộp thư, bấm lúc nào có thư lúc đó.
+- Thư đi theo tài khoản: mở ở điện thoại rồi thì máy tính cũng biết là đã đọc.
+
 ## 1.52.0
 
 - **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.

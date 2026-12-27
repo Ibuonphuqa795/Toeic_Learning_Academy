@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.53.0',['Hộp thư: đi xong mỗi chặng là có một lá thư mới của anh. Xong toa đầu, sáng đèn một ga, đủ chuỗi 7 ngày, thi thử lần đầu… đều có thư riêng.','Nghỉ mấy ngày, học thưa dần hay điểm chưa nhích thì có thư hỏi thăm. Bữa nào nản, bấm Hôm nay em hơi nản trong hộp thư là có thư liền.']],
 ['1.52.0',['Đổi ga là cảnh mới hiện liền, tan dần qua một màn sương theo chiều tàu chạy, không còn khựng lại chờ tải.']],
 ['1.51.0',['Thả hoa đăng: cuối ngày, mỗi từ vừa học là một chiếc đèn trên sông Hoài. Nhớ ra nghĩa thì thả đèn trôi đi. Mở ở trang Hôm nay hoặc cuối mỗi toa.','Bán đảo Sơn Trà có trăng treo trên vịnh và trời đầy sao.']],
 ['1.50.0',['Vũng Tàu trên điện thoại chạy mượt hơn: máy chỉ vẽ những gì trong khung hình, nhẹ gần một nửa mà cảnh vẫn y như cũ.','Điện thoại có đủ mục như máy tính: thêm Hôm nay và Sổ từ ở thanh dưới, tên ga kèm số hoa đăng, vuốt ngang để xem các ga.','Kéo nhẹ ngón tay trên cảnh để nhìn quanh, vuốt mạnh để sang ga khác.']],

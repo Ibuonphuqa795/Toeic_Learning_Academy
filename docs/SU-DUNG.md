@@ -66,7 +66,7 @@ Nằm trong **Xem thêm** của trang Hôm nay. Ứng dụng đo 13 kỹ năng (
 - **Hàng ga** phía dưới là tám danh thắng và ga cuối Vũng Tàu (sắp mở, hiện chỉ ngắm cảnh). Bấm vào một ga để ngắm cảnh và nghe âm thanh của nơi đó. Trên iPad và điện thoại, vuốt mạnh sang trái hoặc phải để đổi ga, kéo nhẹ rồi thả để nhìn quanh cảnh. Màn hình điện thoại hẹp nên hàng ga vuốt ngang được.
 - **Hai bé mèo Phộng (xám) và Mai (vàng trắng)** ngồi trên vé: vui khi học, dỗi khi nghỉ một ngày, giận khi nghỉ từ hai ngày, học lại một toa là hết giận. Hai bé chào theo giờ trong ngày, chạm vào từng bé để nghe câu khác. Có thể dùng điểm thưởng đổi cá khô và đồ mặc cho hai bé.
 - **Hoa đăng** là số từ đã học. Mỗi ga có từ 48 đến 52 chủ đề, ít nhất 720 từ: 4 chủ đề từ chính, còn lại là từ mở rộng.
-- **Phong bì hồng** cạnh vé là một lá thư. Lần đầu mở ứng dụng, thư tự hiện ra. Chạm để mở, và mở lại lúc nào cũng được.
+- **Phong bì hồng** cạnh vé là hộp thư. Lần đầu mở ứng dụng, lá đầu tiên tự hiện ra. Sau đó đi xong mỗi chặng (toa đầu, một ga, chuỗi 7 ngày, lần thi thử đầu…) là có thư mới; nghỉ mấy ngày hay điểm chưa nhích thì có thư hỏi thăm. Bữa nào nản, mở hộp thư bấm **Hôm nay em hơi nản**. Lá cũ đọc lại lúc nào cũng được.
 
 ## Từ vựng
 

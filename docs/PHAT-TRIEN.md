@@ -28,7 +28,7 @@ node tools/tep.mjs
 | `js/mo-dau.js` | Chạy trước mọi mô-đun: ảnh chờ của ga lần trước, tự cứu khi tệp cũ lẫn tệp mới. Không viết mã thẳng trong `index.html`, vỏ máy tính sẽ chặn |
 | `js/anh-mo.js` | Vẽ ảnh mở máy đúng cỡ iPhone, iPad khi đang ở Safari, để iOS cất vào biểu tượng lúc thêm vào Màn hình chính |
 | `js/dong-bo.js`, `js/gop-may.js`, `js/cau-hinh.js` | Đăng nhập Google, đồng bộ sổ học giữa các máy và luật gộp; xem [DONG-BO.md](DONG-BO.md) |
-| `js/la-thu.js` | Lời lá thư ở trang `#thu`; muốn sửa thư chỉ cần sửa tệp này. Thư mới thì tăng `so` để ứng dụng lại báo "Có thư cho em", thư cũ chuyển xuống `THU_CU` (để `null` nếu chưa có). Lần đầu mở ứng dụng, thư tự hiện ra |
+| `js/la-thu.js`, `js/hop-thu.js` | Lời các lá thư ở trang `#thu` và luật lá nào tới lúc nào. Muốn sửa lời thì chỉ sửa `la-thu.js`. Thêm thư chặng vào `CHANG` (kèm điều kiện trong `tien()`), thư hỏi thăm vào `NHAC`, thư động viên bấm nút vào `NAN`. Mã `id` đã phát hành thì đừng đổi: sổ nhớ thư theo mã ở `thu:{mã:{n:ngày tới, m:đã mở, s:con số}}` |
 | `js/kho.js` | Lưu tiến độ, lịch ôn từ, lịch hỏi lại câu sai, mã chuyển máy. `luu()` gộp với phần tab khác vừa ghi trước khi lưu, nên đừng ghi thẳng vào `localStorage` |
 | `js/ke-hoach.js` | Chia việc mỗi ngày, chấm chép chính tả. Chỉ tính toán, không đụng tới trang |
 | `js/luyen-yeu.js` | Đo kỹ năng yếu và ghép lượt luyện 10 phút |
