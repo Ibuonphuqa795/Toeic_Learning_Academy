@@ -24,11 +24,17 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
-- **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
+- **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.
+- Điện thoại dựng sẵn hai ga mỗi bên thay vì chỉ một ga kế tiếp, máy Mac chip M và card rời dựng sẵn đủ chín ga. Bấm ga ở xa thì cảnh cũ vẫn chuyển động cho tới khi cảnh mới sẵn sàng.
+- Đổi ga chỉ vẽ lại phần thay đổi, không xóa cả màn hình rồi dựng lại như trước, nên hết khựng ngay lúc chạm.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.51.0**
+
+- **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
+- **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
 
 **Từ bản 1.50.0**
 
@@ -44,14 +50,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Đầu rồng ở Cầu Rồng nặn lại theo ảnh thật**: mõm cuộn, bờm lửa, mắt trái tim, râu nhiều lớp, cổ ngắn và dựng.
 - **Hết chập chờn**: mặt nước, nền gạch và đường kẻ ở xa không còn nhấp nháy ở cả chín ga.
 - **Cảnh mềm hơn**: biển mây bồng bềnh dưới Cầu Vàng, sao băng ở Hội An và Sơn Trà, đom đóm trên đèo, bánh xe đạp lăn và chân đạp thật ở Huế, tán cây không còn lõi đen.
-
-**Từ bản 1.48.0**
-
-- **Cầu Rồng dựng lại sát ngoài đời**: năm ống thép ghép từng đoạn, khung móng ngựa, cáp treo từng cặp, vây lưng, và cái đầu ghép từ nhiều lớp tấm thép với mắt hình trái tim. Lửa phun ra đúng màu lửa.
-- **Quang cảnh quanh cầu**: mép cầu uốn sóng, vỉa hè gạch cam, lan can xanh, cột đèn treo cờ phướn, ô tô, xe buýt, xe tải và xe máy chạy theo làn bên phải, người đứng xem rồng dọc vỉa hè, Cầu Tình Yêu, tượng Cá Chép Hóa Rồng phun nước, thuyền câu neo bên sông.
-- **Phộng và Mai ngồi trên đầu rồng**, máy tính, iPad hay điện thoại đều thấy.
-- **Hết mảng tối trên mặt biển Vũng Tàu**: bóng soi dưới nước trước đây bị lệch, kéo loang màu vỏ tàu ra cả một vùng. Các ga khác có nước cũng được sửa theo. Tàu hàng ngoài khơi được nặn lại.
-- **Mây trôi đều và giữ nguyên độ nét** suốt lúc trôi.
 
 </details>
 

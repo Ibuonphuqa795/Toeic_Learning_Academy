@@ -15,8 +15,8 @@ export class HauKy{
       if(ng>0.){float l=max(e.r,max(e.g,e.b));e*=smoothstep(ng,ng+.5,l)*.85+max(l-1.,0.)/max(l,.001);}gl_FragColor=vec4(e,1.);}`);
     this.len=sm({t:{value:null},t2:{value:null},px:{value:new T.Vector2()},k:{value:1}},`uniform sampler2D t,t2;uniform vec2 px;uniform float k;vec3 s(float x,float y){return texture2D(t,u+vec2(x,y)*px).rgb;}
       void main(){vec3 e=s(0.,0.)*4.+(s(-1.,0.)+s(1.,0.)+s(0.,-1.)+s(0.,1.))*2.+s(-1.,-1.)+s(1.,-1.)+s(-1.,1.)+s(1.,1.);gl_FragColor=vec4(e/16.*k+texture2D(t2,u).rgb,1.);}`);
-    this.gh=sm({tA:{value:null},tB:{value:null},tN:{value:null},tCu:{value:null},uT:U.t,kb:{value:.6},kr:{value:0},nang:{value:new T.Vector2()},mN:{value:new T.Vector3(1,1,1)},ti:{value:1.6},toi:{value:new T.Vector3()},am:{value:new T.Vector3(1,1,1)},bh:{value:1.06},tp:{value:1.05},vi:{value:.32},ch:{value:1},hat:{value:1},cuoi:{value:1},px:{value:new T.Vector2()},net:{value:0},p3:{value:0},tO:{value:null},kO:{value:0},ph:{value:0}},
-      `uniform sampler2D tA,tB,tN,tCu;uniform float uT,kb,kr,ti,bh,tp,vi,ch,hat,cuoi,net,p3,kO,ph;uniform sampler2D tO;uniform vec2 nang,px;uniform vec3 mN,toi,am;${NOISE}
+    this.gh=sm({tA:{value:null},tB:{value:null},tN:{value:null},tCu:{value:null},uT:U.t,kb:{value:.6},kr:{value:0},nang:{value:new T.Vector2()},mN:{value:new T.Vector3(1,1,1)},ti:{value:1.6},toi:{value:new T.Vector3()},am:{value:new T.Vector3(1,1,1)},bh:{value:1.06},tp:{value:1.05},vi:{value:.32},ch:{value:1},hu:{value:1},hat:{value:1},cuoi:{value:1},px:{value:new T.Vector2()},net:{value:0},p3:{value:0},tO:{value:null},kO:{value:0},ph:{value:0}},
+      `uniform sampler2D tA,tB,tN,tCu;uniform float uT,kb,kr,ti,bh,tp,vi,ch,hu,hat,cuoi,net,p3,kO,ph;uniform sampler2D tO;uniform vec2 nang,px;uniform vec3 mN,toi,am;${NOISE}
       void main(){vec3 c=texture2D(tA,u).rgb;
       if(net>.001){vec3 a=texture2D(tA,u+vec2(px.x,0.)).rgb,b=texture2D(tA,u-vec2(px.x,0.)).rgb,d=texture2D(tA,u+vec2(0.,px.y)).rgb,e=texture2D(tA,u-vec2(0.,px.y)).rgb;vec3 thap=min(c,min(min(a,b),min(d,e))),cao=max(c,max(max(a,b),max(d,e)));c=clamp(c+(c*4.-a-b-d-e)*net,thap,cao);}
       ${cao?`if(kO>0.){float o=texture2D(tO,u).r,sg=smoothstep(.75,1.25,max(c.r,max(c.g,c.b)));c*=mix(vec3(1.),mix(vec3(o),vec3(1.),vec3(.02,.05,.13)*(1.-o)),kO*(1.-sg));}`:''}
@@ -26,7 +26,7 @@ export class HauKy{
       float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l),c,bh);c+=toi*(1.-smoothstep(0.,.55,l));c*=mix(vec3(1.),am,smoothstep(.35,1.,l));c=(c-.45)*tp+.45;
       c=max(c,0.);vec3 q=max(c-.74,0.);c=min(c,.74)+.27*(1.-exp(-q/.27));
       vec2 g=(u-.5)*vec2(1.,.86);c*=1.-vi*smoothstep(.18,.86,dot(g,g)*2.);
-      if(ch<1.){float n=fbm(u*vec2(ti,1.)*3.2+vec2(uT*.05,0.));float m=u.x*.35+(1.-u.y)*.12+n*.75;float k=ch*1.5-.18;float a=smoothstep(k+.16,k-.16,m);vec3 o=texture2D(tCu,u).rgb;float mep=a*(1.-a)*4.;c=mix(o,c,a)+mix(vec3(1.),mN,.5)*mep*.10;}
+      if(ch<1.){float n=fbm(u*vec2(ti,1.)*3.2+vec2(uT*.05,0.));float x=hu>0.?1.-u.x:u.x,m=x*.55+u.y*.1+n*.45,s=mix(ch,ch*ch*(3.-2.*ch),.6),k=s*1.68-.29;float a=smoothstep(k+.34,k-.34,m);vec2 v=.5+(u-.5)*(1.-.05*s)+vec2(hu*.024*s,0.);vec3 o=texture2D(tCu,v).rgb;float mep=a*(1.-a)*4.;c=mix(o,c,a)+mix(vec3(1.),mN,.5)*mep*.06;}
       if(cuoi>.5&&p3>.5){// màn hình dải màu rộng: đổi sang P3 cho đúng sắc, rồi nhích màu rực về phía biên rộng hơn (da và xám giữ nguyên)
         vec3 l=pow(max(c,0.),vec3(2.2));l=mat3(.82246,.03319,.01708,.17754,.96681,.07240,0.,0.,.91052)*l;c=mix(pow(l,vec3(1./2.2)),c,.5);}
       if(cuoi>.5)c+=(h21(gl_FragCoord.xy+fract(uT)*91.)-.5)*.022*hat;gl_FragColor=vec4(c,1.);}`)}

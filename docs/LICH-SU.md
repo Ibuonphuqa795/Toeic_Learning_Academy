@@ -2,6 +2,12 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.52.0
+
+- **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.
+- Điện thoại dựng sẵn hai ga mỗi bên thay vì chỉ một ga kế tiếp, máy Mac chip M và card rời dựng sẵn đủ chín ga. Bấm ga ở xa thì cảnh cũ vẫn chuyển động cho tới khi cảnh mới sẵn sàng.
+- Đổi ga chỉ vẽ lại phần thay đổi, không xóa cả màn hình rồi dựng lại như trước, nên hết khựng ngay lúc chạm.
+
 ## 1.51.0
 
 - **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
