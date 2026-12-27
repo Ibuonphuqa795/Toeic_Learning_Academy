@@ -1,5 +1,5 @@
 // Luyện tai: nghe số, giờ, giá tiền, ngày, số điện thoại, và phân biệt các cặp từ nghe gần giống nhau.
-// Câu có số do máy tự ghép mỗi lượt nên không bao giờ hết; giọng đọc là giọng có sẵn của máy, đổi qua lại Mỹ, Anh, nam, nữ.
+// Câu có số lấy từ 420 câu đã thu giọng trong data/so-noi.json, mỗi dòng [loại, khuôn câu, hiện, đọc, các lựa chọn sai, nghĩa]. Không mở được tệp đó thì máy tự ghép câu và nhờ giọng có sẵn đọc.
 import {docLen,coGiong} from './may-doc.js';
 const MOI=10,so=n=>Math.floor(Math.random()*n),mot=a=>a[so(a.length)];
 const DV=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'],CH=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
@@ -40,16 +40,17 @@ export const LOAI={
 function tronDay(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=so(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 export function raDe(l){const[,,,K,f]=LOAI[l],r=f(),v=String(r.v),k=[...new Set(r.k.map(String))].filter(x=>x!=v).slice(0,3),[a,b]=mot(K);return{l,v,o:tronDay([v,...k]),en:a,vi:b.replace('{}',r.n||v),doc:a.replace('{}',r.d),d:r.d}}
 
-export function luyenTai(c){const{$,e,ic,K,bang,bao,tieng,dung,noi}=c;let CAP=null;
-const nap=async()=>{const r=await fetch('data/tai.json');if(!r.ok)throw Error('tai');return r.json()};
+export function luyenTai(c){const{$,e,ic,K,bang,bao,tieng,dung,noi}=c;let CAP=null,SO=null;
+const nap=async(f='tai')=>{const r=await fetch(`data/${f}.json`);if(!r.ok)throw Error(f);return r.json()};
 const soTai=()=>K.kho.d.tai,ghi=(k,d)=>{const o=soTai()[k]||[0,0];soTai()[k]=[o[0]+(d?1:0),o[1]+1];K.viec('tai');K.nhip();K.luu()};
 const tong=f=>Object.entries(soTai()).filter(([k])=>f(k)).reduce((s,[,o])=>[s[0]+o[0],s[1]+o[1]],[0,0]);
 const chuDem=([d,t],khong)=>t?`đúng ${d}/${t} lần`:khong;
 /* ---------- giọng ---------- */
 const GIONG=['W:us','M:us','W:uk','M:uk'];let ma=0;
-function doc(chu,v,nhanh=1){dung();const m=++ma,S=window.speechSynthesis;if(!S)return bao('Máy này không có giọng đọc.');noi(true);let h=0,xong=false,bd=false;const ket=()=>{if(xong)return;xong=true;clearTimeout(h);noi(false)};const u=doc.u=docLen(chu,v,nhanh);
+// am: [tệp, đoạn thứ mấy] của câu đã thu sẵn
+function doc(chu,v,nhanh=1,am){if(am&&c.coThu(am[0])){ma++;return nhanh<1?c.docCham([...am,chu]):c.phat(...am,chu)}dung();const m=++ma,S=window.speechSynthesis;if(!S)return bao('Máy này không có giọng đọc.');noi(true);let h=0,xong=false,bd=false;const ket=()=>{if(xong)return;xong=true;clearTimeout(h);noi(false)};const u=doc.u=docLen(chu,v,nhanh);
   u.onstart=()=>{bd=true};u.onend=ket;u.onerror=ket;h=setTimeout(()=>{if(m==ma&&!bd)bao('Chưa nghe thấy tiếng? Kiểm tra âm lượng, hoặc tải thêm giọng tiếng Anh cho máy.');ket()},7000);S.speak(u)}
-const loa=(chu,v,ten)=>`<button class="loa t" data-a="tainoi" data-c="${e(chu)}" data-v="${v}" aria-label="${e(ten)}">${ic('loa')}</button>`;
+const loa=(chu,v,ten,am)=>`<button class="loa t" data-a="tainoi" data-c="${e(chu)}" data-v="${v}" data-m="${am||''}" aria-label="${e(ten)}">${ic('loa')}</button>`;
 /* ---------- trang chọn ---------- */
 async function ve(){const h=location.hash;try{CAP??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}if(location.hash!=h)return;c.dat(null);
   const ts=tong(k=>LOAI[k]),tc=tong(k=>/^c\d/.test(k)),hay=CAP.map((x,i)=>[i,soTai()['c'+i]]).filter(([,o])=>o&&o[1]>o[0]).sort((a,b)=>b[1][1]-b[1][0]-(a[1][1]-a[1][0])).slice(0,8);
@@ -58,27 +59,29 @@ async function ve(){const h=location.hash;try{CAP??=await nap()}catch(x){return 
   <section class="phan"><h2>Từ nghe giống nhau<small>${chuDem(tc,CAP.length+' nhóm')}</small></h2><p><span lang="en">walk</span> hay <span lang="en">work</span>, <span lang="en">copy</span> hay <span lang="en">coffee</span>. Câu nào đặt từ nào vào cũng hợp nghĩa, nên phải nghe thật kỹ. Đây là bẫy quen của Part 1 và Part 2.</p><button class="nut" style="width:100%" data-a="tailam" data-k="cap">Luyện 10 câu</button>
   ${hay.length?`<h3>Hay nghe nhầm</h3><ul class="dstu">${hay.map(([i,o])=>`<li><div><b lang="en">${CAP[i][2].map(x=>e(x[0])).join(', ')}</b><br><small>nhầm ${o[1]-o[0]} trên ${o[1]} lần. ${e(CAP[i][3])}</small></div></li>`).join('')}</ul>`:''}</section>`,{lui:'nghe'});
   // danh sách giọng của máy thường tới trễ, chờ một lát rồi mới dám nói là thiếu giọng
-  coGiong();setTimeout(()=>{const n=$('#taikg');if(n&&!coGiong())n.hidden=false},2500)}
+  coGiong();setTimeout(()=>{const n=$('#taikg');if(n&&!c.coThu('so-0')&&!coGiong())n.hidden=false},2500)}
 /* ---------- lượt luyện ---------- */
-const deCap=i=>{const[en,vi,T,meo]=CAP[i],j=so(T.length);return{l:'c'+i,v:T[j][0],o:tronDay(T.map(x=>x[0])),en,doc:en.replace('___',T[j][0]),meo,T,vi:vi.replace('___',T[j][1])}};
+const cho=(ten,n,moi)=>[ten+'-'+Math.floor(n/moi),n%moi],amCap=(i,j)=>cho('cap',CAP.slice(0,i).reduce((s,x)=>s+x[2].length,0)+j,16);
+const deSo=l=>{const L=SO.map((x,i)=>i).filter(i=>SO[i][0]==l),i=mot(L),[,k,v,d,sai,vi]=SO[i],en=LOAI[l][3][k][0];return{l,v,o:tronDay([v,...sai]),en,vi,doc:en.replace('{}',d),d,am:cho('so',i,20)}};
+const deCap=i=>{const[en,vi,T,meo]=CAP[i],j=so(T.length);return{i,am:amCap(i,j),l:'c'+i,v:T[j][0],o:tronDay(T.map(x=>x[0])),en,doc:en.replace('___',T[j][0]),meo,T,vi:vi.replace('___',T[j][1])}};
 // nhóm hay nhầm trước, rồi nhóm chưa gặp, sau cùng là nhóm đã nghe đúng
 const chonCap=()=>{const bac=i=>{const o=soTai()['c'+i];return!o?1:o[0]*2<=o[1]?0:o[0]<o[1]?1.5:2+o[1]};return tronDay(CAP.map((_,i)=>i)).sort((a,b)=>bac(a)-bac(b)).slice(0,MOI)};
-async function lam(k){if(k=='cap')try{CAP??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}
-  const L=Object.keys(LOAI),co=new Set(),ds=[];if(k=='cap')ds.push(...tronDay(chonCap()).map(deCap));else{const th=tronDay([...L,...L]);for(let i=0,g=0;ds.length<MOI&&g<200;g++){const q=raDe(k=='so'?th[i%th.length]:k);if(co.has(q.v)||q.o.length<3)continue;co.add(q.v);ds.push(q);i++}}
+async function lam(k){if(k=='cap')try{CAP??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}else try{SO??=await nap('so-noi')}catch(x){}
+  const L=Object.keys(LOAI),co=new Set(),ds=[];if(k=='cap')ds.push(...tronDay(chonCap()).map(deCap));else{const th=tronDay([...L,...L]);for(let i=0,g=0;ds.length<MOI&&g<200;g++){const q=(SO?deSo:raDe)(k=='so'?th[i%th.length]:k);if(co.has(q.v)||q.o.length<3)continue;co.add(q.v);ds.push(q);i++}}
   for(const q of ds)q.g=mot(GIONG);c.dat({loai:'tai',k,ds,n:0,dung:0,kq:null,sai:[]});veCau();nghe()}
 const P=()=>{const v=c.V();return v?.loai=='tai'?v:null};
-const nghe=(cham)=>{const p=P(),q=p?.ds[p.n];if(q)doc(q.doc,q.g,cham?.7:1)};
+const nghe=(cham)=>{const p=P(),q=p?.ds[p.n];if(!q)return;doc(q.doc,q.g,cham?.7:1,q.am);const s=p.ds[p.n+1]?.am;if(s)setTimeout(()=>c.napTruoc(s[0]),1500)};
 const dien=(q,v)=>e(q.en).replace(/\{\}|___/,`<b>${e(v)}</b>`);
 function veCau(){const p=P(),q=p.ds[p.n],xong=p.kq!=null,d=q.o[p.kq]==q.v,cap=!!q.T,pc=Math.round(p.n/p.ds.length*100);
   bang(`${cap?'Nghe từ':LOAI[q.l][0]}<small>Câu ${p.n+1} trên ${p.ds.length}</small>`,`<div class="nghe2"><button class="loa to" data-a="tainghe" data-n="0">${ic('loa')}Nghe lại</button><button class="loa to" data-a="tainghe" data-n="1">${ic('loa')}Nghe chậm</button></div>
   <div class="vd" style="border:0;margin:0 0 12px;padding:0"><p class="cau" lang="en">${xong?dien(q,q.v):e(q.en).replace(/\{\}|___/,'<span class="trong">&nbsp;</span>')}${xong?`<small lang="vi">${e(q.vi)}</small>`:''}</p></div>
   <div class="lc${cap?'':' hai'}">${q.o.map((x,n)=>`<button data-a="taichon" data-i="${n}"${xong?' disabled':''} class="${xong?x==q.v?'d':p.kq==n?'s':'':''}"><span class="k">${n+1}</span><span lang="en">${e(x)}</span></button>`).join('')}</div>
-  ${xong?cap?`<h3 class="nho">Nghe lần lượt để so</h3><ul class="dstu">${q.T.map(([t,vi])=>`<li><div><b lang="en">${e(t)}</b><br><small>${e(vi)}</small></div>${loa(q.en.replace('___',t),q.g,'Nghe câu có từ '+t)}</li>`).join('')}</ul>`:`<p class="mo" style="margin-top:14px">Máy đọc là: <b lang="en">${e(q.d)}</b></p>`:''}`,
+  ${xong?cap?`<h3 class="nho">Nghe lần lượt để so</h3><ul class="dstu">${q.T.map(([t,vi],j)=>`<li><div><b lang="en">${e(t)}</b><br><small>${e(vi)}</small></div>${loa(q.en.replace('___',t),q.g,'Nghe câu có từ '+t,amCap(q.i,j))}</li>`).join('')}</ul>`:`<p class="mo" style="margin-top:14px">Máy đọc là: <b lang="en">${e(q.d)}</b></p>`:''}`,
   {lam:1,lui:'luyen-tai',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan:xong?`<div class="chan ${d?'d':'s'}"><b class="kq">${ic(d?'dungr':'sair')}${d?'Đúng':'Chưa đúng'}</b><div class="gt">${cap?e(q.meo):LOAI[q.l][2]}</div><button class="nut" data-a="taitiep">${p.n+1<p.ds.length?'Tiếp tục':'Xem kết quả'}</button></div>`:''});
   $(xong?'.chan .nut':'.than')?.focus({preventScroll:true})}
 function chon(i){const p=P(),q=p?.ds[p.n];if(!q||p.kq!=null)return;p.kq=i;const d=q.o[i]==q.v;ghi(q.l,d);if(d)p.dung++;else p.sai.push([q,q.o[i]]);dung();d?tieng.dung():tieng.sai();veCau()}
 function tiep(){const p=P();if(!p||p.kq==null)return;if(++p.n>=p.ds.length)return het();p.kq=null;veCau();nghe()}
-function het(){const p=P();dung();c.vui();const n=p.ds.length;bang('Luyện tai',`<h2>Nghe đúng ${p.dung} trên ${n} câu</h2>${p.sai.length?`<p>Bấm loa nghe lại từng câu đã nhầm.</p><ul class="dstu">${p.sai.map(([q,s])=>`<li><div><span lang="en">${dien(q,q.v)}</span><br><small>em chọn <span lang="en">${e(s)}</span></small></div>${loa(q.doc,q.g,'Nghe lại câu này')}</li>`).join('')}</ul>`:'<p>Không nhầm câu nào.</p>'}`,{lui:'luyen-tai',chan:`<div class="chan hai"><button class="nut" data-a="tailam" data-k="${p.k}">Thêm 10 câu</button><a class="nut p" href="#luyen-tai">Chọn phần khác</a></div>`});c.dat(null)}
+function het(){const p=P();dung();c.vui();const n=p.ds.length;bang('Luyện tai',`<h2>Nghe đúng ${p.dung} trên ${n} câu</h2>${p.sai.length?`<p>Bấm loa nghe lại từng câu đã nhầm.</p><ul class="dstu">${p.sai.map(([q,s])=>`<li><div><span lang="en">${dien(q,q.v)}</span><br><small>em chọn <span lang="en">${e(s)}</span></small></div>${loa(q.doc,q.g,'Nghe lại câu này',q.am)}</li>`).join('')}</ul>`:'<p>Không nhầm câu nào.</p>'}`,{lui:'luyen-tai',chan:`<div class="chan hai"><button class="nut" data-a="tailam" data-k="${p.k}">Thêm 10 câu</button><a class="nut p" href="#luyen-tai">Chọn phần khác</a></div>`});c.dat(null)}
 // trang Nghe: đã luyện được bao nhiêu
 const nhan=()=>{const[d,t]=tong(k=>k[0]!='y');return t?`số, giờ, giá và từ nghe giống nhau, đúng ${Math.round(d/t*100)}%`:'fifteen hay fifty, walk hay work: số, giờ, giá và từ nghe giống nhau'};
-return{ve,nhan,roi:()=>{ma++},HD:{tailam:n=>lam(n.dataset.k),taichon:n=>chon(+n.dataset.i),taitiep:tiep,tainghe:n=>nghe(+n.dataset.n),tainoi:n=>doc(n.dataset.c,n.dataset.v)}}}
+return{ve,nhan,roi:()=>{ma++},HD:{tailam:n=>lam(n.dataset.k),taichon:n=>chon(+n.dataset.i),taitiep:tiep,tainghe:n=>nghe(+n.dataset.n),tainoi:n=>{const m=n.dataset.m.split(',');doc(n.dataset.c,n.dataset.v,1,m[1]&&[m[0],+m[1]])}}}}

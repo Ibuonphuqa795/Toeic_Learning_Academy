@@ -29,7 +29,7 @@
 1. Mở **Hôm nay** (hoặc bấm **Xem việc** trên vé).
 2. Bấm **Bắt đầu** ở ô màu tím trên cùng, đó luôn là việc nên làm tiếp. Xong thì quay lại, ô tím tự đổi sang việc kế.
 3. Ở câu sai, đọc kỹ phần *Vì sao loại* rồi mới sang câu sau.
-4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có mười lăm đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
+4. Mỗi tuần làm một đề trong **Thi thử** để đo sức. Có hai mươi đề 200 câu, nên để dành đề 3 cho tuần trước ngày thi. Kết quả chỉ ra phần nên luyện trước.
 
 ## Hôm nay
 
@@ -72,7 +72,7 @@ Nằm trong **Xem thêm** của trang Hôm nay. Ứng dụng đo 13 kỹ năng (
 
 <img src="anh/hoc-tu.webp" alt="Thẻ từ sau khi đoán sai, có hai giọng đọc và lời nhắc đọc to" width="760">
 
-Có 6.300 từ và cụm từ trong 420 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng, biển, nuôi mèo, mua hàng trên mạng và nhiều chủ đề khác. Từ mở rộng đọc bằng giọng của máy.
+Có 6.300 từ và cụm từ trong 420 chủ đề. **Từ chính** (28 chủ đề đầu) nên học trước, và kế hoạch ở trang Hôm nay chỉ tính phần này. Học xong từ chính mới tới **từ mở rộng**: thời tiết, bếp núc, Part 1 tả ảnh, pháp luật, y tế, nhà máy, tuyển dụng, từ nối, giới từ, từ cơ bản và từ nền tảng gặp nhiều nhất trong đề, lớp học, giặt giũ, tiệc mừng, biển, nuôi mèo, mua hàng trên mạng và nhiều chủ đề khác. Từ nào cũng có giọng Mỹ, giọng Anh, giọng chậm và câu ví dụ.
 
 Mỗi chủ đề có 3 toa, mỗi toa 5 từ. Một toa đi theo thứ tự:
 
@@ -105,7 +105,7 @@ Từ toa mới thứ ba trở đi, đầu toa có thêm phần **Khởi động*
 
 <img src="anh/giai-doc.webp" alt="Câu Part 5 đã chấm với lý do đúng, lý do loại và quy tắc nhanh" width="760">
 
-Số câu lẻ, chưa tính mười lăm đề 200 câu:
+Số câu lẻ, chưa tính hai mươi đề 200 câu:
 
 | Phần | Số câu | Ghi chú |
 |---|---|---|
@@ -117,12 +117,11 @@ Số câu lẻ, chưa tính mười lăm đề 200 câu:
 | Part 6, hoàn thành đoạn | 32 | 8 đoạn |
 | Part 7, đọc hiểu | 99 | 26 bài, có bài đôi, bài ba, trò chuyện nhóm và câu chèn câu |
 
-- Bài nghe của đề 4 đến đề 15 do **giọng đọc có sẵn trên máy** đọc, nên hay hay dở tùy máy. Trên Mac, iPhone, iPad có thể tải thêm giọng tiếng Anh chất lượng cao trong Cài đặt, phần Trợ năng, mục Nội dung đọc. Giữ màn hình sáng khi nghe.
-- Câu của mười lăm đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
+- Bài nghe của cả hai mươi đề có giọng Mỹ, Anh, nam và nữ như phòng thi. Từ đề 4, bài nghe tải dần trong lúc thi nên cần có mạng; muốn thi khi mất mạng thì vào Cài đặt, bấm **Tải hết giọng đọc** trước.
+- Câu của hai mươi đề 200 câu chỉ mở trong danh sách sau khi đã nộp đề đó, để không lộ đề.
 - **Part 2 theo loại câu hỏi**: Who, When, Where, What, Why và How, Yes/No, câu chọn A hay B, câu nhờ hoặc rủ, câu kể. Bấm một loại để luyện 10 câu, kèm quy tắc và bẫy hay gặp của loại đó. Trang Nghe cho biết loại nào đang sai nhiều nhất. Bấm **Trộn 10 câu** thì không báo trước là loại nào, giống phòng thi. Phần lớn câu ở đây do giọng của máy đọc.
 - **Bẫy hay dính**: nằm trong mục Part 2 ở trang Nghe. Mỗi đáp án sai của Part 2 thuộc một kiểu bẫy: từ nghe na ná, lặp lại từ, trả lời cho câu hỏi khác, cùng chủ đề nhưng lạc ý, Yes hay No đặt sai chỗ. Kiểu thứ sáu là bỏ lỡ câu trả lời vòng. Ứng dụng nhớ mình đã chọn nhầm vì kiểu nào, xếp từ hay dính nhất, chỉ cách tránh, và cho luyện 10 câu có đúng kiểu đó. Chọn sai câu nào thì dưới câu đó cũng ghi rõ kiểu bẫy.
 - **Part 3, 4 và 7 theo loại câu hỏi**: mở **Loại câu hỏi** trong mục Bài luyện thêm ở trang Nghe hoặc trang Đọc. Phần Nghe chia tám loại như ý chính, ai nói ở đâu, hàm ý câu nói, nhìn bảng, việc sắp làm. Part 7 chia bảy loại như suy luận, đúng hay không đúng theo bài, từ gần nghĩa, chèn câu. Mỗi loại có cách làm riêng và cho biết đã đúng bao nhiêu câu. Bấm một loại để làm vài bài có loại đó, câu thuộc loại đang luyện được ghi rõ. Trang kết quả đề 200 câu cũng cho biết loại nào sai nhiều nhất.
-- Bài lẻ Part 3 từ số 7 và Part 4 từ số 7 do giọng của máy đọc.
 - Đầu mỗi phần có một quy tắc làm nhanh. Đọc quy tắc trước khi làm.
 - Sau khi chấm, mỗi câu có **lý do đúng** và **lý do loại** từng đáp án còn lại.
 - **Chạm từ để tra**: chấm xong, chạm vào từ để xem nghĩa, nghe đọc, và bấm **Đưa vào lịch ôn** để gặp lại từ ngày mai. Từ đã đổi dạng như *bought*, *took off*, *looked after* cũng tra ra được từ gốc. Từ đáng học có gạch chấm bên dưới; từ rất cơ bản như *house, week* không gạch cho đỡ rối mắt nhưng vẫn chạm tra được.
@@ -206,7 +205,7 @@ Chọn xong mới hiện câu tiếng Anh, chạm vào từ gạch chân để t
 
 ## Luyện tai
 
-Mở trang **Nghe**, bấm **Bài luyện thêm** ở cuối trang. Mỗi lượt 10 câu, do giọng đọc của máy đọc, đổi qua lại giọng Mỹ, Anh, nam và nữ.
+Mở trang **Nghe**, bấm **Bài luyện thêm** ở cuối trang. Mỗi lượt 10 câu, đổi qua lại giọng Mỹ, Anh, nam và nữ.
 
 - **Số và giờ**: nghe một câu có số rồi chọn đúng con số. Có tám loại: 13 hay 30, giờ giấc (*a quarter to nine*), giá tiền (*eighteen fifty*), ngày tháng, số điện thoại, số lớn, năm, phần trăm và phân số. Câu do ứng dụng tự ghép nên làm hoài không hết.
 - **Từ nghe giống nhau**: 92 nhóm như *walk, work* hay *copy, coffee*. Đặt từ nào vào câu cũng hợp nghĩa nên phải nghe thật kỹ. Chọn xong thì nghe lần lượt từng từ để so, kèm mẹo phân biệt. Nhóm nào hay nhầm được hỏi lại trước.
@@ -223,7 +222,7 @@ Mọi câu làm sai ở phần Nghe, Đọc và Thi thử tự vào sổ, rồi 
 
 | Đề | Số câu | Thời gian | Dùng khi |
 |---|---|---|---|
-| **Đề 1 đến đề 15** | 200 | gần 2 giờ | Thi như thật |
+| **Đề 1 đến đề 20** | 200 | gần 2 giờ | Thi như thật |
 | **Đề ngắn** | khoảng 51 | khoảng 27 phút | Muốn biết phần nào yếu |
 | **Đề nửa** | gần 100 | khoảng 50 phút | Đo sức mỗi tuần, cùng tỉ lệ các phần với đề thật |
 | **Part 5 tốc độ** | 20 | 8 phút | Tập nhịp 24 giây mỗi câu |

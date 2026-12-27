@@ -1,0 +1,48 @@
+# Sửa chỗ bộ phiên âm espeak đọc nhầm, dùng chung cho tools/thu.py.
+# tu_ipa: đổi phiên âm từ điển trong data/tu.json sang ký hiệu Kokoro. cau: sửa các từ viết giống nhau mà đọc khác nhau (read, close, use, lives...).
+import re
+NA='aeiouæɑɒɔəɛɜɪʊʌɐᵻɚɝ'
+def tu_ipa(p,us):
+    ra=[]
+    for w in re.sub(r'[()‿]','',p).replace('.','').split():
+        w=w.replace('r','ɹ').replace('g','ɡ')
+        w=re.sub(r'ɜːɹ(?=[^'+NA+']|$)','ɜː',w) if us else w
+        w=re.sub(r'əɹ(?=[^'+NA+']|$)','ɚ',w) if us else w
+        w=re.sub(r'e(?![ɪə])','ɛ',w)
+        if not us:w=re.sub(r'æ','a',w)
+        w=re.sub(r'(?<=[tdsʃʒkpbɡfvz])([nl])(?=$|[^'+NA+r'ˈˌjɹlwh])',r'ə\1',w)
+        # espeak đặt dấu nhấn ngay trước nguyên âm chứ không trước cả âm tiết
+        w=re.sub(r'([ˈˌ])([^'+NA+r'ˈˌ]+)(?=['+NA+'])',r'\2\1',w);ra.append(w)
+    return ' '.join(ra)
+G=r"[^A-Za-z']"
+# (từ, điều kiện trên [phần trước, phần sau] của câu, mẫu phiên âm cần tìm, thay phần nào)
+L=[
+ ('lives',lambda t,s:re.search(r"(only|cat|dog|hedgehog|lizard|designer|family|Olsen|he|she|who|it|that)\s$",t,re.I) or re.match(r'\s(in|on|next|near|behind|beside|there|alone|above|at|only)\b',s),r"l[ˈˌ]?(aɪ|ɪ)vz",lambda m:m.replace('aɪ','ɪ')),
+ ('read',lambda t,s:(re.search(r"(^|[\s“\"])(she|he|author|Bình|Linh|manager|first|statement|judge|mayor|grandmother|mother|father|finally)\s$|picked up .* and\s$",t,re.I) and not re.search(r"(must|to|will|can|could|does|did|not)\s\w+\s$",t,re.I)) or re.search(r"(have|has|had|haven't|hasn't|been|was|were|is|are)\s(\w+\s)?$",t) and not re.search(r'\bto\s$',t) or re.search(r"\bI\s$",t) and re.search(r'^\s(your (article|letter|book|report|story)|that book|it yesterday|it on|it in the)',s),r"ɹ[ˈˌ]?(iː|ɛ)d",lambda m:m.replace('iː','ɛ')),
+ ('close',lambda t,s:re.search(r"(^|[.!?”\"]\s|please\s|to\s|will\s|we\s|you\s|they\s|I'll\s|not\s|don't\s|(does|will) the \w+\s|or\s|do you\s|and\s|can\s|must\s|should\s|when (do|does) \w+ \w+\s)$",t,re.I) and not re.match(r'\s(to|by|enough|friend|game|look|together)\b',s),r"kl[ˈˌ]?(oʊ|əʊ)[sz]",lambda m:m[:-1]+'z'),
+ ('use',lambda t,s:not re.search(r"(each|every|everyday|paper|water|daily|public|personal|the|of|for|in|heavy|own|energy|first|any|no|its|their|office|single|household|electricity|much)\s$",t,re.I) and not re.match(r"\s(to|of)\b",s) or re.search(r"\b(may|can|to|will|not|don't|please|you|we)\s$",t,re.I) and not re.match(r'\sto\b',s),r"j[ˈˌ]?uː[sz]",lambda m:m[:-1]+'z'),
+ ('uses',lambda t,s:not re.search(r"(many|several|other|different|the|its)\s$",t,re.I),r"j[ˈˌ]?uː[sz]ᵻz",lambda m:m[:-3]+'zᵻz'),
+ ('used',lambda t,s:bool(re.match(r'\sto\b',s)) and not re.search(r"\b(is|are|was|were|be|being)\s$",t) or re.search(r"(get|got|getting|gets|became)\s$",t),r"j[ˈˌ]?uː(z|s)(d|t)",lambda m:m[:-2]+'st'),
+ ('refund',lambda t,s:not re.search(r"\b(to|will|can|only|we|not|cannot|you|must)\s$",t,re.I),r"ɹ[ˈˌ]?(iː|ᵻ|ɪ)f[ˈˌ]?ʌnd",lambda m:'ɹˈiːfʌnd'),
+ ('refunds',lambda t,s:True,r"ɹ[ˈˌ]?(iː|ᵻ|ɪ)f[ˈˌ]?ʌndz",lambda m:'ɹˈiːfʌndz'),
+ ('present',lambda t,s:bool(re.search(r"\b(rather|to|will|must|please|can)\s$",t,re.I)),r"pɹ[ˈˌ]?(ɛ|ɪ)z[ˈˌ]?(ə|ɛ)nt",lambda m:'pɹɪzˈɛnt'),
+ ('produce',lambda t,s:bool(re.search(r"\b(fresh|local|the|and|of|organic|more|our)\s$",t,re.I)) and not re.match(r'\s(the|a|more|enough)\b',s),r"pɹ[ˈˌ]?(ə|oʊ|ɒ|əʊ)d[ˈˌ]?j?uːs",lambda m:'pɹˈɒdjuːs' if 'j' in m else 'pɹˈoʊduːs'),
+ ('object',lambda t,s:bool(re.match(r'\sto\b',s)),r"[ˈˌ]?(ɑː|ɒ|ə)bdʒ[ˈˌ]?(ɛ|ɪ)kt",lambda m:'əbdʒˈɛkt'),
+ ('attribute',lambda t,s:bool(re.match(r'\s(the|this|his|her|their|our)\b',s)),r"[ˈˌ]?(æ|a|ə|ɐ)tɹ[ˈˌ]?ɪbj[ˈˌ]?uːt",lambda m:'ətɹˈɪbjuːt'),
+ ('insert',lambda t,s:True,r"[ˈˌ]?ɪns[ˈˌ]?ɜːt",lambda m:'ɪnsˈɜːt'),
+ ('alternate',lambda t,s:bool(re.match(r'\s(route|plan|day|days|date|way)',s)),r"[ˈˌ]?(ɔː|ɒ)lt[ˈˌ]?(ɜː|ɚ|ə)nət",lambda m:'ˈɔːltənət'),
+ ('excuse',lambda t,s:True,r"[ɛɪ]ksk[ˈˌ]?j[ˈˌ]?uː[sz]",None),
+]
+def cau(c,ph):
+    for tu,dk,mau,doi in L:
+        v=[m for m in re.finditer(r"(?<![A-Za-z'’])"+tu+r"(?![A-Za-z'’])",c,re.I)]
+        if not v:continue
+        q=list(re.finditer(r'(?<![\w'+NA+r'ːˈˌ])[ˈˌ]?'+mau+r'(?![\w'+NA+'ː])',ph))
+        if len(q)!=len(v):continue
+        for m,p in list(zip(v,q))[::-1]:
+            t,s=c[:m.start()],c[m.end():]
+            if tu=='excuse':x=p.group(0)[:-1]+('z' if re.match(r'\s(me|us|him|the|my)\b',s) else 's')
+            elif dk(t,s):x=doi(p.group(0))
+            else:continue
+            ph=ph[:p.start()]+x+ph[p.end():]
+    return ph

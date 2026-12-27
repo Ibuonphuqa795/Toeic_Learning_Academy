@@ -46,7 +46,8 @@ node tools/tep.mjs
 | `js/nghe-tu.js` | Nghe từ rảnh tay: đọc từ, nghĩa, câu ví dụ nối tiếp |
 | `js/phong-thi.js` | Phòng thi 200 câu soạn sẵn; danh sách đề là `SODE` trong `js/app.js` |
 | `js/de-drive.js` | Đề PDF và audio do người dùng nạp, lưu trong IndexedDB, đọc đáp án bằng OCR |
-| `js/may-doc.js` | Bài nghe chưa có tệp thu thì nhờ giọng của máy đọc; `MayNghe` dùng y như thẻ `Audio`. Có tệp `audio/<mã>.mp3` và mốc trong `data/moc.json` thì tự chuyển sang phát tệp |
+| `js/may-doc.js` | Bài nghe chưa có tệp thu thì nhờ giọng của máy đọc; `MayNghe` dùng y như thẻ `Audio`. Có tệp `audio/<mã>.mp3` hay `tieng/<mã>.m4a` kèm mốc thì tự chuyển sang phát tệp |
+| `js/tieng.js` | Giọng thu sẵn trong `tieng/<mã>.m4a`, mốc nén ở `data/moc-xa.json`. Không nằm trong bộ cài: web giữ trong ngăn `tieng-1` của `sw.js`, bản máy tính tải về thư mục `tieng` cạnh sổ học. Tệp không tải được thì `thay` trong `js/app.js` giao bài đó cho `may-doc.js` |
 | `js/am.js`, `js/am-canh.js` | Giọng đọc, tiếng báo; nhạc và âm thanh nền |
 | `js/canh.js` | Mục lục cảnh |
 | `js/canh-*.js` | Chín cảnh 3D, mỗi cảnh một tệp; `nan-khoi.js`, `thuyen-rong.js` là phần dùng chung |
@@ -78,13 +79,24 @@ Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau
 python3 tools/tu-moi.py
 ```
 
-Đề 200 câu ở `tools/de/de-<n>-nghe.txt` và `de-<n>-doc.txt`. Lệnh sau kiểm tra số câu, định dạng rồi ghi `data/de-<n>.json`; thêm `viec <tệp.json>` để xuất việc tạo giọng đọc còn thiếu cho `tools/doc.py`:
+Đề 200 câu ở `tools/de/de-<n>-nghe.txt` và `de-<n>-doc.txt`. Lệnh sau kiểm tra số câu, định dạng rồi ghi `data/de-<n>.json`; thêm `viec <tệp.json>` để xuất việc tạo giọng đọc cho `tools/thu.py`:
 
 ```bash
 node tools/de.mjs
 ```
 
 Từ Part 3 trở đi, đáp án đúng luôn viết đầu tiên. Lệnh báo lỗi nếu quá 30% câu có đáp án đúng dài nhất, vì như vậy đoán được mà không cần đọc. Đề mới thì thêm số vào `SODE` trong `js/app.js`.
+
+Thu giọng đọc bằng [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), chỉ cần máy Mac có `afconvert`. Cần thư viện `kokoro-onnx`, tệp `model.onnx` và `voices.bin` để chung một thư mục ngoài repo:
+
+```bash
+node tools/viec-them.mjs viec.json            # từ vựng, truyện, trò luyện nghe
+node tools/de.mjs viec viec-de.json           # các đề 200 câu và bài lẻ
+python3 tools/thu.py <thư mục model> viec.json ra
+node tools/gop-tieng.mjs ra                   # chép vào tieng/ và ghi data/moc-xa.json
+```
+
+Đang thu mà dừng thì chạy lại là làm tiếp. Thu lại một tệp đã phát hành thì đổi tên ngăn `TIENG` trong `sw.js` để máy người học tải bản mới. Từ đọc sai thì sửa ở `tools/phat-am.py`.
 
 Cẩm nang sửa thẳng ở `data/cam-nang.json`.
 

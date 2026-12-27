@@ -4,7 +4,7 @@ const {app,BrowserWindow,Menu,protocol,shell,session,screen,net}=require('electr
 const fs=require('fs'),path=require('path');
 const GOC=path.join(__dirname,'web'),TEN='Chuyến tàu của Quỳnh';
 const co=n=>{const a=process.argv.find(x=>x.startsWith('--'+n+'='));return a&&a.slice(n.length+3)},CHUP=co('chup');// --chup=tệp.png: tự chụp rồi thoát, dùng khi kiểm thử
-const KIEU={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',webmanifest:'application/manifest+json',mp3:'audio/mpeg',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff2:'font/woff2',txt:'text/plain; charset=utf-8',gz:'application/octet-stream'};
+const KIEU={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',mjs:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',json:'application/json',webmanifest:'application/manifest+json',mp3:'audio/mpeg',m4a:'audio/mp4',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff2:'font/woff2',txt:'text/plain; charset=utf-8',gz:'application/octet-stream'};
 const CSP="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; object-src 'none'; base-uri 'none'";
 // --kiem=thư mục --nguon=http://127.0.0.1:...: thử tự cập nhật với trang giả, xem thu-cap-nhat.mjs
 const KIEM=co('kiem'),NGUON=KIEM&&/^http:\/\/127\.0\.0\.1:\d+\/$/.test(co('nguon')||'')?co('nguon'):'https://ibuonphuqa795.github.io/Toeic_Learning_Academy/';
@@ -94,17 +94,21 @@ const thucDon=()=>{const mac=process.platform==='darwin';Menu.setApplicationMenu
   {label:'Cửa sổ',submenu:[{role:'minimize',label:'Thu xuống'},{role:'close',label:'Đóng'}]}]))};
 
 app.whenReady().then(()=>{hongBC=BC.len();
+  // giọng thu sẵn không nằm trong bộ cài: lần đầu nghe thì lấy từ trang web rồi giữ trên máy, lần sau không cần mạng
+  const TIENG=path.join(app.getPath('userData'),'tieng'),dangLay=new Map(),layTieng=async ten=>{const f=path.join(TIENG,ten);try{return await fs.promises.readFile(f)}catch(e){}
+    if(!dangLay.has(ten))dangLay.set(ten,(async()=>{try{const r=await net.fetch(NGUON+'tieng/'+ten,{credentials:'omit',signal:AbortSignal.timeout(60000)});if(r.status!==200)throw Error(r.status);const b=Buffer.from(await r.arrayBuffer());
+      try{await fs.promises.mkdir(TIENG,{recursive:true});await fs.promises.writeFile(f+'.tam',b);await fs.promises.rename(f+'.tam',f)}catch(e){}return b}finally{dangLay.delete(ten)}})());return dangLay.get(ten)};
   // trả tệp trong gói cho trang; hiểu cả yêu cầu từng đoạn để tua được bài nghe
-  const lay=(url,doan)=>{const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
+  const lay=async(url,doan)=>{const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/')p='/index.html';const f=path.normalize(path.join(GOC,p));
     if(u.host!=='app'||!f.startsWith(GOC+path.sep))return{ma:403,b:Buffer.from('')};
-    let b;try{b=fs.readFileSync(CN.duong(p.slice(1)))}catch(e){return{ma:404,b:Buffer.from('')}}
+    const t=/^\/tieng\/([a-z0-9-]+\.m4a)$/.exec(p);let b;try{b=t?await layTieng(t[1]):fs.readFileSync(CN.duong(p.slice(1)))}catch(e){return{ma:404,b:Buffer.from('')}}
     const h={'content-type':KIEU[path.extname(f).slice(1)]||'application/octet-stream','content-security-policy':CSP,'cache-control':'no-cache','accept-ranges':'bytes','x-bo-cai':BANVO},m=/bytes=(\d*)-(\d*)/.exec(doan||''),n=b.length;let ma=200;
     if(m&&(m[1]||m[2])){const a=m[1]?+m[1]:Math.max(0,n-+m[2]),z=Math.min(n-1,m[1]&&m[2]?+m[2]:n-1);if(a>z)return{ma:416,b:Buffer.from(''),h:{'content-range':'bytes */'+n}};b=b.subarray(a,z+1);ma=206;h['content-range']=`bytes ${a}-${z}/${n}`}
     h['content-length']=String(b.length);return{ma,b,h}};
   const vet=(u,k)=>{if(CHUP)VET.push([Math.round(performance.now()),k.ma,k.b.length,u.slice(10)].join(' '));return k},doanCua=h=>{for(const k in h||{})if(k.toLowerCase()==='range')return h[k]};
   // Electron đời cũ (bản cho Mac Intel) có lỗi treo với protocol.handle nên dùng cách nạp trước đây
-  if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',(q,x)=>{const k=vet(q.url,lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
-  else protocol.handle('tau',q=>{const k=vet(q.url,lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
+  if(+process.versions.electron.split('.')[0]<30)protocol.registerBufferProtocol('tau',async(q,x)=>{const k=vet(q.url,await lay(q.url,doanCua(q.headers)));x({statusCode:k.ma,headers:k.h,mimeType:(k.h?.['content-type']||'text/plain').split(';')[0],charset:'utf-8',data:k.b})});
+  else protocol.handle('tau',async q=>{const k=vet(q.url,await lay(q.url,q.headers.get('range')));return new Response(k.b,{status:k.ma,headers:k.h})});
   session.defaultSession.setPermissionRequestHandler((w,q,x)=>x(q==='clipboard-sanitized-write'||q==='fullscreen'));
   thucDon();mo();if(!CHUP&&!KIEM){setTimeout(xemMoi,5000);setInterval(xemMoi,18e5);app.on('browser-window-focus',()=>{if(Date.now()-luc>6e5)xemMoi()})}
   app.on('activate',()=>{if(!cua)mo()})});

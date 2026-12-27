@@ -2,6 +2,13 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.54.0
+
+- **Giọng đọc mới, tự nhiên hơn hẳn**: 396 chủ đề từ mở rộng, truyện Ghế số 41, Luyện tai, Ghép câu, Dịch theo cụm, Từ đi chung, Họ từ, Cụm đồng nghĩa và bài nghe của mọi đề đều có giọng Mỹ, Anh, nam, nữ tạo sẵn bằng bộ giọng [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). Trước đây các phần này nhờ giọng có sẵn của máy nên nghe đều đều.
+- **Đủ 20 đề thi thử**: thêm đề 16 tới 20, mỗi đề 200 câu, có dịch và giải thích từng câu.
+- **Bộ cài không nặng thêm**: giọng đọc nằm trên mạng, nghe tới đâu máy tải tới đó rồi giữ lại. Muốn nghe cả khi mất mạng thì vào **Cài đặt**, bấm **Tải hết giọng đọc**. Chưa tải mà mất mạng thì giọng của máy đọc thay, không bị ngắt giữa chừng.
+- **Sửa lỗi trên điện thoại**: bấm một đáp án rồi sang câu khác, ô cùng chỗ không còn sáng như đã chọn.
+
 ## 1.53.0
 
 - **Hộp thư của Quỳnh**: đi xong mỗi chặng là có một lá thư mới. Có 15 lá trên đường: toa đầu tiên, trọn một chủ đề, từng ga trong tám ga, đủ cả tám ga, chuỗi 7 và 30 ngày, lần thi thử đầu, điểm nhích lên, ngọn đèn thứ 1.000. Hộp thư cho biết còn bao nhiêu toa nữa là tới lá kế tiếp.

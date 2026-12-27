@@ -22,8 +22,8 @@ Mỗi từ học xong thắp một chiếc hoa đăng trên đường tàu từ 
 
 Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở cho mọi người cùng dùng. Mở trang web là học được ngay, không cần tài khoản và không có quảng cáo. Mọi câu hỏi đều có lời giải tiếng Việt: vì sao đáp án đúng, vì sao các đáp án kia sai.
 
-- **6.300 từ vựng** trong 420 chủ đề, có giọng Mỹ và giọng Anh
-- **15 đề 200 câu**, bài nghe tự phát như phòng thi
+- **6.300 từ vựng** trong 420 chủ đề, từ nào cũng có giọng Mỹ, giọng Anh, giọng chậm và câu ví dụ
+- **20 đề 200 câu**, bài nghe tự phát như phòng thi
 - **688 câu luyện** từ Part 1 đến Part 7, thêm 17 mục ngữ pháp
 - **6 trò chơi** dùng chính những từ bạn đã học
 
@@ -70,7 +70,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 <td width="50%" valign="top"><img src="docs/anh/hoc-tu.webp" alt="Thẻ từ shipment với hai giọng đọc, phiên âm, câu ví dụ và cách dùng"><br><b>Từ vựng nhớ lâu</b><br>Đoán nghĩa, nghe, đọc to, rồi gõ lại. Từ sắp quên tự quay lại đúng lúc.</td>
 </tr>
 <tr>
-<td valign="top"><img src="docs/anh/de-200.webp" alt="Câu Part 1 trong đề 200 câu với ảnh và bốn lựa chọn"><br><b>Thi thử như thật</b><br>15 đề đủ bảy phần, bài nghe tự chạy, phần Đọc 75 phút. Nộp bài là có điểm ước tính.</td>
+<td valign="top"><img src="docs/anh/de-200.webp" alt="Câu Part 1 trong đề 200 câu với ảnh và bốn lựa chọn"><br><b>Thi thử như thật</b><br>20 đề đủ bảy phần, bài nghe tự chạy, phần Đọc 75 phút. Nộp bài là có điểm ước tính.</td>
 <td valign="top"><img src="docs/anh/giai-doc.webp" alt="Câu Part 5 đã chấm, có lý do đúng và lý do loại từng đáp án"><br><b>Sai ở đâu, hiểu ở đó</b><br>Lời giải cho từng đáp án. App nhớ loại câu bạn hay sai và cho luyện lại đúng loại đó.</td>
 </tr>
 <tr>
@@ -174,6 +174,7 @@ Rồi mở <http://localhost:8000>.
 | `index.html`, `js`, `css` | Giao diện, cảnh 3D và cách học |
 | `data` | Từ vựng, đề thi, lời giải |
 | `audio`, `am`, `img`, `font`, `icon` | Bài nghe, nhạc, hình, phông chữ |
+| `tieng` | Giọng đọc để riêng trên mạng, nghe tới đâu tải tới đó |
 | `may-tinh` | Ứng dụng cho Mac và Windows |
 | `tools`, `vendor` | Công cụ dựng dữ liệu và thư viện dùng kèm |
 | `docs` | Tài liệu |

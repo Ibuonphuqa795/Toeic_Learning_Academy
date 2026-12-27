@@ -19,7 +19,7 @@ iPad và iPhone không mở được tệp dmg hay exe. Bản web thêm vào Mà
 2. Bấm nút **Chia sẻ** (hình vuông có mũi tên lên). Nếu chưa thấy mục ở bước 3, bấm **Xem thêm**.
 3. Chọn **Thêm vào Màn hình chính** (Add to Home Screen). Nếu có công tắc **Open as Web App** thì bật lên.
 4. Bấm **Thêm**, rồi mở ứng dụng từ biểu tượng mới.
-5. Trong ứng dụng, bấm **nút bánh răng** ở đầu trang, chọn **Tải hết về máy (78 MB)** để học được cả khi mất mạng.
+5. Trong ứng dụng, bấm **nút bánh răng** ở đầu trang, chọn **Tải hết về máy** để học được cả khi mất mạng.
 
 > [!IMPORTANT]
 > Hãy luôn học từ biểu tượng trên Màn hình chính. Tiến độ trong biểu tượng và trong Safari được lưu tách nhau.
@@ -71,10 +71,12 @@ Cần Windows 10 hoặc 11 bản 64-bit.
 
 | Bản | Cần làm |
 |---|---|
-| **Mac, Windows** | Không cần làm gì, bài học đã nằm sẵn trong ứng dụng |
-| **Web, iPad, iPhone** | Bấm nút bánh răng, chọn **Tải hết về máy (78 MB)** một lần khi có mạng |
+| **Mac, Windows** | Bài học đã nằm sẵn trong ứng dụng, chỉ cần tải thêm giọng đọc nếu muốn |
+| **Web, iPad, iPhone** | Bấm nút bánh răng, chọn **Tải hết về máy** một lần khi có mạng |
 
-Cả 15 đề 200 câu và audio đã nằm trong đó. Đề tự nạp từ Drive cũng lưu trên máy nên không cần mạng.
+Bài học và 20 đề 200 câu đã nằm trong đó. **Giọng đọc** của từ mở rộng, truyện, trò luyện nghe và đề 4 tới 20 thì để trên mạng cho bộ cài nhẹ: nghe tới đâu máy tải tới đó rồi giữ lại. Muốn nghe đủ cả khi mất mạng, vào Cài đặt, bấm **Tải hết giọng đọc**, nên dùng Wi‑Fi vì khá nặng. Chưa tải mà mất mạng thì giọng có sẵn của máy đọc thay.
+
+Đề tự nạp từ Drive cũng lưu trên máy nên không cần mạng.
 
 ## Cập nhật
 
@@ -101,7 +103,7 @@ Muốn giữ tiến độ trước khi gỡ, hãy [chép mã tiến độ](SU-DU
 | **Cảnh 3D chạy chậm, máy nóng** | Bấm nút bánh răng, ở mục **Hình ảnh** chọn **Nhẹ máy** |
 | **Chỉ thấy ảnh tĩnh, không chuyển động** | Card đồ họa không chạy nổi cảnh 3D nên ứng dụng chuyển sang ảnh. Mọi bài học vẫn dùng bình thường |
 | **iPhone, iPad không có tiếng** | Tắt chế độ im lặng, tăng âm lượng, rồi mở lại ứng dụng |
-| **Một số từ đọc giọng lạ hoặc không đọc** | 4 chủ đề chính ở ga Hội An, các từ mở rộng và câu trong Cụm đồng nghĩa dùng giọng của máy. Vào cài đặt giọng nói của máy và tải thêm giọng tiếng Anh |
+| **Đang nghe thì thành giọng máy đều đều** | Máy chưa tải được giọng đọc, thường là do mất mạng. Có mạng lại thì tự về giọng thường. Muốn khỏi bị vậy, vào Cài đặt, bấm **Tải hết giọng đọc** một lần |
 | **Mất tiến độ** | Kiểm tra xem có đang mở đúng nơi đã học không: ứng dụng, Safari và Chrome lưu riêng. Xóa dữ liệu trình duyệt cũng xóa tiến độ |
 | **Mac không có nút Vẫn mở** | Bấm đúp mở ứng dụng lại một lần, rồi quay lại Quyền riêng tư & Bảo mật |
 | **Mac Intel báo ứng dụng không hỗ trợ** | Bạn đã tải nhầm bản ChipM. Tải lại bản **Mac-Intel** |

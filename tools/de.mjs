@@ -1,6 +1,6 @@
 // Dịch các đề 200 câu từ tools/de/*.txt sang data/de-<số>.json và danh sách việc cho giọng đọc.
 // node tools/de.mjs                 dựng dữ liệu và soát lỗi
-// node tools/de.mjs viec <tệp.json> ghi thêm việc cho tools/doc.py (kèm lời dẫn, tên người đọc)
+// node tools/de.mjs viec <tệp.json> ghi thêm việc cho tools/thu.py (kèm lời dẫn, tên người đọc)
 // Mã câu: phần + số đề × 1000 + thứ tự, ví dụ p3-2005 là bài thứ 5 của Part 3 trong đề 2.
 import fs from'node:fs';
 const G=new URL('..',import.meta.url).pathname,loi=[],DEM=[0,6,25,39,30,30,16,54];

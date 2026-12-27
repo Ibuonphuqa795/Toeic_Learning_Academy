@@ -24,13 +24,20 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
+- **Giọng đọc mới, tự nhiên hơn hẳn**: 396 chủ đề từ mở rộng, truyện Ghế số 41, Luyện tai, Ghép câu, Dịch theo cụm, Từ đi chung, Họ từ, Cụm đồng nghĩa và bài nghe của mọi đề đều có giọng Mỹ, Anh, nam, nữ tạo sẵn bằng bộ giọng [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). Trước đây các phần này nhờ giọng có sẵn của máy nên nghe đều đều.
+- **Đủ 20 đề thi thử**: thêm đề 16 tới 20, mỗi đề 200 câu, có dịch và giải thích từng câu.
+- **Bộ cài không nặng thêm**: giọng đọc nằm trên mạng, nghe tới đâu máy tải tới đó rồi giữ lại. Muốn nghe cả khi mất mạng thì vào **Cài đặt**, bấm **Tải hết giọng đọc**. Chưa tải mà mất mạng thì giọng của máy đọc thay, không bị ngắt giữa chừng.
+- **Sửa lỗi trên điện thoại**: bấm một đáp án rồi sang câu khác, ô cùng chỗ không còn sáng như đã chọn.
+
+<details>
+<summary><b>Ba bản gần đây</b></summary>
+
+**Từ bản 1.53.0**
+
 - **Hộp thư của Quỳnh**: đi xong mỗi chặng là có một lá thư mới. Có 15 lá trên đường: toa đầu tiên, trọn một chủ đề, từng ga trong tám ga, đủ cả tám ga, chuỗi 7 và 30 ngày, lần thi thử đầu, điểm nhích lên, ngọn đèn thứ 1.000. Hộp thư cho biết còn bao nhiêu toa nữa là tới lá kế tiếp.
 - **Thư hỏi thăm**: nghỉ từ 3 ngày, học thưa hẳn so với tuần trước, có nhiều từ quên tới quên lui, hay điểm thi thử chưa nhích thì có thư động viên. Mỗi ngày nhiều nhất một lá.
 - **Hôm nay em hơi nản**: một nút trong hộp thư, bấm lúc nào có thư lúc đó.
 - Thư đi theo tài khoản: mở ở điện thoại rồi thì máy tính cũng biết là đã đọc.
-
-<details>
-<summary><b>Ba bản gần đây</b></summary>
 
 **Từ bản 1.52.0**
 
@@ -43,13 +50,6 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 - **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
 - **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
 
-**Từ bản 1.50.0**
-
-- **Vũng Tàu mượt hơn trên điện thoại**: máy chỉ vẽ những cây, dù, người nằm trong khung hình, vật ở xa dùng mẫu ít nét, mặt biển thôi soi lại cả bãi cát. Khung hình nặng nhất nhẹ đi gần một nửa, nhìn vẫn y như cũ. Tám ga kia cũng được nhờ.
-- **Điện thoại đủ mục như máy tính**: thêm **Hôm nay** và **Sổ từ** ở thanh dưới, hàng ga có tên và số hoa đăng, vuốt ngang để xem các ga, vé tàu có mốc chuỗi ngày kế tiếp.
-- **Kéo nhẹ ngón tay để nhìn quanh cảnh**, như rê chuột trên máy tính. Vuốt mạnh vẫn sang ga khác.
-- **Sửa lỗi**: hai từ “specialist” và “expert” cùng ghi một nghĩa nên ghép đúng vẫn có thể bị tính sai; nút của bài cũ bấm không ăn khi mạng chậm; ô chép chính tả và thanh chuỗi ngày dễ chạm hơn. Đom đóm ở Sơn Trà sáng hơn.
-
 </details>
 
 Các bản cũ hơn: [Lịch sử phiên bản](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/blob/main/docs/LICH-SU.md)
@@ -60,6 +60,6 @@ Các bản cũ hơn: [Lịch sử phiên bản](https://github.com/Ibuonphuqa795
 - Chỉ khi phần vỏ ứng dụng thay đổi mới cần tải bộ cài. Ứng dụng sẽ báo khi có.
 - Cảnh 3D đã tối ưu phần cứng cho cả MacBook Pro chip M (mở khóa 120 hình/giây, mát máy) lẫn MacBook Air Early 2015 (Intel HD Graphics 6000, macOS 12 Monterey, mượt 60 hình/giây). Nếu vẫn muốn giảm tải thêm, mở **Cài đặt** và chọn **Nhẹ máy** (vẫn chạy trọn nhịp màn hình).
 - Câu hỏi được soạn mới theo cấu trúc đề TOEIC, không phải đề thật của ETS. Điểm là ước tính.
-- Nhạc và âm thanh nền được tổng hợp bằng máy tính, không phải thu tại chỗ.
+- Giọng đọc, nhạc và âm thanh nền được tạo bằng máy tính, không phải thu người thật hay thu tại chỗ.
 
 `SHA256.txt` dùng để kiểm tra tệp tải về có đúng bản gốc không.

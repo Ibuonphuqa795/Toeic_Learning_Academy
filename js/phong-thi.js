@@ -49,7 +49,11 @@ export function phongThi(T){
     if(P.nghi&&t>=P.hen)tiepBuoc();else if(P.nghi){const n=Math.ceil((P.hen-t)/1000),x=$('#dn small');if(x&&n>1)x.textContent=`trả lời, ${n} giây`}
     if((P.dem=(P.dem||0)+1)%10==0)luu()}
   // phát một bước; hết bước thì chờ số giây trả lời rồi sang bước kế
-  function phat(){const P=V(),s=P.buoc[P.b];if(!s)return sangDoc();P.nghi=0;P.loi=0;napAu(s.id);khoang(s.a,s.z);au.play().catch(()=>{const P2=V();if(P2==P&&au.paused)P.can=1,thanhNghe()});thanhNghe();const k=P.buoc.slice(P.b+1).find(x=>x.id!=s.id);if(k&&!T.GIA.has(k.id))fetch('audio/'+k.id+'.mp3').catch(()=>{})}
+  function phat(){const P=V(),s=P.buoc[P.b];if(!s)return sangDoc();P.nghi=0;P.loi=0;napAu(s.id);khoang(s.a,s.z);au.play().catch(()=>{const P2=V();if(P2!=P||!au.paused||P.buoc[P.b]!=s||au.error&&T.XA.has(s.id))return;P.can=1;thanhNghe()});thanhNghe();
+    // tải trước ba bài kế để không phải chờ giữa các câu; bài nào không tải được thì đổi sang giọng máy ngay từ lúc này
+    [...new Set(P.buoc.slice(P.b+1,P.b+20).map(x=>x.id))].filter(x=>x!=s.id&&!T.GIA.has(x)).slice(0,3).forEach(id=>fetch(T.tep(id)).then(r=>r.ok||r.status<400||Promise.reject()).catch(()=>{if(V()==P)doiGiong(P,id)}))}
+  // các bước giữ nguyên thứ tự, chỉ mốc giây của bài đó đổi theo giọng máy
+  function doiGiong(P,id){if(!T.thay(id))return false;const dang=P.buoc[P.b];P.buoc=buocNghe(P.man);if(dang.id!=id)P.buoc[P.b]=dang;return true}
   function xongBuoc(){const P=V();if(P?.loai!='de'||P.ph!='nghe'||P.nghi)return;const s=P.buoc[P.b];P.nghi=1;P.hen=Date.now()+s.nghi*1000;thanhNghe()}
   // màn hình chỉ tự sang theo audio khi đang ở đúng câu vừa nghe; đang tự xem câu khác thì để yên, phím tắt vẫn ghi đúng câu trên màn hình
   function tiepBuoc(){const P=V(),cu=P.buoc[P.b];P.nghi=0;P.b++;const s=P.buoc[P.b];if(!s)return sangDoc();const theo=s.man!=cu.man&&P.xem==cu.man;if(theo)P.xem=s.man;phat();if(theo)ve()}
@@ -96,7 +100,7 @@ export function phongThi(T){
     bang(`${PH[B.p].ten}<small>Câu ${B.so}${z>B.so?' đến '+z:''}, đề ${P.n}</small>`,noiDung(B),{lam:1,rong:haiCot(B),phai:'<button class="nut p n" data-a="debang">Bảng kết quả</button>',chan:`<div class="chan hai">${tr?`<button class="nut p" data-a="delai" data-k="${tr.k}">Câu sai trước</button>`:''}${ke?`<button class="nut" data-a="delai" data-k="${ke.k}">Câu sai tiếp</button>`:'<button class="nut" data-a="debang">Xong</button>'}</div>`});$('.than').scrollTop=0}
 
   const hoiLai=(n,chu)=>{if(n.dataset.x=='1')return true;n.dataset.x='1';const cu=n.textContent;n.textContent=chu;setTimeout(()=>{if(n.isConnected){n.textContent=cu;delete n.dataset.x}},5000);return false};
-  au.addEventListener('ended',xongBuoc);au.addEventListener('error',()=>{const P=V();if(P?.loai=='de'&&P.ph=='nghe'&&au.error){P.loi=1;thanhNghe()}});au.addEventListener('playing',()=>{const P=V();if(P?.loai=='de'&&(P.can||P.loi)){P.can=P.loi=0;thanhNghe()}});
+  au.addEventListener('ended',xongBuoc);au.addEventListener('error',()=>{const P=V();if(P?.loai=='de'&&P.ph=='nghe'&&au.error){if(doiGiong(P,P.buoc[P.b]?.id)){P.can=0;return phat()}P.loi=1;thanhNghe()}});au.addEventListener('playing',()=>{const P=V();if(P?.loai=='de'&&(P.can||P.loi)){P.can=P.loi=0;thanhNghe()}});
   const HD={debat:n=>vao(+n.dataset.n,n.dataset.k),detiep:n=>{const d=so(n.dataset.n).dang;vao(+n.dataset.n,d.kieu||'ca',d)},debo:n=>{if(!hoiLai(n,'Bấm lần nữa để bỏ'))return;delete so(n.dataset.n).dang;K.luu();veDe(+n.dataset.n)},
       deman:n=>toiMan(V().xem+ +n.dataset.d),dedi:n=>{phieu(false);toiMan(+n.dataset.m)},deve:()=>{const P=V();toiMan(P.buoc[P.b].man)},dequa:()=>{const P=V();if(P.buoc[P.b].q)return;tiepBuoc()},dephat:()=>{const P=V();P.can=P.loi=0;au.load();phat()},
       deco:()=>{const P=V(),M=P.man[P.xem],b=M.some(x=>P.co.has(x.so));for(const x of M)b?P.co.delete(x.so):P.co.add(x.so);$('.nut.co')?.setAttribute('aria-pressed',!b);luu()},dephieu:()=>phieu(),

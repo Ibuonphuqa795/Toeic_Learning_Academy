@@ -1,0 +1,6 @@
+// Đưa tiếng vừa thu bằng tools/thu.py vào tieng/ và ghi bảng mốc data/moc-xa.json: node tools/gop-tieng.mjs <thư mục ra>
+// Chỉ lấy tệp đã thu trọn (có cả .m4a và .json). Bài đã có mp3 trong audio/ thì bỏ qua. Tiếng có sẵn trong tieng/ mà lần này không thu lại thì giữ nguyên.
+import fs from 'node:fs';import{join,dirname}from'node:path';import{fileURLToPath}from'node:url';import{nenMoc,giaiMoc}from'../js/tieng.js';
+const G=join(dirname(fileURLToPath(import.meta.url)),'..'),R=process.argv[2],J=f=>JSON.parse(fs.readFileSync(f,'utf8')),fm=join(G,'data/moc-xa.json'),cu=fs.existsSync(fm)?J(fm):{},co=J(join(G,'data/moc.json'));fs.mkdirSync(join(G,'tieng'),{recursive:true});let n=0,b=0;
+for(const f of fs.readdirSync(R).filter(f=>f.endsWith('.json'))){const id=f.slice(0,-5),m4=join(R,id+'.m4a');if(co[id]||!fs.existsSync(m4))continue;const m=J(join(R,f)).flat(),s=nenMoc(m);if(JSON.stringify(giaiMoc(s))!=JSON.stringify(m))throw Error('nén mốc sai: '+id);cu[id]=s;fs.copyFileSync(m4,join(G,'tieng',id+'.m4a'));b+=fs.statSync(m4).size;n++}
+fs.writeFileSync(fm,JSON.stringify(Object.fromEntries(Object.entries(cu).sort(([a],[z])=>a.localeCompare(z,'en',{numeric:true})))));console.log(n,'tệp',(b/1e6).toFixed(1)+' MB','| bảng mốc',Object.keys(cu).length,'tệp',(fs.statSync(fm).size/1e3).toFixed(0)+' kB');

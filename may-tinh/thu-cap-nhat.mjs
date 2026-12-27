@@ -1,5 +1,5 @@
 // Thử tự cập nhật trên ứng dụng thật: node thu-cap-nhat.mjs <tệp chạy> [tham số thêm...]. Cần chạy gom.mjs trước.
-import {spawn} from 'node:child_process';import http from 'node:http';import {cpSync,mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';import {tmpdir} from 'node:os';import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {lapBan} from '../tools/ban.mjs';
+import {spawn} from 'node:child_process';import http from 'node:http';import {cpSync,mkdirSync,mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';import {tmpdir} from 'node:os';import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {lapBan} from '../tools/ban.mjs';
 const[exe,...them]=process.argv.slice(2),web=join(dirname(fileURLToPath(import.meta.url)),'web'),T=mkdtempSync(join(tmpdir(),'cn-')),W=join(T,'web');cpSync(web,W,{recursive:true});
 let xin=[];const sv=http.createServer((q,r)=>{const p=new URL(q.url,'http://x').pathname.slice(1);xin.push(p);try{r.end(readFileSync(join(W,p)))}catch{r.statusCode=404;r.end()}});await new Promise(x=>sv.listen(0,'127.0.0.1',x));const nguon=`http://127.0.0.1:${sv.address().port}/`;
 const goc=readFileSync(join(W,'js/app.js'),'utf8'),san=JSON.parse(readFileSync(join(W,'data/ban.json')));let luc=san.luc;
@@ -13,5 +13,8 @@ ra(moi(4),{vo:99});await thu('nội dung cần bộ cài mới',{ket:'vo',trang:
 ra('throw 1');await thu('tải một bản hỏng',{ket:'moi',trang:'2'});await thu('bản hỏng tự quay về bản trong bộ cài',{ket:'bo',lui:true,trang:''});
 ra(moi(5));await thu('có bản sửa',{ket:'moi',trang:''});await thu('dùng bản sửa',{ket:'cu',trang:'5'});
 ra(moi(6));await thu('bấm Dùng ngay thì đổi bản liền',{ket:'cu',trang:'6'},['--doi']);
-sv.close();sv.closeAllConnections?.();await thu('mất mạng vẫn mở được',{ket:'loi',trang:'6'});
+// giọng đọc không có trong bộ cài: lần đầu lấy từ trang web, mất mạng thì dùng bản đã giữ
+mkdirSync(join(W,'tieng'),{recursive:true});writeFileSync(join(W,'tieng/thu-1.m4a'),Buffer.alloc(3210,7));ra(goc+`\nfetch('tieng/thu-1.m4a',{headers:{range:'bytes=10-109'}}).then(async r=>{document.documentElement.dataset.thu='tiếng '+r.status+' '+(await r.arrayBuffer()).byteLength});`);
+await thu('tải bản có giọng đọc',{ket:'moi'});await thu('giọng đọc lấy từ trang web',{ket:'cu',trang:'tiếng 206 100',tai:1});await thu('lần sau dùng bản đã giữ',{ket:'cu',trang:'tiếng 206 100',tai:0});
+sv.close();sv.closeAllConnections?.();await thu('mất mạng vẫn mở được, vẫn nghe được',{ket:'loi',trang:'tiếng 206 100'});
 rmSync(T,{recursive:true,force:true});console.log(hong?hong+' mục hỏng':'tự cập nhật: đạt hết');process.exit(hong?1:0);

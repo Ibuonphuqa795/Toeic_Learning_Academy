@@ -3,8 +3,9 @@ export function hoTu(c){const{$,e,ic,K,bang,bao,tron,day,loaiVi,tieng}=c;
 let HT=null;const MOI=10,ma=(h,i)=>`ht-${h+1}.${i+1}`,nho=(h,i)=>K.kho.d.cau[ma(h,i)];
 const nap=async()=>{const r=await fetch('data/ho-tu.json');if(!r.ok)throw Error('ho-tu');return r.json()};
 const demHT=()=>Object.entries(K.kho.d.cau).filter(([k,o])=>k.startsWith('ht-')&&o.d).length;
-const loa=(chu,ten)=>`<button class="loa t" data-a="doan" data-id="ht" data-k="0" data-c="${e(chu)}" aria-label="${e(ten)}">${ic('loa')}</button>`;
-const bangDang=(h,dung=-1)=>`<ul class="dstu ho">${HT[h].d.map(([p,t,vi],i)=>`<li${i==dung?' class="d"':''}><div><b lang="en">${e(t)}</b> <small>${loaiVi(p)}</small><br><small>${e(vi)}</small></div>${loa(t,'Nghe '+t)}</li>`).join('')}</ul>`;
+// tiếng thu sẵn: mỗi họ một tệp, các dạng trước rồi tới các câu
+const loa=(chu,ten,h,k)=>`<button class="loa t" data-a="doan" data-id="ht-${h}" data-k="${k}" data-c="${e(chu)}" aria-label="${e(ten)}">${ic('loa')}</button>`;
+const bangDang=(h,dung=-1)=>`<ul class="dstu ho">${HT[h].d.map(([p,t,vi],i)=>`<li${i==dung?' class="d"':''}><div><b lang="en">${e(t)}</b> <small>${loaiVi(p)}</small><br><small>${e(vi)}</small></div>${loa(t,'Nghe '+t,h,i)}</li>`).join('')}</ul>`;
 /* ---------- trang mục lục ---------- */
 async function ve(){const h=location.hash;try{HT??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}if(location.hash!=h)return;c.dat(null);const tong=HT.reduce((s,x)=>s+x.c.length,0);
   bang('Họ từ',`<p class="luat">Part 5 hay cho bốn dạng của cùng một từ. Không cần dịch cả câu: nhìn hai từ sát chỗ trống để biết cần <b>danh từ, động từ, tính từ hay trạng từ</b>.</p><button class="nut" style="width:100%" data-a="htlam">Luyện 10 câu</button><p class="mo" style="margin:10px 0 18px">Đã đúng ${demHT()} trên ${tong} câu.</p>
@@ -19,7 +20,7 @@ const chonCau=()=>{const n=K.homNay(),bac=o=>!o?1:o.k&&o.h<=n?0:o.k?2:3,co=new S
 const luaChon=([h,i])=>{const x=HT[h],k=x.c[i][0];return tron([k,...tron(day(x.d.length).filter(j=>j!=k)).slice(0,3)])};
 async function lam(){try{HT??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}c.dat({loai:'ht',hang:chonCau().map(s=>({s,o:luaChon(s)})),n:0,dung:0,goc:MOI,kq:null});veCau()}
 function veCau(){const P=c.V(),q=P.hang[P.n];if(!q)return het();const[h,i]=q.s,x=HT[h],[k,tu,cau,dich,ly]=x.c[i],xong=P.kq!=null,d=q.o[P.kq]==k,pc=Math.round(P.n/P.hang.length*100),chu=j=>j==k?tu:x.d[j][1];
-  bang(`Họ từ<small>${q.lai?'Hỏi lại câu sai':`Câu ${P.n+1} trên ${P.goc}`}</small>`,`<div class="vd" style="border:0;margin:0 0 12px;padding:0">${xong?loa(cau.replace('___',tu),'Nghe câu này'):''}<p class="cau" lang="en">${e(cau).replace('___',`<span class="trong">${xong?e(tu):'&nbsp;'}</span>`)}${xong?`<small lang="vi">${e(dich)}</small>`:''}</p></div>
+  bang(`Họ từ<small>${q.lai?'Hỏi lại câu sai':`Câu ${P.n+1} trên ${P.goc}`}</small>`,`<div class="vd" style="border:0;margin:0 0 12px;padding:0">${xong?loa(cau.replace('___',tu),'Nghe câu này',h,x.d.length+i):''}<p class="cau" lang="en">${e(cau).replace('___',`<span class="trong">${xong?e(tu):'&nbsp;'}</span>`)}${xong?`<small lang="vi">${e(dich)}</small>`:''}</p></div>
   <div class="lc">${q.o.map((j,n)=>`<button data-a="htchon" data-i="${n}"${xong?' disabled':''} class="${xong?j==k?'d':P.kq==n?'s':'':''}"><span class="k">${n+1}</span><span lang="en">${e(chu(j))}</span></button>`).join('')}</div>${xong?`<h3 class="nho">Cả họ từ</h3>${bangDang(h,k)}`:''}`,
   {lam:1,lui:'ho-tu',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan:xong?`<div class="chan ${d?'d':'s'}"><b class="kq">${ic(d?'dungr':'sair')}${d?'Đúng':'Chưa đúng'}</b><div class="gt">${e(ly)}${d?'':` <b lang="en">${e(chu(q.o[P.kq]))}</b> là ${loaiVi(x.d[q.o[P.kq]][0])}: ${e(x.d[q.o[P.kq]][2])}.`}</div><button class="nut" data-a="httiep">Tiếp tục</button></div>`:''});
   $(xong?'.chan .nut':'.than')?.focus({preventScroll:true})}

@@ -1,4 +1,5 @@
 import {GIA,docLen} from './may-doc.js';
+import {tep} from './tieng.js';
 // Âm thanh: giọng đọc cắt theo mốc thời gian, tiếng báo đúng sai. Âm thanh nền của từng cảnh nằm ở am-canh.js.
 let ac=null,ra=null,dang=null;const kho=new Map();
 export const mo=()=>{if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();ra=ac.createGain();ra.connect(ac.destination)}if(ac.state!='running')ac.resume().catch(()=>{});return ac};
@@ -7,7 +8,7 @@ export const dangChay=()=>ac;
 let nghe=()=>{},dem=0,hNoi=0,hMax=0;export const khiNoi=f=>{nghe=f};
 export const noi=b=>{clearTimeout(hNoi);clearTimeout(hMax);hMax=setTimeout(()=>{dem=0;nghe(false)},20000);if(b){dem++;nghe(true)}else{dem=Math.max(0,dem-1);if(!dem)hNoi=setTimeout(()=>{if(!dem)nghe(false)},450)}};
 export const MOC={},moKhoa=()=>{mo()};
-const lay=id=>{if(kho.has(id))return kho.get(id);const p=(async()=>{const x=await fetch('audio/'+id+'.mp3');if(!x.ok)throw Error('Không tải được tệp '+id);const b=await x.arrayBuffer();return await new Promise((a,z)=>{const q=mo().decodeAudioData(b,a,z);q?.then?.(a,z)})})();p.catch(()=>kho.delete(id));kho.set(id,p);while(kho.size>3)kho.delete(kho.keys().next().value);return p};
+const lay=id=>{if(kho.has(id))return kho.get(id);const p=(async()=>{const x=await fetch(tep(id));if(!x.ok)throw Error('Không tải được tệp '+id);const b=await x.arrayBuffer();return await new Promise((a,z)=>{const q=mo().decodeAudioData(b,a,z);q?.then?.(a,z)})})();p.catch(()=>kho.delete(id));kho.set(id,p);while(kho.size>3)kho.delete(kho.keys().next().value);return p};
 export const napTruoc=id=>{try{if(ac&&MOC[id])lay(id).catch(()=>{})}catch(e){}};
 export function dung(){if(dang){const d=dang;dang=null;try{d.s.onended=null;d.s.stop()}catch(e){}d.x(false)}try{const s=window.speechSynthesis;if(s?.speaking||s?.pending)s.cancel()}catch(e){}}
 // phát đoạn thứ k của tệp id; nếu không tải được thì nhờ giọng có sẵn của máy

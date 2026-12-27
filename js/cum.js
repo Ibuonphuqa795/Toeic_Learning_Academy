@@ -1,8 +1,7 @@
 // Dịch theo cụm: cắt câu thành cụm, gắn nghĩa từng cụm, đọc câu dịch xuôi, rồi ghép các cụm lại thành câu. 16 bài, mỗi bài 10 câu, từ câu ba cụm tới câu dài kiểu Part 7.
 // Dữ liệu ở data/cum.json (ghi ra từ tools/cum.txt), mỗi câu [[[cụm, nghĩa],…], câu dịch xuôi]. Tiến độ ở sổ `cu`, khóa là bài.câu, giá trị 2 là làm đúng ngay, 1 là còn sai.
-import {docLen} from './may-doc.js';
 const MOI=5;
-export function dichCum(c){const{$,e,ic,K,bang,bao,tron,tieng,dung,noi}=c;
+export function dichCum(c){const{$,e,ic,K,bang,bao,tron,tieng,dung,phat}=c;
 let G=null;const vuaGap=new Set(),so=()=>K.kho.d.cu,ma=(b,i)=>(b+1)+'.'+(i+1),P=()=>{const v=c.V();return v?.loai=='cum'?v:null};
 const nap=async()=>{if(G)return true;try{const r=await fetch('data/cum.json');if(!r.ok)throw 0;G=await r.json();return true}catch(x){bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.');return false}};
 const xong=b=>G[b].c.filter((_,i)=>so()[ma(b,i)]).length,TONG=160,dem=()=>Object.keys(so()).length;
@@ -46,7 +45,7 @@ function goi(){const p=o2();if(!p)return;let n=0;while(n<p.x.length&&p.x[n]==n)n
 function xem(){const p=o2();if(!p||p.x.length<p.o.length)return;const q=p.ds[p.n],k=ma(q.b,q.i),d=p.x.every((x,i)=>x==i),sach=d&&!p.goi&&p.loi<2;p.kq=d;
   if(p.n<p.goc){so()[k]=sach?2:1;K.viec('cum');if(sach)p.dung++;else p.sai.push(q);if(!d)p.ds.push(q)}
   K.nhip();K.luu();d?tieng.dung():tieng.sai();veCau();nghe()}
-function nghe(){const p=P(),q=p?.ds[p.n];if(!q)return;dung();const S=window.speechSynthesis;if(!S)return;const u=nghe.u=docLen(cau(q),p.n%2?'M:us':'W:us',.9);u.onstart=()=>noi(true);u.onend=u.onerror=()=>noi(false);S.speak(u)}
+function nghe(){const p=P(),q=p?.ds[p.n];if(q)phat('cum-'+q.b,q.i,cau(q))}
 function tiep(){const p=P();if(!p||p.kq==null)return;dung();if(++p.n>=p.ds.length)return het();batCau()}
 function het(){const p=P();dung();c.vui();bang('Dịch theo cụm',`<h2>Làm gọn ${p.dung} trên ${p.goc} câu</h2>${p.sai.length?`<p>Các câu nên đọc to lại một lần, ngắt ở dấu gạch:</p><ul class="dstu">${p.sai.map(q=>`<li><div><span lang="en">${G[q.b].c[q.i][0].map(x=>e(x[0])).join(' <i class="ngat">/</i> ')}</span><br><small>${e(G[q.b].c[q.i][1])}</small></div></li>`).join('')}</ul>`:'<p>Không vướng câu nào.</p>'}`,{lui:'dich-cum',chan:`<div class="chan hai"><button class="nut" data-a="cmlam" data-n="${p.b}">Thêm 5 câu</button><a class="nut p" href="#hom-nay">Việc hôm nay</a></div>`});c.dat(null)}
 return{ve,nhan,lui:()=>{const p=o2();if(p?.x.length)boRa(p.x.at(-1))},HD:{cmlam:lam,cmnghia:nghia,cmbuoc:buoc2,cmdat:n=>dat(+n.dataset.i),cmbo:n=>boRa(+n.dataset.i),cmgoi:goi,cmxem:xem,cmtiep:tiep,cmnghe:nghe}}}

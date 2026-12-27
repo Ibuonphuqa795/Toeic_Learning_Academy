@@ -25,7 +25,7 @@ export function dangKy(id,doan,MOC){let t=.1;const m=[];const L=doan.map(d=>{con
 export class MayNghe extends EventTarget{
   constructor(){super();const a=this.f=new Audio();a.preload='auto';this.g=null;this.t=0;this.w=0;this.tran=0;this.dg=false;this.het=false;this.r=1;this.ma=0;for(const k of['play','playing','pause','ended','timeupdate','error','loadedmetadata'])a.addEventListener(k,()=>{if(!this.g)this.keu(k)})}
   keu(k){this.dispatchEvent(new Event(k))}
-  set src(u){this.im();const id=/audio\/(.+)\.mp3$/.exec(u)?.[1];this.g=GIA.get(id)||null;this.t=0;this.het=false;if(this.g){this.f.pause();queueMicrotask(()=>this.keu('loadedmetadata'))}else this.f.src=u}
+  set src(u){this.im();const id=/(?:audio|tieng)\/(.+)\.(?:mp3|m4a)$/.exec(u)?.[1];this.g=GIA.get(id)||null;this.t=0;this.het=false;if(this.g){this.f.pause();queueMicrotask(()=>this.keu('loadedmetadata'))}else this.f.src=u}
   get mayDoc(){return!!this.g}
   get src(){return this.f.src}
   get readyState(){return this.g?4:this.f.readyState}get error(){return this.g?this.hong||null:this.f.error}get duration(){return this.g?this.g.dai:this.f.duration}get paused(){return this.g?!this.dg:this.f.paused}get ended(){return this.g?this.het:this.f.ended}

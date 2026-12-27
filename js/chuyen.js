@@ -1,7 +1,6 @@
 // Truyện dài kỳ "Ghế số 41": mỗi toa từ chính mở một tập, dùng đúng năm từ của toa đó, để gặp lại từ trong câu chuyện liền mạch.
 // Dữ liệu ở data/chuyen.json (ghi ra từ tools/chuyen.txt bằng node tools/chuyen.mjs). Tập nào mở thì tính từ sổ `bai`, không lưu gì thêm.
-import {docLen} from './may-doc.js';
-export function truyen(c){const{$,$$,e,ic,K,bang,bao,tron,tieng,dung,noi}=c;
+export function truyen(c){const{$,$$,e,ic,K,bang,bao,tron,tieng,dung,phat}=c;
 let G=null,luot=0,dich=false;const TONG=84;
 const nap=async()=>{if(G)return true;try{const r=await fetch('data/chuyen.json');if(!r.ok)throw 0;G=await r.json();return true}catch(x){return false}};
 const mo=x=>(K.kho.d.bai[x.b]?.toa||0)>x.t,tim=(b,t)=>G?G.findIndex(x=>x.b==b&&x.t==t):-1;
@@ -29,8 +28,8 @@ async function doc(b,t){const h=location.hash;if(!await nap()){location.replace(
   luot++;dich=false;L=null;const x=G[k],s=G[k+1];bang(`Ghế số 41<small>Tập ${k+1} trên ${TONG}</small>`,xongHtml(x,k),{lam:1,lui:'truyen',chan:`<div class="chan hai"><button class="nut p" data-a="trlai" data-k="${k}">Tự điền lại 5 từ</button>${s&&mo(s)?`<a class="nut" href="#truyen-${s.b}-${s.t}">Tập ${k+2}</a>`:'<a class="nut" href="#truyen">Danh sách tập</a>'}</div>`})}
 function lai(n){dung();const k=+n.dataset.k,x=G[k];bat(k,loi=>{$('.bang').insertAdjacentHTML('beforeend',`<div class="chan d"><b class="kq">${ic('dungr')}${loi?`Điền xong, vướng ${loi} lần`:'Điền đúng cả 5 từ'}</b><a class="nut" href="#truyen">Danh sách tập</a></div>`)});bang(`Ghế số 41<small>Tập ${k+1} trên ${TONG}</small>`,ve(),{lam:1,lui:'truyen'});cuon()}
 /* ---------- nghe cả tập, câu đang đọc thì sáng lên ---------- */
-function nghe(){const S=window.speechSynthesis,x=L?.x||G[tim(...(location.hash.match(/\d+/g)||[]).map(Number))];if(!S||!x)return bao('Máy này chưa có giọng đọc.');dung();const m=++luot;let i=0;
-  const cau=()=>{$$('#tr .doc').forEach(p=>p.classList.remove('doc'));if(m!=luot||!$('#tr'))return;if(i>=x.c.length){noi(false);return}const p=$(`#tr p[data-i="${i}"]`);p.classList.add('doc');p.scrollIntoView({block:'nearest'});const u=nghe.u=docLen(x.c[i++][0].replace(/\*/g,''),'W:us',.92);u.onend=()=>setTimeout(cau,260);u.onerror=()=>{noi(false);$$('#tr .doc').forEach(p=>p.classList.remove('doc'))};S.speak(u)};noi(true);cau()}
+function nghe(){const k=L?.k??tim(...(location.hash.match(/\d+/g)||[]).map(Number)),x=G[k];if(!x)return;dung();const m=++luot;let i=0;
+  const cau=async()=>{$$('#tr .doc').forEach(p=>p.classList.remove('doc'));if(m!=luot||!$('#tr'))return;if(i>=x.c.length)return;const p=$(`#tr p[data-i="${i}"]`);p.classList.add('doc');p.scrollIntoView({block:'nearest'});const xong=await phat('chuyen-'+k,i,x.c[i][0].replace(/\*/g,''));i++;if(m!=luot)return;if(xong)setTimeout(cau,260);else{$$('#tr .doc').forEach(p=>p.classList.remove('doc'));if(!window.speechSynthesis)bao('Chưa tải được giọng đọc. Kiểm tra mạng rồi thử lại.')}};cau()}
 function hienDich(){dich=!dich;$('#tr').classList.toggle('dich',dich);$$('#tr .mo1').forEach(p=>p.classList.remove('mo1'));const n=$('[data-a=trdich]');n.setAttribute('aria-pressed',dich);n.textContent=(dich?'Ẩn':'Hiện')+' bản dịch'}
 document.addEventListener('click',ev=>{const p=ev.target.closest?.('#tr p');if(p&&!$('#trk'))p.classList.toggle('mo1')});
 return{nap,nhan,trang,doc,co:(b,t)=>tim(b,t)>=0,bat:(b,t,xong)=>bat(tim(b,t),xong),ve,cuon,roi:()=>{luot++;L=null},
