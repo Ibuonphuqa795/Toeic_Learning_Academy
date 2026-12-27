@@ -57,7 +57,7 @@ There's a switch behind the desk.|Có công tắc sau bàn.|How được trả l
 @2 B
 Would you rather meet on Monday or Tuesday?|Bạn muốn gặp thứ Hai hay thứ Ba?
 Yes, that's fine.|Vâng, được.|Câu hỏi chọn or không trả lời Yes.
-Either day works for me.|Ngày nào cũng được.|Either: chọn cả hai, cách trả lời hay gặp.
+Either day works for me.|Ngày nào cũng được.|Either: cái nào cũng được, cách trả lời hay gặp.
 We met at a trade fair last year.|Chúng tôi gặp nhau ở hội chợ năm ngoái.|Bẫy âm meet và met.
 @2 A
 Why is the parking garage closed?|Sao nhà để xe đóng cửa vậy?
@@ -82,7 +82,7 @@ Yes, I kept the receipt.|Vâng, tôi giữ biên lai.|Bẫy keeps và kept.
 @2 B
 How long have you been working here?|Bạn làm ở đây bao lâu rồi?
 Around the corner.|Ở gần góc đường.|Trả lời cho Where.
-Since the store opened.|Từ khi cửa hàng mở cửa.|How long với hiện tại hoàn thành, trả lời bằng since.
+Since the store opened.|Từ khi cửa hàng mở cửa.|How long với hiện tại hoàn thành tiếp diễn, trả lời bằng since.
 It's twenty meters long.|Dài hai mươi mét.|Bẫy từ long nghĩa chiều dài.
 @2 C
 Isn't the staff lounge being cleaned this morning?|Sáng nay không dọn phòng nghỉ nhân viên à?
@@ -239,14 +239,14 @@ M: Thanks, I appreciate it. I'll tell the IT department about the problem.|Cảm
 W: Hi. I just moved into an apartment with a tiny balcony, and I'd love to grow vegetables.|Chào anh. Tôi mới dọn vào căn hộ có ban công nhỏ xíu, và rất muốn trồng rau.
 M: Lots of things grow well in pots. How much sun do you get?|Nhiều thứ trồng chậu rất tốt. Ban công có nhiều nắng không?
 W: Only a few hours in the morning.|Chỉ vài tiếng buổi sáng.
-M: Then I'd stay away from tomatoes. Lettuce and herbs don't need as much light.|Vậy tôi sẽ tránh cà chua. Xà lách và rau thơm không cần nhiều ánh sáng.
+M: Then I'd stay away from tomatoes. Lettuce and herbs don't need as much light.|Vậy tôi sẽ tránh cà chua. Xà lách và rau thơm không cần nhiều ánh sáng như cà chua.
 W: Perfect. How often should I water them?|Tuyệt. Bao lâu thì tưới một lần?
 M: It depends on the weather. Here, this little guide explains everything. It's free.|Còn tùy thời tiết. Đây, cuốn hướng dẫn nhỏ này nói hết. Miễn phí đó.
 ? What did the woman recently do?|She moved to a new home|She opened a restaurant|She bought a farm|She planted some trees|I just moved into an apartment.
 ? Why does the man advise against tomatoes?|They need more light|They are expensive|They attract insects|They grow too slowly|Chỉ có nắng vài tiếng, xà lách không cần nhiều ánh sáng bằng.
 ? What does the man give the woman?|A guide|A discount|A pot|Some seeds|This little guide explains everything.
 @3 Chọn chuyến tàu | M:uk W:uk
-M: Hello, I need to be in Harwell before noon tomorrow. What time are the trains?|Chào chị, trưa mai tôi phải có mặt ở Harwell. Tàu chạy mấy giờ?
+M: Hello, I need to be in Harwell before noon tomorrow. What time are the trains?|Chào chị, tôi phải có mặt trước 12 giờ trưa mai ở Harwell. Tàu chạy mấy giờ?
 W: Here's tomorrow's schedule. Will you be coming back the same day?|Đây là lịch ngày mai. Ông về trong ngày không?
 M: Yes, in the evening. I don't want to change trains, though. I'll be carrying some heavy samples.|Có, buổi tối. Nhưng tôi không muốn đổi tàu. Tôi mang theo mẫu hàng khá nặng.
 W: In that case, there's only one that gets you there on time.|Vậy thì chỉ có một chuyến tới kịp giờ.
@@ -259,7 +259,7 @@ W: Of course. Let me see what's left.|Dĩ nhiên. Để tôi xem còn chỗ nào
 + 9:30|11:45|2
 + 10:15|12:35|None
 ? Why does the man want to avoid changing trains?|He has heavy items|He is often late|He wants to sleep|He is traveling with children|I'll be carrying some heavy samples.
-? Look at the graphic. When will the man leave?|At 7:10|At 8:25|At 9:30|At 10:15|Không đổi tàu có 7:10 và 10:15, chuyến 10:15 tới sau buổi trưa nên chọn 7:10.
+? Look at the graphic. When will the man leave?|At 7:10|At 8:25|At 9:30|At 10:15|Không đổi tàu có 7:10 và 10:15, chuyến 10:15 tới sau 12 giờ trưa nên chọn 7:10.
 ? What does the man ask about?|The location of a seat|The price of a meal|The number of a platform|The size of a suitcase|Can I choose a seat near the luggage area?
 @3 Dự án dịch sách | W:us M:uk
 W: Hi, Tomas. Thanks for the first two chapters of the translation. They read beautifully.|Chào Tomas. Cảm ơn anh về hai chương đầu bản dịch. Đọc rất hay.
@@ -325,7 +325,7 @@ W: You'll get three sets each. Please write down your size on the list outside m
 ? What are listeners asked to provide?|Their clothing size|Their work schedule|Their e-mail address|Their favorite color|Write down your size on the list.
 @4 Hướng dẫn viên lò gốm | talk | M:us
 M: Welcome to the Redclay Pottery Workshop. My family has been making bowls and plates here for almost ninety years.|Chào mừng tới xưởng gốm Redclay. Gia đình tôi làm tô và đĩa ở đây gần chín mươi năm rồi.
-M: First, you'll watch my sister shape a vase. Then you'll have a chance to paint a small cup of your own.|Trước hết mọi người xem chị tôi nặn bình. Sau đó mỗi người được tự vẽ một chiếc cốc nhỏ.
+M: First, you'll watch my sister shape a vase. Then you'll have a chance to paint a small cup of your own.|Trước hết mọi người xem chị tôi nặn bình. Sau đó mỗi người được tự vẽ trang trí lên một chiếc cốc nhỏ.
 M: We have to bake the cups overnight, so you can't take them home today. But don't worry. We'll mail them to you at no cost.|Cốc phải nung qua đêm nên hôm nay chưa mang về được. Nhưng đừng lo, chúng tôi gửi tới nhà miễn phí.
 M: One warning: the ovens in the next room are extremely hot, so please stay behind the yellow line.|Lưu ý: lò ở phòng bên cực kỳ nóng, xin đứng sau vạch vàng.
 ? What is mentioned about the workshop?|It is a family business|It opened last year|It sells furniture|It is closed on weekends|My family has been making ... for almost ninety years.

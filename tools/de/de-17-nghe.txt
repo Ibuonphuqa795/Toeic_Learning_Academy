@@ -32,7 +32,7 @@ She's wiping a table with a napkin.|Cô ấy đang lau bàn bằng khăn giấy.
 @2 C
 Who approved this advertisement?|Ai duyệt quảng cáo này vậy?
 Yes, it's very improved.|Vâng, khá hơn nhiều.|Bẫy âm approved và improved.
-On the back page.|Ở trang sau.|Trả lời cho Where.
+On the back page.|Ở trang cuối.|Trả lời cho Where.
 The marketing director did.|Giám đốc tiếp thị duyệt.|Đúng: nêu người.
 @2 A
 Where should I leave these samples?|Tôi để mấy mẫu này ở đâu?
@@ -118,7 +118,7 @@ He runs a small business.|Anh ấy có tiệm nhỏ.|Bẫy lặp từ business.
 You're not going to eat that sandwich, are you?|Bạn không ăn cái bánh mì đó hả?
 Yes, he's going to the beach.|Vâng, anh ấy đi biển.|Bẫy âm sandwich và sand, beach.
 Help yourself.|Bạn cứ lấy đi.|Đúng: mời người kia ăn.
-I ate at the airport this morning.|Sáng nay tôi ăn ở sân bay.|Bẫy âm eat và ate.
+He ate at the airport this morning.|Sáng nay anh ấy ăn ở sân bay.|Bẫy âm eat và ate.
 @2 C
 Do you want the report by e-mail or on paper?|Bạn muốn nhận báo cáo qua email hay bản giấy?
 The mail comes at noon.|Trưa bưu tá mới tới.|Bẫy âm e-mail và mail.
@@ -244,7 +244,7 @@ W: I think that's right. If they want to know who we are, they should eat where 
 @3 Áo khoác mùa đông bán chậm | W:uk M:uk
 W: It's the middle of November, and we've sold thirty winter coats. We ordered five hundred.|Giữa tháng Mười Một rồi mà mình bán được ba chục cái áo khoác mùa đông. Mình đặt năm trăm cái.
 M: It was twenty-two degrees yesterday. I came to work in a T-shirt.|Hôm qua hai mươi hai độ mà. Tôi mặc áo thun đi làm.
-W: Head office wants us to cut the price now.|Công ty mẹ muốn mình giảm giá ngay.
+W: Head office wants us to cut the price now.|Trụ sở chính muốn mình giảm giá ngay.
 M: I wouldn't. The forecast says snow from the twenty-fifth. In a week, people will be standing in line.|Tôi thì không giảm. Dự báo nói từ ngày hai mươi lăm có tuyết. Một tuần nữa người ta xếp hàng cho coi.
 W: And if the forecast's wrong?|Lỡ dự báo sai thì sao?
 M: Then I'll wear one in July and stand in the window myself. Give it ten days.|Thì tháng Bảy tôi mặc một cái rồi đứng trong tủ kính. Cho nó mười ngày đi.
@@ -329,7 +329,7 @@ M: I know what you're thinking. What if someone buys fifty pounds' worth of choc
 ? What did the speaker find out about the current system?|It costs more than it saves|It is not used by most employees|It was designed by the director|It takes only one week|Hai chữ ký tốn hơn mấy cây bút.
 ? What does the speaker imply when he says, "my office is on the second floor"?|He would like some chocolate|He is easy to find for a signature|He has recently changed offices|He will check every purchase|Đùa: có mua sô cô la thì nhớ phần anh.
 @4 Nhà kính vườn bách thảo | talk | W:us
-W: Come in, everybody, and close the door quickly, please. It's thirty degrees in here, and the plants don't like the cold any more than you do.|Mời mọi người vào, và đóng cửa nhanh giúp tôi. Trong này ba mươi độ, và cây cối cũng không thích lạnh hơn gì quý vị.
+W: Come in, everybody, and close the door quickly, please. It's thirty degrees in here, and the plants don't like the cold any more than you do.|Mời mọi người vào, và đóng cửa nhanh giúp tôi. Trong này ba mươi độ, và quý vị không thích lạnh, cây cối cũng vậy.
 W: This glasshouse was built in 1887 to hold a single plant. There it is, in the center. It's a palm from Madagascar. Nobody expected it to grow so well. The roof has been raised twice, and next year we'll have to do it again.|Nhà kính này xây năm 1887 để chứa đúng một cái cây. Nó đó, ở giữa. Một cây cọ từ Madagascar. Không ai ngờ nó mọc khỏe vậy. Mái nhà nâng lên hai lần rồi, và sang năm lại phải nâng nữa.
 W: You're welcome to touch anything with a green label. Please don't touch anything with a red one. The gentleman who did that yesterday is fine now, but he's typing with one hand. After this, we'll go to the tea garden, where everything's safe, including the cake.|Cây nào gắn nhãn xanh thì quý vị cứ sờ. Nhãn đỏ thì xin đừng. Ông khách sờ hôm qua giờ ổn rồi, nhưng đang gõ máy bằng một tay. Sau đây mình qua vườn trà, ở đó cái gì cũng an toàn, kể cả bánh.
 ? Why has the roof been raised?|A plant grew too tall|The glass was damaged by snow|More visitors began to come|The building was too hot|Cây cọ mọc cao quá.
@@ -371,7 +371,7 @@ W: Your train ticket is good for the bus, and bicycles are welcome if you ask th
 ? What does the speaker imply about the bus to Selby?|It offers a beautiful view|It is the fastest choice|It does not take bicycles|It costs less than the train|Xe chạy dọc vách đá, không ai than chậm.
 @4 Điểm đánh giá khách sạn | excerpt from a meeting | M:us
 M: Here are last month's ratings from our guests, out of ten. I'll start with the good news. Look at breakfast. When I came here three years ago, it was a five. That's Chef Romero's work, and I think that she deserves a round of applause.|Đây là điểm khách chấm tháng rồi, trên thang mười. Tôi nói tin vui trước. Nhìn bữa sáng kìa. Ba năm trước tôi mới về, nó được năm điểm. Đó là công của bếp trưởng Romero, và tôi nghĩ chị xứng đáng một tràng vỗ tay.
-M: Now for the lowest number. I read every comment. The rooms are spotless, they say. The beds are heaven. But they wait for eleven minutes to get a key, after a day of traveling, with children. That's where we're losing them.|Giờ tới điểm thấp nhất. Tôi đọc từng lời góp ý. Họ nói phòng sạch bong. Giường êm như thiên đường. Nhưng họ phải đợi mười một phút mới có chìa khóa, sau một ngày đi đường, dắt theo trẻ con. Mình mất điểm ở đó.
+M: Now for the lowest number. I read every comment. The rooms are spotless, they say. The beds are heaven. But they wait for eleven minutes to get a key, after a day of traveling, with children. That's where we're losing them.|Giờ tới điểm thấp nhất. Tôi đọc từng lời góp ý. Họ nói phòng sạch bong. Giường êm như thiên đường. Nhưng họ phải đợi mười một phút mới có chìa khóa, sau một ngày đi đường, dắt theo trẻ con. Mình đang mất khách vì chuyện đó.
 M: So we're going to try something from next week. One of us will walk out to the guests in line with a tablet and a tray of lemonade. They won't have to come to the desk at all. I'd like two volunteers for the first evening.|Vậy nên từ tuần sau mình thử một cách. Một người trong mình sẽ ra tận chỗ khách đang xếp hàng, cầm máy tính bảng và khay nước chanh. Khách khỏi phải tới quầy. Tôi cần hai người xung phong cho tối đầu tiên.
 + Guest Ratings
 + Area|Score

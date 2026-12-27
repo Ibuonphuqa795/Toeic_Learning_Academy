@@ -11,7 +11,7 @@ Thì và thể|By the time the inspector arrived, the staff ___ the storeroom.|h
 Đại từ|Ms. Farouk wrote the entire report by ___ over the weekend.|herself|her|hers|she|Cô Farouk tự viết toàn bộ báo cáo trong dịp cuối tuần.|by herself = tự một mình.|her, hers và she không tạo thành cụm by + phản thân.
 Từ vựng|Employees are ___ for a bonus after one full year of service.|eligible|available|reliable|capable|Nhân viên đủ điều kiện nhận thưởng sau tròn một năm làm việc.|eligible for = đủ điều kiện nhận.|available = có sẵn; reliable = đáng tin; capable đi với of.
 Từ loại|A ___ number of customers have asked about vegetarian dishes.|surprising|surprise|surprisingly|surprises|Số khách hỏi về món chay nhiều tới bất ngờ.|Trước danh từ number cần tính từ: surprising.|surprise và surprises là danh từ hoặc động từ; surprisingly là trạng từ.
-Giới từ|All applications must be submitted ___ October 15.|no later than|as soon as|so far as|other than|Mọi đơn phải nộp chậm nhất là ngày 15 tháng 10.|no later than + mốc thời gian = chậm nhất là.|as soon as và so far as cần mệnh đề; other than = ngoài ra.
+Giới từ|All applications must be submitted ___ October 15.|no later than|as soon as|so far as|other than|Mọi đơn phải nộp chậm nhất là ngày 15 tháng 10.|no later than + mốc thời gian = chậm nhất là.|as soon as và so far as cần mệnh đề; other than = trừ, khác với.
 Từ vựng|The city council will ___ a public hearing on the new parking rules.|hold|keep|grip|own|Hội đồng thành phố sẽ tổ chức buổi lấy ý kiến người dân về quy định đậu xe mới.|hold a hearing hoặc a meeting = tổ chức.|keep = giữ; grip = nắm chặt; own = sở hữu.
 Từ nối|The hotel is small ___ comfortable, and the staff could not be kinder.|but|or|so|nor|Khách sạn nhỏ mà thoải mái, và nhân viên thì dễ thương hết mức.|but nối hai tính từ trái ý.|or = hoặc; so = nên; nor cần neither hoặc phủ định phía trước.
 Từ loại|Please handle the glass panels with ___.|care|careful|carefully|cared|Xin cẩn thận khi cầm mấy tấm kính.|Sau giới từ with cần danh từ: with care = một cách cẩn thận.|careful là tính từ; carefully là trạng từ; cared là động từ.
@@ -41,11 +41,11 @@ In either case, please remember to bring your current glasses. The examination (
 ? Unfortunately|Similarly|Accordingly|For example|Tin không vui: bác sĩ vắng mặt.|Similarly = tương tự; Accordingly = theo đó; For example = ví dụ.
 ? who|which|whose|what|Thay cho Dr. Sundaram, làm chủ ngữ: who.|which dùng cho vật; whose cần danh từ; what không đứng sau danh từ.
 ? Alternatively, you may wait for Dr. Wren until the following week|Our center was painted last summer|Your new glasses are ready to be picked up|Dr. Sundaram enjoys mountain climbing|Nêu lựa chọn thứ hai, nên câu sau mới hỏi thích cách nào.|Sơn trung tâm, kính mới và sở thích leo núi đều lạc ý.
-? will take|took|has taken|taking|Buổi khám ở tương lai: will take.|took và has taken là quá khứ; taking không làm động từ chính.
+? will take|took|has taken|taking|Buổi khám ở tương lai: will take.|took là quá khứ, has taken là hiện tại hoàn thành; taking không làm động từ chính.
 @6 Thông báo | Thử máy phát điện
 == Generator Test on Wednesday Evening
 On Wednesday, March 20, from 7:00 to 7:30 P.M., we will test the emergency generator in the Hartwell Building. Lights may go off for a few seconds. (1).|Thứ Tư ngày 20 tháng 3, từ 7 giờ tới 7 giờ 30 tối, chúng tôi thử máy phát điện khẩn cấp của tòa nhà Hartwell. Đèn có thể tắt vài giây. Xin đừng hoảng.
-To avoid losing your work, please save all files and turn off your computer (2) you leave for the day. The elevators will not be in (3) during the test, so please use the stairs.|Để khỏi mất bài, xin lưu mọi tệp và tắt máy tính trước khi bạn về. Trong lúc thử thang máy không chạy, xin đi cầu thang.
+To avoid losing your work, please save all files and turn off your computer (2) you leave for the day. The elevators will not be in (3) during the test, so please use the stairs.|Để khỏi mất dữ liệu, xin lưu mọi tệp và tắt máy tính trước khi bạn về. Trong lúc thử thang máy không chạy, xin đi cầu thang.
 If you keep food in the kitchen refrigerator, there is no need to remove it. The temperature will hardly (4) in half an hour.|Nếu bạn để đồ ăn trong tủ lạnh nhà bếp thì không cần lấy ra. Trong nửa tiếng nhiệt độ gần như không đổi.
 ? There is no cause for alarm|The building was named after its owner|Batteries are sold in the lobby|We are looking for an electrician|Trấn an sau khi báo đèn có thể tắt.|Tên tòa nhà, bán pin và tuyển thợ điện đều lạc ý.
 ? before|during|since|until|Tắt máy trước khi về: before + mệnh đề.|during đi với danh từ; since = từ khi; until = cho tới khi, trái nghĩa.
@@ -94,7 +94,7 @@ All repairs are guaranteed for ninety days. The guarantee does not cover water, 
 Phones that are not collected within sixty days are given to a local school, where students learn to take them apart.|Điện thoại không ai lấy sau sáu mươi ngày sẽ được tặng một trường trong vùng, để học sinh tập tháo ráp.
 ? What is indicated about Ms. Brooks?|She has already paid for the work|She bought a new speaker|She works at a restaurant|She has visited the shop before|Hóa đơn ghi đã trả tiền trước.
 ? What happens to phones that are not picked up?|They are used for teaching|They are sold on the Internet|They are mailed to the owner|They are kept for ninety days|Tặng trường để học sinh tập tháo ráp.
-@7 Quảng cáo | Lớp yoga trên sân thượng công ty
+@7 Quảng cáo | Lớp giãn cơ trên sân thượng tòa nhà
 == Stretch at Lunch
 You have been sitting since nine. Your shoulders know it. Every Tuesday and Thursday at 12:15, instructor Mina Kovac leads a thirty-minute stretching class on the roof of the Orchard Building.|Bạn ngồi từ chín giờ tới giờ. Hai vai của bạn biết chuyện đó. Mỗi thứ Ba và thứ Năm lúc 12 giờ 15, cô Mina Kovac dạy lớp giãn cơ ba mươi phút trên sân thượng tòa nhà Orchard.
 There is no need to change your clothes. Simply take off your shoes. Mats are provided, and so is an excellent view. Anyone who works in the building may join for $4 a class, and the first one is free.|Không cần thay đồ. Chỉ cần cởi giày. Có sẵn thảm, và có sẵn luôn cảnh đẹp. Ai làm trong tòa nhà cũng tham gia được, 4 đô một buổi, buổi đầu miễn phí.
@@ -144,7 +144,7 @@ How to begin: Record yourself reading one page of any book and send it to voices
 ? What is the purpose of the Web page?|To find volunteer readers|To sell recorded books|To advertise a drama class|To review some new novels|Tìm người đọc sách tình nguyện.
 ? What does Open Pages provide to its volunteers?|Recording equipment|A monthly payment|A quiet office|Free bus tickets|Cho mượn micro và chỉ cách dùng.
 ? What are interested people asked to send?|A sample of their reading|A letter from an employer|A list of favorite books|A photograph of their room|Thu một trang sách rồi gửi.
-@7 Thư báo | Ngân sách quà sinh nhật tự chọn
+@7 Thư báo | Quà sinh nhật tự chọn
 : To|All employees
 : From|Lydia Marchetti, Human Resources
 : Date|August 30
@@ -165,7 +165,7 @@ Last spring, the council asked residents whether the rule should stay. Ninety-on
 ? What is indicated about the decision made six years ago?|It was approved by a narrow margin|It was suggested by shop owners|It was supported by most visitors|It was changed after one year|Năm phiếu trên bốn: sít sao.
 ? Why does Ms. Ferrand's shop appear in guidebooks?|It has an unusual window display|It is the oldest shop in town|It gives free shoes to children|It is located in a train station|Tủ kính có đoàn tàu nhỏ chở giày.
 ? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "It is not what they see, but what they do not see."|[1]|[2]|[3]|[4]|Giải thích điều lạ vừa nhắc, trước khi nói không có quảng cáo.
-@7 Thư | Hỏi mua lại bảng đèn cũ của rạp
+@7 Thư | Hỏi mua lại bảng đèn cũ của tiệm giặt
 : To|Mr. Leopold Strand
 : From|Anneke de Wit, Museum of Everyday Things
 : Date|January 22
@@ -205,7 +205,7 @@ Winston Achterberg|Winston Achterberg
 @7 Bài đọc đôi | Khai trương siêu thị trên tàu, bài báo và email
 == All Aboard for Groceries
 WESTMARCH, June 2. Since the last shop in the village of Lower Finch closed in January, its three hundred residents have had to travel twenty-six kilometers to buy milk. Beginning this Monday, the milk will come to them.|WESTMARCH, 2 tháng 6. Từ khi tiệm cuối cùng ở làng Lower Finch đóng cửa hồi tháng Giêng, ba trăm người dân phải đi hai mươi sáu cây số mới mua được sữa. Từ thứ Hai này, sữa sẽ tự tới.
-The Finch Valley Railway has turned an unused passenger car into a small supermarket. It will stop at Lower Finch on Mondays and Thursdays from 9 A.M. to noon, and at four other villages on the remaining weekdays. "We already had the rails," says director Imogen Clay. "All we needed was cheese."|Đường sắt Finch Valley biến một toa khách bỏ không thành siêu thị nhỏ. Toa sẽ dừng ở Lower Finch thứ Hai và thứ Năm từ 9 giờ sáng tới trưa, và dừng ở bốn làng khác vào những ngày còn lại trong tuần. "Đường ray thì có sẵn," giám đốc Imogen Clay nói. "Chỉ còn thiếu phô mai."
+The Finch Valley Railway has turned an unused passenger car into a small supermarket. It will stop at Lower Finch on Mondays and Thursdays from 9 A.M. to noon, and at four other villages on the remaining weekdays. "We already had the rails," says director Imogen Clay. "All we needed was cheese."|Đường sắt Finch Valley biến một toa khách bỏ không thành siêu thị nhỏ. Toa sẽ dừng ở Lower Finch thứ Hai và thứ Năm từ 9 giờ sáng tới trưa, và dừng ở bốn làng khác vào những ngày làm việc còn lại trong tuần. "Đường ray thì có sẵn," giám đốc Imogen Clay nói. "Chỉ còn thiếu phô mai."
 Prices will be the same as in the city. The shopkeeper, Bernard Oakes, drove trains on the same line for thirty-one years.|Giá bằng trong thành phố. Người bán hàng, ông Bernard Oakes, từng lái tàu trên chính tuyến này ba mươi mốt năm.
 == E-mail
 : To|Imogen Clay

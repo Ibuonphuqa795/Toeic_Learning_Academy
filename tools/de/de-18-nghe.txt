@@ -45,7 +45,7 @@ Not before Wednesday.|Sớm nhất là thứ Tư.|Đúng: thời điểm.
 Up to eight people.|Tối đa tám người.|Trả lời cho How many.
 He works on the ninth floor.|Anh ấy làm ở tầng chín.|Bẫy âm working và works.
 @2 B
-Why did you leave the conference early?|Sao bạn về hội nghị sớm vậy?
+Why did you leave the conference early?|Sao bạn rời hội nghị sớm vậy?
 In the early afternoon.|Đầu giờ chiều.|Bẫy lặp từ early, trả lời cho When.
 I had already heard that talk.|Bài đó tôi nghe rồi.|Đúng: nêu lý do.
 About four hundred people.|Khoảng bốn trăm người.|Bẫy chủ đề hội nghị.
@@ -66,7 +66,7 @@ Whichever is closer to the exit.|Ghế nào gần cửa ra hơn.|Đúng: chọn 
 Yes, please have a seat.|Vâng, mời ngồi.|Câu hỏi chọn lựa không trả lời Yes.
 @2 C
 Hasn't the shipment from Osaka arrived?|Lô hàng từ Osaka chưa tới hả?
-He's a very good sailor.|Anh ấy là thủy thủ giỏi.|Bẫy âm shipment và ship.
+He's a very good sailor.|Anh ấy là thủy thủ giỏi.|Bẫy liên tưởng shipment (ship) với sailor.
 A round-trip ticket, please.|Cho tôi vé khứ hồi.|Bẫy chủ đề đi lại.
 It's stuck at customs.|Kẹt ở hải quan rồi.|Đúng: chưa tới và lý do.
 @2 A
@@ -90,7 +90,7 @@ What seems to be the problem?|Nó bị sao vậy ạ?|Đúng: hỏi lý do.
 With milk and sugar.|Thêm sữa và đường.|Bẫy chủ đề cà phê.
 He'll return on Sunday.|Chủ nhật anh ấy về.|Bẫy hai nghĩa của return.
 @2 B
-Which candidate has more teaching experience?|Ứng viên nào dạy nhiều hơn?
+Which candidate has more teaching experience?|Ứng viên nào có nhiều kinh nghiệm dạy hơn?
 The experiment lasted an hour.|Thí nghiệm kéo dài một tiếng.|Bẫy âm experience và experiment.
 They both taught for ten years.|Cả hai đều dạy mười năm.|Đúng: ngang nhau.
 On the second page.|Ở trang hai.|Trả lời cho Where.
@@ -237,7 +237,7 @@ W: Until six. Bring him along.|Tới sáu giờ. Ông dẫn anh ấy theo nhé.
 ? Why does the man want to come back on Saturday?|To show the space to a relative|To meet the previous tenant|To sign a five-year contract|To measure the walls|Anh muốn em trai xem trước.
 @3 Ba người và máy bán vé mới | M:us W:us W2:uk
 M: How was the first day with the new ticket machines?|Ngày đầu có máy bán vé mới sao rồi?
-W: Mixed. The line was shorter than usual, but we had to help almost everybody over sixty.|Nửa này nửa kia. Hàng ngắn hơn mọi khi, nhưng khách trên sáu mươi gần như ai cũng phải phụ.
+W: Mixed. The line was shorter than usual, but we had to help almost everybody over sixty.|Nửa này nửa kia. Hàng ngắn hơn mọi khi, nhưng chúng tôi phải phụ gần như mọi khách trên sáu mươi.
 W2: It's the first screen. It asks which language you want, and there are nineteen little flags. My own mother chose Finnish.|Tại cái màn hình đầu tiên. Nó hỏi ngôn ngữ nào, mà có mười chín lá cờ nhỏ xíu. Mẹ tôi còn bấm nhầm tiếng Phần Lan.
 M: Can that be changed?|Cái đó sửa được không?
 W2: The company said that they could start in English and put the flags in a corner. It'd take them a day.|Công ty nói có thể mở sẵn tiếng Anh rồi để cờ vô một góc. Họ làm một ngày.
@@ -326,7 +326,7 @@ M: Not sure what suits you? Our stylist, Marguerite, dressed actors for thirty y
 ? What does Second Jacket do?|It lends clothing to its members|It cleans suits overnight|It sells costumes to theaters|It repairs damaged jackets|Trả tiền tháng để mượn quần áo.
 ? What do customers NOT need to do?|Wash the clothes|Visit a store|Pay a monthly fee|Return the outfits|Giặt giũ để cửa hàng lo.
 ? What does the speaker say about Marguerite?|She gives honest advice|She designed all of the clothes|She is the owner of six stores|She used to be an actress|Cô nói thật, nhưng nói nhẹ nhàng.
-@4 Kho lưu trữ khách hàng cũ | excerpt from a meeting | W:uk
+@4 Gọi lại cho khách hàng cũ | excerpt from a meeting | W:uk
 W: Last item. As you know, we lose about two hundred customers a year. We spend a great deal of money finding new ones, and until last month, we'd never asked the old ones why they left.|Mục cuối. Như mọi người biết, mỗi năm mình mất khoảng hai trăm khách. Mình tốn rất nhiều tiền tìm khách mới, mà tới tháng rồi mới hỏi khách cũ sao lại đi.
 W: So Amir and I telephoned fifty of them. Do you know what the most common answer was? "Did I leave?" They'd simply forgotten about us. Their contract ended, nobody rang, and life went on.|Nên tôi với Amir gọi cho năm mươi người. Mọi người biết câu trả lời nhiều nhất là gì không? "Tôi có đi đâu hả?" Họ chỉ quên mình thôi. Hết hợp đồng, không ai gọi, rồi cuộc sống trôi tiếp.
 W: Nineteen of the fifty have already signed up again. So here's my proposal. A month before a contract ends, a real person calls. Not a machine. I've put a list of names on each of your desks. Start with the ones you remember.|Mười chín trong năm mươi người ký lại rồi. Vậy đây là đề nghị của tôi. Trước khi hết hợp đồng một tháng, có người thật gọi. Không phải máy. Tôi để danh sách tên trên bàn từng người. Bắt đầu từ những khách mình còn nhớ.

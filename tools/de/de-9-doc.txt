@@ -21,7 +21,7 @@ Từ vựng|Drivers must ___ their speed when they pass the school.|reduce|refun
 Giới từ|Please leave your wet umbrella ___ the door before you come in.|beside|into|through|until|Xin để dù ướt cạnh cửa trước khi vào.|beside the door = cạnh cửa.|into = vào trong; through = xuyên qua; until = cho tới khi.
 Đại từ|Mr. Sato, ___ designed the hotel, will speak at the opening.|who|which|whose|whom|Ông Sato, người thiết kế khách sạn, sẽ phát biểu ở lễ khai trương.|who thay cho người và làm chủ ngữ của designed.|which thay cho vật; whose cần danh từ theo sau; whom làm tân ngữ.
 Từ vựng|The gym is open to the ___ on Saturdays, not only to members.|public|purpose|package|platform|Thứ Bảy phòng tập mở cho mọi người, không chỉ hội viên.|open to the public = mở cho công chúng.|purpose = mục đích; package = gói hàng; platform = sân ga.
-Thì và thể|If the shipment ___ tomorrow, we will call the customers right away.|arrives|will arrive|arrived|had arrived|Nếu mai hàng về, chúng tôi sẽ gọi khách ngay.|Mệnh đề if chỉ tương lai dùng hiện tại đơn: arrives.|will arrive không đứng sau if; arrived và had arrived không đi với will call.
+Thì và thể|If the shipment ___ tomorrow, we will call the customers right away.|arrives|will arrive|arrived|had arrived|Nếu mai hàng về, chúng tôi sẽ gọi khách ngay.|Mệnh đề if chỉ tương lai dùng hiện tại đơn: arrives.|will arrive không dùng trong mệnh đề if chỉ điều kiện; arrived và had arrived không đi với will call.
 Từ loại|The bank offers a wide ___ of savings accounts.|variety|various|vary|variously|Ngân hàng có nhiều loại tài khoản tiết kiệm.|a wide variety of = rất nhiều loại.|various là tính từ; vary là động từ; variously là trạng từ.
 Từ vựng|The elevator is out of ___, so please use the stairs.|service|surface|reach|reason|Thang máy đang ngưng hoạt động, xin dùng cầu thang bộ.|out of service = ngưng hoạt động.|surface = bề mặt; out of reach = ngoài tầm với; reason = lý do.
 Từ nối|The restaurant changed its menu ___ customers had asked for lighter dishes.|after|during|instead|owing to|Nhà hàng đổi thực đơn sau khi khách xin món thanh hơn.|after + mệnh đề = sau khi.|during và owing to đi với danh từ; instead là trạng từ.
@@ -38,7 +38,7 @@ If a tap is not working, please tell a member of our staff (4) send a message to
 ? You only need to bring your own bottle|The next train leaves in ten minutes|Tickets can also be bought online|Our stations were built long ago|Nối ý nước miễn phí với câu sau về giảm chai nhựa.|Giờ tàu, vé và tuổi nhà ga đều lạc ý.
 ? expensive|expense|expensively|expend|Sau are cần tính từ: expensive.|expense là danh từ; expensively là trạng từ; expend là động từ.
 ? or|but|so|than|Hai cách báo tin để chọn: tell … or send.|but = nhưng; so = nên; than dùng trong so sánh.
-@6 Email | Mời dùng thử phần mềm xếp lịch
+@6 Email | Hướng dẫn dùng thử phần mềm xếp lịch
 : To|Gloria Simms
 : From|ShiftEasy Support
 : Date|January 11
@@ -105,7 +105,7 @@ Colin Reed (3:10 P.M.): I'll bring my father's old record player.|Colin Reed (3:
 ? What is the event for?|Thanking people who help at a hospital|Raising money for a garden|Welcoming new nurses|Celebrating Mother's Day|Tiệc trà cho tình nguyện viên.
 ? At 3:05 P.M., what does Ms. Aziz mean when she writes, "That settles it"?|The party will be on the 18th|The party will be held indoors|The cakes have been paid for|The families will be invited|Ngày 11 vướng Ngày của Mẹ nên chọn ngày 18.
 ? What does Ms. Moran suggest about the extra cake?|It can be given to hospital staff|It should be sold to visitors|It will be kept for the next party|It can be returned to the bakery|Còn dư thì gửi cho y tá trực đêm.
-@7 Email | Xin phép chụp ảnh trong nhà máy
+@7 Email | Xin phép chụp ảnh trong xưởng
 == E-mail
 : To|Victor Lund, Lund Boat Works
 : From|Miriam Sage
@@ -146,7 +146,7 @@ The bicycles are for hospital business only, so please do not take them home. He
 ? Why are the bicycles being provided?|To help staff travel between two buildings|To reduce the number of cars in the city|To encourage visitors to exercise|To replace an old bus|Hai tòa nhà cách nhau gần một cây số.
 ? What does the click mean?|A bicycle has been returned correctly|A bicycle needs to be repaired|A card has been refused|A helmet has been locked to the stand|Không có tiếng cách thì hệ thống tưởng vẫn đang đi.
 ? What does Ms. Tully imply when she says, "Wearing one is not a suggestion"?|Helmets are required|Helmets are optional|Helmets are uncomfortable|Helmets must be bought|Không phải gợi ý, tức là bắt buộc.
-@7 Bài báo | Trường học trên núi có hai lớp
+@7 Bài báo | Trường học trên núi có hai giáo viên
 == Small School, Big Ideas
 The primary school in Upper Tarn has nineteen pupils, two teachers, and one goat. Three years ago, the county planned to close it and send the children to a larger school in the valley. - [1] -. The bus ride would have taken an hour each way.|Trường tiểu học ở Upper Tarn có mười chín học trò, hai giáo viên và một con dê. Ba năm trước, hạt định đóng cửa trường và cho các em xuống trường lớn hơn dưới thung lũng. - [1] -. Đi xe buýt mất một tiếng mỗi lượt.
 Parents asked for one more year, and head teacher Moira Finch used it well. She invited the whole village to teach. - [2] -. The baker came in to explain fractions with pies, and a retired sailor taught the children to find their way by the stars.|Phụ huynh xin thêm một năm, và cô hiệu trưởng Moira Finch tận dụng rất tốt. Cô mời cả làng tới dạy. - [2] -. Ông thợ bánh tới giảng phân số bằng bánh nướng, và một thủy thủ về hưu dạy các em tìm đường theo sao.
@@ -207,7 +207,7 @@ Yours truly, Agnes Holloway|Trân trọng, Agnes Holloway
 ? Why does Ms. Holloway describe an event from last August?|To show that Mr. Cruz can give first aid|To explain why she sold her shop|To complain about a parking lot|To suggest a new safety rule for the tours|Công việc đòi biết sơ cứu, và Mateo đã băng đầu cho cụ ông.
 ? What qualification that is not required does Mr. Cruz have?|He speaks other languages|He has a driver's license|He has his own boots|He has led many tours|Ngoại ngữ thì tốt nhưng không bắt buộc, còn Mateo nói hai thứ tiếng.
 ? In the letter, the phrase "put you off" in paragraph 3 is closest in meaning to|discourage you|delay you|embarrass you|remove you|Put someone off = làm ai ngại, mất hứng.
-@7 Bài đọc ba | Lớp nhiếp ảnh, đơn đăng ký và tin nhắn
+@7 Bài đọc ba | Lớp thủ công cuối tuần, đơn đăng ký và tin nhắn
 == Weekend Workshops at the Brass Lamp
 + Workshop|Day|Teacher|Price
 + Candle Making|Saturday, May 8|Nora Quill|$40

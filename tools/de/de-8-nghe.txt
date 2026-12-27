@@ -190,12 +190,12 @@ M: Sorry to hear that. Usually we charge half the price when someone cancels on 
 W: That's kind of you. My driving test is on the twentieth. Do you think I should move that, too?|Anh tốt quá. Ngày hai mươi tôi thi lái. Anh nghĩ có nên dời luôn không?
 M: It's three weeks away. I'd wait and see how your foot feels. Call us when you're ready to drive again.|Còn ba tuần nữa. Cứ đợi xem chân thế nào đã. Khi nào lái được chị gọi lại nhé.
 ? Why is the woman calling?|To cancel her appointment for today|To complain about a teacher|To report a car accident|To ask about prices for beginners|Cô đau mắt cá nên không học lúc năm giờ được.
-? What does the man agree to do?|Ignore a fee|Change a teacher|Send a car|Extend a course by three weeks|Thường thu nửa tiền, lần này không thu.
+? What does the man agree to do?|Waive a fee|Change a teacher|Send a car|Extend a course by three weeks|Thường thu nửa tiền, lần này không thu.
 ? What does the man suggest about the driving test?|Making a decision later|Taking it sooner|Practicing more often|Asking Mr. Grant to come along|I'd wait and see = đợi rồi tính.
 @3 Nước rò trong quán cà phê | W:us M:uk
 W: Is this City Plumbing? I manage the Corner Café on Reed Street, and there's water coming through the ceiling!|City Plumbing phải không? Tôi quản lý quán Corner Café ở đường Reed, nước đang chảy qua trần nhà!
 M: All right, stay calm. First, is there anyone living above the café?|Được rồi, chị bình tĩnh. Trước hết, phía trên quán có ai ở không?
-W: Yes, a dentist's office. But it's Sunday, and nobody's there.|Có, một phòng nha khoa. Nhưng hôm nay Chủ Nhật, không có ai.
+W: No, just a dentist's office. But it's Sunday, and nobody's there.|Không, chỉ có một phòng nha khoa. Nhưng hôm nay Chủ Nhật, không có ai.
 M: Then we need to shut off the water for the whole building. There should be a red handle in the basement. Turn it to the right.|Vậy phải khóa nước cả tòa nhà. Dưới tầng hầm chắc có tay khóa màu đỏ. Chị vặn sang phải.
 W: OK, I'm going down now. How soon can you get here? I've got twenty customers in the middle of breakfast.|Được, tôi đang xuống. Bao lâu anh tới được? Tôi có hai mươi khách đang ăn sáng.
 M: I'm just around the corner. Move the tables away from the water, and I'll see you in five minutes.|Tôi ở ngay gần đó. Chị dời bàn ra xa chỗ nước, năm phút nữa tôi tới.
@@ -247,7 +247,7 @@ W: That sounds fair. Why don't you invite them here for a chat? I'd want to hear
 W: Eric, do you have a second? The testers found another problem in the game. When two players open the same door, everything freezes.|Eric, anh rảnh chút không? Nhóm thử nghiệm tìm ra lỗi nữa trong trò chơi. Hai người cùng mở một cánh cửa là đứng hình.
 M: That's bad. We're supposed to release it on Friday. Can it be fixed by then?|Căng đây. Thứ Sáu mình phải ra mắt rồi. Sửa kịp không?
 W: We could try, but the programmers have worked the last two weekends. I'd rather be a week late than sell something that doesn't work.|Thử thì được, nhưng các lập trình viên đã làm hai cuối tuần liền. Tôi thà trễ một tuần còn hơn bán thứ bị lỗi.
-M: I agree. Players remember bad games for years. I'll call the stores and give them a new date.|Đồng ý. Người chơi nhớ trò dở cả năm trời. Tôi sẽ gọi các cửa hàng báo ngày mới.
+M: I agree. Players remember bad games for years. I'll call the stores and give them a new date.|Đồng ý. Người chơi nhớ trò dở suốt nhiều năm. Tôi sẽ gọi các cửa hàng báo ngày mới.
 W: Thanks. And I'll write something for our fans. If we're honest with them, they'll understand.|Cảm ơn anh. Còn tôi sẽ viết vài dòng cho người hâm mộ. Mình nói thật thì họ sẽ hiểu.
 ? What are the speakers discussing?|A delay to a product|A plan to hire programmers|A broken office door|A store that is closing|Dời ngày ra mắt trò chơi vì có lỗi.
 ? What does the woman say about the programmers?|They have worked a lot|They found the problem|They will leave on Friday|They do not like the new game|Làm hai cuối tuần liền.

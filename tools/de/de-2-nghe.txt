@@ -332,7 +332,7 @@ M: Water is available at every kilometer. And please, stay to the right on the b
 W: Thanks for coming on such short notice. I want to go over the training plan for next week.|Cảm ơn mọi người tới dù báo gấp. Tôi muốn xem lại kế hoạch đào tạo tuần tới.
 W: As you can see on the screen, each day covers a different skill. Unfortunately, our expert on customer complaints is only free on Friday, so I'm going to switch that session with the one on Friday.|Như trên màn hình, mỗi ngày một kỹ năng khác nhau. Tiếc là chuyên gia về xử lý khiếu nại chỉ rảnh thứ Sáu, nên tôi sẽ đổi buổi đó với buổi hôm thứ Sáu.
 W: Everything else stays the same. Attendance is required, so please finish any urgent work this week.|Những buổi khác giữ nguyên. Bắt buộc dự, nên việc gấp thì mọi người làm xong trong tuần này.
-W: I'll e-mail the updated plan to everyone by noon.|Trưa nay tôi sẽ gửi email bản kế hoạch đã sửa cho mọi người.
+W: I'll e-mail the updated plan to everyone by noon.|Tôi sẽ gửi email bản kế hoạch đã sửa cho mọi người chậm nhất là trưa nay.
 + Training Plan
 + Day|Topic
 + Tuesday|Using the New Software

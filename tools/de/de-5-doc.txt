@@ -9,11 +9,11 @@ Từ loại|The clinic's staff speaks ___ with patients about the cost of each t
 Từ vựng|Heavy trucks are ___ from using the wooden bridge.|prohibited|provided|promoted|prepared|Xe tải nặng bị cấm đi qua cầu gỗ.|be prohibited from + V-ing = bị cấm làm gì.|provided = được cung cấp; promoted = được thăng chức; prepared = được chuẩn bị.
 Thì và thể|Mr. Achebe ___ for the train when he noticed that his wallet was missing.|was waiting|waits|has waited|will wait|Ông Achebe đang đợi tàu thì phát hiện mất ví.|Việc đang diễn ra thì việc khác xen vào ở quá khứ: was waiting.|waits là hiện tại; has waited không đi với when + quá khứ; will wait là tương lai.
 Giới từ|The price of the tour ___ lunch and all entrance fees is ninety dollars.|including|toward|besides of|along|Giá chuyến tham quan gồm bữa trưa và mọi vé vào cửa là chín mươi đô.|including + danh từ = bao gồm.|toward = về phía; besides không đi với of; along = dọc theo.
-Từ loại|Because the two contracts looked ___ identical, the lawyer compared them line by line.|nearly|near|nearby|nearness|Vì hai hợp đồng trông gần như giống hệt, luật sư so từng dòng.|nearly + tính từ = gần như.|near và nearby chỉ khoảng cách; nearness là danh từ.
+Từ loại|Because the two contracts looked ___ identical, the lawyer compared them line by line.|nearly|nears|nearby|nearness|Vì hai hợp đồng trông gần như giống hệt, luật sư so từng dòng.|nearly + tính từ = gần như.|nears là động từ; nearby chỉ khoảng cách; nearness là danh từ.
 Từ nối|Passengers may bring one small bag on board, ___ larger items must be checked.|but|or else|until|if|Hành khách được mang một túi nhỏ lên, còn đồ lớn hơn phải ký gửi.|Hai ý trái nhau nên dùng but.|or else = nếu không thì; until = cho tới khi; if = nếu, đều sai quan hệ.
 Từ vựng|The new vacuum cleaner is powerful ___ to pick up small stones.|enough|too|so|very|Máy hút bụi mới đủ mạnh để hút cả sỏi nhỏ.|tính từ + enough + to V = đủ để làm gì.|too, so, very phải đứng trước tính từ.
 So sánh|The night bus is ___ crowded than the one that leaves at six.|less|least|little|lesser|Xe buýt đêm ít đông hơn chuyến sáu giờ.|Có than và tính từ dài crowded: less crowded than.|least là so sánh nhất; little và lesser không đứng trước tính từ như vậy.
-Từ loại|The travel agency offers a ___ schedule for clients who like to change their plans.|flexible|flexibly|flexibility|flex|Công ty du lịch có lịch trình linh hoạt cho khách hay đổi kế hoạch.|Trước danh từ schedule cần tính từ: flexible.|flexibly là trạng từ; flexibility là danh từ; flex là động từ.
+Từ loại|The travel agency offers a ___ schedule for clients who like to change their plans.|flexible|flexibly|flexibility|flexes|Công ty du lịch có lịch trình linh hoạt cho khách hay đổi kế hoạch.|Trước danh từ schedule cần tính từ: flexible.|flexibly là trạng từ; flexibility là danh từ; flexes là dạng động từ chia ngôi thứ ba số ít.
 Từ vựng|After the storm, volunteers helped to ___ fallen branches from the road.|remove|reply|remain|refuse|Sau bão, tình nguyện viên giúp dọn cành cây đổ khỏi đường.|remove A from B = dọn A khỏi B.|reply = trả lời; remain = ở lại; refuse = từ chối.
 Đại từ|Ms. Farrow has two assistants, both of ___ speak Portuguese.|whom|who|them|which|Cô Farrow có hai trợ lý, cả hai đều nói tiếng Bồ Đào Nha.|Sau giới từ of, thay cho người trong mệnh đề quan hệ: whom.|who không đứng sau giới từ; them làm hai câu dính nhau; which thay cho vật.
 Thì và thể|The mayor promised ___ a new playground near the elementary school.|to build|building|build|built|Thị trưởng hứa xây một sân chơi mới gần trường tiểu học.|promise + to V.|building, build, built không đi ngay sau promised.
@@ -48,7 +48,7 @@ Starting on Monday, October 2, bicycles may no longer be kept in the front lobby
 We have therefore built a new storage area behind the building. (2). It has space for forty bicycles and is locked at all times.|Vì vậy chúng tôi đã xây một chỗ giữ xe mới sau tòa nhà. Khu này có mái che và đèn sáng cả đêm. Ở đó có chỗ cho bốn mươi xe và luôn khóa.
 To get a key, stop by the manager's office with your apartment number. There is no charge for the first key, (3) a second one costs ten dollars.|Để nhận chìa khóa, hãy ghé văn phòng quản lý và cho biết số căn hộ. Chìa đầu tiên miễn phí, còn chìa thứ hai giá mười đô.
 Any bicycle that is (4) in the lobby after October 2 will be moved to the basement.|Xe nào còn để ở sảnh sau ngày 2 tháng 10 sẽ được chuyển xuống tầng hầm.
-? to|from|of|with|walk to the door = đi tới cửa.|from = từ; of = của; with = với, đều không hợp hướng đi.
+? to|during|of|with|walk to the door = đi tới cửa.|during = trong suốt; of = của; with = với, đều không hợp trong câu này.
 ? The area is covered and has lights that stay on all night|The front door will be painted blue|Most residents drive to work|The lobby was cleaned last week|Câu trước giới thiệu chỗ giữ xe mới, câu sau bắt đầu bằng It nên câu giữa phải tả chỗ đó.|Sơn cửa, lái xe đi làm và dọn sảnh đều lạc khỏi chỗ giữ xe.
 ? but|so|because|unless|Chìa đầu miễn phí, chìa thứ hai tính tiền: hai ý trái nhau.|so = nên; because = vì; unless = trừ khi.
 ? left|leaving|leaves|leave|is + V3, bị động: xe bị để lại.|leaving là chủ động; leaves và leave không đứng sau is.
@@ -71,7 +71,7 @@ We hope that you will continue to travel with us, and we (4) hearing your ideas 
 ? several|every|much|another|several + danh từ số nhiều times.|every và another đi với danh từ số ít; much đi với danh từ không đếm được.
 ? That work was completed last Friday|The bridge is popular with photographers|Tickets may be bought at any station|We do not serve food on short trips|Câu sau nói từ nay tàu đúng giờ, vậy việc sửa phải xong rồi.|Người chụp ảnh, chỗ mua vé và đồ ăn đều không giải thích được vì sao hết trễ.
 ? rely|believe|agree|insist|rely on us to get to work = trông cậy vào chúng tôi để đi làm.|believe đi với in; agree on = đồng ý về; insist on = khăng khăng.
-? welcome|wait|look forward|invite|welcome + V-ing = vui lòng đón nhận.|wait cần for; look forward cần to; invite cần người.
+? welcome|wait|look forward|invite|welcome + V-ing = vui lòng đón nhận.|wait cần for; look forward cần to; invite không đi với V-ing (invite sb to V).
 @7 Tin nhắn | Nhờ mang bộ sạc
 == Text message
 : From|Tomas Reyes

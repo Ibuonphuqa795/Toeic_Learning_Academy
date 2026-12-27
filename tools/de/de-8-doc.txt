@@ -1,6 +1,6 @@
 # Đề 8, phần Đọc. Đáp án đúng luôn viết đầu tiên, ứng dụng tự xáo.
 Từ loại|Ms. Kwon gave a ___ answer to every question from the reporters.|thoughtful|thought|thoughtfully|thoughtfulness|Cô Kwon trả lời chu đáo từng câu hỏi của phóng viên.|Đứng giữa a và danh từ answer nên cần tính từ: thoughtful.|thought là danh từ; thoughtfully là trạng từ; thoughtfulness là danh từ.
-Giới từ|The guide divided the visitors ___ three small groups.|into|among|toward|onto|Hướng dẫn viên chia khách thành ba nhóm nhỏ.|divide something into = chia thành.|among = ở giữa nhiều người; toward = về phía; onto = lên trên bề mặt.
+Giới từ|The guide divided the visitors ___ three small groups.|into|during|toward|onto|Hướng dẫn viên chia khách thành ba nhóm nhỏ.|divide something into = chia thành.|during = trong suốt; toward = về phía; onto = lên trên bề mặt.
 Thì và thể|While the chef ___ the sauce, the waiters were setting the tables.|was preparing|is preparing|has prepared|will prepare|Trong lúc đầu bếp làm nước xốt, phục vụ dọn bàn.|Hai việc cùng diễn ra trong quá khứ (were setting) nên dùng quá khứ tiếp diễn.|is preparing, has prepared và will prepare không khớp với were setting.
 Từ vựng|The store is offering free ___ on all orders over fifty dollars.|delivery|departure|direction|decision|Cửa hàng giao miễn phí cho mọi đơn trên năm mươi đô.|free delivery = giao hàng miễn phí.|departure = sự khởi hành; direction = hướng; decision = quyết định.
 Từ nối|___ the tickets were expensive, the concert sold out within an hour.|Even though|Because of|In spite of|As a result|Dù vé đắt, buổi hòa nhạc bán hết trong một tiếng.|Even though + mệnh đề = dù.|Because of và In spite of đi với danh từ; As a result = kết quả là, không nối hai mệnh đề kiểu này.
@@ -69,7 +69,7 @@ Everyone whose picture is used will receive a free copy of the book. Please writ
 We cannot wait to see your memories!|Chúng tôi nóng lòng được xem kỷ niệm của bạn!
 ? your|you|yours|yourself|Trước danh từ help cần tính từ sở hữu: your.|you là đại từ; yours đứng một mình; yourself = chính bạn.
 ? especially|special|specialty|specialize|Bổ nghĩa cho tính từ interested nên cần trạng từ: especially.|special là tính từ; specialty là danh từ; specialize là động từ.
-? We already have plenty of formal class pictures|The school bus leaves at three thirty|Lunch is served in the main building|Sports are good for your health|Giải thích vì sao trường chỉ cần ảnh đời thường: ảnh lớp trang trọng đã có nhiều.|Giờ xe buýt, bữa trưa và lợi ích thể thao lạc ý, dù có từ giống câu trước.
+? We already have plenty of formal class pictures|The school bus leaves at three thirty|Lunch is served in the main building|Sports are good for your health|Giải thích vì sao trường đặc biệt quan tâm đến ảnh đời thường: ảnh lớp trang trọng đã có nhiều.|Giờ xe buýt, bữa trưa và lợi ích thể thao lạc ý, dù có từ giống câu trước.
 ? before|while|among|because|before + ngày = trước ngày đó.|while và because đi với mệnh đề; among = giữa nhiều vật.
 @7 Tin nhắn | Nhờ cho mèo ăn
 == Text message
@@ -148,7 +148,7 @@ Yours sincerely, Moira Keane, County Parks Office|Trân trọng, Moira Keane, Ph
 @7 Bài báo | Hòn đảo không xe hơi
 == The Island That Said No to Cars
 On most islands, the first thing that visitors notice is the sea. On Vessla, it is the quiet. No cars have been allowed here since 1974, when the three hundred residents voted to ban them. - [1] -.|Ở đa số các đảo, thứ đầu tiên du khách để ý là biển. Ở Vessla thì là sự yên tĩnh. Từ năm 1974 không xe hơi nào được vào đây, khi ba trăm cư dân bỏ phiếu cấm. - [1] -.
-People walk, cycle, or use small electric carts for heavy goods. The doctor makes her visits by bicycle, and the mail arrives by horse. - [2] -. Children start walking to school alone at the age of six, and parents hardly ever worry about them.|Người ta đi bộ, đạp xe, hoặc dùng xe điện nhỏ để chở đồ nặng. Bác sĩ đi khám bằng xe đạp, thư tới bằng ngựa. - [2] -. Trẻ sáu tuổi đã tự đi bộ tới trường, và cha mẹ gần như chẳng bao giờ lo.
+People walk, cycle, or use small electric carts for heavy goods. The doctor makes her visits by bicycle, and the mail arrives by horse. - [2] -. Children start walking to school alone at the age of six, and parents hardly ever worry about them.|Người ta đi bộ, đạp xe, hoặc dùng xe điện nhỏ để chở đồ nặng. Bác sĩ đạp xe đến khám cho bệnh nhân, thư tới bằng ngựa. - [2] -. Trẻ sáu tuổi đã tự đi bộ tới trường, và cha mẹ gần như chẳng bao giờ lo.
 Life without cars has its problems, too. Moving house can take a week, and building materials cost almost twice as much as on the mainland. - [3] -. "You learn to plan," says carpenter Olof Brandt. "If you forget one screw, you lose half a day."|Sống không có xe hơi cũng có cái khó. Dọn nhà có khi mất cả tuần, và vật liệu xây dựng đắt gần gấp đôi đất liền. - [3] -. "Bạn học được cách tính trước," anh thợ mộc Olof Brandt nói. "Quên một con ốc là mất nửa ngày."
 Still, few islanders would change the rule. - [4] -. In last year's survey, 94 percent said that they wanted to keep it, and eleven families moved to Vessla from the capital because of it.|Dù vậy, ít dân đảo nào muốn đổi luật. - [4] -. Trong khảo sát năm ngoái, 94 phần trăm nói muốn giữ, và mười một gia đình đã dọn từ thủ đô tới Vessla vì luật này.
 ? What happened on Vessla in 1974?|Residents made a decision|A new road was opened|The first doctor arrived|Eleven families moved away|Cư dân bỏ phiếu cấm xe hơi.
@@ -293,7 +293,7 @@ Children under twelve must come with an adult. To sign up, write to Carmen Reyes
 + Green|Dev Patel|Sand hills|Parking lot
 + Yellow|Joan Ellis|South pier|Boat club
 == Text messages
-Carmen Reyes (Friday, 5:10 P.M.): Hi Dev! Small problem. A bird has made her nest in the sand hills, so nobody can go in there until June.|Carmen Reyes (Friday, 5:10 P.M.): Chào Dev! Có chút trục trặc. Một con chim làm tổ trong đồi cát, nên tới tháng Sáu không ai được vào đó.
+Carmen Reyes (Friday, 5:10 P.M.): Hi Dev! Small problem. A bird has made her nest in the sand hills, so nobody can go in there until June.|Carmen Reyes (Friday, 5:10 P.M.): Chào Dev! Có chút trục trặc. Một con chim làm tổ trong đồi cát, nên không ai được vào đó cho tới tháng Sáu.
 Dev Patel (Friday, 5:14 P.M.): Good for her! Where do you want my team?|Dev Patel (Friday, 5:14 P.M.): Mừng cho nó! Chị muốn nhóm tôi đi đâu?
 Carmen Reyes (Friday, 5:15 P.M.): Could you join Joan's group? They have the biggest area and only four people. You can still meet in the same place as before.|Carmen Reyes (Friday, 5:15 P.M.): Nhóm anh qua nhóm Joan nhé? Khu của họ rộng nhất mà chỉ có bốn người. Các anh vẫn tập trung ở chỗ cũ.
 Dev Patel (Friday, 5:17 P.M.): No problem. My nephew is ten, and he can't wait to drive the little tractor.|Dev Patel (Friday, 5:17 P.M.): Được chứ. Cháu tôi mười tuổi, nó nóng lòng được lái chiếc máy kéo nhỏ.

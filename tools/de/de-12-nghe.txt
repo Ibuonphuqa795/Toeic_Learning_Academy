@@ -46,7 +46,7 @@ He left at four.|Anh ấy về lúc bốn giờ.|Bẫy hai nghĩa của leave.
 About three meters tall.|Cao khoảng ba mét.|Trả lời cho How tall.
 @2 A
 Why is everyone standing outside?|Sao mọi người đứng hết ngoài kia vậy?
-There's a fire drill.|Đang tập báo cháy.|Nêu lý do.
+There's a fire drill.|Đang diễn tập phòng cháy.|Nêu lý do.
 Next to the main entrance.|Cạnh lối vào chính.|Trả lời cho Where.
 No, the outside is painted blue.|Không, mặt ngoài sơn xanh.|Why không trả lời No. Bẫy lặp từ outside.
 @2 C
@@ -78,7 +78,7 @@ No, the female one.|Không, con cái kìa.|Bẫy âm mail và male, female.
 Could you water my plants while I'm away?|Tôi đi vắng bạn tưới cây giúp được không?
 It's a power plant.|Đó là nhà máy điện.|Bẫy hai nghĩa của plant.
 A long way from here.|Cách đây xa lắm.|Bẫy âm away và way.
-I'll be on vacation, too.|Tôi cũng đi nghỉ rồi.|Từ chối khéo: cũng không ở nhà.
+I'll be on vacation, too.|Tôi cũng sẽ đi nghỉ.|Từ chối khéo: cũng không ở nhà.
 @2 B
 Which of you speaks Portuguese?|Trong mấy bạn ai nói được tiếng Bồ Đào Nha?
 Could you speak more slowly?|Bạn nói chậm hơn được không?|Bẫy lặp từ speak.
@@ -111,7 +111,7 @@ Give them to Marta.|Đưa cho Marta.|Chỉ người nhận.
 Not very long.|Không lâu lắm.|Bẫy âm belong và long.
 @2 C
 Why don't you ask for a window table?|Sao bạn không xin bàn cạnh cửa sổ?
-Because it's made of wood.|Vì nó làm bằng gỗ.|Trả lời cho Why, mà đây là lời gợi ý.
+Because it's made of wood.|Vì nó làm bằng gỗ.|Việc bàn làm bằng gỗ không giải thích hợp lý vì sao không xin bàn cạnh cửa sổ.
 The windows are clean.|Cửa sổ sạch mà.|Bẫy lặp từ window.
 They're all reserved.|Có người đặt hết rồi.|Nêu lý do không xin được.
 @2 C
@@ -189,7 +189,7 @@ M: Good morning. Hill Brothers. We've got a grand piano for the Rosewood Hotel.|
 W: Wonderful! It goes in the lounge on the third floor. The elevator's over there.|Tuyệt quá! Đàn để ở phòng chờ tầng ba. Thang máy đằng kia.
 M: I've just measured it. The piano's a meter and a half wide, and your elevator is a meter twenty.|Tôi vừa đo rồi. Đàn rộng một mét rưỡi, còn thang máy của chị một mét hai.
 W: Oh. What about the stairs?|Ôi. Thế cầu thang thì sao?
-M: They turn too sharply. The only way is through the window, with a crane. I can have one here on Thursday.|Cầu thang gấp quá. Cách duy nhất là đưa qua cửa sổ bằng cần cẩu. Thứ Năm tôi điều tới được.
+M: They turn too sharply. The only way is through the window, with a crane. I can have one here on Thursday.|Cầu thang có khúc ngoặt quá gắt. Cách duy nhất là đưa qua cửa sổ bằng cần cẩu. Thứ Năm tôi điều tới được.
 W: Thursday's fine, but the pianist is coming tonight. We have sixty guests.|Thứ Năm thì được, nhưng tối nay nghệ sĩ tới rồi. Chúng tôi có sáu mươi khách.
 M: Then why not have the concert right here in the lobby? We'll set it up by the fireplace.|Vậy sao không diễn ngay ở sảnh này luôn? Chúng tôi đặt đàn cạnh lò sưởi cho.
 ? Who most likely is the man?|A mover|A pianist|A hotel guest|An elevator mechanic|Ông chở đàn piano tới giao.
@@ -229,7 +229,7 @@ W: I'll write that down. Could you send me your prices for a group of fifteen?|�
 ? What does the man warn the woman about?|Things that could be broken|Rooms that are too warm|Employees who may be late|Balls that are hard to find|Dẹp đèn đi kẻo vỡ.
 ? What does the woman ask the man to send?|A price list|A poster|A set of balls|Photos of his students|Bảng giá cho nhóm mười lăm người.
 @3 Bộ đồ kẹt ở tiệm giặt | M:uk W:us
-M: Excuse me, do you know when the dry cleaner's opens? My only suit is in there.|Xin lỗi, chị có biết tiệm giặt khô mấy giờ mở cửa không? Bộ đồ duy nhất của tôi ở trong đó.
+M: Excuse me, do you know when the dry cleaner's opens? My only suit is in there.|Xin lỗi, chị có biết tiệm giặt khô mấy giờ mở cửa không? Bộ vest duy nhất của tôi ở trong đó.
 W: Mr. Pappas? He never opens on Wednesdays. He goes fishing.|Ông Pappas hả? Thứ Tư ông ấy không bao giờ mở cửa. Ông đi câu cá.
 M: Oh, no. I have a job interview at eleven. I can't go like this.|Thôi chết. Mười một giờ tôi có phỏng vấn. Mặc vầy sao đi được.
 W: Which company?|Công ty nào vậy?
@@ -314,13 +314,13 @@ W: Then we'll stop at the bank on our way to the beach.|Vậy trên đường ra
 ? What does the man say happens twice a year?|Someone needs to be rescued|The island is closed to visitors|A boat race is held|The path is repaired|Mỗi năm hai lần phải chèo thuyền ra cứu người.
 ? Look at the graphic. By what time should the woman return?|1:25|11:50|12:35|2:15|Thứ Tư đường đóng lúc 1 giờ 25.
 ? Why will the woman go to the bank?|To get some cash|To open an account|To ask for directions|To meet a friend from her hotel|Quán trên đảo không nhận thẻ.
-@4 Tách trà là tác phẩm nghệ thuật | telephone message | W:us
+@4 Tách cà phê là tác phẩm nghệ thuật | telephone message | W:us
 W: Hello, Mr. Okafor, this is Dana at the Lane Gallery. I'm calling about your work called "Breakfast." It's the dirty cup on the chair.|Chào ông Okafor, tôi là Dana ở phòng tranh Lane. Tôi gọi về tác phẩm "Bữa sáng" của ông. Cái tách bẩn để trên ghế đó.
 W: We have a new cleaner. He's very careful. I'm afraid that last night he washed it, dried it, and put it away in the kitchen.|Chúng tôi có anh lao công mới. Anh ấy kỹ tính lắm. Tối qua tôi e là anh đã rửa, lau khô rồi cất tách vào bếp.
 W: We've put the cup back, but it's extremely clean now. We open at ten on Friday. Could you come in before then with a little coffee? And please don't be angry with him. He's offered to pay for the ticket of everyone who asks for their money back.|Chúng tôi để tách lại chỗ cũ, nhưng giờ nó sạch bong. Thứ Sáu mười giờ chúng tôi mở cửa. Ông ghé trước đó đem theo chút cà phê được không? Và xin đừng giận anh ấy. Anh ấy xin trả tiền vé cho bất cứ ai đòi lại tiền.
 ? Who most likely is Mr. Okafor?|An artist|A cleaner|A café owner|A gallery visitor|Tác phẩm "Bữa sáng" là của ông.
 ? What problem does the speaker mention?|An object was washed by mistake|A cup was broken by a visitor|A painting has been stolen|A gallery will not open on Friday|Anh lao công rửa sạch cái tách bẩn.
-? What does the speaker ask Mr. Okafor to do?|Visit the gallery|Lend her some money|Send a new chair|Speak to the visitors|Ghé phòng tranh trước thứ Sáu, đem theo cà phê.
+? What does the speaker ask Mr. Okafor to do?|Visit the gallery|Lend her some money|Send a new chair|Speak to the visitors|Ghé phòng tranh trước 10 giờ thứ Sáu, đem theo cà phê.
 @4 Con cáo trên đường băng | announcement | M:uk
 M: Good evening, everyone. This is about flight 62 to Aberdeen. You may have noticed that we are not moving. There is a fox on the runway.|Chào quý khách. Thông báo về chuyến bay 62 đi Aberdeen. Chắc quý khách để ý là mình chưa di chuyển. Có một con cáo trên đường băng.
 M: Two members of the ground staff are talking to it now. The fox was here yesterday as well, and that took fifteen minutes, so I don't expect a long wait.|Hai nhân viên mặt đất đang nói chuyện với nó. Hôm qua con cáo cũng ra đây, mất mười lăm phút, nên tôi nghĩ không phải đợi lâu.
@@ -336,7 +336,7 @@ W: This month only, if we can't find a match, we'll knit one for you free of cha
 ? What should customers bring with them?|An item they already own|A photograph of a drawer|A coupon from a newspaper|A large shopping bag|Đem chiếc còn lại để tìm chiếc giống.
 ? What is offered this month?|A free handmade item|A lower price on socks|A knitting class|Longer opening hours|Không tìm được thì đan tặng một chiếc.
 @4 Hộp bánh quy khó mở | excerpt from a meeting | M:us
-M: Before we start, I've put a box of our own ginger cookies in front of each of you. Please open it. Take your time.|Trước khi bắt đầu, tôi để trước mặt mỗi người một hộp bánh gừng của chính mình. Xin mở ra. Cứ từ từ.
+M: Before we start, I've put a box of our own ginger cookies in front of each of you. Please open it. Take your time.|Trước khi bắt đầu, tôi để trước mặt mỗi người một hộp bánh gừng của chính công ty mình. Xin mở ra. Cứ từ từ.
 M: That was a minute and a half, and Paul used his teeth. Now you know what our customers have been writing about. The cookies are excellent. Nobody can get to them.|Một phút rưỡi rồi, còn Paul phải dùng răng. Giờ mọi người biết khách viết thư than phiền chuyện gì. Bánh ngon tuyệt. Không ai lấy ra được.
 M: The design team has made three new boxes. They're on the table at the back, with a pair of thick winter gloves. If you can open a box with the gloves on, so can your grandfather. Try all three during the break, and tell me which is easiest.|Đội thiết kế làm ba mẫu hộp mới. Chúng ở bàn phía sau, kèm một đôi găng tay mùa đông dày. Nếu đeo găng mà mở được thì ông của bạn cũng mở được. Giờ giải lao mọi người thử cả ba rồi cho tôi biết cái nào dễ nhất.
 ? What is the problem with the product?|Its package is difficult to open|Its flavor is too strong|It breaks easily in the mail|It has become too expensive|Hộp bánh mở mãi không được.
@@ -345,7 +345,7 @@ M: The design team has made three new boxes. They're on the table at the back, w
 @4 Chiếc đồng hồ nhanh bảy phút | news report | W:us
 W: The clock on the town hall in Pennick has been seven minutes fast for as long as anyone can remember. This week, the town decided to do something about it. Nothing.|Đồng hồ tòa thị chính Pennick chạy nhanh bảy phút từ hồi nào không ai nhớ. Tuần này thị trấn quyết định xử lý chuyện đó. Bằng cách không làm gì cả.
 W: An engineer had offered to correct the clock for free. But at Tuesday's meeting, shop owners said that they close by it, and the school said that its students are never late. The bus company even prints its timetable seven minutes early.|Một kỹ sư đề nghị chỉnh đồng hồ miễn phí. Nhưng tại cuộc họp hôm thứ Ba, chủ tiệm nói họ đóng cửa theo nó, còn nhà trường nói học sinh không bao giờ đi trễ. Công ty xe buýt còn in lịch chạy sớm bảy phút.
-W: The vote was 212 to 3. "In Pennick, we aren't fast," said the mayor. "Everybody else is slow." Visitors will now find a small sign under the clock, telling them the time in the rest of the country.|Kết quả bỏ phiếu là 212 trên 3. "Ở Pennick, chúng tôi không nhanh," thị trưởng nói. "Người khác chậm thôi." Giờ khách tham quan sẽ thấy một tấm biển nhỏ dưới đồng hồ, cho biết giờ của phần còn lại của đất nước.
+W: The vote was 212 to 3. "In Pennick, we aren't fast," said the mayor. "Everybody else is slow." Visitors will now find a small sign under the clock, telling them the time in the rest of the country.|Kết quả bỏ phiếu là 212 phiếu thuận, 3 phiếu chống. "Ở Pennick, chúng tôi không nhanh," thị trưởng nói. "Người khác chậm thôi." Giờ khách tham quan sẽ thấy một tấm biển nhỏ dưới đồng hồ, cho biết giờ của phần còn lại của đất nước.
 ? What did the town decide about the clock?|To leave it as it is|To buy a new one|To move it to the school|To hire an engineer|Quyết định không chỉnh gì cả.
 ? What does the speaker say about the bus company?|It follows the town's clock|It paid for the repairs|It has changed its routes|It voted against the plan|In lịch chạy sớm bảy phút cho khớp đồng hồ.
 ? What has been added for visitors?|A sign|A bus stop|A guided tour|A second clock|Tấm biển nhỏ dưới đồng hồ.

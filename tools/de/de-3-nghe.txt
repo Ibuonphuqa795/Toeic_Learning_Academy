@@ -277,7 +277,7 @@ M: OK, let's do it tonight after we close.|Được, tối nay đóng cửa rồ
 ? Look at the graphic. Where will the hats be moved?|Display 2|Display 1|Display 3|Display 4|Đổi chỗ nón và dù: dù ở sau dãy giày là Display 2.
 ? When will the speakers move the items?|After the store closes|Before lunch|Tomorrow morning at eight|During the weekend|Tonight after we close.
 @3 Phản hồi về bài viết | W:us M:uk
-W: Daniel, I read your article about the river cleanup. It's excellent, but it's six hundred words too long.|Daniel, tôi đọc bài của anh về việc dọn sông rồi. Rất hay nhưng dài hơn sáu trăm chữ.
+W: Daniel, I read your article about the river cleanup. It's excellent, but it's six hundred words too long.|Daniel, tôi đọc bài của anh về việc dọn sông rồi. Rất hay nhưng dài hơn yêu cầu sáu trăm từ.
 M: I was afraid of that. Which part should I cut?|Tôi cũng lo vậy. Tôi nên cắt phần nào?
 W: Maybe the history of the bridge. It's interesting, but it's not really about the cleanup.|Có lẽ phần lịch sử cây cầu. Thú vị nhưng không thật sự nói về việc dọn sông.
 M: That makes sense. Could we use it as a separate story next month?|Hợp lý. Mình dùng nó làm bài riêng tháng sau được không?
@@ -359,7 +359,7 @@ W: Apartments on that street don't stay empty for long. I could show it to you t
 @4 Giới thiệu diễn giả đầu bếp | introduction | W:uk
 W: Thank you all for coming to tonight's event at Harbor Books.|Cảm ơn mọi người tới sự kiện tối nay ở nhà sách Harbor.
 W: Our guest is Marco Bellini. Many of you know him as the owner of three restaurants, but tonight he's here as an author.|Khách mời là Marco Bellini. Nhiều người biết anh là chủ ba nhà hàng, nhưng tối nay anh tới với vai trò tác giả.
-W: His first cookbook, Simple Sundays, came out last week and is already a best seller.|Cuốn sách nấu ăn đầu tay, Simple Sundays, ra tuần trước và đã bán chạy nhất.
+W: His first cookbook, Simple Sundays, came out last week and is already a best seller.|Cuốn sách nấu ăn đầu tay, Simple Sundays, ra tuần trước và đã trở thành sách bán chạy.
 W: Mr. Bellini will talk for about half an hour. After that, he'll be happy to sign your copies at the table in the back.|Anh Bellini sẽ nói khoảng nửa tiếng. Sau đó anh sẽ ký tặng ở bàn phía sau.
 ? Where is the talk taking place?|In a bookstore|In a restaurant|In a school|In a theater|Tonight's event at Harbor Books.
 ? What did Mr. Bellini do recently?|Published a book|Opened a restaurant|Won a cooking contest|Moved to a new city|His first cookbook came out last week.

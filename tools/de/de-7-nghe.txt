@@ -202,7 +202,7 @@ W: The eye drops are in aisle two, on the bottom shelf. Have a look while I'm on
 ? What problem does the woman mention?|A computer system was not working|A medicine is sold out in every store|A doctor is on vacation|A bill was not paid|Our computers were down until eleven.
 ? What will the woman do next?|Make a phone call|Check a storage room|Print a receipt|Open another register|I'll give her office a call.
 ? What will the man most likely do while he waits?|Look for some eye drops|Fill out a form|Visit his doctor|Sit near the entrance|Thuốc nhỏ mắt ở lối số hai, have a look.
-@3 Quên mật khẩu | W:uk M:uk2
+@3 Mật khẩu hết hạn | W:uk M:uk2
 W: Technical support, this is Fiona.|Bộ phận kỹ thuật xin nghe, tôi là Fiona.
 M: Hi, Fiona. It's Graham in payroll. I've just come back from three weeks of vacation, and I can't log in.|Chào Fiona. Tôi là Graham ở phòng lương. Tôi vừa nghỉ phép ba tuần về, và không đăng nhập được.
 W: You're the fourth person today. All passwords expired on the first of the month. You should have received an e-mail about it.|Anh là người thứ tư hôm nay. Mọi mật khẩu đều hết hạn vào mùng một. Đáng lẽ anh đã nhận được email báo.
@@ -349,7 +349,7 @@ W: You can read his stories in a small book that we sell downstairs. The money h
 M: In local news, the town of Fern Hill has lost its library building, but not its library.|Tin địa phương: thị trấn Fern Hill mất tòa nhà thư viện, nhưng không mất thư viện.
 M: After the old building was damaged by a storm in March, librarian Joan Tate filled a school bus with two thousand books and started driving.|Sau khi tòa nhà cũ bị bão làm hỏng hồi tháng Ba, cô thủ thư Joan Tate chất hai ngàn cuốn sách lên xe buýt trường học và bắt đầu chạy.
 M: The bus now stops in twelve neighborhoods every week. And here's the surprising part: people are borrowing twice as many books as before.|Giờ mỗi tuần xe dừng ở mười hai khu phố. Và điều bất ngờ là: người ta mượn sách nhiều gấp đôi trước đây.
-M: The library will be rebuilt by next summer, but Ms. Tate says that the bus is here to stay. You can find its timetable on our Web site.|Hè sau thư viện sẽ được xây lại, nhưng cô Tate nói xe buýt vẫn chạy tiếp. Lịch chạy có trên trang web của chúng tôi.
+M: The library will be rebuilt by next summer, but Ms. Tate says that the bus is here to stay. You can find its timetable on our Web site.|Chậm nhất là hè sau thư viện sẽ được xây lại xong, nhưng cô Tate nói xe buýt vẫn chạy tiếp. Lịch chạy có trên trang web của chúng tôi.
 ? What happened in March?|A building was damaged|A school was closed|A bus broke down|A book was published|Bão làm hỏng tòa nhà thư viện.
 ? What does the speaker say is surprising?|More books are being borrowed|The bus is very old|Ms. Tate drives herself|Twelve new libraries were opened|Mượn sách nhiều gấp đôi trước đây.
 ? What will most likely happen after next summer?|The bus will continue to run|The library will move to a school|Ms. Tate will retire|The bus will be sold|The bus is here to stay = xe vẫn còn hoạt động.

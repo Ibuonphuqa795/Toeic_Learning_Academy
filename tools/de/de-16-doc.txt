@@ -68,10 +68,10 @@ Construction will begin in September. The airport will remain open during the wo
 Dear Mr. Prescott,|Kính gửi anh Prescott,
 We are pleased to offer you the (1) of junior designer at Farrow & Lane. Everyone who met you last week was impressed by your drawings of the old fish market.|Chúng tôi vui mừng mời anh vào vị trí thiết kế viên tập sự ở Farrow & Lane. Ai gặp anh tuần rồi cũng ấn tượng với mấy bản vẽ khu chợ cá cũ.
 Your first day will be Monday, July 7. You will spend the first month working (2) with Ms. Lane, who leads our housing projects. (3).|Ngày làm đầu tiên của anh là thứ Hai, 7 tháng 7. Tháng đầu anh sẽ làm sát với cô Lane, người phụ trách các dự án nhà ở. Sau đó anh sẽ vào nhóm dự án riêng của mình.
-Please sign the enclosed contract and return it to us (4) June 25. If you have any questions, call me at 555-0119.|Xin ký hợp đồng kèm theo và gửi lại cho chúng tôi trước ngày 25 tháng 6. Có gì thắc mắc, anh gọi tôi theo số 555-0119.
+Please sign the enclosed contract and return it to us (4) June 25. If you have any questions, call me at 555-0119.|Xin ký hợp đồng kèm theo và gửi lại cho chúng tôi chậm nhất là ngày 25 tháng 6. Có gì thắc mắc, anh gọi tôi theo số 555-0119.
 Sincerely, Eleanor Farrow|Trân trọng, Eleanor Farrow
 ? position|positive|possession|positioning|the position of = vị trí, chức vụ.|positive = tích cực; possession = tài sản; positioning = việc định vị.
-? closely|close|closer|closeness|Bổ nghĩa cho working cần trạng từ: closely = sát sao.|close và closer là tính từ; closeness là danh từ.
+? closely|close|closer|closeness|Bổ nghĩa cho working cần trạng từ: closely = sát sao.|close làm trạng từ chỉ gần về khoảng cách, không mang nghĩa sát sao; closer là dạng so sánh hơn; closeness là danh từ.
 ? After that, you will join a project team of your own|The fish market was built in 1902|Our summer party was a great success|Visitors must sign in at the front desk|Tiếp theo tháng đầu làm với cô Lane.|Năm xây chợ, tiệc hè và khách tới thăm đều lạc ý.
 ? by|until|on time|within|by + mốc thời gian = trễ nhất là.|until dùng cho việc kéo dài; on time không đứng trước ngày; within đi với khoảng thời gian.
 @7 Tin nhắn | Mang nhầm hợp đồng
@@ -91,7 +91,7 @@ The service is free, but tips are welcome. All tips are given to our youth theat
 Coats that are not picked up are kept at the ticket office for thirty days. Bring this ticket, or be ready to describe your coat very well.|Áo không ai lấy sẽ được giữ ở phòng vé ba mươi ngày. Đem theo phiếu này, hoặc chuẩn bị tả cái áo của bạn thật kỹ.
 ? What is indicated about the tips?|They support young performers|They are shared by the staff|They are required after 10 P.M.|They pay for lost items|Tiền tip dành cho chương trình kịch thiếu nhi.
 ? Where can a guest find a coat that was left behind last week?|At the ticket office|At the coat check desk|At a police station|At the stage door|Áo bỏ quên giữ ở phòng vé ba mươi ngày.
-@7 Thông báo | Ứng dụng mới thay thẻ gửi xe
+@7 Thông báo | Ứng dụng mới thay thẻ thư viện
 == To All Members of the Oakfield Public Library
 On February 1, our paper library cards will be replaced by a mobile application. You will be able to use your phone to borrow books, renew them, and reserve a desk by the window.|Ngày 1 tháng 2, thẻ thư viện bằng giấy sẽ được thay bằng ứng dụng trên điện thoại. Bạn dùng điện thoại để mượn sách, gia hạn, và giữ bàn cạnh cửa sổ.
 If you do not own a smartphone, nothing will change for you. Your card will continue to work, and our staff will be happy to renew it at the front desk.|Nếu bạn không có điện thoại thông minh thì không có gì thay đổi. Thẻ của bạn vẫn dùng được, và nhân viên sẽ vui lòng gia hạn ở quầy.
@@ -125,7 +125,7 @@ Tobias|Tobias
 ? What did Mr. Lindqvist do last week?|He observed people at a station|He interviewed new employees|He opened a second store|He took a trip by train|Anh ngồi ở ga ba buổi sáng và đếm người.
 ? What does Mr. Lindqvist recommend?|Changing the hours of a store|Hiring two more workers|Moving a store to another platform|Lowering the price of coffee|Mở lúc sáu rưỡi và nghỉ giữa ngày.
 ? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "We are simply not there when our customers are."|[1]|[2]|[3]|[4]|Câu này là "lý do" vừa nhắc ở cuối đoạn đầu.
-@7 Bài báo | Người thợ đóng giày cho vận động viên cụt chân
+@7 Bài báo | Người thợ đóng giày cho vận động viên mất một phần bàn chân
 == A Shoe for One
 BRADBURY. Most shoe companies want to sell as many pairs as possible. Ines Calloway sells hers one shoe at a time, and she has never made two that were the same.|BRADBURY. Hầu hết các hãng giày muốn bán càng nhiều đôi càng tốt. Ines Calloway bán từng chiếc một, và chị chưa bao giờ làm hai chiếc giống nhau.
 Ms. Calloway worked as an engineer at a bicycle factory until 2014, when her nephew, a runner, lost part of his foot in an accident. The shoes that he was offered were heavy and gray. "He was eighteen," she says. "He did not want a medical device. He wanted to be fast."|Chị Calloway làm kỹ sư ở nhà máy xe đạp tới năm 2014, khi cháu trai chị, một vận động viên chạy bộ, mất một phần bàn chân vì tai nạn. Giày người ta đưa cho cậu thì nặng và xám xịt. "Nó mới mười tám tuổi," chị kể. "Nó đâu muốn dụng cụ y tế. Nó muốn chạy nhanh."
@@ -134,7 +134,7 @@ Last spring, her nephew finished his first marathon. He came in 4,012th. The sho
 ? What did Ms. Calloway do before 2014?|She worked in a factory|She competed in races|She ran a shoe store|She trained young athletes|Chị là kỹ sư ở nhà máy xe đạp.
 ? Why did Ms. Calloway's nephew dislike the shoes he was offered?|They were not made for speed|They were too expensive|They were the wrong size|They wore out quickly|Giày nặng và xám, còn cậu muốn chạy nhanh.
 ? What does each customer receive?|A description of failed designs|A second shoe at no cost|A photograph of a race|An invitation to visit the workshop|Lá thư kể mấy lần đầu làm hỏng ra sao.
-@7 Trang web | Dịch vụ giữ hành lý theo giờ
+@7 Trang web | Dịch vụ giữ hành lý tính phí theo ngày
 == Drop & Stroll: Leave Your Bags, See the City
 Your flight is at nine tonight. Your hotel wants you out by eleven. What do you do with your suitcase for ten hours? You leave it with one of our 140 partners: cafés, bookstores, and even a hat shop.|Chín giờ tối bạn mới bay. Khách sạn muốn bạn trả phòng chậm nhất là mười một giờ. Mười tiếng đó va li để đâu? Bạn gửi ở một trong 140 đối tác của chúng tôi: quán cà phê, tiệm sách, và cả một tiệm nón.
 How it works: Choose a location on the map, pay online, and show your code at the counter. One bag costs six dollars a day, no matter how large it is. Each bag is insured for up to one thousand dollars.|Cách dùng: chọn một điểm trên bản đồ, trả tiền trên mạng, rồi đưa mã ở quầy. Mỗi va li sáu đô một ngày, lớn nhỏ gì cũng vậy. Mỗi va li được bảo hiểm tới một ngàn đô.
@@ -156,11 +156,11 @@ We will review the results in June. I would like to thank Dev Anand in IT, who s
 ? What does Ms. Ruiz imply about Mr. Anand?|He worked efficiently|He often stays late|He does not answer his phone|He suggested the idea|Anh làm xong trong một buổi chiều và về đúng giờ.
 @7 Bài báo | Vì sao thành phố trồng bưởi trên vỉa hè
 == Free Fruit, If You Can Reach It
-SOLANO BAY. Every November, the sidewalks of Solano Bay turn yellow. The city has eleven thousand grapefruit trees, more than any other in the country, and nobody owns the fruit. - [1] -. For decades, most of it fell to the ground, where it was run over by cars.|SOLANO BAY. Cứ tới tháng Mười Một, vỉa hè Solano Bay lại vàng rực. Thành phố có mười một ngàn cây bưởi, nhiều nhất nước, và trái thì không của ai. Mấy chục năm nay phần lớn trái rụng xuống đất và bị xe cán.
+SOLANO BAY. Every November, the sidewalks of Solano Bay turn yellow. The city has eleven thousand grapefruit trees, more than any other in the country, and nobody owns the fruit. - [1] -. For decades, most of it fell to the ground, where it was run over by cars.|SOLANO BAY. Cứ tới tháng Mười Một, vỉa hè Solano Bay lại vàng rực. Thành phố có mười một ngàn cây bưởi, nhiều nhất nước, và trái thì không của ai. Suốt mấy chục năm, phần lớn trái rụng xuống đất và bị xe cán.
 The trees were planted in the 1930s because they give shade and smell pleasant in spring. "Nobody thought about autumn," says city engineer Paula Quintero. - [2] -. Cleaning the streets cost two hundred thousand dollars a year, and the juice was so sour that it damaged the paint on parked cars.|Cây được trồng từ thập niên 1930 vì cho bóng mát và mùa xuân thơm dễ chịu. "Không ai nghĩ tới mùa thu," kỹ sư thành phố Paula Quintero nói. Tiền dọn đường mỗi năm hai trăm ngàn đô, và nước bưởi chua tới mức làm hư sơn xe đậu bên đường.
 Three years ago, Ms. Quintero had an idea while she was scraping one off her windshield. - [3] -. The city now collects the fruit before it falls. The juice is turned into gas, which produces enough electricity to run the city's water plant. The peel goes to local farms.|Ba năm trước, cô Quintero nảy ra một ý trong lúc đang cạo một trái dính trên kính xe. Giờ thành phố hái trái trước khi rụng. Nước bưởi được biến thành khí đốt, tạo đủ điện chạy nhà máy nước của thành phố. Vỏ thì đưa về nông trại quanh vùng.
 Last year, the program paid for itself for the first time. - [4] -. Visitors often ask whether they may eat the fruit. "Of course," says Ms. Quintero. "Everyone does it once."|Năm ngoái, lần đầu tiên chương trình tự nuôi được nó. Du khách hay hỏi có được ăn trái không. "Được chứ," cô Quintero nói. "Ai cũng ăn đúng một lần."
-? What is the article mainly about?|A use for unwanted fruit|A plan to plant more trees|A new kind of drink|A shortage of electricity|Thành phố biến bưởi rụng thành điện.
+? What is the article mainly about?|A use for unwanted fruit|A plan to plant more trees|A new kind of drink|A shortage of electricity|Thành phố biến bưởi bỏ đi thành điện.
 ? Why were the trees originally planted?|To provide shade|To feed the residents|To attract farmers|To produce gas|Trồng để có bóng mát và mùi thơm.
 ? What does Ms. Quintero imply about the fruit?|It does not taste good|It is dangerous to eat|It is hard to find|It should be sold to visitors|"Ai cũng ăn đúng một lần": chua quá.
 ? In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "What if the problem were also the solution?"|[3]|[1]|[2]|[4]|Đây là "ý tưởng" vừa nhắc ở câu trước vị trí [3].
@@ -192,16 +192,16 @@ All plans include coffee, Internet, and printing up to 100 pages. Meeting rooms 
 Hello,|Chào anh chị,
 I have been working at the Loft on the Regular plan since October, and I am very happy with it. However, I am a translator, and I now have eleven dictionaries. Carrying them home every evening has become a kind of exercise that I did not ask for.|Tôi làm ở Loft với gói Regular từ tháng Mười, và rất hài lòng. Có điều tôi là dịch giả, và giờ tôi có mười một cuốn từ điển. Tối nào cũng vác về nhà thành ra một kiểu tập thể dục mà tôi đâu có nhờ.
 I would like to move to a plan with a cabinet, starting February 1. If possible, I would like a desk on the third floor, as far as you can put me from the coffee machine. It is not the noise. It is the cake that people leave beside it.|Tôi muốn đổi sang gói có tủ từ ngày 1 tháng 2. Nếu được, cho tôi một bàn ở tầng ba, càng xa máy cà phê càng tốt. Không phải vì ồn. Mà vì mấy cái bánh người ta để cạnh đó.
-I also meet a client once a month for about two hours. Am I right that I will no longer have to pay for the room?|Mỗi tháng tôi còn gặp khách một lần khoảng hai tiếng. Có phải từ giờ tôi khỏi trả tiền phòng họp không?
+I also meet a client once a month for about two hours. Am I right that I will no longer have to pay for the room?|Mỗi tháng tôi còn gặp khách một lần khoảng hai tiếng. Có phải từ lúc đó tôi khỏi trả tiền phòng họp không?
 Oliver Nakamura|Oliver Nakamura
 ? What is included in every plan?|Some printing|A private cabinet|A free meeting room|Lunch on weekdays|Gói nào cũng in được tới 100 trang.
 ? What is the monthly price of Mr. Nakamura's current plan?|$190|$75|$320|$1,150|Anh đang dùng gói Regular.
 ? Why does Mr. Nakamura want to change his plan?|He needs a place to keep his books|He would like to work on weekends|He has hired a colleague|He is bothered by other people's calls|Mười một cuốn từ điển phải vác về mỗi tối.
 ? What does Mr. Nakamura suggest about himself?|He finds it hard to refuse sweets|He does not drink coffee|He prefers to work with music|He exercises every evening|Anh muốn ngồi xa chỗ để bánh.
 ? What will be true about Mr. Nakamura after February 1?|He can meet clients at no extra cost|He will share a room with five people|He will pay $15 an hour for meetings|He will have to work downstairs|Gói Resident dùng phòng họp miễn phí.
-@7 Bài đọc đôi | Giải thưởng đồng nghiệp, thông báo và thư cảm ơn
+@7 Bài đọc đôi | Giải thưởng đồng nghiệp, thông báo và email đề cử
 == The Quiet Hero Award
-Each year, Halvorsen Shipping gives an award to an employee whose work is rarely noticed. Managers may not be nominated, and nobody may nominate himself or herself.|Mỗi năm Halvorsen Shipping trao một giải cho nhân viên làm việc âm thầm ít ai để ý. Quản lý không được đề cử, và không ai được tự đề cử mình.
+Each year, Halvorsen Shipping gives an award to an employee whose work is rarely noticed. Managers may not be nominated, and nobody may nominate himself or herself.|Mỗi năm Halvorsen Shipping trao một giải cho nhân viên làm việc âm thầm ít ai để ý. Không được đề cử quản lý, và không ai được tự đề cử mình.
 To nominate a colleague, write no more than one page and send it to awards@halvorsen.example by November 15. Tell us a story, not a list. The winner will be announced at the winter dinner on December 12 and will receive five days of extra vacation.|Để đề cử một đồng nghiệp, viết tối đa một trang và gửi tới awards@halvorsen.example chậm nhất là ngày 15 tháng 11. Kể một câu chuyện, đừng liệt kê. Người thắng được công bố ở bữa tối mùa đông ngày 12 tháng 12 và được thêm năm ngày nghỉ.
 Last year's winner was Gus Pereira, who has repaired the same coffee machine forty-one times.|Người thắng năm ngoái là Gus Pereira, người đã sửa cùng một cái máy pha cà phê bốn mươi mốt lần.
 == E-mail
@@ -214,7 +214,7 @@ In March, I stayed until midnight every day for two weeks to finish the harbor c
 We won that contract. Everyone on the team was thanked, except for him. I have asked around since then, and eleven other people have told me a story like mine. I have attached the shortest three.|Mình thắng hợp đồng đó. Cả nhóm ai cũng được cảm ơn, trừ chú. Từ đó tôi hỏi thăm, và có mười một người khác kể chuyện giống tôi. Tôi gửi kèm ba chuyện ngắn nhất.
 I know that this is slightly longer than one page. Walter would have used fewer words.|Tôi biết thư này hơi dài hơn một trang. Chú Walter thì chắc nói ít chữ hơn.
 Simone Achebe|Simone Achebe
-? Who may NOT be nominated for the award?|A manager|A night worker|A new employee|A repair person|Quản lý không được đề cử.
+? Who may NOT be nominated for the award?|A manager|A night worker|A new employee|A repair person|Không được đề cử quản lý.
 ? What is indicated about Mr. Pereira?|He received additional vacation days|He sells coffee machines|He organized a dinner|He nominated Mr. Dunn|Người thắng được thêm năm ngày nghỉ.
 ? What did Mr. Dunn do for Ms. Achebe?|He changed a tire|He drove her home|He finished a contract|He lent her an umbrella|Chú thay bánh xe xẹp cho cô.
 ? What does Ms. Achebe suggest about her e-mail?|It does not follow one of the rules|It was sent after the deadline|It was written by several people|It should not be shared|Quy định tối đa một trang, thư của cô hơi dài hơn.

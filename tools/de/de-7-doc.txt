@@ -65,7 +65,7 @@ Dear Mr. Whitlock,|Kính gửi ông Whitlock,
 Thank you for becoming a member of the Dalton Railway Museum. Your membership card is enclosed. It (1) you to visit the museum as often as you like for one year.|Cảm ơn ông đã trở thành hội viên Bảo tàng Đường sắt Dalton. Thẻ hội viên được gửi kèm. Thẻ cho phép ông tham quan bao nhiêu lần tùy thích trong một năm.
 Members may also bring one guest free of charge. (2), you will receive a ten percent discount in our café and gift shop.|Hội viên còn được dẫn theo một khách miễn phí. Ngoài ra, ông được giảm mười phần trăm ở quán cà phê và tiệm quà.
 We hope that you will join us on May 9 for our annual Steam Day, when our oldest engine leaves its shed. (3). Seats on the train are given out on the day, so an early (4) is recommended.|Mong ông tới dự Ngày Hơi nước hằng năm vào 9 tháng 5, khi đầu máy cổ nhất rời nhà kho. Khách sẽ được đi một chuyến ngắn quanh hồ. Ghế trên tàu phát ngay trong ngày, nên ông nên tới sớm.
-? allows|lets|makes|agrees|allow someone to + V = cho phép ai làm gì.|lets và makes đi với động từ không có to; agrees không đi với người.
+? allows|lets|makes|agrees|allow someone to + V = cho phép ai làm gì.|lets và makes đi với động từ không có to; agrees không có dạng agree someone to + V.
 ? In addition|However|For example|Otherwise|Câu này thêm một quyền lợi nữa: In addition.|However chỉ sự trái ngược; For example nêu ví dụ; Otherwise = nếu không thì.
 ? Visitors can take a short ride around the lake|The museum has decided to sell the engine|Our café closed permanently last winter|Your card will expire on May 8|Câu sau nói về ghế trên tàu nên câu này nhắc chuyến đi.|Bán đầu máy, đóng quán và thẻ hết hạn đều trái với nội dung thư.
 ? arrival|arrive|arriving|arrived|Sau an early cần danh từ: arrival.|arrive là động từ; arriving là V-ing; arrived là quá khứ.
@@ -77,7 +77,7 @@ We hope that you will join us on May 9 for our annual Steam Day, when our oldest
 Hi Ines, welcome back! I'm on my way to get you, but the police have closed the pick-up area in front of Terminal 2. Could you take the free shuttle to Terminal 1 and wait by the coffee stand on the ground floor? Look for a blue van, because my own car is being repaired. There's a lot of traffic, so I'll need another twenty minutes. No need to hurry with your bags!|Chào Ines, mừng bạn về! Tôi đang trên đường tới đón, nhưng cảnh sát đã chặn khu đón khách trước nhà ga số 2. Bạn đi xe miễn phí sang nhà ga số 1 và đợi cạnh quầy cà phê ở tầng trệt nhé? Bạn tìm chiếc xe van xanh, vì xe tôi đang sửa. Đường đông nên tôi cần thêm hai mươi phút nữa. Cứ thong thả lấy hành lý!
 ? What is Ms. Carvalho asked to do?|Go to a different terminal|Buy some coffee|Call the police|Take a taxi into the city|Đi xe miễn phí sang nhà ga số 1.
 ? What is indicated about Mr. Dolan?|He is not driving his own car|He has just arrived by plane|He works at the airport|He is waiting near a coffee stand|Xe ông đang sửa nên ông lái xe van xanh.
-@7 Phiếu hẹn | Tiệm rửa xe
+@7 Thẻ rửa xe 10 lần | Tiệm rửa xe
 == Sparkle Auto Wash: 10-Wash Card
 : Name|D. Kimura
 : Bought on|February 2
@@ -92,7 +92,7 @@ On Thursday, September 18, a technician from SafeHome will test the smoke alarms
 The alarms are loud, so if you have a pet that is easily frightened, you may want to take it out for the morning. Alarms more than ten years old will be replaced at the owner's expense, not yours.|Chuông rất to, nên nếu thú cưng của bạn dễ sợ, bạn nên đưa nó ra ngoài buổi sáng đó. Máy hơn mười năm tuổi sẽ được thay, chi phí do chủ nhà trả chứ không phải bạn.
 ? What will Mr. Ortiz do on September 18?|Accompany a technician|Replace the front door|Look after some pets|Collect money from residents|Ông mở cửa và ở bên kỹ thuật viên suốt buổi.
 ? Why might some residents take their pets out?|The test will be noisy|The floors will be wet|The technician is afraid of dogs|The doors will be left open all morning|The alarms are loud.
-@7 Trò chuyện nhóm | Diễn giả bị trễ chuyến bay
+@7 Trò chuyện nhóm | Diễn giả bị hủy chuyến bay
 == Group chat
 Paula Stern (8:02 A.M.): Bad news. Dr. Osei's flight from Accra was canceled. She won't get here until this evening.|Paula Stern (8:02 A.M.): Tin xấu. Chuyến bay từ Accra của bác sĩ Osei bị hủy. Tối nay bà ấy mới tới.
 Victor Hahn (8:04 A.M.): But she's our first speaker at nine! There will be two hundred people in that room.|Victor Hahn (8:04 A.M.): Nhưng bà là diễn giả đầu tiên lúc chín giờ! Phòng sẽ có hai trăm người.
@@ -138,12 +138,12 @@ Prices start at $35 for a soft cover. Need it for a birthday? For $15 more, we c
 == Letter
 : Date|July 8
 Dear Ms. Haddad,|Kính gửi cô Haddad,
-On behalf of the Coleman Foundation, I am delighted to tell you that you have been chosen to receive our nursing scholarship. We received more than six hundred applications this year, and yours stood out because of your work with patients at the Hillside Home.|Thay mặt Quỹ Coleman, tôi vui mừng báo cô được chọn nhận học bổng ngành y tá. Năm nay chúng tôi nhận hơn sáu trăm đơn, và đơn của cô nổi bật nhờ việc cô chăm bệnh nhân ở nhà dưỡng Hillside.
+On behalf of the Coleman Foundation, I am delighted to tell you that you have been chosen to receive our nursing scholarship. We received more than six hundred applications this year, and yours stood out because of your work with patients at the Hillside Home.|Thay mặt Quỹ Coleman, tôi vui mừng báo cô được chọn nhận học bổng ngành y tá. Năm nay chúng tôi nhận hơn sáu trăm đơn, và đơn của cô nổi bật nhờ việc cô chăm bệnh nhân ở nhà điều dưỡng Hillside.
 The scholarship will pay your full course fees for two years. Books and housing are not included, but you may apply for a separate grant for these in September.|Học bổng trả toàn bộ học phí hai năm. Sách và chỗ ở không nằm trong đó, nhưng tháng Chín cô có thể xin một khoản hỗ trợ riêng.
 To accept, please sign the enclosed form and return it by July 31. We also hope that you can join us for dinner on August 14, when you will meet Mrs. Coleman, who was a nurse herself for thirty-five years.|Để nhận, xin ký mẫu đơn gửi kèm và gửi lại chậm nhất là ngày 31 tháng 7. Mong cô tới dự bữa tối ngày 14 tháng 8 để gặp bà Coleman, người từng làm y tá ba mươi lăm năm.
 Congratulations, Philip Drury|Xin chúc mừng, Philip Drury
 ? Why was the letter written?|To give someone good news|To offer someone a job in a hospital|To ask for a donation|To correct a mistake|Báo cô Haddad được nhận học bổng.
-? What will the scholarship pay for?|Course fees|Books|Housing|Meals|Books and housing are not included.
+? What will the scholarship pay for?|Course fees|Books|Housing|Meals|Học bổng trả toàn bộ học phí hai năm.
 ? What is indicated about Mrs. Coleman?|She once worked as a nurse|She lives at the Hillside Home|She will retire in August|She teaches at a university|Who was a nurse herself for thirty-five years.
 @7 Bài báo | Nhà máy muối cổ sống lại
 == White Gold Again

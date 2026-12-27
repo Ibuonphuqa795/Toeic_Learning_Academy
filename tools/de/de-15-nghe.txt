@@ -135,7 +135,7 @@ As soon as the wind drops.|Khi nào bớt gió.|Không có giờ cố định.
 From pier number two.|Từ cầu tàu số hai.|Trả lời cho Where.
 No, it doesn't leak.|Không, nó không rò nước.|Bẫy âm leave và leak.
 @2 C
-Did the judges like your chili?|Ban giám khảo có thích món ớt hầm của bạn không?
+Did the judges like your chili?|Ban giám khảo có thích món hầm cay của bạn không?
 It's chilly this evening.|Tối nay trời se lạnh.|Bẫy âm chili và chilly.
 Three judges and a chairman.|Ba giám khảo và một chủ tọa.|Bẫy lặp từ judges.
 One of them asked for the recipe.|Một người xin công thức.|Gián tiếp: thích.
@@ -181,7 +181,7 @@ M2: Ah. That might be mine. I lost it on Monday, when I was putting up those pan
 W: You built your phone into our wall, Callum?|Anh xây điện thoại vô tường của tụi tôi hả, Callum?
 M2: It seems so. My mother rings on the hour. She worries.|Chắc vậy rồi. Mẹ tôi cứ tròn giờ là gọi. Bà hay lo.
 M: Which panel is it? We have clients coming at four.|Nó ở sau tấm nào? Bốn giờ có khách tới đó.
-M2: Give me until ten to three. When she rings at three, I'll know exactly where to cut.|Cho tôi tới ba giờ kém mười để lấy đồ nghề. Ba giờ mẹ tôi gọi là tôi biết chính xác cắt chỗ nào.
+M2: Give me until ten to three. When she rings at three, I'll know exactly where to cut.|Cho tôi tới ba giờ kém mười. Ba giờ mẹ tôi gọi là tôi biết chính xác cắt chỗ nào.
 ? What are the speakers discussing?|Where a sound is coming from|How to decorate an office|When to call their clients|Who should pay for a phone|Tiếng điện thoại reo trong tường.
 ? What did Callum do on Monday?|He installed some panels|He bought a new phone|He visited his mother|He met with some clients|Thứ Hai anh gắn mấy tấm ốp tường.
 ? What will help Callum at three o'clock?|A telephone call|A drawing of the building|A message from a client|A new set of tools|Ba giờ mẹ anh gọi, nghe tiếng reo là biết chỗ.
@@ -251,7 +251,7 @@ W: That was you? They're using your idea. Go upstairs, but have lunch with us fi
 W: Good morning. I'd like to put a small sign on a park bench. It's for my husband. He sat there every day for thirty years.|Chào anh. Tôi muốn gắn tấm bảng nhỏ lên một băng ghế công viên. Tặng chồng tôi. Ba mươi năm trời ngày nào ông ấy cũng ngồi đó.
 M: That's a lovely idea. We charge by the letter. What would you like it to say?|Ý hay quá. Chúng tôi tính tiền theo số chữ cái. Bác muốn ghi gì?
 W: "Harold's bench. Please sit down, but not for long. He'll be back after lunch."|"Ghế của Harold. Mời ngồi, nhưng đừng lâu. Ăn trưa xong ông ấy quay lại."
-M: Oh, so he's still with us?|Ủa, vậy bác trai vẫn khỏe hả?
+M: Oh, so he's still with us?|Ủa, vậy bác trai vẫn còn sống hả?
 W: Very much so. But last week, two students were in his place, and he came home and reorganized my kitchen.|Khỏe lắm. Nhưng tuần rồi có hai cậu sinh viên ngồi chỗ ông, thế là ông về nhà sắp xếp lại bếp của tôi.
 M: I understand. That's fifty-eight letters. If you took out "Please," you'd have fifty-two, but it wouldn't change the price.|Tôi hiểu. Vậy là năm mươi tám chữ cái. Bỏ chữ "Please" thì còn năm mươi hai, nhưng giá vẫn vậy.
 W: Then leave it in. We're polite people.|Vậy cứ để. Nhà tôi lịch sự mà.
@@ -360,10 +360,10 @@ W: I've finished four novels, and my friends are finally dressed when they open 
 ? What does the speaker imply about next week's guest?|He will probably be late|He is a famous novelist|He has canceled his visit|He wrote about time|Hẹn thứ Ba mà chắc thứ Năm mới tới.
 @4 Người vận hành thang máy cuối cùng | speech | M:uk
 M: Good evening, everyone. I've been asked to say a few words about Winifred, which is difficult, because for forty-four years, she's been the one who did the talking.|Chào mọi người. Tôi được nhờ nói vài lời về bà Winifred. Việc này khó, vì bốn mươi bốn năm nay toàn bà là người nói.
-M: Winifred is the last elevator operator in this city. The elevator hasn't needed her since 1996. It has buttons. But when the owners tried to replace her, the people on every floor refused to get in. They walked up the stairs for nine days. The dentist on the eleventh floor lost six kilos.|Bà Winifred là người vận hành thang máy cuối cùng của thành phố này. Từ năm 1996 cái thang máy đâu cần bà nữa. Nó có nút bấm. Nhưng khi chủ tòa nhà định cho bà nghỉ, người ở mọi tầng không chịu vô thang. Họ đi bộ chín ngày. Ông nha sĩ tầng mười một sụt sáu ký.
+M: Winifred is the last elevator operator in this city. The elevator hasn't needed her since 1996. It has buttons. But when the owners tried to replace her, the people on every floor refused to get in. They walked up the stairs for nine days. The dentist on the eleventh floor lost six kilos.|Bà Winifred là người vận hành thang máy cuối cùng của thành phố này. Từ năm 1996 cái thang máy đâu cần bà nữa. Nó có nút bấm. Nhưng khi chủ tòa nhà định cho bà nghỉ, người ở mọi tầng không chịu vô thang. Họ đi cầu thang bộ suốt chín ngày. Ông nha sĩ tầng mười một sụt sáu ký.
 M: She knew when we were sad, and on those days, she stopped between floors for a minute so that we could breathe. Winifred, tomorrow you retire. Tonight, please step in, and tell me which floor you'd like. For once, I'll press the button.|Bà biết khi nào chúng ta buồn, và những ngày đó bà dừng thang giữa hai tầng một phút cho mình thở. Bà Winifred, mai bà nghỉ hưu. Tối nay, mời bà bước vào, và nói tôi nghe bà muốn lên tầng mấy. Một lần thôi, để tôi bấm nút.
 ? What is the purpose of the speech?|To honor a retiring worker|To open a new building|To thank the building's owners|To explain a safety rule|Mai bà Winifred nghỉ hưu.
-? What did the people in the building do for nine days?|They used the stairs|They worked from home|They operated the elevator|They went to the dentist|Họ đi bộ để phản đối việc cho bà nghỉ.
+? What did the people in the building do for nine days?|They used the stairs|They worked from home|They operated the elevator|They went to the dentist|Họ đi cầu thang bộ để phản đối việc cho bà nghỉ.
 ? What does the speaker offer to do?|Push a button|Give a gift|Carry some bags|Repair an elevator|Một lần thôi, ông bấm nút cho bà.
 @4 Giờ cho sư tử biển ăn | announcement | W:us
 W: Welcome to Bluewater Aquarium. We have a few changes to today's program, and most of them are because of Bruno.|Chào mừng tới thủy cung Bluewater. Chương trình hôm nay có vài thay đổi, và hầu hết là do Bruno.

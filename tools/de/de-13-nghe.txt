@@ -13,7 +13,7 @@ Some window blinds are being lowered.|Rèm cửa sổ đang được hạ xuốn
 A cashier is putting bread into a bag.|Thu ngân đang bỏ bánh mì vào túi.|Trong ảnh không có thu ngân.
 She's reading the back of a box.|Cô ấy đang đọc mặt sau của một cái hộp.|Tay cô với lên kệ, không cầm hộp.
 Some jars have fallen onto the floor.|Mấy cái hũ rơi xuống sàn.|Các hũ xếp ngay ngắn trên kệ.
-There are some groceries in a shopping cart.|Trong xe đẩy có ít đồ đã mua.|Đúng: xe đẩy có rau xanh và bánh mì.
+There are some groceries in a shopping cart.|Trong xe đẩy có một ít thực phẩm.|Đúng: xe đẩy có rau xanh và bánh mì.
 @1 2-3 B
 A man is folding a map on a bench.|Người đàn ông đang gấp bản đồ trên ghế băng.|Không có ghế băng, mọi người đều đứng.
 The front door of a bus is open.|Cửa trước của xe buýt đang mở.|Đúng: cửa trước mở, một phụ nữ đang bước lên.
@@ -209,14 +209,14 @@ M: She'll be back from school at three. Come and have a cup of tea.|Ba giờ nó
 @3 Ba người và cánh cửa tự động | M:us W:us W2:uk
 M: This is the door that I called about. It opens every two minutes, all night long, and there's nobody there.|Đây là cánh cửa tôi gọi hỏi đó. Cứ hai phút nó mở một lần, suốt đêm, mà không có ai hết.
 W: The night guard thinks it's a ghost. He's asked for a different building.|Chú bảo vệ đêm tưởng là ma. Chú xin đổi qua tòa nhà khác rồi.
-W2: It's hardly ever a ghost. Let me look at the camera above the door. Ah. When did you put up this banner?|Ít khi là ma lắm. Để tôi xem cái mắt cảm ứng trên cửa. À. Mấy anh chị treo tấm băng rôn này lúc nào?
+W2: It's hardly ever a ghost. Let me look at the camera above the door. Ah. When did you put up this banner?|Ít khi là ma lắm. Để tôi xem cái camera trên cửa. À. Mấy anh chị treo tấm băng rôn này lúc nào?
 M: On Monday, for the company's birthday.|Thứ Hai, mừng sinh nhật công ty.
 W2: Well, when the heating comes on, it moves, and the door thinks that somebody's walking in. Take it down, and you'll have a quiet night.|Vậy thì khi máy sưởi chạy, nó đung đưa, và cửa tưởng có người đi vào. Gỡ xuống là tối nay yên.
 W: I'll get the ladder. And I'll tell Gus that he can stay.|Để tôi lấy cái thang. Rồi tôi báo chú Gus là chú ở lại được.
 ? What problem are the speakers discussing?|A door opens for no reason|A camera has been stolen|A guard is often late|The heating does not work|Cửa tự mở suốt đêm dù không có ai.
 ? What has caused the problem?|A decoration|A broken window|An old battery|An animal|Tấm băng rôn đung đưa khi máy sưởi chạy.
 ? What will most likely happen next?|A banner will be removed|A ladder will be repaired|A birthday cake will be served|A guard will move to another building|Cô đi lấy thang để gỡ băng rôn.
-@3 Người phát minh máy gấp vớ | M:uk W:us
+@3 Người phát minh máy ghép vớ | M:uk W:us
 M: Thank you for seeing me. This is my invention. You put twenty clean socks in the top, and ten pairs come out at the bottom.|Cảm ơn chị đã tiếp tôi. Đây là phát minh của tôi. Bỏ hai mươi chiếc vớ sạch ở trên, mười đôi ra ở dưới.
 W: I've been in this business for thirty years, Mr. Adeyemi, and I've never wanted anything so much. Does it work?|Tôi làm nghề này ba mươi năm, anh Adeyemi à, mà chưa thèm món nào tới vậy. Nó chạy được không?
 M: Nine times out of ten. The tenth time, there's one sock missing. I've looked everywhere inside. I can't explain it.|Mười lần được chín. Lần thứ mười thì thiếu một chiếc. Tôi tìm khắp bên trong rồi. Không giải thích nổi.
@@ -237,7 +237,7 @@ W: Five thousand calendars? I'll call my sisters. You'd better order some pizza.
 ? What is wrong with the calendars?|One month is too long|A photograph is missing|The bank's name is misspelled|The paper is too thin|Tháng Sáu bị in tới ngày 31.
 ? What does the man suggest?|Replacing some of the pages|Asking the bank for more time|Printing a new cover|Giving the bank a lower price|In lại bảy trang cuối rồi thay bằng tay.
 ? What does the woman imply when she says, "I'll call my sisters"?|More people will be needed|She will not be home for dinner|Her sisters work at the bank|She wants a second opinion|Năm ngàn cuốn, phải nhờ thêm người.
-@3 Không tìm thấy phòng 13 | M:us W:uk
+@3 Không tìm thấy phòng 14 | M:us W:uk
 M: Excuse me, my key says Room 14, but I've been up and down the third floor. It goes from 12 to 15.|Xin lỗi, chìa khóa của tôi ghi phòng 14, mà tôi đi tới đi lui tầng ba rồi. Số 12 xong tới 15 luôn.
 W: I do apologize, sir. When the hotel opened, the owner didn't want a Room 13, so there isn't one. Later, his wife said that 14 was only 13 with a different sign.|Xin lỗi ông. Hồi khách sạn mở cửa, ông chủ không muốn có phòng 13, nên không có. Sau đó vợ ông nói phòng 14 thật ra là phòng 13 đổi biển thôi.
 M: So where am I sleeping?|Vậy tôi ngủ ở đâu?
@@ -315,7 +315,7 @@ W: Could you send a driver to exchange them? We're here until nine tonight. And 
 ? What does the speaker say about Greenhill Medical College?|It probably has her order|It is next to her studio|It offers dance lessons|It paid for the shoes|Chắc giày bị giao sang trường y.
 ? What is the listener asked to do?|Arrange an exchange|Bring a larger box|Tune a piano|Telephone the students|Cho tài xế tới đổi hàng.
 @4 Siêu thị mất điện | announcement | M:us
-M: Good evening, shoppers. This is Leon, your manager. As you may have noticed, it's dark.|Kính chào quý khách. Tôi là Leon, quản lý. Chắc quý khách cũng thấy là trời tối thui.
+M: Good evening, shoppers. This is Leon, your manager. As you may have noticed, it's dark.|Kính chào quý khách. Tôi là Leon, quản lý. Chắc quý khách cũng thấy là trong này tối thui.
 M: The power is out on the whole street. Please stay where you are. Our staff are coming around with flashlights, and they'll walk you to the front. The registers aren't working, but we still have pencils.|Cả con đường mất điện. Xin đứng yên tại chỗ. Nhân viên đang cầm đèn pin đi vòng quanh và sẽ đưa quý khách ra phía trước. Máy tính tiền không chạy, nhưng chúng tôi vẫn còn bút chì.
 M: One more thing. The ice cream won't last until morning, and I hate to see it go to waste. So on your way out, please take one. Take two. If anybody would like to help me with the strawberry, I'll be by the freezer.|Thêm một chuyện. Kem không trụ được tới sáng, mà tôi ghét thấy nó bỏ phí. Nên lúc ra về, xin mỗi người lấy một cây. Lấy hai đi. Ai muốn giúp tôi giải quyết vị dâu thì tôi đứng cạnh tủ đông.
 ? What has happened?|The electricity has gone out|A freezer has been stolen|A new manager has been hired|The store has run out of bags|Cả con đường mất điện.

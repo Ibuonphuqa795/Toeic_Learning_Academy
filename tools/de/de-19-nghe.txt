@@ -85,7 +85,7 @@ Only the first half.|Mới đọc nửa đầu.|Đúng: đọc chưa xong.
 A red folder, please.|Cho tôi cái bìa đỏ.|Bẫy âm read và red.
 I contacted her on Monday.|Thứ Hai tôi liên lạc với cô ấy.|Bẫy âm contract và contact.
 @2 B
-Can we afford to hire another designer?|Mình đủ tiền thuê thêm một họa sĩ không?
+Can we afford to hire another designer?|Mình đủ tiền thuê thêm một nhà thiết kế không?
 It's a lovely design.|Thiết kế đẹp quá.|Bẫy âm designer và design.
 Ask me after the sales report.|Xem báo cáo doanh số xong hãy hỏi tôi.|Gián tiếp: chưa biết.
 A little higher on the wall.|Treo cao hơn chút.|Bẫy âm hire và higher.
@@ -243,7 +243,7 @@ M: At six in the morning, that must sound like a pig in the hallway.|Sáu giờ 
 W: One gentleman used those very words. Can you oil the wheels?|Có ông nói y chang vậy luôn. Anh tra dầu bánh xe được không?
 M: I did that on Sunday. It's not the wheels, it's the floor. The boards are loose outside 305.|Chủ nhật tôi tra rồi. Không phải bánh xe, tại sàn. Ván trước phòng 305 bị lỏng.
 W: Can it be fixed without closing the hallway?|Sửa mà khỏi đóng hành lang được không?
-M: Give me an hour, around noon, when they're all out. Until then, ask the kitchen to use trays.|Cho tôi một tiếng, tầm trưa, lúc khách ra ngoài hết. Tới lúc đó nhờ nhà bếp bưng khay đi.
+M: Give me an hour, around noon, when they're all out. Until then, ask the kitchen to use trays.|Cho tôi một tiếng, tầm trưa, lúc khách ra ngoài hết. Từ giờ tới lúc đó, nhờ nhà bếp bưng khay đi.
 ? What are some guests unhappy about?|Noise in the morning|Food that is cold|A dirty hallway|Slow service at breakfast|Sáu giờ sáng xe đẩy kêu cót két.
 ? What does the man say is the cause of the problem?|Part of the floor|A pet in Room 305|An old elevator|The wheels of a cart|Ván sàn trước phòng 305 bị lỏng.
 ? What does the man suggest for now?|Carrying meals on trays|Serving breakfast at noon|Moving guests to another floor|Closing the kitchen early|Tạm thời bưng khay.

@@ -10,7 +10,7 @@ A box has fallen into the road.|Một thùng rơi xuống lòng đường.|Hai t
 A man is climbing out of the driver's seat.|Người đàn ông đang trèo ra khỏi ghế lái.|Anh đứng trong thùng xe phía sau.
 One of the men is wearing gloves.|Một trong hai người đang đeo găng tay.|Đúng: người đứng trong xe đeo găng tay xám.
 @1 1-4 A
-A worker is wearing an apron.|Người làm vườn đang mặc tạp dề.|Đúng: anh mặc tạp dề xanh lá.
+A worker is wearing an apron.|Một người lao động đang mặc tạp dề.|Đúng: anh mặc tạp dề xanh lá.
 A man is sweeping the floor of a greenhouse.|Người đàn ông đang quét sàn nhà kính.|Anh cầm vòi nước, không cầm chổi.
 Some flowers are being arranged in a vase.|Hoa đang được cắm vào bình.|Chỉ có cây trong chậu.
 Water is being poured into a bucket.|Nước đang được đổ vào xô.|Nước phun lên cây, không có xô.
@@ -53,7 +53,7 @@ The carpet's being cleaned.|Thảm đang được giặt.|Nêu lý do ghế ph�
 How was the food on your flight?|Đồ ăn trên chuyến bay của bạn thế nào?
 I slept the whole way.|Tôi ngủ suốt chuyến.|Gián tiếp: ngủ nên không ăn gì.
 About eleven hours.|Khoảng mười một tiếng.|Trả lời cho How long.
-It left from Gate 6.|Nó cất cánh ở cổng 6.|Bẫy chủ đề chuyến bay.
+It left from Gate 6.|Nó khởi hành từ cổng 6.|Bẫy chủ đề chuyến bay.
 @2 B
 Would you rather present first or last?|Bạn muốn trình bày đầu tiên hay cuối cùng?
 A present for her birthday.|Quà mừng sinh nhật cô ấy.|Bẫy hai nghĩa của present.
@@ -175,7 +175,7 @@ W: A canoe? Hmm. Let me check with the driver. He'll know whether it can go on t
 ? What is the problem with the medium bus?|It has too few seats|It is being repaired|It costs too much|It has no space for bags|Bốn mươi ghế mà đi bốn mươi hai người.
 ? What does the woman say she will do?|Speak to a driver|Send a price list|Measure a boat|Reserve a picnic table|Hỏi bác tài xem xuồng để lên nóc được không.
 @3 Ba người làm mưa cho cảnh phim | W:us M:uk W2:uk
-W: All right, everyone. The love scene in the rain. Are we ready?|Nào mọi người. Cảnh tỏ tình dưới mưa. Sẵn sàng chưa?
+W: All right, everyone. The love scene in the rain. Are we ready?|Nào mọi người. Cảnh tình cảm dưới mưa. Sẵn sàng chưa?
 M: My rain is. I've got a fire truck outside and six thousand liters of water. It's the sky that's the problem.|Mưa của tôi thì sẵn rồi. Ngoài kia có xe cứu hỏa với sáu ngàn lít nước. Vấn đề là ông trời.
 W2: It's raining. Real rain.|Trời đang mưa. Mưa thật.
 W: Isn't that what we want?|Chẳng phải mình cần mưa sao?
@@ -239,7 +239,7 @@ W: Don't worry. You're not the first today. You can leave the bike at the ice cr
 M: That's wonderful. Is there an extra charge?|Hay quá. Có tính thêm tiền không?
 W: Six dollars. Give him the key, and he'll give you a slip of paper. Keep that, because we still have your deposit.|Sáu đô. Anh đưa ông ấy chìa khóa, ông ấy đưa anh một mảnh giấy. Giữ lại nhé, vì bên tôi còn giữ tiền cọc của anh.
 M: I will. And how do I get back to town?|Vâng. Còn về thị trấn bằng gì?
-W: There's a bus at ten past every hour. Sit on the left if you like the sea.|Cứ mỗi giờ mười phút có một chuyến xe buýt. Thích ngắm biển thì ngồi bên trái.
+W: There's a bus at ten past every hour. Sit on the left if you like the sea.|Mỗi giờ đều có một chuyến xe buýt vào phút thứ mười. Thích ngắm biển thì ngồi bên trái.
 ? Why is the man calling?|He does not want to cycle back|His bicycle has been stolen|He wants to rent a second bicycle|He cannot find the lighthouse|Ngược gió hai tiếng, không đạp về nổi.
 ? What does the woman tell the man to keep?|A piece of paper|A key|A bus ticket|A map|Mảnh giấy để lấy lại tiền cọc.
 ? What does the woman say about the bus?|It runs once an hour|It costs six dollars|It carries bicycles|It is often full|Mỗi giờ một chuyến, lúc mười phút.

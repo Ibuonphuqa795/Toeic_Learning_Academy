@@ -43,7 +43,7 @@ About the new budget.|Về ngân sách mới.|Trả lời cho What.
 When are we supposed to hear from the bank?|Khi nào ngân hàng trả lời mình?
 A savings account.|Một tài khoản tiết kiệm.|Bẫy chủ đề ngân hàng.
 I can't hear you very well.|Tôi nghe bạn không rõ.|Bẫy lặp từ hear.
-By the end of the week.|Trước cuối tuần.|When cần mốc thời gian.
+By the end of the week.|Chậm nhất là cuối tuần.|When cần mốc thời gian.
 @2 A
 Haven't you finished painting the hallway?|Bạn chưa sơn xong hành lang à?
 I ran out of blue paint.|Tôi hết sơn xanh rồi.|Ngụ ý chưa xong và nêu lý do.
@@ -328,7 +328,7 @@ M: Wrapping takes some practice, though. Lucy will show each team how it's done 
 ? What problem does the speaker mention?|Products were damaged|Orders were late|Boxes were lost on the way|Prices were wrong|One in ten glass vases arrived broken.
 ? What is an advantage of the new material?|It can be recycled|It is colorful|It is made locally|It can be used underwater|Customers can recycle it.
 ? What will happen tomorrow afternoon?|Employees will be trained|A test will be repeated|A new product will be sold|A customer will visit|Lucy will show each team how it's done.
-@4 Hướng dẫn viên trên tàu ngắm cá voi | talk | W:us
+@4 Thuyền trưởng trên tàu ngắm cá voi | talk | W:us
 W: Good morning, and welcome aboard the Sea Lark. I'm Captain Morales, and we'll be on the water for about three hours.|Chào buổi sáng, mừng quý khách lên tàu Sea Lark. Tôi là thuyền trưởng Morales, mình sẽ đi khoảng ba tiếng.
 W: Whales have been seen near Gull Island every day this week, so our chances are good.|Tuần này ngày nào cũng thấy cá voi gần đảo Gull, nên khả năng gặp khá cao.
 W: When we spot one, I'll turn off the engine. Please keep your voices low, because loud sounds scare them.|Khi thấy, tôi sẽ tắt máy. Xin nói nhỏ, vì tiếng ồn làm chúng sợ.
@@ -348,7 +348,7 @@ M: And what about the old plant? The town is asking people to share their ideas 
 W: Hello, everyone. Before we start, I have a quick announcement about next week's classes.|Chào mọi người. Trước khi bắt đầu, tôi có thông báo ngắn về lớp tuần sau.
 W: As you may have heard, Studio B is getting a new wooden floor, so there won't be any classes there until Friday.|Chắc mọi người có nghe, phòng B đang lát sàn gỗ mới, nên tới thứ Sáu mới có lớp ở đó.
 W: The jazz class that's normally in Studio B will be held in the gym instead. All the others stay where they are.|Lớp jazz vốn ở phòng B sẽ chuyển sang phòng thể dục. Các lớp khác giữ nguyên chỗ.
-W: Also, we're looking for volunteers to help with costumes for the spring show. If you can sew, please leave your name at the desk.|Ngoài ra chúng tôi tìm người giúp may trang phục cho buổi diễn mùa xuân. Ai biết may xin để lại tên ở quầy.
+W: Also, we're looking for volunteers to help with costumes for the spring show. If you can sew, please leave your name at the desk.|Ngoài ra chúng tôi tìm tình nguyện viên giúp may trang phục cho buổi diễn mùa xuân. Ai biết may xin để lại tên ở quầy.
 + Next Week's Classes
 + Day|Class|Room
 + Monday|Ballet|Studio A

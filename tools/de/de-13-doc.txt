@@ -19,7 +19,7 @@ Từ nối|___ the bakery is small, it supplies bread to every school in town.|A
 Thì và thể|The keys ___ on the counter when the cleaner came in this morning.|were lying|are lying|have lain|lie|Sáng nay lúc người dọn dẹp vào thì chìa khóa đang nằm trên quầy.|Việc đang diễn ra ở một lúc trong quá khứ: were lying.|are lying, have lain và lie không hợp với came in this morning.
 Từ vựng|Before you sign the lease, read every page ___.|thoroughly|hardly|lately|nearly|Trước khi ký hợp đồng thuê nhà, hãy đọc thật kỹ từng trang.|thoroughly = kỹ lưỡng.|hardly = hầu như không; lately = dạo gần đây; nearly = gần như.
 Từ loại|The city plans to ___ the harbor road next spring.|widen|wide|widely|width|Thành phố định mở rộng đường ra cảng vào mùa xuân tới.|plans to + động từ nguyên mẫu: widen = mở rộng.|wide là tính từ; widely là trạng từ; width là danh từ.
-Thì và thể|I would call the plumber myself if I ___ his number.|had|have|will have|having|Giá mà có số của ông thợ ống nước thì tôi tự gọi rồi.|would + động từ ở vế chính, vế if dùng quá khứ đơn: had.|have và will have dùng cho điều kiện có thật; having không làm động từ chính.
+Thì và thể|I would call the plumber myself if I ___ his number.|had|have|will have|having|Giá mà có số của ông thợ ống nước thì tôi tự gọi rồi.|would + động từ ở vế chính, vế if dùng quá khứ đơn: had.|have dùng trong câu điều kiện loại 1; will have không dùng trong vế if ở đây; having không làm động từ chính.
 Từ vựng|There is a ___ for an assistant gardener at the botanical garden.|vacancy|currency|courtesy|frequency|Vườn bách thảo đang cần tuyển một phụ tá làm vườn.|vacancy = chỗ trống cần tuyển người.|currency = tiền tệ; courtesy = sự lịch sự; frequency = tần suất.
 Đại từ|Neither of the two lamps works, so we need to replace ___.|both|either|each other|every|Cả hai cái đèn đều không sáng nên phải thay cả hai.|both = cả hai.|either = một trong hai; each other = lẫn nhau; every cần danh từ theo sau.
 Từ loại|The witness gave a very ___ account of the accident.|detailed|detail|details|detailing|Nhân chứng kể lại vụ tai nạn rất chi tiết.|Trước danh từ account và sau very cần tính từ: detailed.|detail và details là danh từ; detailing là dạng V-ing.
@@ -48,7 +48,7 @@ Our housekeeper found a brown bear under the bed in Room 208 this morning. Judgi
 Your daughter must be worried, so I am attaching some photographs. As you can see, he has had breakfast by the window and helped at the front desk. (2). He seems to be enjoying (3).|Chắc con gái chị đang lo, nên tôi gửi kèm vài tấm ảnh. Như chị thấy, nó đã ăn sáng cạnh cửa sổ và phụ việc ở quầy lễ tân. Chiều nay nó sẽ đi thăm hồ bơi. Có vẻ nó đang vui.
 We will send him home tomorrow by express mail, at our expense. (4) you prefer to pick him up, just let me know. He may not want to leave.|Ngày mai chúng tôi gửi nó về bằng chuyển phát nhanh, khách sạn trả tiền. Nếu chị muốn tự tới đón thì cứ báo tôi. Có khi nó không muốn về.
 Sincerely, Hugh Tennant|Trân trọng, Hugh Tennant
-? much|many|well|more|love somebody very much = thương rất nhiều.|many đi với danh từ đếm được; well không đi với love ở đây; more cần so sánh.
+? much|many|well|more|love somebody very much = thương rất nhiều.|many đi với danh từ đếm được; well không đi với love ở đây; không dùng very more.
 ? This afternoon he will visit the pool|Room 208 has a view of the parking lot|Breakfast costs eleven dollars|Our housekeeper has two sons|Kể tiếp một ngày của con gấu ở khách sạn.|Cảnh nhìn từ phòng, giá bữa sáng và gia đình nhân viên đều lạc ý.
 ? himself|him|his|he|enjoy himself = vui chơi thoải mái, chủ ngữ và tân ngữ là một.|him là người khác; his cần danh từ; he là chủ ngữ.
 ? If|Unless|Although|Because|Đưa ra một khả năng: If = nếu.|Unless = trừ khi; Although = tuy; Because = vì.
@@ -56,7 +56,7 @@ Sincerely, Hugh Tennant|Trân trọng, Hugh Tennant
 == Bridge for Sale: One Dollar
 HADLOW, March 3. The town of Hadlow is selling a bridge. It is ninety years old, it is made of iron, and it costs one dollar. There is only one (1). The buyer has to take it away.|HADLOW, 3 tháng 3. Thị trấn Hadlow đang bán một cây cầu. Cầu chín mươi tuổi, làm bằng sắt, giá một đô. Chỉ có một điều kiện. Người mua phải tự đem đi.
 A new bridge opened last fall, and the old one is now too narrow for modern trucks. "We could cut it up," says engineer Paula Quist, "but my grandparents (2) on that bridge." (3).|Mùa thu rồi cây cầu mới khánh thành, còn cầu cũ giờ quá hẹp cho xe tải hiện đại. "Chúng tôi có thể cắt nó ra," kỹ sư Paula Quist nói, "nhưng ông bà tôi gặp nhau trên cây cầu đó." Nhiều người khác trong thị trấn cũng có chuyện tương tự.
-So far, the town has heard from a golf club, a farmer, and a man who (4) wants to put it in his living room. The bridge is sixty-one meters long.|Tới giờ thị trấn đã nhận được thư của một câu lạc bộ golf, một nông dân, và một ông rõ ràng là muốn đặt nó trong phòng khách. Cây cầu dài sáu mươi mốt mét.
+So far, the town has heard from a golf club, a farmer, and a man who (4) wants to put it in his living room. The bridge is sixty-one meters long.|Tới giờ thị trấn đã nhận được thư của một câu lạc bộ golf, một nông dân, và một ông có vẻ muốn đặt nó trong phòng khách. Cây cầu dài sáu mươi mốt mét.
 ? condition|conditional|conditionally|conditioned|Sau only one cần danh từ: condition = điều kiện.|conditional là tính từ; conditionally là trạng từ; conditioned là động từ.
 ? met|meet|have met|will meet|Chuyện của ông bà đã xảy ra xong trong quá khứ: met.|meet là hiện tại; have met không hợp với việc đã xong từ lâu; will meet là tương lai.
 ? Many others in town have similar stories|Iron is heavier than wood|The new bridge has four lanes|Farmers get up early in the spring|Nối tiếp chuyện ông bà cô kỹ sư gặp nhau trên cầu.|Sắt nặng, cầu mới bốn làn và nông dân dậy sớm đều lạc ý.
@@ -245,7 +245,7 @@ Claudia|Claudia
 + Take in a jacket|5 days|$45
 + Let out a jacket|5 days|$55
 + New suit|6 weeks|from $900
-Is it urgent? For an extra $20, we can do any repair by the following day. We keep a drawing of every customer. Please do not ask to see the old ones.|Cần gấp? Trả thêm 20 đô, việc sửa nào chúng tôi cũng làm xong vào ngày hôm sau. Chúng tôi giữ bản vẽ số đo của mọi khách. Xin đừng xin xem bản cũ.
+Is it urgent? For an extra $20, we can do any repair by the following day. We keep a drawing of every customer. Please do not ask to see the old ones.|Cần gấp? Trả thêm 20 đô, việc sửa nào chúng tôi cũng làm xong vào ngày hôm sau. Chúng tôi giữ bản phác họa hình dáng của từng khách. Xin đừng xin xem bản cũ.
 == Customer Card
 + Item|Details
 + Customer|Mr. Rupert Oyelaran

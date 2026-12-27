@@ -15,7 +15,7 @@ Giới từ|Mr. Delacroix has been promoted ___ assistant to supervisor.|from|of
 Từ vựng|The seminar covers ___ topics, from taxes to team building.|various|vacant|vivid|vast|Buổi hội thảo bàn nhiều chủ đề khác nhau, từ thuế tới xây dựng nhóm.|various + danh từ số nhiều = nhiều loại khác nhau.|vacant = trống; vivid = sống động; vast = rộng lớn.
 Từ nối|Mr. Aziz speaks Arabic fluently, and Ms. Tanaka does ___.|as well|so that|even if|too much|Ông Aziz nói tiếng Ả Rập trôi chảy, và cô Tanaka cũng vậy.|as well đứng cuối câu = cũng.|so that và even if cần mệnh đề theo sau; too much = quá nhiều.
 Từ loại|The company has shown great ___ in reducing waste.|success|succeed|successful|successfully|Công ty rất thành công trong việc giảm rác thải.|Sau tính từ great cần danh từ: success.|succeed là động từ; successful là tính từ; successfully là trạng từ.
-Thì và thể|Ms. Berglund ___ the keynote speech at next month's conference.|will deliver|delivered|has delivered|was delivering|Cô Berglund sẽ đọc bài phát biểu chính ở hội nghị tháng sau.|next month là tương lai: will deliver.|delivered, has delivered và was delivering là quá khứ.
+Thì và thể|Ms. Berglund ___ the keynote speech at next month's conference.|will deliver|delivered|has delivered|was delivering|Cô Berglund sẽ đọc bài phát biểu chính ở hội nghị tháng sau.|next month là tương lai: will deliver.|delivered là quá khứ đơn; has delivered là hiện tại hoàn thành; was delivering là quá khứ tiếp diễn.
 Từ vựng|The painting is a perfect ___ of the original.|copy|coin|code|core|Bức tranh là bản sao hoàn hảo của bản gốc.|a copy of = bản sao của.|coin = đồng xu; code = mã; core = lõi.
 Từ loại|Our staff will ___ assist you with your luggage.|gladly|glad|gladness|gladder|Nhân viên của chúng tôi sẽ vui vẻ giúp bạn mang hành lý.|Bổ nghĩa cho động từ assist cần trạng từ: gladly.|glad và gladder là tính từ; gladness là danh từ.
 Từ vựng|Customers can ___ the progress of their orders on our Web site.|track|trace out|trade|trust|Khách theo dõi được đơn hàng của mình trên trang web.|track an order = theo dõi đơn hàng.|trace out = vẽ theo nét; trade = trao đổi; trust = tin tưởng.
@@ -56,7 +56,7 @@ The south gate will continue to operate twenty-four hours a day for refrigerated
 SAINT-ALBAN. The owner of Lantern Books has found an unusual way to bring customers back to the city center. Anyone who spends twenty dollars or more in her shop (1) a free bus ticket home.|SAINT-ALBAN. Chủ tiệm sách Lantern tìm ra một cách lạ để kéo khách về lại trung tâm thành phố. Ai mua từ hai mươi đô trở lên ở tiệm sẽ nhận một vé xe buýt về nhà miễn phí.
 "People told me that parking was too expensive," says Nadine Okoro. "I can't build a parking lot. (2)." Since the offer began in June, sales have risen (3) nearly a third.|"Người ta nói với tôi là gửi xe đắt quá," cô Nadine Okoro kể. "Tôi không xây được bãi xe. Nhưng tôi mua được vé xe buýt." Từ khi bắt đầu hồi tháng Sáu, doanh số tăng gần một phần ba.
 The bus company was so (4) that it has put a small shelf of used books on every bus. Passengers may take one, as long as they bring back another.|Hãng xe buýt thích quá nên đặt trên mỗi xe một kệ nhỏ đựng sách cũ. Khách được lấy một cuốn, miễn là đem trả lại một cuốn khác.
-? receives|receive|receiving|to receive|Chủ ngữ Anyone số ít: receives.|receive là số nhiều; receiving và to receive không làm động từ chính.
+? receives|receive|receiving|to receive|Chủ ngữ Anyone số ít: receives.|receive thiếu đuôi -s với chủ ngữ Anyone; receiving và to receive không làm động từ chính.
 ? But I can buy bus tickets|Most books are printed overseas|Parking was free ten years ago|Our winter sale begins in January|Trái ý với câu không xây được bãi xe.|Sách in ở nước ngoài, gửi xe ngày xưa và đợt giảm giá đều lạc ý.
 ? by|of|on|to|rise by + mức tăng = tăng thêm bao nhiêu.|of, on và to không chỉ mức chênh sau have risen ở câu này.
 ? impressed|impressive|impression|impressing|Hãng xe cảm thấy ấn tượng: impressed.|impressive = gây ấn tượng; impression là danh từ; impressing là chủ động.
@@ -143,7 +143,7 @@ There is no fee, and there is only one rule: no talking about work until you hav
 ? What is the purpose of the service?|To help people discover new areas|To train professional tour guides|To encourage people to change jobs|To sell maps of the city|Mỗi người dẫn người kia đi quanh khu mình.
 ? What are participants asked to do in the first week?|Show their own neighborhood|Pay a small registration fee|Walk to work with a partner|Fill out a survey about music|Tuần đầu dẫn người kia đi quanh khu mình.
 ? What is suggested about some of the participants?|They formed lasting relationships|They walked for less than an hour|They already knew each other|They moved to another city|Có ban nhạc, tiệm bánh và đám cưới từ đây mà ra.
-@7 Thư báo | Tuần lễ đi thăm khách hàng
+@7 Thư báo | Mỗi tháng một ngày đi thăm khách hàng
 : To|Product Development
 : From|Rosalind Achterberg
 : Date|February 6
@@ -154,7 +154,7 @@ We will read our notes to one another on the first Monday of every month. I will
 ? What did Ms. Achterberg learn at the station?|A part of a product was hard to find|A suitcase was too heavy to lift|Travelers prefer bags without wheels|Older people travel by train more often|Ông cụ tìm tay cầm mất chín giây.
 ? What are the employees told to do?|Observe people without helping them|Interview guests at a hotel|Bring their relatives to the office|Explain how a product works|Chỉ quan sát và ghi lại.
 ? What will change about the suitcase?|The color of its handle|The number of its wheels|Its size and its weight|The place where it is sold|Tay cầm đổi sang màu cam cho dễ thấy.
-@7 Bài báo | Người giữ tổng đài thời tiết trên núi
+@7 Bài báo | Người đo gió trên núi
 == Alone With the Wind
 MOUNT ASKER. For twenty-three winters, Solveig Dahl has lived in a stone hut at 2,100 meters, where she measures the wind. Every three hours, day and night, she goes outside, reads four instruments, and radios the numbers to the valley. - [1] -.|MOUNT ASKER. Hai mươi ba mùa đông nay, bà Solveig Dahl sống trong căn chòi đá ở độ cao 2.100 mét để đo gió. Cứ ba tiếng một lần, cả ngày lẫn đêm, bà ra ngoài, đọc bốn dụng cụ, rồi gọi bộ đàm báo số xuống thung lũng.
 Machines could do this. In fact, they were tried. In 2009, an automatic station was placed beside the hut. It worked perfectly until November, when it froze. - [2] -. Ms. Dahl brushed the ice off it every morning until spring. "I was looking after my own replacement," she says.|Máy cũng làm được việc này. Thật ra người ta thử rồi. Năm 2009, một trạm tự động được đặt cạnh căn chòi. Nó chạy hoàn hảo tới tháng Mười Một thì đóng băng. Bà Dahl phủi băng cho nó mỗi sáng tới tận mùa xuân. "Tôi chăm sóc đúng cái đứa thay tôi," bà nói.
@@ -213,7 +213,7 @@ We offer free housing and $1,900 a month each. Write to jobs@skerrytrust.example
 : Subject|Two sisters
 Dear Skerry Trust,|Kính gửi Quỹ Skerry,
 We are sisters, aged sixty-one and sixty-four. For thirty years, we ran a school kitchen together, cooking for three hundred children a day. We have had one argument. It was about rice.|Chúng tôi là hai chị em, sáu mươi mốt và sáu mươi bốn tuổi. Ba mươi năm chúng tôi cùng coi bếp trường học, mỗi ngày nấu cho ba trăm đứa trẻ. Cãi nhau đúng một lần. Vì chuyện nấu cơm.
-Morag has sailed since she was a girl. I have not, but I can learn, and I am very good at sitting still. Neither of us minds the dark. As for the sheep, we counted children on school trips for three decades and never lost one.|Morag chèo thuyền từ hồi còn nhỏ. Tôi thì không, nhưng tôi học được, và tôi ngồi yên rất giỏi. Cả hai đều không ngại trời tối. Còn vụ cừu, ba chục năm chúng tôi đếm học trò đi dã ngoại, chưa lạc đứa nào.
+Morag has sailed since she was a girl. I have not, but I can learn, and I am very good at sitting still. Neither of us minds the dark. As for the sheep, we counted children on school trips for three decades and never lost one.|Morag lái thuyền buồm từ hồi còn nhỏ. Tôi thì không, nhưng tôi học được, và tôi ngồi yên rất giỏi. Cả hai đều không ngại trời tối. Còn vụ cừu, ba chục năm chúng tôi đếm học trò đi dã ngoại, chưa lạc đứa nào.
 We could come for an interview on any day but Wednesday. On Wednesdays, we play cards, and we are winning.|Ngày nào chúng tôi cũng tới phỏng vấn được, trừ thứ Tư. Thứ Tư chúng tôi đánh bài, và đang thắng.
 Agnes Flett|Agnes Flett
 ? What is indicated about Lamb Island?|Visitors arrive there by boat|It has electricity all night|Two families live on it|It is closed in the summer|Khách tới bằng chuyến thuyền trưa.

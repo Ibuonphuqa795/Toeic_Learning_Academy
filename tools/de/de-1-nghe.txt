@@ -129,7 +129,7 @@ On the company website.|Trên trang web công ty.|Trả lời cho Where.
 Shouldn't we call a taxi?|Mình có nên gọi taxi không?
 She called me yesterday.|Hôm qua cô ấy gọi tôi.|Lặp lại từ call.
 The tax form is online.|Mẫu khai thuế ở trên mạng.|Bẫy âm: taxi và tax.
-The restaurant is just around the corner.|Nhà hàng ở ngay góc đường.|Gián tiếp: gần nên không cần taxi.
+The restaurant is just around the corner.|Nhà hàng ở ngay gần đây.|Gián tiếp: gần nên không cần taxi.
 @2 A
 How did the interview with the magazine go?|Buổi phỏng vấn với tạp chí thế nào?
 Better than I expected.|Tốt hơn tôi mong đợi.|How did it go hỏi về kết quả, diễn biến.
@@ -168,7 +168,7 @@ M: In that case, we can lend you one of our laptops at no charge. Just bring you
 M: Sofia, have you finished the menu for the company anniversary dinner? The caterer needs it by five today.|Sofia, chị làm xong thực đơn cho tiệc kỷ niệm công ty chưa? Bên nấu tiệc cần chậm nhất là năm giờ hôm nay.
 W: Almost. I'm just worried that there aren't enough vegetarian dishes. Fourteen guests asked for them.|Gần xong rồi. Tôi chỉ lo không đủ món chay. Có mười bốn khách yêu cầu.
 M: Why don't we replace the beef soup with the pumpkin soup? Everyone can eat that.|Hay mình đổi súp bò thành súp bí đỏ? Món đó ai cũng ăn được.
-W: Good thinking. I'll make the change and e-mail the final version to the caterer right away.|Ý hay đấy. Tôi sẽ đổi rồi gửi ngay bản cuối cho bên nấu tiệc.
+W: Good thinking. I'll make the change and e-mail the final version to the caterer right away.|Ý hay đấy. Tôi sẽ đổi rồi gửi ngay bản cuối qua email cho bên nấu tiệc.
 ? What are the speakers discussing?|Food for an event|A restaurant review|A guest speaker|A delivery address|The menu for the company anniversary dinner: món ăn cho một sự kiện.
 ? What is the woman concerned about?|The number of vegetarian dishes|The cost of a meal|The size of a room|The arrival time of the guests|I'm just worried that there aren't enough vegetarian dishes. Nghe worried thì đáp án nằm ngay sau đó.
 ? What will the woman do next?|Send an e-mail|Taste a soup|Call some guests|Print invitations|I'll make the change and e-mail the final version right away. Câu do next nằm ở lượt cuối.
@@ -242,7 +242,7 @@ W: Already done. It'll be delivered at eight thirty.|Tôi đặt rồi. Tám gi�
 + Pine|30|No
 + Cedar|40|Yes
 ? What will take place next Wednesday?|A training session|A job interview|A product launch|A video conference|The sales training next Wednesday. Nhóm Chicago tới trực tiếp nên không phải họp qua video.
-? Look at the graphic. Which room will the man reserve?|Cedar|Maple|Oak|Pine|Cần hơn 24 chỗ nên loại Maple (12), Oak (20). Cần màn hình nên loại Pine. Còn Cedar.
+? Look at the graphic. Which room will the man reserve?|Cedar|Maple|Oak|Pine|Cần ít nhất 24 chỗ nên loại Maple (12), Oak (20). Cần màn hình nên loại Pine. Còn Cedar.
 ? What has the woman already done?|Ordered some coffee|Reserved a hotel|Sent an invitation|Set up a screen|Can you order the coffee? Already done.
 @3 Chỉ đường tới xưởng | M:us W:us
 M: Hi, I'm on my way to install the new air conditioner at your workshop, but I'm at the gas station and I can't see Mill Road.|Chào chị, tôi đang trên đường tới lắp máy lạnh cho xưởng, nhưng tôi ở trạm xăng mà không thấy đường Mill.
@@ -289,7 +289,7 @@ W: Please call us back at 555-0142 to let us know which day you prefer. And beca
 M: Attention, passengers waiting for the 3:15 express to Riverton.|Hành khách chờ tàu nhanh 3 giờ 15 đi Riverton xin chú ý.
 M: Due to heavy rain, there is water on the tracks, and this train will be delayed by about forty minutes.|Do mưa lớn, đường ray bị ngập nước, chuyến tàu này sẽ trễ khoảng bốn mươi phút.
 M: If you need to be in Riverton sooner, buses are leaving from the north exit every fifteen minutes. Simply show your train ticket to the driver.|Nếu quý khách cần tới Riverton sớm hơn, xe buýt chạy từ cửa phía bắc cứ mười lăm phút một chuyến. Chỉ cần đưa vé tàu cho tài xế.
-M: Passengers who prefer to wait may enjoy a free hot drink at the station café. We apologize for the inconvenience.|Hành khách muốn chờ được uống miễn phí một ly nước nóng ở quán cà phê của ga. Chúng tôi xin lỗi vì sự bất tiện.
+M: Passengers who prefer to wait may enjoy a free hot drink at the station café. We apologize for the inconvenience.|Hành khách muốn chờ được uống miễn phí một ly đồ uống nóng ở quán cà phê của ga. Chúng tôi xin lỗi vì sự bất tiện.
 ? What has caused a delay?|Bad weather|A mechanical problem|A holiday schedule|A missing driver|Due to heavy rain: mưa lớn, nói lại là bad weather.
 ? What are passengers told to show the bus driver?|A train ticket|A credit card|A photo ID|A receipt from the café|Simply show your train ticket to the driver.
 ? What is being offered to passengers who wait?|A free beverage|A partial refund|A seat upgrade|A printed map|A free hot drink: drink được nói lại là beverage.

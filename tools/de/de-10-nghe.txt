@@ -91,7 +91,7 @@ Yes, please, just a small piece.|Vâng, cho tôi miếng nhỏ thôi.|Which khô
 The one that's falling over.|Cái đang nghiêng muốn đổ đó.|The one trả lời cho Which.
 @2 B
 Weren't you on the eight o'clock flight?|Không phải bạn đi chuyến tám giờ sao?
-In seat fourteen A.|Ghế mười bốn A.|Trả lời cho Which seat.
+There are eight seats left.|Còn tám ghế trống.|Bẫy lặp từ eight.
 I got stuck in traffic.|Tôi bị kẹt xe.|Gián tiếp: vì kẹt xe nên lỡ chuyến đó.
 Yes, it's a light suitcase.|Vâng, va li nhẹ mà.|Bẫy âm flight và light.
 @2 A
@@ -108,7 +108,7 @@ I'm nervous enough without it.|Không uống tôi cũng đủ hồi hộp rồi.
 Is the soup too salty?|Canh có mặn quá không?
 I prefer soap without any smell.|Tôi thích xà phòng không mùi hơn.|Bẫy âm soup và soap.
 A little, but I like it.|Hơi mặn, nhưng tôi thích.|Trả lời đúng ý câu hỏi.
-Pass me the salt, please.|Đưa tôi lọ muối với.|Bẫy âm salty và salt.
+I bought some sea salt yesterday.|Hôm qua tôi mua một ít muối biển.|Bẫy âm salty và salt.
 @2 C
 Who took the last parking space?|Ai lấy chỗ đỗ xe cuối cùng vậy?
 Take your time.|Cứ từ từ.|Bẫy âm took và take.
@@ -118,7 +118,7 @@ Somebody in a red truck.|Ai đó đi xe tải đỏ.|Who cần người.
 Why don't you wear the gray suit tomorrow?|Mai bạn mặc bộ vest xám đi?
 It's at the cleaner's.|Bộ đó đang ở tiệm giặt.|Lý do không mặc được.
 Because it's not very far.|Vì chỗ đó không xa lắm.|Bẫy âm wear và where.
-That suits me fine.|Vậy tiện cho tôi.|Bẫy nghĩa khác của suit.
+The carpet suits this room.|Tấm thảm hợp với căn phòng này.|Bẫy nghĩa khác của suit.
 @2 B
 Can we still get tickets for tonight's concert?|Giờ còn mua vé buổi hòa nhạc tối nay được không?
 She plays the violin.|Cô ấy chơi vi-ô-lông.|Bẫy chủ đề âm nhạc.
@@ -196,7 +196,7 @@ W: That's in there too, in my purse! Wait, the café owner next door has known m
 ? What does the man say he needs?|Proof of identity|A payment in cash|A larger tool|The owner's phone number|Phải xem giấy tờ trước.
 ? What will the woman do next?|Speak with a neighbor|Break a window|Go home to get her purse|Order a cup of coffee|Gọi chủ quán bên cạnh, người biết cô mấy năm rồi.
 @3 Pha màu sơn | W:us M:us
-W: Oliver, I need a hand. A customer brought in this blue button and wants a paint that matches it.|Oliver, giúp em với. Có khách đem cái nút áo xanh này, muốn mua sơn đúng màu đó.
+W: Oliver, I need a hand. A customer brought in this blue button and wants a paint that matches it.|Oliver, giúp em với. Có khách đem cái nút áo xanh dương này, muốn mua sơn đúng màu đó.
 M: Your first match! Put it under the light on the machine. The computer will give you a recipe.|Lần đầu em pha màu đó! Đặt nó dưới đèn của máy. Máy tính sẽ cho công thức.
 W: I did. It gave me a color that looks almost green.|Em làm rồi. Nó ra màu gần như xanh lá.
 M: Ah. Shiny things confuse the machine. In that case, use the cards on the wall and trust your eyes.|À. Đồ bóng làm máy nhầm. Vậy thì dùng mấy thẻ màu trên tường và tin mắt mình.
@@ -220,10 +220,10 @@ W: Hi, David. I'm signing people up for the blood drive on the fifteenth. Would 
 M: I'd like to, but I gave in March. Isn't there a rule about waiting?|Tôi muốn lắm, nhưng tháng Ba tôi hiến rồi. Có quy định phải chờ mà?
 W: Eight weeks. That was three months ago, so you're fine.|Tám tuần. Chuyện đó ba tháng rồi, nên anh được mà.
 M: Oh, good. Will they come to the office, or do we go to the hospital?|Ồ, tốt. Họ tới công ty hay mình tới bệnh viện?
-W: They're bringing a bus. It'll be in the parking lot from ten to three. Please eat a good breakfast. Last time somebody fainted.|Họ đem xe tới. Xe đậu ở bãi từ mười giờ tới ba giờ. Nhớ ăn sáng cho no. Lần trước có người xỉu đó.
+W: They're bringing a bus. It'll be in the parking lot from ten to three. Please eat a good breakfast. Last time somebody fainted.|Họ đem xe buýt tới. Xe đậu ở bãi từ mười giờ tới ba giờ. Nhớ ăn sáng cho no. Lần trước có người xỉu đó.
 M: That was me. I'll have two breakfasts.|Người đó là tôi. Tôi sẽ ăn hai bữa sáng.
 ? Why does the man hesitate at first?|He gave blood recently|He is afraid of needles|He will be on vacation|He has a meeting at ten|Ông mới hiến hồi tháng Ba nên sợ chưa đủ thời gian chờ.
-? What does the woman say about the event?|It will be held in a bus|It has been moved to March|It takes eight hours|It is only for hospital staff|Họ đem xe tới bãi đỗ.
+? What does the woman say about the event?|It will be held in a bus|It has been moved to March|It takes eight hours|It is only for hospital staff|Họ đem xe buýt tới bãi đỗ.
 ? What does the man say about the last event?|He fainted|He arrived late|He served breakfast|He drove some people there|That was me: người bị xỉu chính là ông.
 @3 Bao bì làm khách hiểu nhầm | M:us W:uk
 M: Have you seen these messages, Priya? People think our new cookies are dog treats.|Priya xem mấy tin nhắn này chưa? Người ta tưởng bánh quy mới của mình là đồ ăn cho chó.
@@ -251,7 +251,7 @@ W: With Mrs. Ortiz across the street. She's home most of the day.|Chỗ bà Orti
 M: Sunny Hill Gardens, this is Raymond.|Vườn Sunny Hill, Raymond nghe đây.
 W: Hi, it's Beth Coleman, the wedding planner. I'm worried about Saturday. Now they're saying that it's going to pour.|Chào anh, tôi là Beth Coleman, người tổ chức đám cưới. Tôi lo cho thứ Bảy quá. Giờ người ta báo mưa như trút.
 M: I saw that. We could put up the big tent, but it takes six people half a day.|Tôi có xem. Mình dựng lều lớn được, nhưng sáu người làm mất nửa ngày.
-W: What about the old greenhouse? The couple took their first photos there.|Còn nhà kính cũ thì sao? Hai cô chú chụp tấm ảnh đầu tiên ở đó mà.
+W: What about the old greenhouse? The couple took their first photos there.|Còn nhà kính cũ thì sao? Cặp đôi chụp tấm ảnh đầu tiên ở đó mà.
 M: It's beautiful in the rain, actually. But it holds eighty, and you told me a hundred and ten.|Trời mưa chỗ đó lại đẹp nữa. Nhưng chỉ chứa tám mươi người, mà cô nói một trăm mười.
 W: The ceremony is only for the family, so that's sixty. Dinner is in the main house anyway.|Làm lễ thì chỉ có người nhà, sáu mươi người. Ăn tối thì ở nhà chính rồi.
 M: Then we don't need the tent at all. I'll clean the glass on Friday.|Vậy khỏi cần lều. Thứ Sáu tôi lau kính.

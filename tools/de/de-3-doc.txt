@@ -29,7 +29,7 @@ Từ vựng|The restaurant is known for its generous ___ and reasonable prices.|
 Từ nối|You should save your work often ___ the computer shuts down unexpectedly.|in case|in spite of|rather than|because of|Bạn nên lưu bài thường xuyên phòng khi máy tắt bất ngờ.|in case + mệnh đề = phòng khi.|in spite of, because of + danh từ; rather than = thay vì.
 Thì và thể|The technician ___ the network right now, so the Internet is not available.|is repairing|repairs|repaired|was repairing|Kỹ thuật viên đang sửa mạng nên hiện không có Internet.|right now: hiện tại tiếp diễn.|repairs là thói quen; repaired, was repairing là quá khứ.
 Từ loại|The report contains several ___ for reducing energy costs.|recommendations|recommend|recommended|recommendable|Báo cáo có vài đề xuất để giảm chi phí năng lượng.|Sau several cần danh từ số nhiều: recommendations.|recommend là động từ; recommended, recommendable là tính từ hoặc phân từ.
-@6 Email | Đăng ký nhận hàng tại cửa hàng
+@6 Email | Thông báo nhận hàng tại cửa hàng
 : To|Henrik Moller
 : From|orders@bramblehome.example
 : Subject|Your order is ready
@@ -78,7 +78,7 @@ The trees will need plenty of water during their first summer. (3). If you follo
 Hi Paulo. I just walked by the noodle place, and there's a sign saying it's closed for a private party. Let's meet at the sandwich shop on Pine Street instead, still at 12:15. Could you call Mei? She doesn't have her phone with her, but her office number is on the team list. Thanks!|Chào Paulo. Tôi vừa đi ngang quán mì, có bảng ghi đóng cửa vì tiệc riêng. Mình gặp ở tiệm bánh mì đường Pine nhé, vẫn 12 giờ 15. Anh gọi cho Mei được không? Cô ấy không mang điện thoại, nhưng số văn phòng có trong danh sách nhóm. Cảm ơn!
 ? Why did Ingrid write to Paulo?|To change a meeting place|To invite him to a party|To cancel a lunch|To ask for a menu|Let's meet at the sandwich shop instead: đổi chỗ hẹn.
 ? What is Paulo asked to do?|Contact a coworker|Reserve a table|Bring a phone|Read a sign|Could you call Mei: gọi cho đồng nghiệp.
-@7 Vé vào cửa | Vé viện hải dương
+@7 Vé vào cửa | Vé vào thủy cung
 == Bluewater Aquarium: Admission Ticket
 : Date|Saturday, July 20
 : Entry time|1:00 P.M. to 1:30 P.M.

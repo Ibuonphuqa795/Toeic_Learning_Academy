@@ -41,7 +41,7 @@ Please thank him for me. I would be (4) if you could also give him the two conce
 Ines Duarte|Ines Duarte
 ? Before|Until|Unless|Whether|Before I could even call = tôi còn chưa kịp gọi.|Until = cho tới khi; Unless = trừ khi; Whether = liệu có.
 ? Unfortunately, I forgot to ask for his name|The laptop was a gift from my sister|Taxis are difficult to find on weekends|I prefer to travel by train when I can|Vì quên hỏi tên nên câu sau mới nói All I know is.|Quà của chị, khó tìm taxi và thích tàu hỏa đều lạc ý.
-? during|while|when|since|during + danh từ the ride.|while, when và since cần mệnh đề ở câu này.
+? during|while|when|since|during + danh từ the ride.|while và when cần mệnh đề; since = kể từ, sai nghĩa và không đi với quá khứ đơn.
 ? grateful|graceful|gradual|general|I would be grateful if = tôi sẽ rất biết ơn nếu.|graceful = duyên dáng; gradual = từ từ; general = chung.
 @6 Thông báo | Thang máy dành cho hàng hóa
 == Moving In or Out?
@@ -97,7 +97,7 @@ You may still swim when the purple flag is up, but we suggest that you wear a lo
 And no, you may not take one home, even in a bucket.|Và không, bạn không được đem sứa về nhà, kể cả để trong xô.
 ? What does the purple flag tell visitors?|Certain animals are in the water|The waves are dangerously high|The beach is closed to swimmers|The lifeguards are not on duty|Cờ tím báo có sứa gần bờ.
 ? What can visitors get at the lifeguard station?|Clothing for swimming|A bucket and a towel|A map of the shore|A lesson in first aid|Mượn áo bơi tay dài, đặt cọc 10 đô.
-@7 Trò chuyện nhóm | Giao nhầm bảng trắng cỡ lớn
+@7 Trò chuyện nhóm | Đặt nhầm chiều bảng trắng
 == Online Chat
 Rowena Tait [10:02 A.M.]: The whiteboard for the training room is here. It's magnificent. It's also taller than the ceiling.|Rowena Tait [10:02 A.M.]: Bảng trắng cho phòng đào tạo tới rồi. Lộng lẫy lắm. Mà cao hơn cả trần nhà.
 Fabio Conti [10:03 A.M.]: That's not possible. I measured the wall twice.|Fabio Conti [10:03 A.M.]: Không thể nào. Tôi đo tường hai lần rồi.
@@ -110,7 +110,7 @@ Leonie Brandt [10:12 A.M.]: Wait until after two o'clock. My trainees have alrea
 ? What is wrong with the whiteboard?|It does not fit in the room|It was damaged during delivery|It cannot be written on|It was sent to another office|Bảng cao hơn trần nhà.
 ? At 10:06 A.M., what does Mr. Conti suggest when he writes, "Does it matter?"|He does not think he made an error|He is not interested in the training|He would prefer to buy a smaller board|He has forgotten the size of the wall|Anh nghĩ hai cách ghi số đo như nhau.
 ? What does Ms. Brandt ask Mr. Conti to do?|Delay contacting the store|Clean the board before noon|Look at a trainee's work|Buy some colored pens|Chờ sau hai giờ hãy gọi.
-@7 Email | Đề nghị đổi nhà in
+@7 Email | Góp ý việc đổi nhà in
 : To|Martin Oyelaran
 : From|Sophie Lindahl
 : Date|March 12
@@ -140,7 +140,7 @@ The price is $1,400 for five copies. The recording is yours to keep. Before we p
 ? What does the company produce?|Books based on interviews|Films about famous families|Photograph albums for weddings|Recordings of piano music|Phỏng vấn rồi làm thành sách in.
 ? According to the Web page, why is a camera not used?|People speak less freely in front of one|It would make the service too expensive|Many homes do not have enough light|The company prefers old photographs|Có máy quay thì người ta bớt nói thật.
 ? What can the person who is interviewed do?|Remove parts of the text|Choose the interviewer|Receive five free copies|Visit the company's office|Đọc lại hết và bỏ đoạn nào cũng được.
-@7 Thư báo | Bỏ ghế trong nửa số phòng họp
+@7 Thư báo | Hai thử nghiệm nhỏ cho cuộc họp
 : To|Department heads
 : From|Augustin Meyer
 : Date|June 3

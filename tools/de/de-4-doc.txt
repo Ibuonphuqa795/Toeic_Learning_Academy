@@ -41,7 +41,7 @@ Please bring a photo ID (3) we can prepare your security badge. If you have any 
 ? After that, the team would like to take you to lunch|Your computer was repaired last week|The front desk is closed on weekends|We received more than fifty applications|Nối giữa buổi sáng và buổi chiều nên là bữa trưa.|Máy tính sửa tuần trước, giờ quầy lễ tân, số hồ sơ đều không nối được hai buổi.
 ? so that|in spite of|as if|rather than|so that we can = để chúng tôi có thể.|in spite of + danh từ; as if = như thể; rather than = thay vì.
 ? hesitate|prevent|resist|avoid|do not hesitate to = đừng ngại.|prevent, resist, avoid không đi với to call.
-@6 Thông báo | Đóng làn bơi để thi đấu
+@6 Thông báo | Đóng hồ bơi chính để thi đấu
 : To|All pool members
 : From|Lakeview Sports Center
 : Subject|Swimming competition
@@ -97,7 +97,7 @@ Do not try to climb over the trees. For longer walks, we suggest the Ridge Trail
 @7 Trò chuyện nhóm | Chuyển bàn làm việc
 == Group chat
 Felix Grant (1:05 P.M.): Quick update. The painters will start on our side of the office on Thursday, not Friday.|Felix Grant (1:05 P.M.): Báo nhanh. Thợ sơn sẽ bắt đầu phía mình thứ Năm, không phải thứ Sáu.
-Hana Sato (1:07 P.M.): So we have to clear our desks by tomorrow evening?|Hana Sato (1:07 P.M.): Vậy tối mai mình phải dọn trống bàn à?
+Hana Sato (1:07 P.M.): So we have to clear our desks by tomorrow evening?|Hana Sato (1:07 P.M.): Vậy chậm nhất tối mai mình phải dọn trống bàn à?
 Felix Grant (1:08 P.M.): I'm afraid so. There are empty boxes next to the elevator.|Felix Grant (1:08 P.M.): Đành vậy. Có thùng rỗng cạnh thang máy.
 Bruno Costa (1:10 P.M.): I'm visiting customers all day tomorrow. Can someone pack my things?|Bruno Costa (1:10 P.M.): Mai tôi đi gặp khách cả ngày. Ai gói đồ giúp tôi được không?
 Hana Sato (1:11 P.M.): Leave it to me. Is anything breakable?|Hana Sato (1:11 P.M.): Cứ để tôi. Có gì dễ vỡ không?

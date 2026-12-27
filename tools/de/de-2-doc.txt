@@ -141,7 +141,7 @@ Sincerely, Edwin Hollis|Trân trọng, Edwin Hollis
 ? What is the purpose of the letter?|To attract a new client|To collect a payment|To announce a move|To apologize for an error|Giới thiệu dịch vụ và mời dùng thử: tìm khách mới.
 ? What is mentioned about the service?|It can be canceled at any time|It requires a one-year contract|It is available only online|It began last month|No yearly contracts, you can stop at any time.
 ? What is the reader asked to do by October 15?|Send back a card|Pay a fee|Visit an office|Collect receipts|Just return the enclosed card by October 15.
-@7 Thư báo | Đại hội cổ đông và kế hoạch
+@7 Thư báo | Thay đổi tại các chi nhánh
 == Memo
 : To|Branch managers
 : From|Yolanda Perez, Chief Operating Officer
@@ -228,14 +228,14 @@ Rent any kitchen for more than twenty hours a month and take 10 percent off the 
 : Subject|Saturday class
 Hello,|Xin chào,
 I teach people how to make Swedish dishes, and my usual classroom has flooded. I am looking for a place where I can hold a class for ten people this Saturday. It lasts two and a half hours, and any time of day is fine.|Tôi dạy nấu món Thụy Điển, mà phòng học quen thuộc bị ngập nước. Tôi đang tìm chỗ dạy một lớp mười người thứ Bảy này. Lớp kéo dài hai tiếng rưỡi, giờ nào trong ngày cũng được.
-My friend Rosa, who bakes in your Red kitchen every weekend, told me about you. She says that she never pays full price because she is there so often! If this class goes well, I would like to come every week.|Bạn tôi, Rosa, tuần nào cũng nướng bánh ở bếp Đỏ của quý vị, đã giới thiệu cho tôi. Cô ấy nói không bao giờ phải trả đủ giá vì tới quá thường xuyên! Nếu lớp này suôn sẻ, tôi muốn tới hằng tuần.
+My friend Rosa, who bakes in your Red kitchen every weekend, told me about you. She says that she never pays full price because she is there so often! If this class goes well, I would like to come every week.|Bạn tôi, Rosa, cuối tuần nào cũng nướng bánh ở bếp Đỏ của quý vị, đã giới thiệu cho tôi. Cô ấy nói không bao giờ phải trả đủ giá vì tới quá thường xuyên! Nếu lớp này suôn sẻ, tôi muốn tới hằng tuần.
 Thank you, Greta Holm|Cảm ơn, Greta Holm
 ? What is included when a kitchen is rented?|A cleaning service|Fresh ingredients|A cooking teacher|A delivery van|A team that cleans up after you.
 ? When could Ms. Holm hold her class?|Before 2:00|Only from 8:00 to 11:00|From 2:00 to 5:00|Only on Sunday|Bếp Yellow trống 8 đến 11 và 11 đến 2, đóng sửa từ 2 giờ: bất kỳ giờ nào trước 2 giờ.
 ? Why does Ms. Holm need a kitchen?|Her classroom has water damage|She is starting a restaurant|Her oven is broken|She wants to bake with a friend|My usual classroom has flooded.
 ? What is most likely true about Rosa?|She works for Sweet Rose Cakes|She teaches a cooking class|She prefers the Blue kitchen|She lives in Sweden|Rosa nướng bánh ở bếp Red cuối tuần, lịch ghi Red là Sweet Rose Cakes. Ghép văn bản 2 và 3.
 ? What is implied about Rosa?|She rents a kitchen for more than twenty hours a month|She pays the full price for each hour that she uses|She owns The Copper Pot|She is a new customer|Không bao giờ trả đủ giá, mà giảm giá dành cho người thuê hơn hai mươi giờ một tháng. Ghép văn bản 1 và 3.
-@7 Bài đọc ba | Tour xe đạp, bản đồ và nhận xét
+@7 Bài đọc ba | Tour xe đạp, email và nhận xét
 == Two Wheels Cycling Tours: Summer Routes
 + Route|Distance|Level|Highlight
 + Orchard Loop|18 km|Easy|Fruit tasting

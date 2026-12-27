@@ -217,7 +217,7 @@ M: Leon, you just saved the trip. I'll call the bus company this afternoon.|Leon
 ? What does Leon offer to do?|Prepare a meal|Drive a bus|Borrow a boat|Collect the money|Mua thịt thì anh nướng cho.
 @3 Khách xin đổi phòng | W:uk M:uk
 W: Front desk, this is Amber. How can I help you?|Lễ tân nghe, tôi là Amber. Tôi giúp gì được ạ?
-M: Hello, I'm in room 212. There's a wedding party in the hall right below me, and I have to give a talk at eight tomorrow morning.|Chào cô, tôi ở phòng 212. Ngay bên dưới có tiệc cưới, mà tám giờ sáng mai tôi phải nói chuyện ở hội thảo.
+M: Hello, I'm in room 212. There's a wedding party in the hall right below me, and I have to give a talk at eight tomorrow morning.|Chào cô, tôi ở phòng 212. Ngay bên dưới có tiệc cưới, mà tám giờ sáng mai tôi phải thuyết trình.
 W: I'm so sorry, sir. The music stops at eleven, but I understand that's late for you. Let me see what else I have.|Thành thật xin lỗi ông. Mười một giờ nhạc mới tắt, nhưng tôi hiểu với ông vậy là trễ. Để tôi xem còn phòng nào.
 M: Anything quiet would be fine. I don't need a view.|Phòng nào yên là được. Tôi không cần cảnh đẹp.
 W: There's a room on the ninth floor at the back. It's actually one of our larger ones, and there won't be any extra charge.|Có phòng tầng chín phía sau. Thật ra là loại lớn hơn, và chúng tôi không tính thêm tiền.
@@ -263,7 +263,7 @@ M: How exciting! You've just missed the ten o'clock. The next one is the express
 W: Oh no. What about after that?|Trời. Còn sau đó?
 M: The one after that stops at every town along the coast. It gets in at five. If you wait another half hour, you'll have a direct bus that gets there before it.|Chuyến sau đó dừng ở mọi thị trấn dọc biển. Năm giờ mới tới. Nếu chị đợi thêm nửa tiếng, sẽ có xe chạy thẳng, tới trước cả chuyến đó.
 W: So the later bus arrives first? I'll take that one, please.|Vậy xe chạy trễ hơn lại tới trước hả? Cho tôi chuyến đó.
-M: That'll be forty-two dollars. Keep your phone on. There's no signal in the mountains, so you may want to call her before you leave.|Bốn mươi hai đô. Trên núi không có sóng, nên trước khi đi chị gọi cho cô ấy đi.
+M: That'll be forty-two dollars. Keep your phone on. There's no signal in the mountains, so you may want to call her before you leave.|Bốn mươi hai đô. Chị nhớ để điện thoại bật nhé. Trên núi không có sóng, nên trước khi đi chị gọi cho cô ấy đi.
 + Buses to Fairview
 + Leaves|Arrives
 + 10:00|2:30

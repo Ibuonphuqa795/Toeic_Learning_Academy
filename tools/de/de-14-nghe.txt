@@ -31,7 +31,7 @@ Some chairs are being arranged in a circle.|Ghế đang được xếp thành v�
 Both of them are smiling.|Cả hai đều đang cười.|Đúng: hai người nhìn nhau cười.
 @2 B
 Who left these muddy boots by the door?|Ai để đôi ủng đầy bùn này cạnh cửa vậy?
-I left them in the car this morning.|Sáng nay tôi để chúng trong xe.|Bẫy hai nghĩa của left.
+I left them in the car this morning.|Sáng nay tôi để chúng trong xe.|Bẫy lặp từ left: ủng đang ở cạnh cửa, không phải trong xe.
 My son just got home from soccer.|Con trai tôi mới đi đá banh về.|Gián tiếp: ủng của con tôi.
 Yes, it's very muddy out there.|Vâng, ngoài đó nhiều bùn lắm.|Who không trả lời Yes. Bẫy lặp từ muddy.
 @2 A
@@ -195,7 +195,7 @@ W: Of course. Could she come before midnight? I live next door.|Dĩ nhiên. Cô 
 ? Why is the woman calling?|A clock is not working correctly|A bell has been stolen|She wants to visit a tower|She has missed an appointment|Đồng hồ điểm mười ba tiếng.
 ? What happened on Tuesday?|Some bells were cleaned|The clock was sold|A new wheel was ordered|The town hall was closed|Thứ Ba có hai người tới lau chuông.
 ? What does the woman imply when she says, "I live next door"?|She does not want to hear the clock tonight|She can let a worker into the building|She often sees the man's granddaughter|She will climb the stairs herself|Nhà sát bên nên nửa đêm chuông điểm sai thì mất ngủ.
-@3 Gửi bánh cưới năm tầng bằng tàu hỏa | W:us M:uk
+@3 Mang bánh cưới năm tầng lên tàu hỏa | W:us M:uk
 W: Excuse me. I have a reservation for car four, seats 11 and 12. One for me, and one for the cake.|Xin lỗi anh. Tôi đặt toa số bốn, ghế 11 và 12. Một ghế cho tôi, một ghế cho cái bánh.
 M: You bought a ticket for a cake?|Chị mua vé cho cái bánh hả?
 W: It's a wedding cake. Five layers. I tried to send it by van last month, and it arrived as a pancake.|Bánh cưới mà. Năm tầng. Tháng trước tôi gửi bằng xe tải nhỏ, tới nơi nó thành bánh dẹp.
@@ -217,18 +217,18 @@ W: First class is half empty today. Go to seat 4A, and tell the conductor that H
 ? What does the woman tell the man to do?|Move to another part of the train|Get off at the next station|Speak to a computer technician|Send her a picture of the wall|Qua ghế 4A ở hạng nhất.
 @3 Khách bị nhốt ngoài ban công | W:us M:us
 W: Front desk, this is Paloma.|Lễ tân xin nghe, tôi là Paloma.
-M: Hi, this is Marcus Webb in 614. Well, I'm not exactly in 614. I'm on the balcony. The door locked behind me.|Chào cô, tôi là Marcus Webb phòng 614. À, không hẳn là trong phòng 614. Tôi đang ở ngoài ban công. Cửa đóng sập sau lưng tôi.
+M: Hi, this is Marcus Webb in 614. Well, I'm not exactly in 614. I'm on the balcony. The door locked behind me.|Chào cô, tôi là Marcus Webb phòng 614. À, không hẳn là trong phòng 614. Tôi đang ở ngoài ban công. Cửa tự khóa sau lưng tôi.
 W: Oh, no. Are you all right out there, Mr. Webb? It's raining.|Trời. Anh có sao không, anh Webb? Đang mưa mà.
 M: I'm fine. I'm in a bathrobe, and there are about forty people in the café across the street who are eating breakfast and watching me.|Tôi ổn. Tôi đang mặc áo choàng tắm, và có khoảng bốn mươi người ở quán cà phê bên kia đường vừa ăn sáng vừa nhìn tôi.
 W: I'm sending somebody up with a key now. She'll be there in two minutes.|Tôi cho người đem chìa khóa lên ngay. Hai phút nữa cô ấy tới.
 M: Thank you. Could she bring a cup of coffee, too? If I'm the show, I'd like to enjoy it.|Cảm ơn cô. Cô ấy đem thêm ly cà phê được không? Đã làm trò cho người ta coi thì tôi cũng muốn tận hưởng.
-? Where is the man?|On a balcony|In an elevator|In a restaurant|At the front desk|Cửa sập, anh kẹt ngoài ban công.
+? Where is the man?|On a balcony|In an elevator|In a restaurant|At the front desk|Cửa tự khóa, anh kẹt ngoài ban công.
 ? What does the man say about the people across the street?|They can see him|They have called the hotel|They are getting wet|They offered him breakfast|Họ vừa ăn sáng vừa nhìn anh.
 ? What will the woman most likely do next?|Speak to a coworker|Prepare a bill|Change the man's room|Close the café|Cô cho nhân viên đem chìa khóa lên.
-@3 Ba người xếp hình logo từ trên cao | W:uk M:us W2:us
+@3 Lên kế hoạch chụp ảnh nhân viên xếp thành hình logo | W:uk M:us W2:us
 W: So, for the company's anniversary photo, all three hundred of us will stand in the parking lot in the shape of our logo.|Vậy là để chụp ảnh kỷ niệm công ty, cả ba trăm người mình sẽ đứng trong bãi xe thành hình logo.
 M: The logo's a snail, Beverly.|Logo mình là con ốc sên mà, Beverly.
-W: It's a friendly snail. Ines, how high can your drone go?|Một con ốc sên thân thiện. Ines, máy bay của em bay cao cỡ nào?
+W: It's a friendly snail. Ines, how high can your drone go?|Một con ốc sên thân thiện. Ines, máy bay không người lái của em bay cao cỡ nào?
 W2: High enough. But from up there, people look like dots. Everyone in the shell should wear the same color.|Đủ cao. Nhưng nhìn từ trên đó người ta chỉ là mấy cái chấm. Ai đứng ở phần vỏ thì nên mặc cùng màu.
 M: We have four hundred yellow raincoats in the warehouse. Nobody wanted them.|Trong kho mình có bốn trăm cái áo mưa vàng. Không ai thèm mua.
 W2: Perfect! And what's the weather forecast for Friday?|Tuyệt vời! Mà dự báo thời tiết thứ Sáu sao vậy?
@@ -246,7 +246,7 @@ W: That's why I applied. I've looked at the same parking lot for eleven years.|V
 ? What position is the woman applying for?|Accountant|Animal trainer|Ticket seller|Costume designer|Ông đang tìm kế toán mới.
 ? What happened to the previous employee?|He became a performer|He retired at the age of nineteen|He was injured in a fall|He opened his own office|Anh mê đu dây và chuyển sang diễn.
 ? Why is the woman interested in the job?|She wants to travel|She loves animals|She needs higher wages|She grew up in a circus|Chị chán cảnh mười một năm nhìn một bãi xe.
-@3 Chọn thuyền thiên nga | W:us M:us
+@3 Chọn thuyền rồng | W:us M:us
 W: Welcome to Lake Verity Boats. How many of you are there?|Chào mừng tới bến thuyền hồ Verity. Đoàn mình mấy người ạ?
 M: Five. My wife, the twins, my mother-in-law, and me.|Năm. Vợ tôi, hai đứa sinh đôi, mẹ vợ và tôi.
 W: The Swan's our most popular, but it only takes four, I'm afraid.|Thuyền Thiên nga được thích nhất, nhưng chỉ chở được bốn người thôi.
@@ -307,7 +307,7 @@ M: It's fish today. She'll be fast.|Hôm nay có món cá. Bà ấy sẽ đi nha
 ? What does the man want to do?|Add something to his walking frame|Move to a room on another floor|Have lunch at a different time|Buy a present for Mrs. Dalloway|Ông muốn gắn kèn và gương.
 ? Why does the woman suggest a bell?|A horn would be too noisy|A horn would be too heavy|Bells are easier to find|Bells cost less money|Kèn sẽ đánh thức người ở tầng hai.
 ? What does the man imply when he says, "It's fish today"?|Mrs. Dalloway likes fish|He would rather eat alone|The meal will be served late|The kitchen has made a mistake|Bà thích cá nên sẽ đi nhanh hơn.
-@4 Vé hòa nhạc trong túi áo giặt | telephone message | M:us
+@4 Vé xem opera trong túi áo giặt | telephone message | M:us
 M: Hi, this is Dominic from Spotless Dry Cleaning, with a message for Ms. Farrow. Your green coat is ready. But that's not why I'm calling.|Chào chị Farrow, tôi là Dominic ở tiệm giặt Spotless. Áo khoác xanh của chị xong rồi. Nhưng tôi gọi không phải vì chuyện đó.
 M: We always check the pockets first. In yours, we found a shopping list, a very old mint, and two tickets for the opera. They're for tonight at seven thirty.|Chúng tôi luôn xem túi áo trước. Trong túi chị có một tờ danh sách đi chợ, một viên kẹo bạc hà rất cũ, và hai vé xem opera. Vé của tối nay, bảy giờ rưỡi.
 M: The tickets are dry, and I've put them in the safe. We close at six, but I live upstairs. Ring the bell, and I'll come down. I've thrown away the mint.|Vé vẫn khô, và tôi cất trong két rồi. Sáu giờ tiệm đóng cửa, nhưng tôi ở ngay trên lầu. Chị cứ bấm chuông, tôi xuống. Còn viên kẹo thì tôi vứt rồi.
@@ -336,7 +336,7 @@ W: Since then, we've lost only thirty-one. Some guests even leave them notes. So
 ? What did the hotel do in January?|It printed stories on some items|It raised the price of its rooms|It bought cheaper towels|It hired a famous writer|In tên và câu chuyện lên khăn.
 ? What are some listeners asked to do?|Write about umbrellas|Count the towels in each room|Leave notes for guests|Order two hundred umbrellas|Ai viết hay thì gặp Teresa để viết cho hai trăm cây dù.
 @4 Con rùa đi lạc ba tuần | news report | M:us
-M: And finally tonight, the search for Gladys is over. Gladys, a tortoise from Fern Street, disappeared three weeks ago, when somebody left the garden gate open.|Và tin cuối tối nay, cuộc tìm kiếm Gladys đã kết thúc. Gladys, con rùa ở phố Fern, biến mất ba tuần trước khi có ai để cổng vườn mở.
+M: And finally tonight, the search for Gladys is over. Gladys, a tortoise from Fern Street, disappeared three weeks ago, when somebody left the garden gate open.|Và tin cuối tối nay, cuộc tìm kiếm Gladys đã kết thúc. Gladys, con rùa ở phố Fern, biến mất cách đây ba tuần, khi có người để cổng vườn mở.
 M: Sixty neighbors joined the search. The police sent a helicopter. On Sunday, a mail carrier found her asleep under a rosebush. She had traveled a total of ninety meters. That's about four meters a day.|Sáu mươi hàng xóm tham gia tìm. Cảnh sát cho trực thăng bay. Chủ nhật, một người đưa thư thấy nó ngủ dưới bụi hồng. Nó đi được tổng cộng chín mươi mét. Tức là khoảng bốn mét mỗi ngày.
 M: "We were looking much too far away," said her owner, Bernard Quigley. Gladys, who is eighty-one, was not available for comment. Mr. Quigley has put a small flag on her back so that she can be seen above the grass.|"Tụi tôi tìm xa quá," chủ của nó, ông Bernard Quigley, nói. Gladys, tám mươi mốt tuổi, không trả lời phỏng vấn. Ông Quigley đã cắm một lá cờ nhỏ trên lưng nó để thấy được nó trên ngọn cỏ.
 ? How did Gladys leave the garden?|Through an open gate|Over a low wall|In a mail truck|Under a fence|Có ai để cổng vườn mở.
@@ -345,13 +345,13 @@ M: "We were looking much too far away," said her owner, Bernard Quigley. Gladys,
 @4 Xưởng làm quả cầu tuyết | talk | W:uk
 W: Welcome to Flurry and Sons. We've made snow globes in this building since 1922, and I'm the first daughter in the business. We haven't changed the sign.|Chào mừng tới Flurry và các con trai. Chúng tôi làm quả cầu tuyết trong tòa nhà này từ năm 1922, và tôi là người con gái đầu tiên trong nghề. Bảng hiệu thì chưa đổi.
 W: In this room, we make the snow. What it's made of is a family secret, but I can tell you what it isn't. It isn't rice. My grandfather tried rice. After two weeks, the village inside had soup.|Trong phòng này chúng tôi làm tuyết. Làm bằng gì là bí mật gia đình, nhưng tôi nói được nó không phải là gì. Nó không phải gạo. Ông tôi thử gạo rồi. Hai tuần sau, ngôi làng bên trong ngập súp.
-W: Next door, you'll meet Emil, who paints the houses. Each one is smaller than your thumb. Please don't sneeze. Afterward, everybody may choose a house, a tree, and an animal, and take home a world of their own.|Phòng bên quý vị sẽ gặp Emil, người vẽ mấy ngôi nhà. Mỗi cái nhỏ hơn ngón tay cái của quý vị. Xin đừng hắt hơi. Sau đó mỗi người được chọn một ngôi nhà, một cái cây, một con vật, rồi đem về một thế giới của riêng mình.
+W: Next door, you'll meet Emil, who paints the houses. Each one is smaller than your thumb. Please don't sneeze. Afterward, everybody may choose a house, a tree, and an animal, and take home a world of their own.|Phòng bên quý vị sẽ gặp Emil, người sơn màu cho mấy ngôi nhà. Mỗi cái nhỏ hơn ngón tay cái của quý vị. Xin đừng hắt hơi. Sau đó mỗi người được chọn một ngôi nhà, một cái cây, một con vật, rồi đem về một thế giới của riêng mình.
 ? What does the speaker imply about the company's sign?|It does not mention her|It is difficult to read|It was painted by Emil|It will be replaced soon|Bảng ghi "và các con trai" mà bà là con gái.
 ? What was the problem with rice?|It went soft in water|It was too expensive|It attracted mice|It was the wrong color|Hai tuần sau bên trong thành súp.
 ? What will visitors do at the end of the tour?|Make a snow globe|Paint a small house|Have some soup|Watch a short film|Chọn nhà, cây, con vật rồi đem về.
 @4 Podcast về danh sách việc cần làm | podcast | M:us
 M: Welcome back to "Slow Monday." Today I want to talk about the list on your desk. How long is it? Mine had forty-one things on it.|Chào mừng trở lại với "Thứ Hai chậm rãi". Hôm nay tôi muốn nói về tờ danh sách trên bàn bạn. Nó dài cỡ nào? Của tôi có bốn mươi mốt việc.
-M: Then I met a baker named Rosalind. She writes her list on an egg. Every morning, one egg. There's only room for three things. When they're done, she makes breakfast.|Rồi tôi gặp một cô thợ làm bánh tên Rosalind. Cô viết danh sách lên một quả trứng. Mỗi sáng một quả. Chỉ đủ chỗ cho ba việc. Làm xong thì cô ăn sáng.
+M: Then I met a baker named Rosalind. She writes her list on an egg. Every morning, one egg. There's only room for three things. When they're done, she makes breakfast.|Rồi tôi gặp một cô thợ làm bánh tên Rosalind. Cô viết danh sách lên một quả trứng. Mỗi sáng một quả. Chỉ đủ chỗ cho ba việc. Làm xong thì cô chuẩn bị bữa sáng.
 M: I've done this for a month. I get fewer things finished, but they're the right things. So here's your homework. Tomorrow, write down just three. You don't need an egg. But send me a picture if you use one.|Tôi làm theo một tháng rồi. Tôi làm xong ít việc hơn, nhưng là đúng việc cần làm. Vậy bài tập về nhà của bạn đây. Ngày mai chỉ viết ba việc thôi. Không cần trứng. Nhưng nếu có dùng thì gửi hình cho tôi.
 ? What is the topic of the episode?|Planning daily tasks|Baking at home|Eating a healthy breakfast|Decorating an office|Cách viết danh sách việc cần làm.
 ? Why does Rosalind write on an egg?|It has little space|It is always on her desk|She cannot find any paper|Her customers enjoy it|Quả trứng chỉ đủ chỗ cho ba việc.
