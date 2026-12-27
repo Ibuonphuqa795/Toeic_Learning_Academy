@@ -54,7 +54,7 @@ payout|n|ˈpeɪaʊt|ˈpeɪaʊt|PÂY-ao-t|khoản tiền chi trả|The payout arr
 file a claim|v|ˌfaɪl ə ˈkleɪm|ˌfaɪl ə ˈkleɪm|phai-ồ ờ KLÊIM|nộp đơn đòi bồi thường|You must file a claim within thirty days.|Bạn phải nộp đơn trong ba mươi ngày.|cũng nói submit a claim
 exclusion|n|ɪkˈskluːʒn|ɪkˈskluːʒn|ích-XKLU-giừn|điều không được bảo hiểm|The policy has one exclusion: flood damage.|Hợp đồng trừ ra một điều: thiệt hại do lũ.|động từ: exclude
 third party|n|ˌθɜːrd ˈpɑːrti|ˌθɜːd ˈpɑːti|thơ-d PÁ-ti|bên thứ ba|We never share your data with a third party.|Chúng tôi không bao giờ đưa dữ liệu của bạn cho bên thứ ba.|hay gặp trong hợp đồng
-waiver|n|ˈweɪvər|ˈweɪvə|QUÂY-vờ|giấy từ bỏ quyền; sự miễn|Climbers must sign a waiver first.|Người leo núi phải ký giấy cam kết trước.|fee waiver = miễn phí
+waiver|n|ˈweɪvər|ˈweɪvə|QUÂY-vờ|giấy từ bỏ quyền; sự miễn|Climbers must sign a waiver first.|Người leo núi phải ký giấy miễn trừ trách nhiệm trước.|fee waiver = miễn phí
 loss|n|lɔːs|lɒs|lót-x|sự mất mát; khoản lỗ|The policy covers loss of luggage.|Hợp đồng bảo hiểm cả việc mất hành lý.|động từ: lose
 natural disaster|n|ˌnætʃrəl dɪˈzæstər|ˌnætʃrəl dɪˈzɑːstə|né-chrồ đi-ZÉT-xtờ|thiên tai|Damage from a natural disaster is not covered.|Thiệt hại do thiên tai không được bảo hiểm.|bão, lũ, động đất
 total loss|n|ˌtoʊtl ˈlɔːs|ˌtəʊtl ˈlɒs|tâu-tồ LÓT-x|hư hoàn toàn, không đáng sửa|The company declared the car a total loss.|Công ty kết luận chiếc xe hư hoàn toàn.|sửa còn mắc hơn mua lại
@@ -88,7 +88,7 @@ honeymoon|n|ˈhʌnimuːn|ˈhʌnimuːn|HĂ-ni-mun|tuần trăng mật|They spent 
 seating plan|n|ˈsiːtɪŋ plæn|ˈsiːtɪŋ plæn|XÍ-ting plen|sơ đồ chỗ ngồi|The seating plan is posted by the door.|Sơ đồ chỗ ngồi dán cạnh cửa.|Part 3, 4 có hình hay gặp
 veil|n|veɪl|veɪl|vêi-ồ|khăn voan che mặt|The bride's veil was made by hand.|Khăn voan của cô dâu làm bằng tay.|đọc y như vale
 engagement ring|n|ɪnˈɡeɪdʒmənt rɪŋ|ɪnˈɡeɪdʒmənt rɪŋ|in-GÊIJ-mừn ring|nhẫn đính hôn|He hid the engagement ring in a shoe.|Anh giấu nhẫn đính hôn trong chiếc giày.|engagement còn là cuộc hẹn
-newlywed|n|ˈnuːliwed|ˈnjuːliwed|NIU-li-quét|người mới cưới|The hotel gives every newlywed couple a cake.|Khách sạn tặng bánh cho mọi cặp mới cưới.|newlyweds = cặp vợ chồng mới
+newlywed|n, adj|ˈnuːliwed|ˈnjuːliwed|NIU-li-quét|người mới cưới|The hotel gives every newlywed couple a cake.|Khách sạn tặng bánh cho mọi cặp mới cưới.|newlyweds = cặp vợ chồng mới
 tuxedo|n|tʌkˈsiːdoʊ|tʌkˈsiːdəʊ|tắc-XI-đâu|áo lễ phục nam|He rented a tuxedo for the evening.|Anh thuê bộ lễ phục cho buổi tối.|nói tắt: tux
 gown|n|ɡaʊn|ɡaʊn|gao-n|áo đầm dài; áo choàng|The gown needs to be shortened.|Cái áo đầm cần cắt ngắn bớt.|hospital gown = áo bệnh nhân
 dance floor|n|ˈdæns flɔːr|ˈdɑːns flɔː|ĐEN-x phlo|sàn nhảy|Please keep chairs off the dance floor.|Xin đừng để ghế trên sàn nhảy.|hit the dance floor = ra nhảy
@@ -103,7 +103,7 @@ spare key|n|ˌsper ˈkiː|ˌspeə ˈkiː|xpe KI|chìa dự phòng|My neighbor ke
 key ring|n|ˈkiː rɪŋ|ˈkiː rɪŋ|KI ring|móc chìa khóa|She won a key ring at the fair.|Chị trúng cái móc chìa khóa ở hội chợ.|cũng viết keyring
 master key|n|ˌmæstər ˈkiː|ˌmɑːstə ˈkiː|mét-xtờ KI|chìa vạn năng|Only the manager has the master key.|Chỉ quản lý có chìa mở được mọi cửa.|mở được mọi cửa
 combination lock|n|ˌkɑːmbɪˈneɪʃn lɑːk|ˌkɒmbɪˈneɪʃn lɒk|com-bi-NÊI-sừn lóc|khóa số|I forgot the numbers for my combination lock.|Tôi quên số của cái khóa số.|combination = dãy số mở khóa
-peephole|n|ˈpiːphoʊl|ˈpiːphəʊl|PÍP-hâu-ồ|lỗ nhìn trên cửa|Look through the peephole before you open.|Nhìn qua lỗ cửa rồi hãy mở.|peep = nhìn lén
+peephole|n|ˈpiːphoʊl|ˈpiːphəʊl|PÍP-hâu-ồ|lỗ nhìn trên cửa|Look through the peephole before you open the door.|Nhìn qua lỗ cửa rồi hãy mở.|peep = nhìn lén
 intercom|n|ˈɪntərkɑːm|ˈɪntəkɒm|IN-tờ-com|máy gọi cửa, loa nội bộ|Press the intercom button and say your name.|Bấm nút gọi cửa rồi nói tên.|over the intercom
 alarm system|n|əˈlɑːrm sɪstəm|əˈlɑːm sɪstəm|ờ-LAM xít-xtừm|hệ thống báo động|The alarm system turns on at midnight.|Hệ thống báo động bật lúc nửa đêm.|set the alarm = bật báo động
 security camera|n|sɪˈkjʊrəti kæmrə|sɪˈkjʊərəti kæmrə|xi-KIU-rờ-ti kem-rờ|máy quay an ninh|A security camera is mounted above the door.|Máy quay an ninh gắn trên cửa.|Part 1: is mounted above
@@ -148,12 +148,12 @@ out of the blue|adv|ˌaʊt əv ðə ˈbluː|ˌaʊt əv ðə ˈbluː|ao-t ợv đ
 at the last minute|adv|ət ðə ˌlæst ˈmɪnɪt|ət ðə ˌlɑːst ˈmɪnɪt|ét đờ lét-xt MI-nịt|vào phút chót|The speaker canceled at the last minute.|Diễn giả hủy vào phút chót.|tính từ: last-minute
 for good|adv|fər ˈɡʊd|fə ˈɡʊd|phờ GÚT|luôn, mãi mãi|The bakery on Elm Street has closed for good.|Tiệm bánh ở đường Elm đóng cửa luôn rồi.|không liên quan tới "tốt"
 by ear|adv|baɪ ˈɪr|baɪ ˈɪə|bai IA|nghe rồi làm theo, không cần bản nhạc|He learned the song by ear.|Anh nghe rồi tập theo bài hát.|play it by ear = tới đâu tính tới đó
-so far so good|adv|soʊ ˌfɑːr soʊ ˈɡʊd|səʊ ˌfɑː səʊ ˈɡʊd|xâu pha xâu GÚT|tới giờ vẫn ổn|"How is the new job?" "So far so good."|"Việc mới sao rồi?" "Tới giờ vẫn ổn."|Part 2: đáp How is
-the more the merrier|adv|ðə ˌmɔːr ðə ˈmeriər|ðə ˌmɔː ðə ˈmeriə|đờ mo đờ ME-ri-ờ|càng đông càng vui|"Can I bring a friend?" "The more the merrier."|"Tôi dẫn bạn theo được không?" "Càng đông càng vui."|Part 2: một cách nói Yes
+so far so good|phr|soʊ ˌfɑːr soʊ ˈɡʊd|səʊ ˌfɑː səʊ ˈɡʊd|xâu pha xâu GÚT|tới giờ vẫn ổn|"How is the new job?" "So far so good."|"Việc mới sao rồi?" "Tới giờ vẫn ổn."|Part 2: đáp How is
+the more the merrier|phr|ðə ˌmɔːr ðə ˈmeriər|ðə ˌmɔː ðə ˈmeriə|đờ mo đờ ME-ri-ờ|càng đông càng vui|"Can I bring a friend?" "The more the merrier."|"Tôi dẫn bạn theo được không?" "Càng đông càng vui."|Part 2: một cách nói Yes
 long story short|adv|ˌlɔːŋ stɔːri ˈʃɔːrt|ˌlɒŋ stɔːri ˈʃɔːt|long xto-ri SÓT|nói ngắn gọn thì|Long story short, we missed the train.|Nói ngắn gọn thì chúng tôi trễ tàu.|đủ câu: to make a long story short
-no big deal|n|ˌnoʊ bɪɡ ˈdiːl|ˌnəʊ bɪɡ ˈdiːl|nâu bích ĐIU|chuyện nhỏ|"Sorry I'm late." "It's no big deal."|"Xin lỗi tôi trễ." "Chuyện nhỏ mà."|deal còn là vụ mua bán
+no big deal|phr|ˌnoʊ bɪɡ ˈdiːl|ˌnəʊ bɪɡ ˈdiːl|nâu bích ĐIU|chuyện nhỏ|"Sorry I'm late." "It's no big deal."|"Xin lỗi tôi trễ." "Chuyện nhỏ mà."|deal còn là vụ mua bán
 my treat|n|ˌmaɪ ˈtriːt|ˌmaɪ ˈtriːt|mai TRÍT|tôi mời|Put your wallet away. Lunch is my treat.|Cất ví đi. Bữa trưa tôi mời.|cũng nói It's on me
-that makes two of us|v|ˌðæt meɪks ˌtuː əv ˈʌs|ˌðæt meɪks ˌtuː əv ˈʌs|đét mêi-x tu ợv ĂT-x|tôi cũng y vậy|"I am lost." "That makes two of us."|"Tôi lạc đường rồi." "Tôi cũng y vậy."|Part 2: nói mình cùng cảnh
+that makes two of us|phr|ˌðæt meɪks ˌtuː əv ˈʌs|ˌðæt meɪks ˌtuː əv ˈʌs|đét mêi-x tu ợv ĂT-x|tôi cũng y vậy|"I am lost." "That makes two of us."|"Tôi lạc đường rồi." "Tôi cũng y vậy."|Part 2: nói mình cùng cảnh
 off the top of my head|adv|ˌɔːf ðə ˌtɑːp əv maɪ ˈhed|ˌɒf ðə ˌtɒp əv maɪ ˈhed|óp đờ tóp ợv mai HÉT|nhớ đại ra, chưa kiểm lại|I can't give you the price off the top of my head.|Tôi không nhớ ngay ra giá được.|hay đi với can't
 a piece of cake|n|ə ˌpiːs əv ˈkeɪk|ə ˌpiːs əv ˈkeɪk|ờ pít-x ợv KÊI-K|dễ ợt|The first part of the test was a piece of cake.|Phần đầu bài thi dễ ợt.|không phải lúc nào cũng là bánh
 under the weather|adj|ˌʌndər ðə ˈweðər|ˌʌndə ðə ˈweðə|ăn-đờ đờ QUÉ-đờ|không được khỏe|Mina is under the weather, so I'm here instead.|Mina không khỏe nên tôi tới thay.|bẫy Part 2: không nói về thời tiết

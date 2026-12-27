@@ -98,7 +98,7 @@ steam|n, v|stiːm|stiːm|X-TIM|hơi nước; hấp|You can steam the vegetables 
 sparrow|n|ˈspæroʊ|ˈspærəʊ|X-PE-râu|chim sẻ|A sparrow has built a nest under our roof.|Một con chim sẻ làm tổ dưới mái nhà chúng tôi.|số nhiều: sparrows
 peacock|n|ˈpiːkɑːk|ˈpiːkɒk|PI-cóc|con công|A peacock walks freely around the hotel garden.|Một con công đi lại tự do trong vườn khách sạn.|con mái: peahen
 calf|n|kæf|kɑːf|KÉP|con bê; bắp chân|The farmer is feeding a calf with a bottle.|Người nông dân đang cho con bê bú bình.|số nhiều: calves; chữ l không đọc
-pony|n|ˈpoʊni|ˈpəʊni|PÂU-ni|ngựa con giống nhỏ|Children can ride a pony at the fair.|Trẻ con được cưỡi ngựa nhỏ ở hội chợ.|số nhiều: ponies; ponytail (tóc đuôi ngựa)
+pony|n|ˈpoʊni|ˈpəʊni|PÂU-ni|ngựa giống nhỏ|Children can ride a pony at the fair.|Trẻ con được cưỡi ngựa nhỏ ở hội chợ.|số nhiều: ponies; ponytail (tóc đuôi ngựa)
 hamster|n|ˈhæmstər|ˈhæmstə|HEM-xtờ|chuột cảnh|The class takes turns caring for the hamster.|Cả lớp thay phiên chăm con chuột cảnh.|hamster wheel (bánh xe cho chuột chạy)
 bat|n|bæt|bæt|BÉT|con dơi; gậy bóng chày|A bat flew out of the old barn.|Một con dơi bay ra từ kho cũ.|baseball bat (gậy bóng chày)
 octopus|n|ˈɑːktəpəs|ˈɒktəpəs|ÓC-tờ-pợt|bạch tuộc|The aquarium has a very clever octopus.|Thủy cung có con bạch tuộc rất khôn.|số nhiều: octopuses
@@ -175,18 +175,18 @@ keep away|v|ˌkiːp əˈweɪ|ˌkiːp əˈweɪ|kíp ờ-UÂY|tránh xa|Children s
 sit in|v|ˌsɪt ˈɪn|ˌsɪt ˈɪn|xít IN|dự thính|New staff may sit in on the meeting.|Nhân viên mới được dự thính cuộc họp.|sit in on + buổi họp, lớp học
 head back|v|ˌhed ˈbæk|ˌhed ˈbæk|hét BÉC|quay về|It is getting dark, so we should head back.|Trời sắp tối rồi, mình nên quay về.|head back to the office (quay về văn phòng)
 # 334|Câu nói thường ngày|Everyday Expressions
-no kidding|n|ˌnoʊ ˈkɪdɪŋ|ˌnəʊ ˈkɪdɪŋ|nâu KI-đing|thật hả, không đùa|"The tickets were free." "No kidding!"|"Vé được miễn phí." "Thật hả!"|dùng khi ngạc nhiên hoặc đồng tình
-good for you|n|ˌɡʊd fər ˈjuː|ˌɡʊd fə ˈjuː|gút phờ IU|giỏi lắm, mừng cho bạn|You passed the test? Good for you!|Bạn thi đậu hả? Giỏi lắm!|khen người khác làm được việc
-after you|n|ˌæftər ˈjuː|ˌɑːftə ˈjuː|ép-tờ IU|mời bạn đi trước|"After you," he said, and held the door open.|"Mời bạn đi trước," anh ấy nói và giữ cửa.|nói khi nhường ai vào trước
-way to go|n|ˌweɪ tə ˈɡoʊ|ˌweɪ tə ˈɡəʊ|uây tờ GÂU|làm tốt lắm|You finished on time. Way to go!|Bạn xong đúng hạn. Làm tốt lắm!|lời khen thân mật, chủ yếu ở Mỹ
+no kidding|phr|ˌnoʊ ˈkɪdɪŋ|ˌnəʊ ˈkɪdɪŋ|nâu KI-đing|thật hả, không đùa|"The tickets were free." "No kidding!"|"Vé được miễn phí." "Thật hả!"|dùng khi ngạc nhiên hoặc đồng tình
+good for you|phr|ˌɡʊd fər ˈjuː|ˌɡʊd fə ˈjuː|gút phờ IU|giỏi lắm, mừng cho bạn|You passed the test? Good for you!|Bạn thi đậu hả? Giỏi lắm!|khen người khác làm được việc
+after you|phr|ˌæftər ˈjuː|ˌɑːftə ˈjuː|ép-tờ IU|mời bạn đi trước|"After you," he said, and held the door open.|"Mời bạn đi trước," anh ấy nói và giữ cửa.|nói khi nhường ai vào trước
+way to go|phr|ˌweɪ tə ˈɡoʊ|ˌweɪ tə ˈɡəʊ|uây tờ GÂU|làm tốt lắm|You finished on time. Way to go!|Bạn xong đúng hạn. Làm tốt lắm!|lời khen thân mật, chủ yếu ở Mỹ
 break a leg|v|ˌbreɪk ə ˈleɡ|ˌbreɪk ə ˈleɡ|brâyc ờ LÉC|chúc diễn thành công|Your show starts in five minutes. Break a leg!|Năm phút nữa bạn diễn rồi. Chúc thành công!|lời chúc người sắp lên sân khấu, không có nghĩa gãy chân
 believe it or not|adv|bɪˌliːv ɪt ər ˈnɑːt|bɪˌliːv ɪt ə ˈnɒt|bi-LIV ít o NÓT|tin hay không thì tùy|Believe it or not, this chair is made of paper.|Tin hay không thì tùy, cái ghế này làm bằng giấy.|đứng đầu câu, trước chuyện lạ
 as far as I know|adv|əz ˌfɑːr əz aɪ ˈnoʊ|əz ˌfɑː əz aɪ ˈnəʊ|ợt PHA ợt ai NÂU|theo tôi biết|As far as I know, the office is open tomorrow.|Theo tôi biết thì mai văn phòng mở cửa.|Part 2: câu trả lời không chắc chắn
 in my opinion|adv|ɪn ˌmaɪ əˈpɪnjən|ɪn ˌmaɪ əˈpɪnjən|in mai ờ-PI-niần|theo ý tôi|In my opinion, the blue design looks better.|Theo ý tôi, mẫu màu xanh đẹp hơn.|đừng nói according to me
-I doubt it|v|aɪ ˈdaʊt ɪt|aɪ ˈdaʊt ɪt|ai ĐAO-T ít|tôi nghĩ là không|"Will the rain stop soon?" "I doubt it."|"Mưa sắp tạnh chưa?" "Tôi nghĩ là chưa."|Part 2 hay dùng thay cho No; chữ b không đọc
+I doubt it|phr|aɪ ˈdaʊt ɪt|aɪ ˈdaʊt ɪt|ai ĐAO-T ít|tôi nghĩ là không|"Will the rain stop soon?" "I doubt it."|"Mưa sắp tạnh chưa?" "Tôi nghĩ là chưa."|Part 2 hay dùng thay cho No; chữ b không đọc
 keep in touch|v|ˌkiːp ɪn ˈtʌtʃ|ˌkiːp ɪn ˈtʌtʃ|kíp in TÁCH|giữ liên lạc|Let's keep in touch after the course ends.|Hết khóa học mình giữ liên lạc nhé.|keep in touch with + người
-make yourself at home|v|ˌmeɪk jərself ət ˈhoʊm|ˌmeɪk jɔːself ət ˈhəʊm|mâyc do-XEO ợt HÂUM|cứ tự nhiên như ở nhà|Please make yourself at home while you wait.|Trong lúc đợi xin cứ tự nhiên như ở nhà.|nói với khách tới nhà
-neither do I|adv|ˌniːðər də ˈaɪ|ˌnaɪðə də ˈaɪ|NI-đờ đu AI|tôi cũng không|"I don't like the new schedule." "Neither do I."|"Tôi không thích lịch mới." "Tôi cũng không."|câu khẳng định thì đáp So do I
-that reminds me|v|ˌðæt rɪˈmaɪndz mi|ˌðæt rɪˈmaɪndz mi|đét ri-MAI-Nz mi|nhắc mới nhớ|That reminds me, I have to call the bank.|Nhắc mới nhớ, tôi phải gọi ngân hàng.|chuyển sang chuyện vừa nhớ ra
+make yourself at home|phr|ˌmeɪk jərself ət ˈhoʊm|ˌmeɪk jɔːself ət ˈhəʊm|mâyc do-XEO ợt HÂUM|cứ tự nhiên như ở nhà|Please make yourself at home while you wait.|Trong lúc đợi xin cứ tự nhiên như ở nhà.|nói với khách tới nhà
+neither do I|phr|ˌniːðər də ˈaɪ|ˌnaɪðə də ˈaɪ|NI-đờ đu AI|tôi cũng không|"I don't like the new schedule." "Neither do I."|"Tôi không thích lịch mới." "Tôi cũng không."|câu khẳng định thì đáp So do I
+that reminds me|phr|ˌðæt rɪˈmaɪndz mi|ˌðæt rɪˈmaɪndz mi|đét ri-MAI-Nz mi|nhắc mới nhớ|That reminds me, I have to call the bank.|Nhắc mới nhớ, tôi phải gọi ngân hàng.|chuyển sang chuyện vừa nhớ ra
 just in case|adv|ˌdʒʌst ɪn ˈkeɪs|ˌdʒʌst ɪn ˈkeɪs|jớt in KÂY-X|phòng khi cần|Take an umbrella, just in case.|Đem dù theo phòng khi mưa.|in case + mệnh đề: in case it rains
-better late than never|adv|ˌbetər ˌleɪt ðən ˈnevər|ˌbetə ˌleɪt ðən ˈnevə|be-tờ LÂYT đần NE-vờ|thà trễ còn hơn không|The refund took a year, but better late than never.|Tiền hoàn mất một năm, nhưng thà trễ còn hơn không.|câu tục ngữ, dùng nguyên câu
+better late than never|phr|ˌbetər ˌleɪt ðən ˈnevər|ˌbetə ˌleɪt ðən ˈnevə|be-tờ LÂYT đần NE-vờ|thà trễ còn hơn không|The refund took a year, but better late than never.|Tiền hoàn mất một năm, nhưng thà trễ còn hơn không.|câu tục ngữ, dùng nguyên câu

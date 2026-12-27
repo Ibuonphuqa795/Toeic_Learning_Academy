@@ -9,7 +9,7 @@ header|n|ˈhedər|ˈhedə|HE-đờ|dòng đầu trang|The company name appears i
 footnote|n|ˈfʊtnoʊt|ˈfʊtnəʊt|PHÚT-nâut|chú thích cuối trang|A footnote explains where the numbers come from.|Chú thích cuối trang cho biết số liệu lấy từ đâu.|foot (chân) + note (ghi chú)
 appendix|n|əˈpendɪks|əˈpendɪks|ờ-PEN-đix|phụ lục|The full price list is in the appendix.|Bảng giá đầy đủ nằm ở phụ lục.|số nhiều: appendices
 table of contents|n|ˌteɪbl əv ˈkɑːntents|ˌteɪbl əv ˈkɒntents|têi-bồl ờv CON-tenx|mục lục|Check the table of contents to find the right chapter.|Xem mục lục để tìm đúng chương.|ở đầu sách, báo cáo
-margin|n|ˈmɑːrdʒɪn|ˈmɑːdʒɪn|MA-jin|lề trang; mức chênh lệch|She wrote a few comments in the margin.|Cô ghi vài nhận xét ngoài lề.|profit margin (biên lợi nhuận)
+margin|n|ˈmɑːrdʒɪn|ˈmɑːdʒɪn|MA-jin|lề trang; mức chênh lệch|She wrote a few comments in the margin.|Cô ghi vài nhận xét ở lề trang.|profit margin (biên lợi nhuận)
 paragraph|n|ˈpærəɡræf|ˈpærəɡrɑːf|PE-rờ-grep|đoạn văn|The second paragraph describes the return policy.|Đoạn thứ hai nói về chính sách trả hàng.|hay gặp trong câu hỏi Part 7
 stamp|n, v|stæmp|stæmp|xtemp|con tem; con dấu; đóng dấu|You need one more stamp for this envelope.|Phong bì này cần thêm một con tem.|stamp a passport (đóng dấu hộ chiếu)
 format|n, v|ˈfɔːrmæt|ˈfɔːmæt|PHO-mét|định dạng|Please send the photos in a different format.|Vui lòng gửi ảnh ở định dạng khác.|file format
@@ -91,7 +91,7 @@ actor|n|ˈæktər|ˈæktə|EC-tờ|diễn viên|The actor will meet fans after t
 director|n|dəˈrektər|dəˈrektə|đờ-REC-tờ|giám đốc; đạo diễn|The sales director will speak first.|Giám đốc kinh doanh sẽ nói trước.|film director (đạo diễn)
 script|n|skrɪpt|skrɪpt|xcrip(t)|kịch bản|She changed two lines in the script.|Cô sửa hai câu trong kịch bản.|read from a script
 soundtrack|n|ˈsaʊndtræk|ˈsaʊndtræk|XAON-trec|nhạc phim|The soundtrack won several prizes.|Phần nhạc phim giành vài giải.|sound (âm thanh) + track (bài)
-subtitle|n|ˈsʌbtaɪtl|ˈsʌbtaɪtl|XĂP-tai-tồl|phụ đề|You can turn each subtitle on or off.|Bạn có thể bật hay tắt từng phụ đề.|thường dùng số nhiều: subtitles
+subtitle|n|ˈsʌbtaɪtl|ˈsʌbtaɪtl|XĂP-tai-tồl|phụ đề|The subtitle is too small to read.|Dòng phụ đề nhỏ quá, không đọc được.|thường dùng số nhiều: subtitles
 audition|n, v|ɔːˈdɪʃn|ɔːˈdɪʃn|o-ĐI-shần|buổi thử vai|Fifty people came to the audition.|Năm mươi người tới buổi thử vai.|audition for a role
 applause|n|əˈplɔːz|əˈplɔːz|ờ-PLOZ|tràng vỗ tay|The pianist received loud applause.|Nghệ sĩ piano được vỗ tay vang dội.|a round of applause
 # 119|Sách báo và xuất bản|Books and publishing
@@ -144,7 +144,7 @@ withdrawal|n|wɪðˈdrɔːəl|wɪðˈdrɔːəl|with-ĐRO-ồl|sự rút tiền|T
 wallet|n|ˈwɑːlɪt|ˈwɒlɪt|WO-lịt|cái ví|Someone found a brown wallet in the lobby.|Có người nhặt được cái ví nâu ở sảnh.|digital wallet (ví điện tử)
 # 122|Kế toán, nhóm hai|Accounting, set two
 accounts payable|n|əˌkaʊnts ˈpeɪəbl|əˌkaʊnts ˈpeɪəbl|ờ-caonx PÊI-ờ-bồl|khoản phải trả; bộ phận trả tiền|Send the invoice to accounts payable.|Gửi hóa đơn cho bộ phận trả tiền.|tiền công ty nợ người khác
-accounts receivable|n|əˌkaʊnts rɪˈsiːvəbl|əˌkaʊnts rɪˈsiːvəbl|ờ-caonx ri-XI-vờ-bồl|khoản phải thu|She works in accounts receivable.|Cô làm ở bộ phận theo dõi khoản phải thu.|tiền người khác nợ công ty
+accounts receivable|n|əˌkaʊnts rɪˈsiːvəbl|əˌkaʊnts rɪˈsiːvəbl|ờ-caonx ri-XI-vờ-bồl|khoản phải thu; bộ phận theo dõi khoản phải thu|She works in accounts receivable.|Cô làm ở bộ phận theo dõi khoản phải thu.|tiền người khác nợ công ty
 ledger|n|ˈledʒər|ˈledʒə|LE-jờ|sổ cái|Every payment is recorded in the ledger.|Mọi khoản trả đều ghi trong sổ cái.|general ledger
 gross|adj|ɡroʊs|ɡrəʊs|grâux|tổng (chưa trừ)|The company's gross income rose by ten percent.|Tổng thu nhập của công ty tăng mười phần trăm.|trái nghĩa: net
 net|adj, n|net|net|net|ròng (đã trừ hết); lưới|Net profit was higher than expected this year.|Lãi ròng năm nay cao hơn dự kiến.|net profit (lãi ròng)
@@ -185,7 +185,7 @@ customer base|n|ˈkʌstəmər beɪs|ˈkʌstəmə beɪs|CĂX-tờ-mờ bêix|tậ
 territory|n|ˈterətɔːri|ˈterətri|TE-rờ-to-ri|khu vực phụ trách; lãnh thổ|Her sales territory covers three states.|Khu vực bán hàng của cô gồm ba bang.|sales territory
 sales representative|n|ˈseɪlz reprɪˌzentətɪv|ˈseɪlz reprɪˌzentətɪv|XÊILZ re-pri-ZEN-tờ-tiv|nhân viên kinh doanh|A sales representative will visit you on Monday.|Thứ Hai nhân viên kinh doanh sẽ tới gặp bạn.|viết tắt: sales rep
 demo|n|ˈdemoʊ|ˈdeməʊ|ĐE-mâu|buổi dùng thử, trình diễn|Would you like a free demo of the software?|Bạn có muốn dùng thử phần mềm miễn phí không?|viết tắt của demonstration
-follow-up|n, adj|ˈfɑːloʊ ʌp|ˈfɒləʊ ʌp|PHO-lâu-ắp|việc tiếp nối, liên hệ lại|The doctor scheduled a follow-up visit.|Bác sĩ hẹn buổi tái khám.|follow-up e-mail; động từ follow up
+follow-up|n, adj|ˈfɑːloʊ ʌp|ˈfɒləʊ ʌp|PHO-lâu-ắp|việc tiếp nối, liên hệ lại; để theo dõi tiếp|The doctor scheduled a follow-up visit.|Bác sĩ hẹn buổi tái khám.|follow-up e-mail; động từ follow up
 trade-in|n|ˈtreɪd ɪn|ˈtreɪd ɪn|TRÊIT-in|việc đổi cũ lấy mới|The dealer offers a good price for a trade-in.|Đại lý trả giá tốt khi đổi xe cũ lấy mới.|trade in (đổi cũ lấy mới)
 price range|n|ˈpraɪs reɪndʒ|ˈpraɪs reɪndʒ|PRAIX rênj|tầm giá|Is there anything in my price range?|Có món nào trong tầm giá của tôi không?|out of my price range (quá tầm)
 objection|n|əbˈdʒekʃn|əbˈdʒekʃn|ợp-JEC-shần|sự phản đối|If there is no objection, we will begin.|Nếu không ai phản đối thì mình bắt đầu.|objection to; động từ object to

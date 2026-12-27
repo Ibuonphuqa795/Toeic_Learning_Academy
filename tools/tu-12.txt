@@ -86,7 +86,7 @@ until|conj, prep|ənˈtɪl|ənˈtɪl|ần-TIL|cho tới khi|The store is open un
 so that|conj|ˈsoʊ ðət|ˈsəʊ ðət|XÂU đợt|để mà|Speak louder so that everyone can hear you.|Nói to hơn để ai cũng nghe được.|so that + chủ ngữ + can, will
 even though|conj|ˌiːvn ˈðoʊ|ˌiːvn ˈðəʊ|i-vần ĐÂU|mặc dù|Even though it was raining, many people came.|Mặc dù trời mưa, nhiều người vẫn tới.|theo sau là mệnh đề
 provided that|conj|prəˈvaɪdɪd ðət|prəˈvaɪdɪd ðət|prờ-VAI-địd đợt|với điều kiện là|You may leave early provided that your work is done.|Bạn được về sớm với điều kiện làm xong việc.|gần nghĩa: as long as, only if
-in order to|prep|ɪn ˈɔːrdər tə|ɪn ˈɔːdə tə|in O-đờ tờ|để|We moved the desks in order to make more space.|Chúng tôi dời bàn để có thêm chỗ.|in order to + động từ nguyên mẫu
+in order to|phr|ɪn ˈɔːrdər tə|ɪn ˈɔːdə tə|in O-đờ tờ|để|We moved the desks in order to make more space.|Chúng tôi dời bàn để có thêm chỗ.|in order to + động từ nguyên mẫu
 nevertheless|adv|ˌnevərðəˈles|ˌnevəðəˈles|ne-vờ-đờ-LEX|tuy vậy|The room was small; nevertheless, we were comfortable.|Phòng nhỏ, tuy vậy chúng tôi vẫn thoải mái.|gần nghĩa: however
 moreover|adv|mɔːrˈoʊvər|mɔːrˈəʊvə|mor-ÂU-vờ|hơn nữa|The hotel is cheap. Moreover, it is near the beach.|Khách sạn rẻ. Hơn nữa, nó gần biển.|thêm ý cùng chiều
 furthermore|adv|ˌfɜːrðərˈmɔːr|ˌfɜːðəˈmɔː|phơ-đờ-MO|ngoài ra|The plan is risky. Furthermore, it is expensive.|Kế hoạch rủi ro. Ngoài ra còn tốn kém.|gần nghĩa: moreover, in addition
@@ -146,7 +146,7 @@ designer|n|dɪˈzaɪnər|dɪˈzaɪnə|đi-ZAI-nờ|nhà thiết kế|The designe
 announcement|n|əˈnaʊnsmənt|əˈnaʊnsmənt|ờ-NAONX-mần(t)|thông báo|The announcement was made this morning.|Thông báo được đưa ra sáng nay.|hay ra ở Part 4
 arrangement|n|əˈreɪndʒmənt|əˈreɪndʒmənt|ờ-RÊINJ-mần(t)|sự sắp xếp|Every travel arrangement has been confirmed.|Mọi sắp xếp đi lại đã được xác nhận.|make arrangements for
 measurement|n|ˈmeʒərmənt|ˈmeʒəmənt|ME-giờ-mần(t)|số đo|Check each measurement before you cut the wood.|Kiểm tra từng số đo trước khi cắt gỗ.|take measurements (đo)
-replacement|n|rɪˈpleɪsmənt|rɪˈpleɪsmənt|ri-PLÊIX-mần(t)|sự thay thế, người thay|We will send a replacement at no charge.|Chúng tôi sẽ gửi cái thay thế miễn phí.|a replacement for
+replacement|n|rɪˈpleɪsmənt|rɪˈpleɪsmənt|ri-PLÊIX-mần(t)|sự thay thế; người, vật thay thế|We will send a replacement at no charge.|Chúng tôi sẽ gửi cái thay thế miễn phí.|a replacement for
 commitment|n|kəˈmɪtmənt|kəˈmɪtmənt|cờ-MÍT-mần(t)|sự cam kết|We thank you for your commitment to quality.|Cảm ơn sự cam kết của bạn với chất lượng.|commitment to + danh từ hoặc V-ing
 achievement|n|əˈtʃiːvmənt|əˈtʃiːvmənt|ờ-CHIV-mần(t)|thành tựu|Winning the award was a great achievement.|Đoạt giải là một thành tựu lớn.|achieve (đạt được)
 adjustment|n|əˈdʒʌstmənt|əˈdʒʌstmənt|ờ-JĂXT-mần(t)|sự điều chỉnh|The mechanic made a small adjustment to the brakes.|Thợ máy chỉnh nhẹ bộ phanh.|make an adjustment to
@@ -188,7 +188,7 @@ show up|v|ˌʃoʊ ˈʌp|ˌʃəʊ ˈʌp|sâu ĂP|xuất hiện, tới|Only five p
 sort out|v|ˌsɔːrt ˈaʊt|ˌsɔːt ˈaʊt|xọt AOT|giải quyết, phân loại|I'll sort out the problem with your bill.|Tôi sẽ giải quyết vấn đề hóa đơn của bạn.|gần nghĩa: resolve
 speed up|v|ˌspiːd ˈʌp|ˌspiːd ˈʌp|xpid ĂP|đẩy nhanh|The new machine will speed up production.|Máy mới sẽ đẩy nhanh sản xuất.|trái nghĩa: slow down
 throw away|v|ˌθroʊ əˈweɪ|ˌθrəʊ əˈweɪ|thrâu ờ-UÊI|vứt đi|Don't throw away your receipt.|Đừng vứt biên lai.|gần nghĩa: discard
-try on|v|ˌtraɪ ˈɑːn|ˌtraɪ ˈɒn|trai ON|mặc thử|Would you like to try on these shoes?|Bạn muốn thử đôi giày này không?|đi với quần áo, giày
+try on|v|ˌtraɪ ˈɑːn|ˌtraɪ ˈɒn|trai ON|mặc thử, đi thử|Would you like to try on these shoes?|Bạn muốn đi thử đôi giày này không?|đi với quần áo, giày
 get along with|v|ˌɡet əˈlɔːŋ wɪð|ˌɡet əˈlɒŋ wɪð|ghet ờ-LONG uịđ|hòa hợp với|He seems to get along with everyone.|Anh có vẻ hòa hợp với mọi người.|get along well
 # 111|Tính từ đi với giới từ|Adjectives with prepositions
 capable of|adj|ˈkeɪpəbl əv|ˈkeɪpəbl əv|KÊI-pờ-bồl ợv|có khả năng|This printer is capable of printing in color.|Máy in này in màu được.|capable of + V-ing
@@ -204,7 +204,7 @@ full of|adj|ˈfʊl əv|ˈfʊl əv|PHUL ợv|đầy|The room was full of flowers.
 ready for|adj|ˈredi fər|ˈredi fə|RE-đi phờ|sẵn sàng cho|The hall is ready for the concert.|Hội trường đã sẵn sàng cho buổi hòa nhạc.|ready to + V
 related to|adj|rɪˈleɪtɪd tə|rɪˈleɪtɪd tə|ri-LÊI-tịd tờ|liên quan tới|Send any questions related to pay to Ms. Lee.|Gửi câu hỏi liên quan tới lương cho cô Lee.|unrelated to (không liên quan)
 equipped with|adj|ɪˈkwɪpt wɪð|ɪˈkwɪpt wɪð|i-QUIPT uịđ|được trang bị|Each room is equipped with a refrigerator.|Mỗi phòng được trang bị tủ lạnh.|equipment (thiết bị)
-committed to|adj|kəˈmɪtɪd tə|kəˈmɪtɪd tə|cờ-MI-tịd tờ|tận tâm, cam kết|We are committed to protecting your privacy.|Chúng tôi cam kết bảo vệ thông tin của bạn.|to ở đây + V-ing, không + V
+committed to|adj|kəˈmɪtɪd tə|kəˈmɪtɪd tə|cờ-MI-tịd tờ|tận tâm, cam kết|We are committed to protecting your privacy.|Chúng tôi cam kết bảo vệ quyền riêng tư của bạn.|to ở đây + V-ing, không + V
 concerned about|adj|kənˈsɜːrnd əˈbaʊt|kənˈsɜːnd əˈbaʊt|cần-XƠND ờ-BAOT|lo ngại về|Residents are concerned about the noise.|Cư dân lo ngại về tiếng ồn.|gần nghĩa: worried about
 # 112|Cụm cố định, nhóm ba|Still more fixed phrases
 as usual|adv|əz ˈjuːʒuəl|əz ˈjuːʒuəl|ợz IU-giu-ồl|như thường lệ|The store will open at nine as usual.|Tiệm mở lúc chín giờ như thường lệ.|usual (thường)

@@ -19,7 +19,7 @@ by heart|adv|baɪ ˈhɑːrt|baɪ ˈhɑːt|bai HAT|thuộc lòng|She knows every 
 by chance|adv|baɪ ˈtʃæns|baɪ ˈtʃɑːns|bai CHENX|tình cờ|We met by chance at the airport.|Chúng tôi tình cờ gặp nhau ở sân bay.|trái nghĩa: on purpose
 off duty|adj|ˌɔːf ˈduːti|ˌɒf ˈdjuːti|op ĐIU-ti|hết ca, không trực|The guard is off duty after six.|Sau sáu giờ bảo vệ hết ca.|trái nghĩa: on duty
 on strike|adj|ɑːn ˈstraɪk|ɒn ˈstraɪk|on X-TRAIC|đang đình công|The bus drivers are on strike today.|Hôm nay tài xế xe buýt đình công.|go on strike (bắt đầu đình công)
-on loan|adj|ɑːn ˈloʊn|ɒn ˈləʊn|on LÂUN|đang cho mượn|The painting is on loan from Paris.|Bức tranh mượn từ Paris.|loan (khoản vay, sự cho mượn)
+on loan|adj|ɑːn ˈloʊn|ɒn ˈləʊn|on LÂUN|đang được cho mượn|The painting is on loan from Paris.|Bức tranh mượn từ Paris.|loan (khoản vay, sự cho mượn)
 behind schedule|adj, adv|bɪˌhaɪnd ˈskedʒuːl|bɪˌhaɪnd ˈʃedjuːl|bi-hainđ X-KE-jun|trễ tiến độ|The project is two weeks behind schedule.|Dự án trễ hai tuần.|trái nghĩa: ahead of schedule
 out of stock|adj|ˌaʊt əv ˈstɑːk|ˌaʊt əv ˈstɒk|ao-tợp X-TÓC|hết hàng|The blue chairs are out of stock.|Ghế màu xanh hết hàng rồi.|trái nghĩa: in stock
 out of reach|adj, adv|ˌaʊt əv ˈriːtʃ|ˌaʊt əv ˈriːtʃ|ao-tợp RIT-ch|ngoài tầm với|Keep the medicine out of reach of children.|Để thuốc ngoài tầm với của trẻ em.|hay in trên nhãn thuốc
@@ -48,26 +48,26 @@ from scratch|adv|frəm ˈskrætʃ|frəm ˈskrætʃ|phrờm X-CRÉT-ch|từ đầ
 face to face|adv|ˌfeɪs tə ˈfeɪs|ˌfeɪs tə ˈfeɪs|phêix tờ PHÊIX|trực tiếp, mặt đối mặt|I'd rather talk face to face.|Tôi thích nói chuyện trực tiếp hơn.|đứng trước danh từ thì có gạch nối: a face-to-face meeting
 # 312|Câu đáp ngắn hay nghe ở Part 2|Short replies you hear in Part 2
 no wonder|adv|ˌnoʊ ˈwʌndər|ˌnəʊ ˈwʌndə|nâu UĂN-đờ|hèn gì|No wonder you're tired, it's midnight.|Hèn gì bạn mệt, nửa đêm rồi còn gì.|dùng khi vừa hiểu ra lý do
-never mind|v|ˌnevər ˈmaɪnd|ˌnevə ˈmaɪnd|ne-vờ MAINĐ|không sao, bỏ qua đi|Never mind, I found it myself.|Thôi khỏi, tôi tự tìm ra rồi.|dùng khi không cần giúp nữa
-my pleasure|n|maɪ ˈpleʒər|maɪ ˈpleʒə|mai P-LE-giờ|không có chi, rất hân hạnh|It was my pleasure to help.|Tôi rất vui được giúp.|đáp lại lời cảm ơn
-fair enough|adj|ˌfer ɪˈnʌf|ˌfeər ɪˈnʌf|phe i-NẮP|cũng phải, hợp lý|Fair enough, I'll pay half.|Cũng phải, tôi trả một nửa.|đồng ý vì thấy có lý
-it depends|v|ɪt dɪˈpendz|ɪt dɪˈpendz|ịt đi-PENĐZ|còn tùy|It depends on the weather.|Còn tùy thời tiết.|depend on (tùy thuộc vào)
-help yourself|v|ˌhelp jərˈself|ˌhelp jɔːˈself|heo-p iờ-XEO-ph|cứ tự nhiên lấy|Help yourself to some tea.|Bạn cứ tự nhiên uống trà.|help yourself to + món
+never mind|phr|ˌnevər ˈmaɪnd|ˌnevə ˈmaɪnd|ne-vờ MAINĐ|không sao, bỏ qua đi|Never mind, I found it myself.|Thôi khỏi, tôi tự tìm ra rồi.|dùng khi không cần giúp nữa
+my pleasure|phr|maɪ ˈpleʒər|maɪ ˈpleʒə|mai P-LE-giờ|không có chi, rất hân hạnh|It was my pleasure to help.|Tôi rất vui được giúp.|đáp lại lời cảm ơn
+fair enough|phr|ˌfer ɪˈnʌf|ˌfeər ɪˈnʌf|phe i-NẮP|cũng phải, hợp lý|Fair enough, I'll pay half.|Cũng phải, tôi trả một nửa.|đồng ý vì thấy có lý
+it depends|phr|ɪt dɪˈpendz|ɪt dɪˈpendz|ịt đi-PENĐZ|còn tùy|It depends on the weather.|Còn tùy thời tiết.|depend on (tùy thuộc vào)
+help yourself|phr|ˌhelp jərˈself|ˌhelp jɔːˈself|heo-p iờ-XEO-ph|cứ tự nhiên lấy|Help yourself to some tea.|Bạn cứ tự nhiên uống trà.|help yourself to + món
 not at all|adv|ˌnɑːt ə ˈtɔːl|ˌnɒt ə ˈtɔːl|no-tờ TOL|không hề; không có chi|I'm not at all surprised.|Tôi không hề ngạc nhiên.|cũng dùng để đáp lời cảm ơn
-what a shame|n|ˌwʌt ə ˈʃeɪm|ˌwɒt ə ˈʃeɪm|uăt-ờ SÊIM|tiếc quá|What a shame that you can't come.|Tiếc quá, bạn không tới được.|cùng nghĩa: what a pity
+what a shame|phr|ˌwʌt ə ˈʃeɪm|ˌwɒt ə ˈʃeɪm|uăt-ờ SÊIM|tiếc quá|What a shame that you can't come.|Tiếc quá, bạn không tới được.|cùng nghĩa: what a pity
 to be honest|adv|tə bi ˈɑːnɪst|tə bi ˈɒnɪst|tờ bi O-nịxt|nói thật là|To be honest, I prefer the old logo.|Nói thật là tôi thích logo cũ hơn.|chữ h trong honest không đọc
-sounds good|v|ˌsaʊndz ˈɡʊd|ˌsaʊndz ˈɡʊd|xaonz GUĐ|nghe được đó|Lunch at noon sounds good to me.|Ăn trưa lúc mười hai giờ thì được đó.|lời đồng ý hay gặp ở Part 2, 3
-same here|adv|ˌseɪm ˈhɪr|ˌseɪm ˈhɪə|xêim HIA|tôi cũng vậy|You're hungry? Same here.|Bạn đói hả? Tôi cũng vậy.|cùng nghĩa: me too
-no problem|n|ˌnoʊ ˈprɑːbləm|ˌnəʊ ˈprɒbləm|nâu P-RÓP-lờm|không thành vấn đề|Parking here is no problem at night.|Ban đêm đậu xe ở đây không thành vấn đề.|đáp lời nhờ hoặc lời cảm ơn
+sounds good|phr|ˌsaʊndz ˈɡʊd|ˌsaʊndz ˈɡʊd|xaonz GUĐ|nghe được đó|Lunch at noon sounds good to me.|Ăn trưa lúc mười hai giờ thì được đó.|lời đồng ý hay gặp ở Part 2, 3
+same here|phr|ˌseɪm ˈhɪr|ˌseɪm ˈhɪə|xêim HIA|tôi cũng vậy|You're hungry? Same here.|Bạn đói hả? Tôi cũng vậy.|cùng nghĩa: me too
+no problem|phr|ˌnoʊ ˈprɑːbləm|ˌnəʊ ˈprɒbləm|nâu P-RÓP-lờm|không thành vấn đề|Parking here is no problem at night.|Ban đêm đậu xe ở đây không thành vấn đề.|đáp lời nhờ hoặc lời cảm ơn
 take your time|v|ˌteɪk jər ˈtaɪm|ˌteɪk jɔː ˈtaɪm|têic iờ TAIM|cứ từ từ|Take your time, the store is open late.|Cứ từ từ, tiệm mở cửa khuya mà.|khuyên đừng vội
-why not|adv|ˌwaɪ ˈnɑːt|ˌwaɪ ˈnɒt|oai NÓT|sao lại không|Why not ask the manager?|Sao không hỏi quản lý?|why not + động từ nguyên mẫu là lời gợi ý
-how come|adv|ˌhaʊ ˈkʌm|ˌhaʊ ˈkʌm|hao CĂM|sao vậy, sao mà|How come the lights are off?|Sao đèn tắt hết vậy?|sau how come giữ trật tự câu thường: how come you are here
+why not|phr|ˌwaɪ ˈnɑːt|ˌwaɪ ˈnɒt|oai NÓT|sao lại không|Why not ask the manager?|Sao không hỏi quản lý?|why not + động từ nguyên mẫu là lời gợi ý
+how come|phr|ˌhaʊ ˈkʌm|ˌhaʊ ˈkʌm|hao CĂM|sao vậy, sao mà|How come the lights are off?|Sao đèn tắt hết vậy?|sau how come giữ trật tự câu thường: how come you are here
 # 313|Cảm xúc, nhóm hai|Feelings, set two
 thrilled|adj|θrɪld|θrɪld|THRIU-đ|vui sướng, phấn khích|We are thrilled to open a second store.|Chúng tôi rất vui được mở tiệm thứ hai.|mạnh hơn happy
 amused|adj|əˈmjuːzd|əˈmjuːzd|ờ-MIUZĐ|thấy buồn cười|The boss was not amused by the joke.|Sếp không thấy câu đùa đó vui.|amusing (gây cười)
 furious|adj|ˈfjʊriəs|ˈfjʊəriəs|PHIU-ri-ợt|giận dữ|A customer was furious about the bill.|Một khách nổi giận vì hóa đơn.|mạnh hơn angry
 confused|adj|kənˈfjuːzd|kənˈfjuːzd|cờn-PHIUZĐ|bối rối, rối trí|Many visitors get confused by the map.|Nhiều khách bị rối vì tấm bản đồ.|confusing (gây rối)
-puzzled|adj|ˈpʌzld|ˈpʌzld|PÁ-zồđ|khó hiểu, thắc mắc|Everyone looked puzzled by his answer.|Ai cũng ngơ ngác vì câu trả lời của anh ấy.|puzzle (câu đố)
+puzzled|adj|ˈpʌzld|ˈpʌzld|PÁ-zồđ|ngơ ngác, thắc mắc|Everyone looked puzzled by his answer.|Ai cũng ngơ ngác vì câu trả lời của anh ấy.|puzzle (câu đố)
 scared|adj|skerd|skeəd|X-KEĐ|sợ|My son is scared of elevators.|Con trai tôi sợ thang máy.|be scared of
 hopeful|adj|ˈhoʊpfl|ˈhəʊpfl|HÂUP-phồ|đầy hy vọng|We are hopeful that sales will rise.|Chúng tôi hy vọng doanh số sẽ tăng.|trái nghĩa: hopeless
 overwhelmed|adj|ˌoʊvərˈwelmd|ˌəʊvəˈwelmd|âu-vờ-UEOM-đ|quá tải, choáng ngợp|New staff often feel overwhelmed.|Nhân viên mới hay thấy choáng ngợp.|overwhelmed by work
@@ -127,8 +127,8 @@ jet lag|n|ˈdʒet læɡ|ˈdʒet læɡ|JÉT leg|mệt do lệch múi giờ|It too
 first aid kit|n|ˌfɜːrst ˈeɪd kɪt|ˌfɜːst ˈeɪd kɪt|phớt ÊIĐ kít|hộp sơ cứu|The first aid kit is under the counter.|Hộp sơ cứu nằm dưới quầy.|first aid (sơ cứu)
 motion sickness|n|ˈmoʊʃn ˌsɪknəs|ˈməʊʃn ˌsɪknəs|MÂU-sừn xíc-nợt|say tàu xe|Take this pill for motion sickness.|Uống viên này cho khỏi say xe.|say sóng: seasickness
 # 317|Công nghệ quanh ta|Everyday technology
-chatbot|n|ˈtʃætbɑːt|ˈtʃætbɒt|CHÉT-bót|máy trả lời tự động|A chatbot answers simple questions at night.|Ban đêm máy tự động trả lời câu hỏi dễ.|chat + robot
-drone|n|droʊn|drəʊn|Đ-RÂUN|thiết bị bay không người lái|The farmer checks his fields with a drone.|Bác nông dân kiểm tra ruộng bằng máy bay nhỏ.|số nhiều: drones
+chatbot|n|ˈtʃætbɑːt|ˈtʃætbɒt|CHÉT-bót|chương trình trò chuyện tự động|A chatbot answers simple questions at night.|Ban đêm chương trình trò chuyện tự động trả lời các câu hỏi dễ.|chat + robot
+drone|n|droʊn|drəʊn|Đ-RÂUN|thiết bị bay không người lái|The farmer checks his fields with a drone.|Bác nông dân kiểm tra ruộng bằng thiết bị bay không người lái.|số nhiều: drones
 router|n|ˈraʊtər|ˈruːtə|RAO-tờ|bộ phát wifi|Turn the router off and on again.|Tắt bộ phát wifi rồi bật lại.|Anh Anh đọc RU-tờ
 touchscreen|n|ˈtʌtʃskriːn|ˈtʌtʃskriːn|TẮT-ch-x-crin|màn hình cảm ứng|Order on the touchscreen by the door.|Gọi món trên màn hình cảm ứng cạnh cửa.|touch (chạm) + screen (màn hình)
 thumbnail|n|ˈθʌmneɪl|ˈθʌmneɪl|THĂM-nêiu|ảnh thu nhỏ|Click on a thumbnail to see the full photo.|Bấm vào ảnh nhỏ để xem ảnh lớn.|chữ b không đọc
@@ -183,7 +183,7 @@ thorn|n|θɔːrn|θɔːn|THON|cái gai|Be careful, there's a thorn on that stem.
 weed|n, v|wiːd|wiːd|UYIĐ|cỏ dại; nhổ cỏ|Pull out every weed by the root.|Nhổ từng cây cỏ dại tận gốc.|số nhiều: weeds
 vine|n|vaɪn|vaɪn|VAIN|cây leo, cây nho|A vine covers the old wall.|Cây leo phủ kín bức tường cũ.|vườn nho: vineyard
 hedge|n|hedʒ|hedʒ|HÉT-j|hàng rào cây|A man is trimming a hedge.|Người đàn ông đang tỉa hàng rào cây.|hay gặp ở Part 1
-pine|n|paɪn|paɪn|PAIN|cây thông|The table is made of pine.|Cái bàn làm bằng gỗ thông.|pineapple (trái thơm) không phải họ thông
+pine|n|paɪn|paɪn|PAIN|cây thông, gỗ thông|The table is made of pine.|Cái bàn làm bằng gỗ thông.|pineapple (trái thơm) không phải họ thông
 oak|n|oʊk|əʊk|ÂUC|cây sồi, gỗ sồi|An oak shades the whole yard.|Một cây sồi che mát cả sân.|chữ oa đọc là âu
 bamboo|n|ˌbæmˈbuː|ˌbæmˈbuː|bem-BU|tre|The floor is made of bamboo.|Sàn làm bằng tre.|không đếm được khi nói về vật liệu
 sunflower|n|ˈsʌnflaʊər|ˈsʌnflaʊə|XĂN-phlao-ờ|hoa hướng dương|The tallest sunflower is over three meters.|Cây hướng dương cao nhất hơn ba mét.|sun (mặt trời) + flower (hoa)

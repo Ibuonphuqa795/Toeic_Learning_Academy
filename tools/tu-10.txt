@@ -83,7 +83,7 @@ findings|n|ˈfaɪndɪŋz|ˈfaɪndɪŋz|PHAIN-đingz|kết quả nghiên cứu|Th
 statistics|n|stəˈtɪstɪks|stəˈtɪstɪks|xtờ-TIS-tikx|số liệu thống kê|Recent statistics show a rise in tourism.|Số liệu gần đây cho thấy du lịch tăng.|according to statistics (theo thống kê)
 conduct|v|kənˈdʌkt|kənˈdʌkt|cần-ĐẮKT|tiến hành|We will conduct a survey next month.|Tháng sau chúng tôi sẽ khảo sát.|conduct a survey, an interview, research
 participant|n|pɑːrˈtɪsɪpənt|pɑːˈtɪsɪpənt|par-TI-xi-pần(t)|người tham gia|Each participant will receive a small gift.|Mỗi người tham gia nhận một món quà nhỏ.|participate in (tham gia)
-percentage|n|pərˈsentɪdʒ|pəˈsentɪdʒ|pờ-XEN-tịj|tỷ lệ phần trăm|A large percentage of customers pay by card.|Phần lớn khách trả bằng thẻ.|percent đi sau con số; percentage đi sau tính từ
+percentage|n|pərˈsentɪdʒ|pəˈsentɪdʒ|pờ-XEN-tịj|tỷ lệ phần trăm|A large percentage of customers pay by card.|Một tỷ lệ lớn khách trả bằng thẻ.|percent đi sau con số; percentage đi sau tính từ
 trial|n|ˈtraɪəl|ˈtraɪəl|TRAI-ồl|cuộc thử nghiệm, dùng thử|Sign up for a free thirty-day trial.|Đăng ký dùng thử miễn phí ba mươi ngày.|free trial (dùng thử miễn phí)
 grant|n, v|ɡrænt|ɡrɑːnt|gren(t)|tiền tài trợ; cấp, cho phép|The school won a grant to build a garden.|Trường được tài trợ để làm vườn.|grant permission (cho phép)
 verify|v|ˈverɪfaɪ|ˈverɪfaɪ|VE-ri-phai|xác minh|Please verify your address before we ship the order.|Xin xác minh địa chỉ trước khi chúng tôi gửi hàng.|Đồng nghĩa: confirm, check
@@ -132,7 +132,7 @@ obtain|v|əbˈteɪn|əbˈteɪn|ợb-TÊIN|có được, xin được|You must ob
 achieve|v|əˈtʃiːv|əˈtʃiːv|ờ-CHIV|đạt được|We hope to achieve our goal by June.|Chúng tôi mong đạt mục tiêu trước tháng Sáu.|achieve a goal; achievement (thành tựu)
 adapt|v|əˈdæpt|əˈdæpt|ờ-ĐEPT|thích nghi, điều chỉnh|New employees adapt quickly to our system.|Nhân viên mới thích nghi nhanh với hệ thống.|adapt to. Dễ nhầm: adopt (áp dụng)
 enhance|v|ɪnˈhæns|ɪnˈhɑːns|in-HEN(X)|nâng cao|Better lighting will enhance the display.|Ánh sáng tốt hơn sẽ làm gian trưng bày đẹp lên.|Đồng nghĩa: improve
-eliminate|v|ɪˈlɪmɪneɪt|ɪˈlɪmɪneɪt|i-LI-mi-nêit|loại bỏ|The new process will eliminate extra paperwork.|Quy trình mới sẽ bỏ bớt giấy tờ thừa.|Đồng nghĩa: remove, get rid of
+eliminate|v|ɪˈlɪmɪneɪt|ɪˈlɪmɪneɪt|i-LI-mi-nêit|loại bỏ|The new process will eliminate extra paperwork.|Quy trình mới sẽ loại bỏ giấy tờ thừa.|Đồng nghĩa: remove, get rid of
 facilitate|v|fəˈsɪlɪteɪt|fəˈsɪlɪteɪt|phờ-XI-li-têit|tạo điều kiện, giúp dễ hơn|The app will facilitate communication between offices.|Ứng dụng giúp các văn phòng trao đổi dễ hơn.|facilitator (người điều phối)
 demonstrate|v|ˈdemənstreɪt|ˈdemənstreɪt|ĐE-mần-xtrêit|trình bày cách làm, chứng tỏ|Mr. Lee will demonstrate how to use the oven.|Ông Lee sẽ hướng dẫn cách dùng lò.|demonstration (buổi trình diễn)
 inspire|v|ɪnˈspaɪər|ɪnˈspaɪə|in-XPAI-ờ|truyền cảm hứng|Her story will inspire young artists.|Câu chuyện của cô sẽ truyền cảm hứng cho họa sĩ trẻ.|be inspired by (lấy cảm hứng từ)
@@ -159,20 +159,20 @@ break down|v|ˌbreɪk ˈdaʊn|ˌbreɪk ˈdaʊn|brêik ĐAON|hỏng máy; chia nh
 turn in|v|ˌtɜːrn ˈɪn|ˌtɜːn ˈɪn|tơn IN|nộp|Please turn in your time sheet today.|Xin nộp bảng chấm công hôm nay.|Đồng nghĩa: submit, hand in
 wrap up|v|ˌræp ˈʌp|ˌræp ˈʌp|rep ẮP|kết thúc|Let's wrap up the meeting by four.|Mình kết thúc họp trước bốn giờ nhé.|Đồng nghĩa: finish, conclude
 # 81|Cụm giới từ, nhóm hai|More phrases
-on schedule|adv|ɑːn ˈskedʒuːl|ɒn ˈʃedjuːl|on XKE-jul|đúng tiến độ|Construction is on schedule.|Việc xây dựng đúng tiến độ.|ahead of schedule (sớm); behind schedule (trễ)
+on schedule|adj, adv|ɑːn ˈskedʒuːl|ɒn ˈʃedjuːl|on XKE-jul|đúng tiến độ|Construction is on schedule.|Việc xây dựng đúng tiến độ.|ahead of schedule (sớm); behind schedule (trễ)
 ahead of schedule|adv|əˌhed əv ˈskedʒuːl|əˌhed əv ˈʃedjuːl|ờ-HEĐ ợv xke-jul|sớm hơn dự định|The bridge opened ahead of schedule.|Cây cầu thông xe sớm hơn dự định.|Hay thay cho: earlier than planned
-under construction|adv|ˌʌndər kənˈstrʌkʃn|ˌʌndə kənˈstrʌkʃn|ăn-đờ cần-XTRẮK-shần|đang xây dựng|The new wing is under construction.|Khu nhà mới đang xây dựng.|Part 1: a building is under construction
-out of order|adv|ˌaʊt əv ˈɔːrdər|ˌaʊt əv ˈɔːdə|aot ợv OO-đờ|bị hỏng|The elevator is out of order.|Thang máy bị hỏng.|Dùng cho máy móc công cộng
+under construction|adj|ˌʌndər kənˈstrʌkʃn|ˌʌndə kənˈstrʌkʃn|ăn-đờ cần-XTRẮK-shần|đang xây dựng|The new wing is under construction.|Khu nhà mới đang xây dựng.|Part 1: a building is under construction
+out of order|adj|ˌaʊt əv ˈɔːrdər|ˌaʊt əv ˈɔːdə|aot ợv OO-đờ|bị hỏng|The elevator is out of order.|Thang máy bị hỏng.|Dùng cho máy móc công cộng
 at no cost|adv|ət ˌnoʊ ˈkɔːst|ət ˌnəʊ ˈkɒst|ợt nâu KOST|không tốn tiền|We will repair the phone at no cost.|Chúng tôi sẽ sửa điện thoại miễn phí.|Đồng nghĩa: free of charge
 by mistake|adv|baɪ mɪˈsteɪk|baɪ mɪˈsteɪk|bai mi-XTÊIK|do nhầm lẫn|I took your umbrella by mistake.|Tôi cầm nhầm dù của bạn.|Trái nghĩa: on purpose (cố ý)
 in response to|prep|ɪn rɪˈspɑːns tə|ɪn rɪˈspɒns tə|in ri-XPONX tờ|để đáp lại|I am writing in response to your advertisement.|Tôi viết để đáp lại quảng cáo của quý công ty.|Câu mở đầu thư xin việc hay gặp
-on display|adv|ɑːn dɪˈspleɪ|ɒn dɪˈspleɪ|on đi-XPLÊI|đang trưng bày|Several paintings are on display.|Vài bức tranh đang được trưng bày.|Part 1: items are on display
-for sale|adv|fər ˈseɪl|fə ˈseɪl|phờ XÊIL|được rao bán|The house next door is for sale.|Căn nhà bên cạnh đang rao bán.|Khác on sale (đang giảm giá)
-on duty|adv|ɑːn ˈduːti|ɒn ˈdjuːti|on ĐIU-ti|đang trong ca trực|Two nurses are on duty tonight.|Tối nay có hai y tá trực.|Trái nghĩa: off duty (hết ca)
+on display|adj, adv|ɑːn dɪˈspleɪ|ɒn dɪˈspleɪ|on đi-XPLÊI|đang trưng bày|Several paintings are on display.|Vài bức tranh đang được trưng bày.|Part 1: items are on display
+for sale|adj|fər ˈseɪl|fə ˈseɪl|phờ XÊIL|được rao bán|The house next door is for sale.|Căn nhà bên cạnh đang rao bán.|Khác on sale (đang giảm giá)
+on duty|adj, adv|ɑːn ˈduːti|ɒn ˈdjuːti|on ĐIU-ti|đang trong ca trực|Two nurses are on duty tonight.|Tối nay có hai y tá trực.|Trái nghĩa: off duty (hết ca)
 in honor of|prep|ɪn ˈɑːnər əv|ɪn ˈɒnər əv|in O-nờ ợv|để vinh danh|A dinner was held in honor of the retiring director.|Bữa tối được tổ chức để vinh danh giám đốc sắp nghỉ hưu.|h không đọc
 in addition to|prep|ɪn əˈdɪʃn tə|ɪn əˈdɪʃn tə|in ờ-ĐI-shần tờ|ngoài ra còn, thêm vào|In addition to English, she speaks Korean.|Ngoài tiếng Anh, cô ấy nói tiếng Hàn.|in addition to + danh từ, V-ing. Khác in addition (đứng một mình)
 with regard to|prep|wɪð rɪˈɡɑːrd tə|wɪð rɪˈɡɑːd tə|uyth ri-GAAĐ tờ|về việc|I have a question with regard to my bill.|Tôi có thắc mắc về hóa đơn của mình.|Đồng nghĩa: regarding, concerning, about
-under warranty|adv|ˌʌndər ˈwɔːrənti|ˌʌndə ˈwɒrənti|ăn-đờ UO-rần-ti|còn bảo hành|The washing machine is still under warranty.|Máy giặt vẫn còn bảo hành.|be covered by a warranty (được bảo hành)
+under warranty|adj|ˌʌndər ˈwɔːrənti|ˌʌndə ˈwɒrənti|ăn-đờ UO-rần-ti|còn bảo hành|The washing machine is still under warranty.|Máy giặt vẫn còn bảo hành.|be covered by a warranty (được bảo hành)
 at your convenience|adv|ət jər kənˈviːniəns|ət jə kənˈviːniəns|ợt iờ cần-VI-ni-ần(x)|khi nào tiện cho bạn|Please call me back at your convenience.|Khi nào tiện, xin gọi lại cho tôi.|at your earliest convenience (sớm nhất có thể)
 # 82|Động từ đi với danh từ|Verb and noun pairs
 place an order|v|ˌpleɪs ən ˈɔːrdər|ˌpleɪs ən ˈɔːdə|plêix ần OO-đờ|đặt hàng|You can place an order by phone or online.|Bạn có thể đặt hàng qua điện thoại hoặc trên mạng.|Không nói make an order
@@ -221,4 +221,4 @@ water|v, n|ˈwɔːtər|ˈwɔːtə|UOO-tờ|tưới nước|She is bending down t
 rake|v, n|reɪk|reɪk|rêik|cào; cái cào|Two workers rake leaves in the park.|Hai công nhân cào lá trong công viên.|raking leaves (đang cào lá)
 mow|v|moʊ|məʊ|mâu|cắt cỏ|Someone comes to mow the lawn every Friday.|Thứ Sáu nào cũng có người tới cắt cỏ.|mowing the lawn (đang cắt cỏ)
 fold|v|foʊld|fəʊld|phâulđ|gấp lại|A clerk is about to fold some shirts.|Nhân viên sắp gấp vài cái áo.|with arms folded (khoanh tay)
-reflect|v|rɪˈflekt|rɪˈflekt|ri-PHLEKT|phản chiếu; thể hiện|The buildings reflect in the calm water.|Các tòa nhà in bóng xuống mặt nước lặng.|be reflected in the water (in bóng dưới nước)
+reflect|v|rɪˈflekt|rɪˈflekt|ri-PHLEKT|phản chiếu; thể hiện|The windows reflect the evening light.|Các ô cửa sổ phản chiếu ánh chiều.|be reflected in the water (in bóng dưới nước)

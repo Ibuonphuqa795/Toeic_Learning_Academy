@@ -103,7 +103,7 @@ sequel|n|ˈsiːkwəl|ˈsiːkwəl|XI-quồ|phần tiếp theo|The sequel comes ou
 blockbuster|n|ˈblɑːkbʌstər|ˈblɒkbʌstə|B-LÓC-băx-tờ|phim ăn khách|Nobody expected the film to be a blockbuster.|Không ai ngờ bộ phim ăn khách tới vậy.|dùng cho cả sách, trò chơi bán rất chạy
 cast|n, v|kæst|kɑːst|KÉXT|dàn diễn viên; phân vai|The whole cast signed the poster.|Cả dàn diễn viên ký tên lên áp phích.|quá khứ vẫn là cast
 stunt|n|stʌnt|stʌnt|X-TĂNT|pha mạo hiểm|The actor did the stunt himself.|Diễn viên tự đóng pha mạo hiểm.|stunt double (người đóng thế)
-narrator|n|ˈnæreɪtər|nəˈreɪtə|NE-rêi-tờ|người dẫn chuyện|The narrator has a deep, calm voice.|Người dẫn chuyện có giọng trầm và ấm.|động từ: narrate
+narrator|n|ˈnæreɪtər|nəˈreɪtə|NE-rêi-tờ|người dẫn chuyện|The narrator has a deep, calm voice.|Người dẫn chuyện có giọng trầm và điềm tĩnh.|động từ: narrate
 screenplay|n|ˈskriːnpleɪ|ˈskriːnpleɪ|X-CRIN-plêi|kịch bản phim|The screenplay took six years to finish.|Kịch bản mất sáu năm mới xong.|kịch bản nói chung là script
 props|n|prɑːps|prɒps|PRÓPX|đạo cụ|The props are stored behind the stage.|Đạo cụ cất ở sau sân khấu.|viết tắt của properties
 special effects|n|ˌspeʃl ɪˈfekts|ˌspeʃl ɪˈfekts|xpe-shồ i-PHÉCTX|kỹ xảo|The special effects won an award.|Phần kỹ xảo đoạt giải.|effect (danh từ) khác affect (động từ)

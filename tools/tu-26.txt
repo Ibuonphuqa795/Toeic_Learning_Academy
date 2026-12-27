@@ -32,12 +32,12 @@ take back|v|ˌteɪk ˈbæk|ˌteɪk ˈbæk|têic BÉC|nhận lại; rút lại l�
 take part|v|ˌteɪk ˈpɑːrt|ˌteɪk ˈpɑːt|têic PAAT|tham gia|Forty people will take part in the survey.|Bốn mươi người sẽ tham gia khảo sát.|take part in = participate in
 # 297|Cụm động từ, nhóm tám|Phrasal verbs, set eight
 tear down|v|ˌter ˈdaʊn|ˌteə ˈdaʊn|te ĐAON|phá bỏ|They plan to tear down the old garage.|Họ định phá nhà xe cũ.|cùng nghĩa: demolish; quá khứ: tore down
-tell apart|v|ˌtel əˈpɑːrt|ˌtel əˈpɑːt|teo ờ-PAAT|phân biệt|Nobody can tell apart the two bottles.|Không ai phân biệt được hai cái chai.|cùng nghĩa: distinguish
+tell apart|v|ˌtel əˈpɑːrt|ˌtel əˈpɑːt|teo ờ-PAAT|phân biệt|The two bottles are hard to tell apart.|Hai cái chai này khó phân biệt.|cùng nghĩa: distinguish
 top up|v|ˌtɑːp ˈʌp|ˌtɒp ˈʌp|tóp ẮP|nạp thêm, châm thêm|You can top up your card at any station.|Bạn nạp thêm tiền vào thẻ ở ga nào cũng được.|hay gặp trong tiếng Anh Anh
 touch up|v|ˌtʌtʃ ˈʌp|ˌtʌtʃ ˈʌp|tắch ẮP|sửa nhẹ, dặm lại|A painter will touch up the door.|Thợ sơn sẽ dặm lại cánh cửa.|dùng cho sơn, ảnh, trang điểm
 track down|v|ˌtræk ˈdaʊn|ˌtræk ˈdaʊn|tréc ĐAON|tìm ra cho bằng được|It took weeks to track down the owner.|Mất mấy tuần mới tìm ra chủ nhân.|cùng nghĩa: locate
 turn into|v|ˈtɜːrn ˌɪntə|ˈtɜːn ˌɪntə|TƠN in-tờ|biến thành|They want to turn into a bigger company.|Họ muốn trở thành công ty lớn hơn.|cùng nghĩa: become
-turn out|v|ˌtɜːrn ˈaʊt|ˌtɜːn ˈaʊt|tơn AOT|hóa ra; tới dự|Everything will turn out fine.|Rồi mọi chuyện sẽ ổn.|it turned out that (hóa ra là)
+turn out|v|ˌtɜːrn ˈaʊt|ˌtɜːn ˈaʊt|tơn AOT|hóa ra; diễn ra (tốt, xấu); tới dự|Everything will turn out fine.|Rồi mọi chuyện sẽ ổn.|it turned out that (hóa ra là)
 wear out|v|ˌwer ˈaʊt|ˌweər ˈaʊt|ue AOT|mòn, sờn; làm mệt lử|Cheap tires wear out quickly.|Lốp xe rẻ tiền mau mòn.|tính từ: worn-out
 work on|v|ˈwɜːrk ɑːn|ˈwɜːk ɒn|UƠC on|đang làm, tập trung làm|I need to work on my speech tonight.|Tối nay tôi phải soạn bài phát biểu.|What are you working on? (bạn đang làm gì đó?)
 write down|v|ˌraɪt ˈdaʊn|ˌraɪt ˈdaʊn|rait ĐAON|ghi lại|Please write down the order number.|Xin ghi lại số đơn hàng.|cùng nghĩa: note, jot down
@@ -123,9 +123,9 @@ grapefruit|n|ˈɡreɪpfruːt|ˈɡreɪpfruːt|GRÊIP-phrut|bưởi chùm|Don't ta
 blueberry|n|ˈbluːberi|ˈbluːbəri|B-LU-be-ri|việt quất|One blueberry muffin, please.|Cho tôi một bánh muffin việt quất.|số nhiều: blueberries
 raspberry|n|ˈræzberi|ˈrɑːzbəri|RÉZ-be-ri|mâm xôi|Raspberry jam is our best seller.|Mứt mâm xôi là món bán chạy nhất.|chữ p câm
 almond|n|ˈɑːmənd|ˈɑːmənd|AA-mần|hạnh nhân|There's an almond inside each chocolate.|Trong mỗi viên sô-cô-la có một hạt hạnh nhân.|chữ l thường câm
-walnut|n|ˈwɔːlnʌt|ˈwɔːlnʌt|UOL-nắt|quả óc chó|The table is made of walnut.|Cái bàn làm bằng gỗ óc chó.|vừa là hạt, vừa là loại gỗ
+walnut|n|ˈwɔːlnʌt|ˈwɔːlnʌt|UOL-nắt|quả óc chó; gỗ óc chó|The table is made of walnut.|Cái bàn làm bằng gỗ óc chó.|vừa là hạt, vừa là loại gỗ
 raisin|n|ˈreɪzn|ˈreɪzn|RÊI-zần|nho khô|I found one raisin in the whole cake.|Cả cái bánh tôi tìm thấy đúng một hạt nho khô.|số nhiều: raisins
-fig|n|fɪɡ|fɪɡ|PHÍC|quả sung|The old fig tree still gives fruit.|Cây sung già vẫn ra quả.|số nhiều: figs
+fig|n|fɪɡ|fɪɡ|PHÍC|quả sung|The old fig tree still bears fruit.|Cây sung già vẫn ra quả.|số nhiều: figs
 # 303|Món mặn, món ngọt|Savory and sweet dishes
 sausage|n|ˈsɔːsɪdʒ|ˈsɒsɪdʒ|XO-xịt-j|xúc xích|He ordered eggs and one sausage.|Anh ấy gọi trứng và một cây xúc xích.|số nhiều: sausages
 bacon|n|ˈbeɪkən|ˈbeɪkən|BÊI-cần|thịt xông khói|The bacon is almost ready.|Thịt xông khói sắp xong rồi.|không đếm được
@@ -143,7 +143,7 @@ jelly|n|ˈdʒeli|ˈdʒeli|JÉ-li|mứt trong; thạch|He put jelly on his toast.
 cocoa|n|ˈkoʊkoʊ|ˈkəʊkəʊ|CÂU-câu|ca cao|Hot cocoa is free after skating.|Trượt băng xong được uống ca cao nóng miễn phí.|chữ a câm
 lobster|n|ˈlɑːbstər|ˈlɒbstə|LÓP-x-tờ|tôm hùm|The lobster is priced by weight.|Tôm hùm tính tiền theo ký.|tôm thường là shrimp
 # 304|Dụng cụ nhà bếp, nhóm hai|Kitchen tools, set two
-grater|n|ˈɡreɪtər|ˈɡreɪtə|GRÊI-tờ|cái bào phô mai|The cheese grater is very sharp.|Cái bào phô mai bén lắm.|động từ: grate; nghe giống greater
+grater|n|ˈɡreɪtər|ˈɡreɪtə|GRÊI-tờ|cái bào, đồ nạo thức ăn|The cheese grater is very sharp.|Cái bào phô mai bén lắm.|động từ: grate; nghe giống greater
 peeler|n|ˈpiːlər|ˈpiːlə|PI-lờ|cái gọt vỏ|This peeler works for left-handed people too.|Cái gọt vỏ này người thuận tay trái cũng dùng được.|động từ: peel
 colander|n|ˈkʌləndər|ˈkʌləndə|CĂ-lần-đờ|cái rổ ráo nước|Drain the pasta in a colander.|Đổ mì ra rổ cho ráo nước.|nghe gần giống calendar (lịch)
 rolling pin|n|ˈroʊlɪŋ pɪn|ˈrəʊlɪŋ pɪn|RÂU-ling pin|cây cán bột|Use a rolling pin to flatten the dough.|Dùng cây cán để cán dẹt bột.|động từ: roll out
@@ -182,10 +182,10 @@ regards|n|rɪˈɡɑːrdz|rɪˈɡɑːdz|ri-GAAĐZ|lời chào, trân trọng|Plea
 accounting|n|əˈkaʊntɪŋ|əˈkaʊntɪŋ|ờ-CAON-ting|kế toán|She works in accounting.|Cô ấy làm ở phòng kế toán.|người làm kế toán: accountant
 lifesaver|n|ˈlaɪfseɪvər|ˈlaɪfseɪvə|LAIPH-xêi-vờ|vị cứu tinh|Thank you, you're a lifesaver!|Cảm ơn, bạn cứu tôi một bàn thua!|life (mạng sống) + save (cứu)
 fall|v, n|fɔːl|fɔːl|PHOL|ngã, rơi, giảm; mùa thu|Prices usually fall after the holidays.|Sau lễ giá thường giảm.|quá khứ: fell, fallen; mùa thu kiểu Mỹ
-fourteen|n|ˌfɔːrˈtiːn|ˌfɔːˈtiːn|pho-TIN|mười bốn|The offer ends in fourteen days.|Mười bốn ngày nữa hết ưu đãi.|nhấn âm sau; dễ nhầm với forty
-nineteen|n|ˌnaɪnˈtiːn|ˌnaɪnˈtiːn|nain-TIN|mười chín|There are nineteen steps to the attic.|Lên gác mái có mười chín bậc.|nhấn âm sau; dễ nhầm với ninety
-eighty|n|ˈeɪti|ˈeɪti|ÊI-ti|tám mươi|My grandmother turned eighty last week.|Tuần trước bà tôi tròn tám mươi.|nhấn âm đầu; dễ nhầm với eighteen
-ninety|n|ˈnaɪnti|ˈnaɪnti|NAIN-ti|chín mươi|The show lasts ninety minutes.|Buổi diễn dài chín mươi phút.|nhấn âm đầu; dễ nhầm với nineteen
+fourteen|n, adj|ˌfɔːrˈtiːn|ˌfɔːˈtiːn|pho-TIN|mười bốn|The offer ends in fourteen days.|Mười bốn ngày nữa hết ưu đãi.|nhấn âm sau; dễ nhầm với forty
+nineteen|n, adj|ˌnaɪnˈtiːn|ˌnaɪnˈtiːn|nain-TIN|mười chín|There are nineteen steps to the attic.|Lên gác mái có mười chín bậc.|nhấn âm sau; dễ nhầm với ninety
+eighty|n, adj|ˈeɪti|ˈeɪti|ÊI-ti|tám mươi|My grandmother turned eighty last week.|Tuần trước bà tôi tròn tám mươi.|nhấn âm đầu; dễ nhầm với eighteen
+ninety|n, adj|ˈnaɪnti|ˈnaɪnti|NAIN-ti|chín mươi|The show lasts ninety minutes.|Buổi diễn dài chín mươi phút.|nhấn âm đầu; dễ nhầm với nineteen
 ninth|adj, n|naɪnθ|naɪnθ|NAINTH|thứ chín|The restaurant is on the ninth floor.|Nhà hàng ở tầng chín.|nine bỏ chữ e: ninth
 tenth|adj, n|tenθ|tenθ|TENTH|thứ mười; một phần mười|We are celebrating our tenth anniversary.|Chúng tôi mừng kỷ niệm mười năm.|a tenth of (một phần mười của)
 bedtime|n|ˈbedtaɪm|ˈbedtaɪm|BÉT-taim|giờ đi ngủ|Take one tablet at bedtime.|Uống một viên trước khi ngủ.|hay gặp trên nhãn thuốc

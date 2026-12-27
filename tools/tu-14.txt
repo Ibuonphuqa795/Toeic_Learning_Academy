@@ -66,7 +66,7 @@ childhood|n|ˈtʃaɪldhʊd|ˈtʃaɪldhʊd|CHAI-ồl(đ)-hut|thời thơ ấu|The
 believe|v|bɪˈliːv|bɪˈliːv|bi-LIV|tin rằng|I believe the meeting is on the third floor.|Tôi nghĩ cuộc họp ở tầng ba.|believe in (tin vào)
 assume|v|əˈsuːm|əˈsjuːm|ờ-XUM|cho rằng; đảm nhận|We assume that the flight will leave on time.|Chúng tôi cho rằng chuyến bay sẽ đúng giờ.|assume a position (nhận chức)
 predict|v|prɪˈdɪkt|prɪˈdɪkt|pri-ĐIC(T)|dự đoán|Experts predict that prices will fall.|Chuyên gia dự đoán giá sẽ giảm.|prediction (sự dự đoán)
-doubt|v, n|daʊt|daʊt|đaot|nghi ngờ|I doubt that the package will arrive today.|Tôi không chắc hôm nay gói hàng tới.|chữ b câm; without a doubt (chắc chắn)
+doubt|v, n|daʊt|daʊt|đaot|nghi ngờ|I doubt that the package will arrive today.|Tôi không nghĩ hôm nay gói hàng sẽ tới.|chữ b câm; without a doubt (chắc chắn)
 guess|v, n|ɡes|ɡes|ghex|đoán|Can you guess how many people came?|Bạn đoán được bao nhiêu người tới không?|I guess so (tôi nghĩ vậy)
 imagine|v|ɪˈmædʒɪn|ɪˈmædʒɪn|i-ME-jin|tưởng tượng|Imagine a kitchen with twice as much space.|Hãy tưởng tượng căn bếp rộng gấp đôi.|imagination (trí tưởng tượng)
 realize|v|ˈriːəlaɪz|ˈriːəlaɪz|RI-ờ-laiz|nhận ra|He did not realize that the store was closed.|Anh không nhận ra tiệm đã đóng cửa.|realize a goal (đạt mục tiêu)
@@ -104,7 +104,7 @@ shallow|adj|ˈʃæloʊ|ˈʃæləʊ|SHE-lâu|nông, cạn|Children should stay in
 round|adj|raʊnd|raʊnd|raon(đ)|tròn|We need a round table for six people.|Chúng tôi cần bàn tròn cho sáu người.|round trip (khứ hồi)
 square|adj, n|skwer|skweə|xque|vuông; quảng trường|Musicians are playing in the town square.|Nhạc công đang chơi ở quảng trường.|square meter (mét vuông)
 flat|adj, n|flæt|flæt|phlet|phẳng; căn hộ (Anh)|Lay the poster on a flat surface.|Đặt tấm áp phích lên mặt phẳng.|flat rate (giá cố định)
-steep|adj|stiːp|stiːp|xtip|dốc; tăng, giảm mạnh|The path to the temple is steep.|Đường lên chùa rất dốc.|a steep increase (tăng mạnh)
+steep|adj|stiːp|stiːp|xtip|dốc; (tăng, giảm) mạnh|The path to the temple is steep.|Đường lên chùa rất dốc.|a steep increase (tăng mạnh)
 tall|adj|tɔːl|tɔːl|tol|cao|A tall fence surrounds the property.|Hàng rào cao bao quanh khu đất.|tall cho người, nhà, cây; high cho giá, mức
 tiny|adj|ˈtaɪni|ˈtaɪni|TAI-ni|nhỏ xíu|There is a tiny scratch on the screen.|Màn hình có vết trầy nhỏ xíu.|trái nghĩa: huge
 huge|adj|hjuːdʒ|hjuːdʒ|hiuj|khổng lồ|The sale was a huge success.|Đợt giảm giá thành công vang dội.|gần nghĩa: enormous
@@ -145,7 +145,7 @@ readily|adv|ˈredɪli|ˈredɪli|RE-đi-li|dễ dàng, sẵn sàng|Spare parts ar
 # 136|Danh từ Part 5, nhóm ba|Part 5 nouns, set three
 aspect|n|ˈæspekt|ˈæspekt|EX-pec(t)|khía cạnh|Cost is only one aspect of the decision.|Chi phí chỉ là một khía cạnh của quyết định.|every aspect of
 capability|n|ˌkeɪpəˈbɪləti|ˌkeɪpəˈbɪləti|kêi-pờ-BI-lờ-ti|khả năng, năng lực|The new factory doubled our production capability.|Nhà máy mới tăng gấp đôi năng lực sản xuất.|capable (có khả năng)
-circumstance|n|ˈsɜːrkəmstæns|ˈsɜːkəmstəns|XƠ-cầm-xten(x)|hoàn cảnh|Under no circumstance should this door be left open.|Trong bất kỳ hoàn cảnh nào cũng không được để cửa này mở.|under the circumstances
+circumstance|n|ˈsɜːrkəmstæns|ˈsɜːkəmstəns|XƠ-cầm-xten(x)|hoàn cảnh|The plan covers every possible circumstance.|Kế hoạch tính đến mọi hoàn cảnh có thể xảy ra.|under the circumstances
 concept|n|ˈkɑːnsept|ˈkɒnsept|CON-xep(t)|khái niệm, ý tưởng|The client liked our concept for the lobby.|Khách thích ý tưởng của chúng tôi cho sảnh.|a new concept
 criteria|n|kraɪˈtɪriə|kraɪˈtɪəriə|crai-TIA-ri-ờ|tiêu chí|Applicants must meet all of the criteria.|Người xin việc phải đáp ứng mọi tiêu chí.|số nhiều; số ít là criterion
 emphasis|n|ˈemfəsɪs|ˈemfəsɪs|EM-phờ-xix|sự nhấn mạnh|The course puts great emphasis on safety.|Khóa học rất chú trọng an toàn.|put emphasis on; động từ emphasize
@@ -197,14 +197,14 @@ by far|adv|baɪ ˈfɑːr|baɪ ˈfɑː|bai PHA|hơn hẳn|This is by far our most
 in accordance with|prep|ɪn əˈkɔːrdns wɪð|ɪn əˈkɔːdns wɪð|in ờ-CO-đần(x) with|theo đúng|Waste is handled in accordance with city rules.|Rác được xử lý theo đúng quy định thành phố.|trang trọng, hay gặp ở Part 5
 in case of|prep|ɪn ˈkeɪs əv|ɪn ˈkeɪs əv|in KÊI-xờv|trong trường hợp có|In case of fire, use the stairs.|Khi có cháy, hãy dùng cầu thang bộ.|in case of + danh từ; in case + mệnh đề
 in contrast to|prep|ɪn ˈkɑːntræst tuː|ɪn ˈkɒntrɑːst tuː|in CON-trext tu|trái với|In contrast to last year, sales are rising.|Trái với năm ngoái, doanh số đang tăng.|gần nghĩa: unlike
-in effect|adv|ɪn ɪˈfekt|ɪn ɪˈfekt|in i-PHEC(T)|đang có hiệu lực|The discount is in effect until Sunday.|Giảm giá có hiệu lực tới Chủ Nhật.|remain in effect (vẫn có hiệu lực)
+in effect|adj, adv|ɪn ɪˈfekt|ɪn ɪˈfekt|in i-PHEC(T)|đang có hiệu lực|The discount is in effect until Sunday.|Giảm giá có hiệu lực tới Chủ Nhật.|remain in effect (vẫn có hiệu lực)
 in favor of|prep|ɪn ˈfeɪvər əv|ɪn ˈfeɪvər əv|in PHÊI-vờ-rờv|ủng hộ|Most members voted in favor of the plan.|Đa số thành viên bỏ phiếu ủng hộ kế hoạch.|trái nghĩa: against
 in place of|prep|ɪn ˈpleɪs əv|ɪn ˈpleɪs əv|in PLÊI-xờv|thay cho|You may use honey in place of sugar.|Bạn có thể dùng mật ong thay đường.|gần nghĩa: instead of
 in terms of|prep|ɪn ˈtɜːrmz əv|ɪn ˈtɜːmz əv|in TƠM-zờv|xét về mặt|In terms of price, the second hotel is better.|Xét về giá thì khách sạn thứ hai tốt hơn.|in terms of + danh từ
 in writing|adv|ɪn ˈraɪtɪŋ|ɪn ˈraɪtɪŋ|in RAI-ting|bằng văn bản|All complaints must be made in writing.|Mọi khiếu nại phải gửi bằng văn bản.|put something in writing
-on hold|adv|ɑːn ˈhoʊld|ɒn ˈhəʊld|on HÂUL(Đ)|tạm dừng; đang giữ máy|The project is on hold until next month.|Dự án tạm dừng tới tháng sau.|put a caller on hold (cho khách giữ máy)
+on hold|adj, adv|ɑːn ˈhoʊld|ɒn ˈhəʊld|on HÂUL(Đ)|tạm dừng; đang giữ máy|The project is on hold until next month.|Dự án tạm dừng tới tháng sau.|put a caller on hold (cho khách giữ máy)
 out of date|adj|ˌaʊt əv ˈdeɪt|ˌaʊt əv ˈdeɪt|ao-tờv ĐÊIT|lỗi thời, hết hạn|The phone list on the wall is out of date.|Danh sách điện thoại trên tường cũ rồi.|trái nghĩa: up to date
-under control|adv|ˌʌndər kənˈtroʊl|ˌʌndə kənˈtrəʊl|ăn-đờ cần-TRÂUL|trong tầm kiểm soát|Don't worry, everything is under control.|Đừng lo, mọi việc đều ổn cả.|keep costs under control
+under control|adj, adv|ˌʌndər kənˈtroʊl|ˌʌndə kənˈtrəʊl|ăn-đờ cần-TRÂUL|trong tầm kiểm soát|Don't worry, everything is under control.|Đừng lo, mọi việc đều ổn cả.|keep costs under control
 up to|prep|ˈʌp tuː|ˈʌp tuː|ẮP tu|lên tới, tối đa|The van can carry up to twelve people.|Xe chở được tối đa mười hai người.|It's up to you (tùy bạn)
 # 140|Vùng miền và địa lý|Places and geography
 region|n|ˈriːdʒən|ˈriːdʒən|RI-jần|vùng|The region is famous for its tea.|Vùng này nổi tiếng về trà.|regional (thuộc vùng)

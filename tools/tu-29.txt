@@ -41,7 +41,7 @@ give out|v|ˌɡɪv ˈaʊt|ˌɡɪv ˈaʊt|ghiv AO-T|phát, tặng|We will give ou
 show off|v|ˌʃoʊ ˈɔːf|ˌʃəʊ ˈɒf|sâu ÓP|khoe|The fair lets artists show off their work.|Hội chợ cho nghệ sĩ khoe tác phẩm.|a show-off là người hay khoe
 tune in|v|ˌtuːn ˈɪn|ˌtjuːn ˈɪn|tun IN|đón nghe, đón xem|Tune in tomorrow for more gardening tips.|Mai mời đón nghe thêm mẹo làm vườn.|câu cuối hay gặp trong bài phát thanh Part 4
 wait on|v|ˈweɪt ɑːn|ˈweɪt ɒn|UÂY-T on|phục vụ khách|One server had to wait on six tables.|Một người phải phục vụ sáu bàn.|khác wait for (chờ)
-walk out|v|ˌwɔːk ˈaʊt|ˌwɔːk ˈaʊt|uốc AO-T|bỏ ra ngoài; đình công|Some workers may walk out over the new rule.|Vài công nhân có thể bỏ việc vì quy định mới.|walk out of the meeting (bỏ họp)
+walk out|v|ˌwɔːk ˈaʊt|ˌwɔːk ˈaʊt|uốc AO-T|bỏ ra ngoài; đình công|Some workers may walk out over the new rule.|Vài công nhân có thể đình công vì quy định mới.|walk out of the meeting (bỏ họp)
 come along|v|ˌkʌm əˈlɔːŋ|ˌkʌm əˈlɒŋ|căm ờ-LOONG|đi cùng; tiến triển|We are visiting the factory, so please come along.|Chúng tôi đi thăm nhà máy, mời bạn đi cùng.|How is the report coming along? là hỏi báo cáo tới đâu rồi
 go with|v|ˈɡoʊ wɪð|ˈɡəʊ wɪð|GÂU uýt|hợp với; chọn|This tie does not go with that shirt.|Cà vạt này không hợp với áo đó.|Let's go with the blue one (mình chọn cái xanh)
 check in with|v|ˌtʃek ˈɪn wɪð|ˌtʃek ˈɪn wɪð|chéc IN uýt|hỏi thăm tình hình|I check in with my team every Monday.|Thứ Hai nào tôi cũng hỏi tình hình cả nhóm.|khác check in (làm thủ tục nhận phòng)
@@ -65,7 +65,7 @@ descendant|n|dɪˈsendənt|dɪˈsendənt|đi-XEN-đần|con cháu đời sau|The
 # 339|Xe cộ và đường sá|Vehicles and Roads
 speed bump|n|ˈspiːd bʌmp|ˈspiːd bʌmp|XPÍT băm-p|gờ giảm tốc|Slow down before the speed bump.|Chạy chậm lại trước gờ giảm tốc.|số nhiều: speed bumps
 exit ramp|n|ˈeksɪt ræmp|ˈeksɪt ræmp|ÉC-xịt rem-p|đường dẫn ra khỏi cao tốc|Take the next exit ramp and turn left.|Ra ở đường dẫn kế tiếp rồi rẽ trái.|đường vào là entrance ramp
-manhole|n|ˈmænhoʊl|ˈmænhəʊl|MEN-hâul|nắp cống|Workers are standing around an open manhole.|Mấy công nhân đang đứng quanh nắp cống mở.|có thể gặp trong ảnh Part 1
+manhole|n|ˈmænhoʊl|ˈmænhəʊl|MEN-hâul|miệng cống, hố ga|Workers are standing around an open manhole.|Mấy công nhân đang đứng quanh một miệng cống đang mở.|có thể gặp trong ảnh Part 1
 bus lane|n|ˈbʌs leɪn|ˈbʌs leɪn|BẮT lây-n|làn xe buýt|Cars may not use the bus lane before nine.|Trước chín giờ ô tô không được đi làn xe buýt.|in the bus lane
 taxi stand|n|ˈtæksi stænd|ˈtæksi stænd|TÉC-xi xten|bến taxi|There is a taxi stand outside the hotel.|Ngoài khách sạn có bến taxi.|tiếng Anh Anh: taxi rank
 jumper cables|n|ˈdʒʌmpər ˌkeɪblz|ˈdʒʌmpə ˌkeɪblz|JĂM-pờ cây-bồz|dây câu bình ắc quy|Do you keep jumper cables in your car?|Trong xe bạn có dây câu bình không?|luôn ở số nhiều
@@ -135,13 +135,13 @@ seventeen|n, adj|ˌsevnˈtiːn|ˌsevnˈtiːn|xe-vần-TIN|mười bảy|Seventee
 twenty|n, adj|ˈtwenti|ˈtwenti|TUEN-ti|hai mươi|The tour takes twenty minutes.|Chuyến tham quan mất hai mươi phút.|người Mỹ hay đọc là tuen-ni
 thirty|n, adj|ˈθɜːrti|ˈθɜːti|THƠ-ti|ba mươi|Returns are accepted within thirty days.|Được trả hàng trong ba mươi ngày.|thirteen (13) nhấn âm sau
 fifty|n, adj|ˈfɪfti|ˈfɪfti|PHÍP-ti|năm mươi|The first fifty customers get a gift.|Năm mươi khách đầu tiên được quà.|fifteen (15) nhấn âm sau
-sixth|adj|sɪksθ|sɪksθ|xíc-x-th|thứ sáu|Our office is on the sixth floor.|Văn phòng chúng tôi ở tầng sáu.|the + số thứ tự
-seventh|adj|ˈsevnθ|ˈsevnθ|XE-vần-th|thứ bảy (thứ tự)|This is the seventh year of the festival.|Đây là năm thứ bảy của lễ hội.|không phải Saturday
-eighth|adj|eɪtθ|eɪtθ|ây-t-th|thứ tám|The deadline is the eighth of June.|Hạn chót là ngày tám tháng Sáu.|viết chỉ có một chữ t
-sixteenth|adj|ˌsɪksˈtiːnθ|ˌsɪksˈtiːnθ|xíc-x-TIN-th|thứ mười sáu|The sale ends on the sixteenth.|Đợt giảm giá hết vào ngày mười sáu.|ngày trong tháng đọc bằng số thứ tự
-twentieth|adj|ˈtwentiəθ|ˈtwentiəθ|TUEN-ti-ợth|thứ hai mươi|The firm will mark its twentieth anniversary.|Công ty sẽ kỷ niệm hai mươi năm.|y đổi thành ie rồi thêm th
-thirtieth|adj|ˈθɜːrtiəθ|ˈθɜːtiəθ|THƠ-ti-ợth|thứ ba mươi|Rent is due on the thirtieth of each month.|Tiền nhà phải trả vào ngày ba mươi hằng tháng.|dễ nhầm với thirteenth (13)
-hundredth|adj|ˈhʌndrədθ|ˈhʌndrədθ|HĂN-đrợt-th|thứ một trăm|The hundredth visitor won a free meal.|Người khách thứ một trăm được một bữa ăn miễn phí.|one hundredth còn là một phần trăm
+sixth|adj, n|sɪksθ|sɪksθ|xíc-x-th|thứ sáu|Our office is on the sixth floor.|Văn phòng chúng tôi ở tầng sáu.|the + số thứ tự
+seventh|adj, n|ˈsevnθ|ˈsevnθ|XE-vần-th|thứ bảy (thứ tự)|This is the seventh year of the festival.|Đây là năm thứ bảy của lễ hội.|không phải Saturday
+eighth|adj, n|eɪtθ|eɪtθ|ây-t-th|thứ tám|The deadline is the eighth of June.|Hạn chót là ngày tám tháng Sáu.|viết chỉ có một chữ t
+sixteenth|adj, n|ˌsɪksˈtiːnθ|ˌsɪksˈtiːnθ|xíc-x-TIN-th|thứ mười sáu|The sale ends on the sixteenth.|Đợt giảm giá hết vào ngày mười sáu.|ngày trong tháng đọc bằng số thứ tự
+twentieth|adj, n|ˈtwentiəθ|ˈtwentiəθ|TUEN-ti-ợth|thứ hai mươi|The firm will mark its twentieth anniversary.|Công ty sẽ kỷ niệm hai mươi năm.|y đổi thành ie rồi thêm th
+thirtieth|adj, n|ˈθɜːrtiəθ|ˈθɜːtiəθ|THƠ-ti-ợth|thứ ba mươi|Rent is due on the thirtieth of each month.|Tiền nhà phải trả vào ngày ba mươi hằng tháng.|dễ nhầm với thirteenth (13)
+hundredth|adj, n|ˈhʌndrədθ|ˈhʌndrədθ|HĂN-đrợt-th|thứ một trăm|The hundredth visitor won a free meal.|Người khách thứ một trăm được một bữa ăn miễn phí.|one hundredth còn là một phần trăm
 # 344|Sân khấu và âm nhạc|Stage and Music
 clarinet|n|ˌklærəˈnet|ˌklærəˈnet|cle-rờ-NÉT|kèn clarinet|She plays the clarinet in the city orchestra.|Cô chơi kèn clarinet trong dàn nhạc thành phố.|play the + nhạc cụ
 organ|n|ˈɔːrɡən|ˈɔːɡən|O-gần|đàn organ; cơ quan trong cơ thể|The church organ was built in 1890.|Cây đàn organ của nhà thờ làm năm 1890.|hai nghĩa khác hẳn nhau
@@ -154,23 +154,23 @@ karaoke|n|ˌkæriˈoʊki|ˌkæriˈəʊki|ke-ri-ÂU-ki|karaoke|The team went out 
 busker|n|ˈbʌskər|ˈbʌskə|BẮTX-cờ|người hát rong|A busker was singing near the station.|Một người hát rong đang hát gần nhà ga.|chủ yếu ở Anh; Mỹ nói street musician
 tour bus|n|ˈtʊr bʌs|ˈtʊə bʌs|TUA bắt|xe buýt đi lưu diễn, xe du lịch|The tour bus leaves from the main gate.|Xe du lịch xuất phát ở cổng chính.|tour đọc gần như tua
 setlist|n|ˈsetlɪst|ˈsetlɪst|XÉT-lít|danh sách bài sẽ diễn|The singer changed the setlist at the last minute.|Ca sĩ đổi danh sách bài vào phút chót.|set là một phần diễn
-amplifier|n|ˈæmplɪfaɪər|ˈæmplɪfaɪə|EM-pli-phai-ờ|máy khuếch đại âm thanh|The amplifier is too loud for this room.|Máy khuếch đại to quá so với căn phòng này.|nói tắt: amp
+amplifier|n|ˈæmplɪfaɪər|ˈæmplɪfaɪə|EM-pli-phai-ờ|máy khuếch đại âm thanh|The amplifier is too loud for this room.|Máy khuếch đại kêu to quá so với căn phòng này.|nói tắt: amp
 jazz|n|dʒæz|dʒæz|jéz|nhạc jazz|The hotel bar plays jazz in the evening.|Quầy bar khách sạn mở nhạc jazz buổi tối.|a jazz band
 musical|n|ˈmjuːzɪkl|ˈmjuːzɪkl|MIU-di-cồ|nhạc kịch|Tickets for the musical sold out in an hour.|Vé nhạc kịch hết trong một tiếng.|còn là tính từ: thuộc về âm nhạc
 plot|n|plɑːt|plɒt|plót|cốt truyện; mảnh đất|The plot of the play is hard to follow.|Cốt truyện của vở kịch khó theo dõi.|a plot of land là một mảnh đất
 # 345|Nói cho tự nhiên|Sounding Natural
-you bet|n|ˌjuː ˈbet|ˌjuː ˈbet|iu BÉT|chắc chắn rồi|"Can you help me?" "You bet!"|"Giúp tôi được không?" "Chắc chắn rồi!"|Part 2: một cách nói Yes
-suit yourself|v|ˌsuːt jərˈself|ˌsuːt jɔːˈself|xút do-XEO|tùy bạn|"I will skip lunch." "Suit yourself."|"Tôi bỏ bữa trưa." "Tùy bạn."|hơi lạnh nhạt, đừng dùng với khách
-beats me|v|ˌbiːts ˈmiː|ˌbiːts ˈmiː|bít-x MI|tôi chịu, không biết|"Why is the door locked?" "Beats me."|"Sao cửa khóa vậy?" "Tôi chịu."|Part 2: một cách nói I don't know
+you bet|phr|ˌjuː ˈbet|ˌjuː ˈbet|iu BÉT|chắc chắn rồi|"Can you help me?" "You bet!"|"Giúp tôi được không?" "Chắc chắn rồi!"|Part 2: một cách nói Yes
+suit yourself|phr|ˌsuːt jərˈself|ˌsuːt jɔːˈself|xút do-XEO|tùy bạn|"I will skip lunch." "Suit yourself."|"Tôi bỏ bữa trưa." "Tùy bạn."|hơi lạnh nhạt, đừng dùng với khách
+beats me|phr|ˌbiːts ˈmiː|ˌbiːts ˈmiː|bít-x MI|tôi chịu, không biết|"Why is the door locked?" "Beats me."|"Sao cửa khóa vậy?" "Tôi chịu."|Part 2: một cách nói I don't know
 not really|adv|ˌnɑːt ˈriːəli|ˌnɒt ˈrɪəli|nót RI-ờ-li|không hẳn|"Are you busy?" "Not really."|"Bạn bận không?" "Không hẳn."|từ chối nhẹ, mềm hơn No
-so do I|adv|ˌsoʊ də ˈaɪ|ˌsəʊ də ˈaɪ|xâu đu AI|tôi cũng vậy|"I work downtown." "So do I."|"Tôi làm ở trung tâm." "Tôi cũng vậy."|câu phủ định thì đáp Neither do I
+so do I|phr|ˌsoʊ də ˈaɪ|ˌsəʊ də ˈaɪ|xâu đu AI|tôi cũng vậy|"I work downtown." "So do I."|"Tôi làm ở trung tâm." "Tôi cũng vậy."|câu phủ định thì đáp Neither do I
 if you ask me|adv|ɪf ju ˈæsk miː|ɪf ju ˈɑːsk miː|íp iu ÉTX-K mi|theo tôi thì|If you ask me, the old logo was better.|Theo tôi thì logo cũ đẹp hơn.|thân mật, giống in my opinion
 the other day|adv|ði ˌʌðər ˈdeɪ|ði ˌʌðə ˈdeɪ|đi a-đờ ĐÂY|hôm nọ|I saw your brother the other day.|Hôm nọ tôi thấy anh bạn.|đi với thì quá khứ
 every other day|adv|ˌevri ˌʌðər ˈdeɪ|ˌevri ˌʌðə ˈdeɪ|e-vri a-đờ ĐÂY|cách ngày|Water this plant every other day.|Cây này cách ngày tưới một lần.|every other week là cách tuần
 for ages|adv|fər ˈeɪdʒɪz|fər ˈeɪdʒɪz|phờ ÂY-jịz|lâu lắm rồi|I have not been to the theater for ages.|Lâu lắm rồi tôi không đi xem kịch.|hay đi với have + V3
 on the dot|adv|ˌɑːn ðə ˈdɑːt|ˌɒn ðə ˈdɒt|on đờ ĐÓT|đúng giờ, không lệch phút nào|The shuttle leaves at six on the dot.|Xe đưa đón chạy đúng sáu giờ.|đứng sau giờ
-at a loss|adj|ˌæt ə ˈlɔːs|ˌæt ə ˈlɒs|ét ờ LÓT|không biết làm sao; chịu lỗ|They sold the building at a loss.|Họ bán lỗ tòa nhà.|at a loss for words là không biết nói gì
+at a loss|adj, adv|ˌæt ə ˈlɔːs|ˌæt ə ˈlɒs|ét ờ LÓT|không biết làm sao; chịu lỗ|They sold the building at a loss.|Họ bán lỗ tòa nhà.|at a loss for words là không biết nói gì
 at ease|adj|ˌæt ˈiːz|ˌæt ˈiːz|ét I-z|thoải mái|A good interviewer puts people at ease.|Người phỏng vấn giỏi làm người ta thấy thoải mái.|put someone at ease
-in style|adv|ɪn ˈstaɪl|ɪn ˈstaɪl|in XTAI-L|đang mốt; thật sang|Long coats are back in style.|Áo khoác dài lại đang mốt.|trái nghĩa: out of style
+in style|adj, adv|ɪn ˈstaɪl|ɪn ˈstaɪl|in XTAI-L|đang mốt; thật sang|Long coats are back in style.|Áo khoác dài lại đang mốt.|trái nghĩa: out of style
 back to back|adv|ˌbæk tə ˈbæk|ˌbæk tə ˈbæk|béc tờ BÉC|liên tiếp nhau|I have three meetings back to back.|Tôi có ba cuộc họp liên tiếp.|trước danh từ thì có gạch nối: back-to-back meetings
 hand in hand|adv|ˌhænd ɪn ˈhænd|ˌhænd ɪn ˈhænd|hen in HEN|tay trong tay; đi đôi với nhau|Good service and good sales go hand in hand.|Phục vụ tốt và bán chạy đi đôi với nhau.|go hand in hand with

@@ -123,7 +123,7 @@ perhaps|adv|pərˈhæps|pəˈhæps|pờ-HEPX|có lẽ|Perhaps we should order mo
 probably|adv|ˈprɑːbəbli|ˈprɒbəbli|PRO-bơ-bli|chắc là, có lẽ|She is probably still at lunch.|Chắc cô ấy còn đang ăn trưa.|đứng sau be, trước động từ thường
 usually|adv|ˈjuːʒuəli|ˈjuːʒuəli|DIU-zhu-ơ-li|thường thường|The mail usually comes before noon.|Thư thường tới trước trưa.|đi với hiện tại đơn
 always|adv|ˈɔːlweɪz|ˈɔːlweɪz|OL-quêiz|luôn luôn|He always arrives ten minutes early.|Anh ấy luôn tới sớm mười phút.|đi với hiện tại đơn
-often|adv|ˈɔːfn|ˈɒfn|O-phần|thường, hay|How often do you travel for work?|Bạn hay đi công tác không?|How often = bao lâu một lần
+often|adv|ˈɔːfn|ˈɒfn|O-phần|thường, hay|How often do you travel for work?|Bao lâu bạn đi công tác một lần?|How often = bao lâu một lần
 sometimes|adv|ˈsʌmtaɪmz|ˈsʌmtaɪmz|XĂM-taimz|thỉnh thoảng|The elevator sometimes stops between floors.|Thang máy thỉnh thoảng dừng giữa chừng.|khác sometime (một lúc nào đó)
 never|adv|ˈnevər|ˈnevə|NE-vờ|không bao giờ|I have never been to the new branch.|Tôi chưa bao giờ tới chi nhánh mới.|đã mang nghĩa phủ định, không thêm not
 # 177|Trạng từ chỉ nơi và mức độ|Adverbs of place and degree
@@ -166,7 +166,7 @@ mile|n|maɪl|maɪl|mai-ồl|dặm (khoảng 1,6 km)|The beach is a mile away.|B�
 percent|n|pərˈsent|pəˈsent|pờ-XEN(T)|phần trăm|Sales rose by ten percent.|Doanh số tăng mười phần trăm.|danh từ chung: percentage
 dollar|n|ˈdɑːlər|ˈdɒlə|ĐO-lờ|đô la|A bottle of water costs one dollar.|Một chai nước giá một đô.|a ten-dollar bill (tờ mười đô)
 cent|n|sent|sent|xen(t)|xu (một phần trăm đô)|I paid every cent of the bill.|Tôi trả hóa đơn không thiếu một xu.|99 cents
-inch|n|ɪntʃ|ɪntʃ|inch|tấc Anh (2,54 cm)|The shelf is one inch too wide.|Cái kệ rộng hơn một inch.|số nhiều: inches
+inch|n|ɪntʃ|ɪntʃ|inch|tấc Anh (2,54 cm)|The shelf is one inch too wide.|Cái kệ bị rộng dư một inch.|số nhiều: inches
 foot|n|fʊt|fʊt|phút|bàn chân; đơn vị dài 30 cm|The snow was one foot deep.|Tuyết dày ba mươi phân.|số nhiều: feet; on foot (đi bộ)
 gallon|n|ˈɡælən|ˈɡælən|GHE-lần|đơn vị khoảng 3,8 lít|The car uses a gallon of gas every thirty miles.|Xe chạy ba mươi dặm hết 3,8 lít xăng.|per gallon
 liter|n|ˈliːtər|ˈliːtə|LI-tờ|lít|Add one liter of water to the pot.|Đổ một lít nước vào nồi.|Anh viết: litre

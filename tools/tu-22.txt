@@ -144,7 +144,7 @@ closed|adj|kloʊzd|kləʊzd|C-LÂUZĐ|đóng cửa|The museum is closed on Monda
 former|adj|ˈfɔːrmər|ˈfɔːmə|PHO-mờ|cũ, trước đây|Her former boss wrote the letter.|Sếp cũ của cô ấy viết lá thư.|a former employee (nhân viên cũ)
 # 262|Tính từ ngắn, nhóm hai|Short adjectives, part two
 careless|adj|ˈkerləs|ˈkeələs|KE-lịt|bất cẩn|A careless mistake cost us a day.|Một lỗi bất cẩn làm mình mất một ngày.|đuôi -less = không có
-rough|adj|rʌf|rʌf|RẮPH|gồ ghề; sơ bộ|The sea was too rough for the ferry.|Biển động quá phà không chạy được.|a rough estimate (con số ước chừng)
+rough|adj|rʌf|rʌf|RẮPH|gồ ghề; (biển) động; sơ bộ|The sea was too rough for the ferry.|Biển động quá phà không chạy được.|a rough estimate (con số ước chừng)
 lucky|adj|ˈlʌki|ˈlʌki|LẮ-ki|may mắn|We were lucky to find a table.|Mình may mắn tìm được bàn.|trạng từ: luckily
 equal|adj, v|ˈiːkwəl|ˈiːkwəl|I-quồ|bằng nhau|Cut the cake into equal pieces.|Cắt bánh thành các miếng bằng nhau.|trạng từ: equally
 rich|adj|rɪtʃ|rɪtʃ|RÍT-ch|giàu; đậm đà|The coffee has a rich taste.|Cà phê có vị đậm đà.|rich in vitamins (giàu vitamin)

@@ -73,7 +73,7 @@ Thêm câu hỏi: Part 5 ở `tools/p5.txt` (mỗi dòng một câu, thêm vào 
 node tools/gop.mjs
 ```
 
-Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau, mỗi chủ đề 15 từ, mỗi dòng 9 ô. Lệnh sau kiểm tra rồi ghép vào `data/tu.json`, giữ nguyên 28 chủ đề đầu; cứ 4 chủ đề mới vào một ga. Ga Sơn Trà chỉ có từ mở rộng:
+Từ vựng mở rộng (chủ đề 29 trở đi) ở `tools/tu-5.txt` về sau, mỗi chủ đề 15 từ, mỗi dòng 9 ô. Loại từ gồm n, v, adj, adv, pron, prep, conj và phr (cụm từ, câu nói trọn vẹn). Đổi câu ví dụ thì phải thu lại giọng của chủ đề đó rồi chạy `node tools/gop-tieng.mjs`, lệnh này tự đặt tên tệp mới để máy đã lưu giọng cũ tải lại. Lệnh sau kiểm tra rồi ghép vào `data/tu.json`, giữ nguyên 28 chủ đề đầu; cứ 4 chủ đề mới vào một ga. Ga Sơn Trà chỉ có từ mở rộng:
 
 ```
 python3 tools/tu-moi.py

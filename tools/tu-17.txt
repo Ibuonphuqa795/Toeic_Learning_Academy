@@ -72,7 +72,7 @@ razor|n|ˈreɪzər|ˈreɪzə|RÊI-zờ|dao cạo|You may not carry a razor onto 
 lotion|n|ˈloʊʃn|ˈləʊʃn|LÂU-shần|sữa dưỡng da|Apply the lotion twice a day.|Thoa sữa dưỡng hai lần mỗi ngày.|hand lotion
 perfume|n|pərˈfjuːm|ˈpɜːfjuːm|pờ-PHIUM|nước hoa|The shop sells perfume and jewelry.|Tiệm bán nước hoa và trang sức.|a bottle of perfume
 makeup|n|ˈmeɪkʌp|ˈmeɪkʌp|MÊIK-ăp|đồ trang điểm|The actors need an hour for makeup.|Diễn viên cần một tiếng để trang điểm.|put on makeup (trang điểm)
-tissue|n|ˈtɪʃuː|ˈtɪʃuː|TI-shu|khăn giấy|Wrap the glasses in tissue paper.|Gói ly bằng giấy lụa.|a box of tissues
+tissue|n|ˈtɪʃuː|ˈtɪʃuː|TI-shu|khăn giấy; giấy lụa|Wrap the glasses in tissue paper.|Gói ly bằng giấy lụa.|a box of tissues
 haircut|n|ˈherkʌt|ˈheəkʌt|HE-căt|lần cắt tóc, kiểu tóc|I need a haircut before the interview.|Tôi cần cắt tóc trước buổi phỏng vấn.|get a haircut (đi cắt tóc)
 barber|n|ˈbɑːrbər|ˈbɑːbə|BA-bờ|thợ cắt tóc nam|The barber is sweeping the floor.|Người thợ cắt tóc đang quét sàn.|barbershop (tiệm cắt tóc nam)
 salon|n|səˈlɑːn|ˈsælɒn|xơ-LON|tiệm làm tóc, làm đẹp|The salon does not take walk-in customers on Fridays.|Thứ Sáu tiệm làm tóc chỉ nhận khách đặt trước.|beauty salon
@@ -97,7 +97,7 @@ champion|n|ˈtʃæmpiən|ˈtʃæmpiən|CHEM-pi-ần|nhà vô địch|The former 
 # 189|Nghề nghiệp, nhóm hai|More occupations
 surgeon|n|ˈsɜːrdʒən|ˈsɜːdʒən|XƠ-jần|bác sĩ phẫu thuật|The surgeon will see you after lunch.|Bác sĩ phẫu thuật sẽ gặp bạn sau bữa trưa.|việc mổ: surgery
 optician|n|ɑːpˈtɪʃn|ɒpˈtɪʃn|op-TI-shần|người bán và làm kính mắt|The optician adjusted my new glasses.|Người làm kính chỉnh lại mắt kính mới cho tôi.|glasses, lenses
-therapist|n|ˈθerəpɪst|ˈθerəpɪst|THE-rơ-pixt|nhà trị liệu|A physical therapist showed him some exercises.|Người tập vật lý trị liệu chỉ ông ấy vài động tác.|physical therapist
+therapist|n|ˈθerəpɪst|ˈθerəpɪst|THE-rơ-pixt|nhà trị liệu|A physical therapist showed him some exercises.|Chuyên viên vật lý trị liệu chỉ ông ấy vài động tác.|physical therapist
 paramedic|n|ˌpærəˈmedɪk|ˌpærəˈmedɪk|pe-rơ-ME-đik|nhân viên cấp cứu|A paramedic will be present at the race.|Sẽ có nhân viên cấp cứu ở cuộc đua.|đi cùng xe ambulance
 pilot|n, adj|ˈpaɪlət|ˈpaɪlət|PAI-lợt|phi công; thử nghiệm|The pilot announced a short delay.|Phi công báo trễ một lát.|pilot program (chương trình thử)
 interpreter|n|ɪnˈtɜːrprɪtər|ɪnˈtɜːprɪtə|in-TƠ-pri-tờ|người phiên dịch (nói)|We need an interpreter for the meeting with our Japanese clients.|Mình cần phiên dịch cho buổi họp với khách Nhật.|dịch viết: translator
@@ -123,7 +123,7 @@ singer|n|ˈsɪŋər|ˈsɪŋə|XING-ờ|ca sĩ|The singer has a cold, so the show
 lyrics|n|ˈlɪrɪks|ˈlɪrɪks|LI-rikx|lời bài hát|He wrote both the music and the lyrics.|Anh ấy viết cả nhạc lẫn lời.|luôn ở dạng số nhiều
 rhythm|n|ˈrɪðəm|ˈrɪðəm|RI-đầm|nhịp điệu|The audience clapped to the rhythm.|Khán giả vỗ tay theo nhịp.|chú ý cách viết
 fireworks|n|ˈfaɪərwɜːrks|ˈfaɪəwɜːks|PHAI-ờ-quơkx|pháo hoa|The fireworks begin at nine by the river.|Pháo hoa bắt đầu lúc chín giờ bên sông.|fireworks display (màn bắn pháo hoa)
-circus|n|ˈsɜːrkəs|ˈsɜːkəs|XƠ-kợs|rạp xiếc|The circus is in town until Sunday.|Đoàn xiếc ở thị trấn tới Chủ nhật.|circus tent (lều xiếc)
+circus|n|ˈsɜːrkəs|ˈsɜːkəs|XƠ-kợs|rạp xiếc; đoàn xiếc|The circus is in town until Sunday.|Đoàn xiếc ở thị trấn tới Chủ nhật.|circus tent (lều xiếc)
 clown|n|klaʊn|klaʊn|claon|chú hề|A clown is giving balloons to the children.|Chú hề đang phát bong bóng cho trẻ em.|hay gặp ở lễ hội, tiệc trẻ em
 magician|n|məˈdʒɪʃn|məˈdʒɪʃn|mơ-JI-shần|nhà ảo thuật|We hired a magician for the company picnic.|Chúng tôi thuê nhà ảo thuật cho buổi dã ngoại công ty.|trò ảo thuật: magic trick
 # 191|Chuyện trò và quan hệ|Getting along
@@ -148,7 +148,7 @@ purple|adj, n|ˈpɜːrpl|ˈpɜːpl|PƠ-pồl|màu tím|The purple flowers bloom 
 pink|adj, n|pɪŋk|pɪŋk|pingk|màu hồng|The invitation is printed on pink paper.|Thiệp mời in trên giấy hồng.|pale pink (hồng nhạt)
 orange|adj, n|ˈɔːrɪndʒ|ˈɒrɪndʒ|O-rinj|màu cam; quả cam|Workers in orange vests are repairing the road.|Công nhân mặc áo cam đang sửa đường.|orange juice (nước cam)
 gold|n, adj|ɡoʊld|ɡəʊld|gâul(đ)|vàng; màu vàng kim|The ring is made of gold.|Chiếc nhẫn làm bằng vàng.|gold medal (huy chương vàng)
-navy|adj, n|ˈneɪvi|ˈneɪvi|NÊI-vi|màu xanh đậm; hải quân|The uniform is a navy jacket and a white shirt.|Đồng phục là áo khoác xanh đậm và sơ mi trắng.|navy blue
+navy|adj, n|ˈneɪvi|ˈneɪvi|NÊI-vi|màu xanh dương đậm; hải quân|The uniform is a navy jacket and a white shirt.|Đồng phục là áo khoác xanh đậm và sơ mi trắng.|navy blue
 beige|adj, n|beɪʒ|beɪʒ|bêizh|màu be|The sofa is available in beige or brown.|Ghế sofa có màu be hoặc nâu.|đọc cuối là zh
 plain|adj|pleɪn|pleɪn|plêin|trơn, đơn giản; rõ ràng|I'd like a plain white envelope.|Cho tôi phong bì trắng trơn.|plain yogurt (sữa chua không vị)
 striped|adj|straɪpt|straɪpt|xtraipt|có sọc|The man in the striped shirt is my boss.|Người mặc áo sọc là sếp tôi.|danh từ: stripe

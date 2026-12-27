@@ -45,7 +45,7 @@ const GA=[
  {ten:'Chùa Thiên Mụ',noi:'Đồi Hà Khê, Huế',anh:'thienmu',ca:['Gió đưa cành trúc la đà,','Tiếng chuông Thiên Mụ, canh gà Thọ Xương.'],ke:'Tháp Phước Duyên bảy tầng, cao 21 m, dựng năm 1844 bên sông Hương.'},
  // sap: ga chưa mở, chỉ ngắm cảnh, không có từ vựng và không tính vào tổng
  {ten:'Vũng Tàu',noi:'Bãi Sau, nhìn về Núi Nhỏ',anh:'vungtau',am:'vungtau',sap:1,ca:['Ga cuối của chuyến tàu,','nơi biển xanh đang đợi em.'],ke:'Tượng Chúa Kitô Vua cao 32 m dang tay trên Núi Nhỏ, bên cạnh là ngọn hải đăng nhìn ra biển.'}];
-const LOAI={n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',pron:'đại từ',prep:'giới từ',conj:'từ nối'},loaiVi=p=>p.split(',').map(x=>LOAI[x.trim()]||x).join(', ');
+const LOAI={n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',pron:'đại từ',prep:'giới từ',conj:'từ nối',phr:'cụm từ'},loaiVi=p=>p.split(',').map(x=>LOAI[x.trim()]||x).join(', ');
 const PH={
  1:{ten:'Part 1, tả ảnh',luat:'Nhìn ảnh trước khi nghe: có người không, đang làm gì, vật nằm ở đâu. Ảnh không có người thì loại câu có người làm việc, và loại gần hết các câu <b>being + V3</b>.'},
  2:{ten:'Part 2, hỏi đáp',luat:'Bắt từ để hỏi ở đầu câu. Câu hỏi <b>Wh-</b> thì loại Yes/No. Đáp án lặp lại một từ nghe giống trong câu hỏi thường là bẫy.'},
@@ -61,7 +61,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','so']];
 
 /* ---------- trạng thái ---------- */
-const MB=86;const MBT=317;const PB='1.54.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=86;const MBT=317;const PB='1.55.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,CUM=null,TR=null,TD=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -184,7 +184,7 @@ function batToa(b,t){canh(gaCua(b));napTruoc('t'+b);TR.nap();const lai=t<(K.kho.
   noi=/adv|conj|prep/,kieu=tron(['go','dien','chep','go','dien']);
   V={loai:'hoc',b,t,lai,sai:new Set(),lien:0,n:0,kq:null,ds:ids.map(i=>[b,i]),hang:[...(lai?[]:khoiDong()),...ids.map(i=>({k:'doan',b,i})),...(ids.length>1?[{k:'ghep'}]:[]),...tron(ids).map((i,j)=>({k:noi.test(w(b,i).pos)&&kieu[j]=='go'?'dien':kieu[j],b,i}))]};veBuoc()}
 function onTap(){TR.nap();const ds=K.denHan().slice(0,20);if(!ds.length){const b=baiKe();bang('Ôn hôm nay',`<h2>Hôm nay chưa có từ nào đến hạn</h2><p>Từ vừa học sẽ quay lại sau 1, 2, 4, 8, 16 rồi 32 ngày. Nhớ được thì khoảng nghỉ dài gấp đôi, quên thì về lại 1 ngày.</p><div class="nutnhom">${b?`<a class="nut" href="#hoc-${b}">Học ${e(TU[b-1].vi)}</a>`:''}<a class="nut p" href="#so">Mở sổ từ</a></div>`,{lui:'ga'});return}
-  canh(gaCua(ds[0][0]));V={loai:'on',sai:new Set(),lien:0,n:0,kq:null,ds,hang:tron(ds).map(([b,i])=>{const o=K.tu(b,i),c=o.b<=1?['nghe','dien']:/adv|conj|prep/.test(w(b,i).pos)?['dien','chep']:['go','chep','dien'];return{k:c[Math.floor(Math.random()*c.length)],b,i}})};veBuoc()}
+  canh(gaCua(ds[0][0]));V={loai:'on',sai:new Set(),lien:0,n:0,kq:null,ds,hang:tron(ds).map(([b,i])=>{const o=K.tu(b,i),c=o.b<=1?['nghe','dien']:/adv|conj|prep|phr/.test(w(b,i).pos)?['dien','chep']:['go','chep','dien'];return{k:c[Math.floor(Math.random()*c.length)],b,i}})};veBuoc()}
 const DAUH={doan:'Đoán nghĩa trước khi xem',ghep:'Ghép từ với nghĩa',dien:'Điền từ vào câu',go:'Nhìn nghĩa, gõ từ tiếng Anh',chep:'Nghe và gõ lại từ',nghe:'Nghe và chọn nghĩa'};
 function khungBuoc(than,chan=''){const P=V,pc=Math.round(P.n/P.hang.length*100),td=P.loai=='on'?`Ôn hôm nay<small>${P.ds.length} từ</small>`:`${e(TU[P.b-1].vi)}<small>Toa ${P.t+1} trên 3</small>`;
   bang(td,than,{lam:1,lui:P.loai=='on'?'ga':'tu',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan})}

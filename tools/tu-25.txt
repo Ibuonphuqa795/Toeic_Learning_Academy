@@ -3,7 +3,7 @@ work|v, n|wɜːrk|wɜːk|UƠC|làm việc; chạy (máy); công việc|I work fr
 call|v, n|kɔːl|kɔːl|CÔL|gọi, gọi điện; cuộc gọi|Please call me after lunch.|Ăn trưa xong gọi tôi nhé.|return a call (gọi lại)
 look|v, n|lʊk|lʊk|LÚC|nhìn; trông có vẻ|You look tired today.|Hôm nay trông bạn mệt.|look at (nhìn), look for (tìm), look like (trông giống)
 make|v|meɪk|meɪk|MÊIC|làm ra; khiến|They make their own bread.|Họ tự làm bánh mì.|quá khứ: made; make + người + động từ (khiến ai làm gì)
-get|v|ɡet|ɡet|GHÉT|nhận được; trở nên; tới nơi|Where did you get that lamp?|Bạn mua cây đèn đó ở đâu?|quá khứ: got; get to (tới một nơi)
+get|v|ɡet|ɡet|GHÉT|nhận, có được, mua; trở nên; tới nơi|Where did you get that lamp?|Bạn mua cây đèn đó ở đâu?|quá khứ: got; get to (tới một nơi)
 try|v, n|traɪ|traɪ|TRAI|thử, cố gắng|I'll try to finish by six.|Tôi sẽ cố xong trước sáu giờ.|try to do (cố làm); try doing (làm thử xem)
 run|v, n|rʌn|rʌn|RĂN|chạy; điều hành; hoạt động|The buses run until midnight.|Xe buýt chạy tới nửa đêm.|quá khứ: ran; run a shop (trông coi một tiệm)
 sit|v|sɪt|sɪt|XÍT|ngồi|Would you like to sit by the window?|Bạn muốn ngồi cạnh cửa sổ không?|quá khứ: sat
@@ -44,7 +44,7 @@ angry|adj|ˈæŋɡri|ˈæŋɡri|ENG-gri|giận|The customer wasn't angry at all.
 unhappy|adj|ʌnˈhæpi|ʌnˈhæpi|ăn-HÉP-pi|không vui, không hài lòng|Were you unhappy with your meal?|Quý khách không hài lòng về bữa ăn ạ?|unhappy with = dissatisfied with
 thirsty|adj|ˈθɜːrsti|ˈθɜːsti|THƠX-ti|khát nước|Bring water in case you get thirsty.|Đem nước theo phòng khi khát.|danh từ: thirst
 blind|adj, n|blaɪnd|blaɪnd|BLAINĐ|mù; tấm rèm cuốn|The library has books for blind readers.|Thư viện có sách cho người khiếm thị.|blinds số nhiều: rèm cửa sổ
-dear|adj|dɪr|dɪə|ĐIA|thân mến, kính gửi|She is a dear friend of mine.|Cô ấy là bạn thân của tôi.|Dear + tên mở đầu thư; Oh, dear! (ôi trời!)
+dear|adj|dɪr|dɪə|ĐIA|thân thiết, yêu quý; thân mến, kính gửi|She is a dear friend of mine.|Cô ấy là bạn thân của tôi.|Dear + tên mở đầu thư; Oh, dear! (ôi trời!)
 fantastic|adj|fænˈtæstɪk|fænˈtæstɪk|phen-TÉX-tịc|tuyệt vời|You did a fantastic job.|Bạn làm tuyệt lắm.|cùng nghĩa: wonderful, terrific
 # 284|Số và thứ tự|Numbers and order
 first|adj, adv, n|fɜːrst|fɜːst|PHƠXT|đầu tiên; trước hết|Who was the first to arrive?|Ai tới đầu tiên?|at first (lúc đầu); first of all (trước hết)
@@ -53,9 +53,9 @@ third|adj, n|θɜːrd|θɜːd|THƠĐ|thứ ba; một phần ba|Our office is on 
 fourth|adj, n|fɔːrθ|fɔːθ|PHOTH|thứ tư; một phần tư|This is my fourth visit to Rome.|Đây là lần thứ tư tôi tới Rome.|nghe giống forth (về phía trước)
 fifth|adj, n|fɪfθ|fɪfθ|PHÍPTH|thứ năm; một phần năm|She finished fifth in the race.|Cô ấy về thứ năm.|số đếm: five
 last|adj, adv, v|læst|lɑːst|LÉXT|cuối cùng; vừa rồi; kéo dài|The meetings last about an hour.|Các cuộc họp kéo dài khoảng một tiếng.|at last (cuối cùng cũng); last week (tuần trước)
-hundred|n|ˈhʌndrəd|ˈhʌndrəd|HĂN-đrợt|một trăm|About a hundred people came.|Khoảng một trăm người tới.|two hundred, không thêm s; hundreds of (hàng trăm)
-fifteen|n|ˌfɪfˈtiːn|ˌfɪfˈtiːn|phíp-TIN|mười lăm|The break is fifteen minutes long.|Giờ nghỉ dài mười lăm phút.|nhấn âm sau; dễ nghe nhầm với fifty (nhấn âm đầu)
-sixty|n|ˈsɪksti|ˈsɪksti|XÍCX-ti|sáu mươi|The hall seats sixty guests.|Sảnh chứa sáu mươi khách.|dễ nghe nhầm với sixteen (nhấn âm sau)
+hundred|n, adj|ˈhʌndrəd|ˈhʌndrəd|HĂN-đrợt|một trăm|About a hundred people came.|Khoảng một trăm người tới.|two hundred, không thêm s; hundreds of (hàng trăm)
+fifteen|n, adj|ˌfɪfˈtiːn|ˌfɪfˈtiːn|phíp-TIN|mười lăm|The break is fifteen minutes long.|Giờ nghỉ dài mười lăm phút.|nhấn âm sau; dễ nghe nhầm với fifty (nhấn âm đầu)
+sixty|n, adj|ˈsɪksti|ˈsɪksti|XÍCX-ti|sáu mươi|The hall seats sixty guests.|Sảnh chứa sáu mươi khách.|dễ nghe nhầm với sixteen (nhấn âm sau)
 zero|n|ˈzɪroʊ|ˈzɪərəʊ|ZÍ-râu|số không|The temperature fell to zero last night.|Tối qua nhiệt độ xuống không độ.|đọc số điện thoại có thể nói là oh
 again|adv|əˈɡen|əˈɡen|ờ-GHEN|lần nữa, lại|Could you say that again?|Bạn nói lại được không?|once again (một lần nữa)
 bit|n|bɪt|bɪt|BÍT|một chút|I'm a bit early, I'm afraid.|Tôi e là tôi tới hơi sớm.|a bit = a little; bit by bit (từng chút)

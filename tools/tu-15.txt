@@ -43,7 +43,7 @@ switch|v, n|swɪtʃ|swɪtʃ|xuých|đổi, chuyển; công tắc|Can we switch s
 stay|v, n|steɪ|steɪ|xtêi|ở lại; giữ nguyên|Most guests stay for three nights.|Đa số khách ở ba đêm.|enjoy your stay
 own|v, adj|oʊn|əʊn|oun|sở hữu; của riêng|They own two bakeries in town.|Họ có hai tiệm bánh trong thị trấn.|on your own: tự mình
 park|v, n|pɑːrk|pɑːk|pac(k)|đỗ xe; công viên|You can park behind the building.|Bạn đỗ xe phía sau tòa nhà được.|parking lot: bãi đỗ xe
-grow|v|ɡroʊ|ɡrəʊ|grâu|lớn lên, trồng|Sales continue to grow every year.|Doanh số mỗi năm mỗi tăng.|grew, grown; growth: sự tăng trưởng
+grow|v|ɡroʊ|ɡrəʊ|grâu|lớn lên, trồng; tăng, phát triển|Sales continue to grow every year.|Doanh số mỗi năm mỗi tăng.|grew, grown; growth: sự tăng trưởng
 spell|v|spel|spel|xpeo|đánh vần|Could you spell your last name for me?|Bạn đánh vần họ của bạn giúp tôi?|spelling: chính tả
 thank|v|θæŋk|θæŋk|then(k)|cảm ơn|I would like to thank everyone for coming.|Tôi xin cảm ơn mọi người đã tới.|thank someone for + V-ing
 # 144|Động từ trong câu hỏi suy luận|Verbs for inference questions
@@ -185,7 +185,7 @@ glue|n, v|ɡluː|ɡluː|glu|keo dán; dán|The glue dries in about an hour.|Keo 
 clay|n|kleɪ|kleɪ|clêi|đất sét|The pots are made from local clay.|Mấy cái chậu làm từ đất sét địa phương.|pottery: đồ gốm
 ribbon|n|ˈrɪbən|ˈrɪbən|RÍ-bần|dây ruy băng|She tied the gift box with a red ribbon.|Cô buộc hộp quà bằng ruy băng đỏ.|ribbon-cutting ceremony: lễ cắt băng
 bead|n|biːd|biːd|biđ|hạt cườm|Each bead is painted a different color.|Mỗi hạt cườm được sơn một màu.|bead necklace
-pattern|n|ˈpætərn|ˈpætn|PÉ-tờn|mẫu, hoa văn|I like the flower pattern on this plate.|Tôi thích hoa văn trên cái đĩa này.|còn nghĩa: quy luật
+pattern|n|ˈpætərn|ˈpætn|PÉ-tờn|mẫu, họa tiết, hoa văn|I like the flower pattern on this plate.|Tôi thích họa tiết hoa trên cái đĩa này.|còn nghĩa: quy luật
 carve|v|kɑːrv|kɑːv|cav|chạm khắc|He can carve a bird from a piece of wood.|Ông khắc được con chim từ một khúc gỗ.|wood carving
 weave|v|wiːv|wiːv|quiv|dệt, đan|Visitors can watch local women weave baskets.|Khách được xem phụ nữ địa phương đan giỏ.|wove, woven
 handmade|adj|ˌhændˈmeɪd|ˌhændˈmeɪd|hen-MÊIĐ|làm thủ công|The shop sells handmade soap.|Tiệm bán xà phòng làm thủ công.|đồng nghĩa: made by hand
@@ -336,7 +336,7 @@ stockpile|v, n|ˈstɑːkpaɪl|ˈstɒkpaɪl|XTÓC-paiu|tích trữ; kho dự tr�
 doorstep|n|ˈdɔːrstep|ˈdɔːstep|ĐO-xtép|bậc cửa|We deliver fresh bread to your doorstep.|Chúng tôi giao bánh mì mới tới tận cửa nhà.|hay gặp trong quảng cáo
 # 162|Máy móc và dây chuyền|Machines and production lines
 robot|n|ˈroʊbɑːt|ˈrəʊbɒt|RÂU-bót|người máy|A robot moves the boxes to the shelves.|Người máy chuyển thùng lên kệ.|robotic arm: cánh tay máy
-gear|n|ɡɪr|ɡɪə|ghia|bánh răng; đồ nghề|All hikers must bring rain gear.|Ai đi bộ đường dài cũng phải mang đồ đi mưa.|safety gear: đồ bảo hộ
+gear|n|ɡɪr|ɡɪə|ghia|bánh răng; đồ dùng, trang bị|All hikers must bring rain gear.|Ai đi bộ đường dài cũng phải mang đồ đi mưa.|safety gear: đồ bảo hộ
 bolt|n, v|boʊlt|bəʊlt|bâu(t)|bu lông; bắt chặt|One bolt is missing from the chair.|Cái ghế thiếu một con bu lông.|nuts and bolts
 gauge|n, v|ɡeɪdʒ|ɡeɪdʒ|ghêi(ch)|đồng hồ đo; đo, ước lượng|Check the pressure gauge every hour.|Mỗi giờ xem đồng hồ áp suất một lần.|fuel gauge: đồng hồ xăng
 weld|v|weld|weld|queo(đ)|hàn|Only trained staff may weld the frames.|Chỉ người được đào tạo mới được hàn khung.|welder: thợ hàn

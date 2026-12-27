@@ -1,7 +1,7 @@
 # 57|Lương và chế độ|Pay and conditions
 payroll|n|ˈpeɪroʊl|ˈpeɪrəʊl|PÊI-râul|bảng lương, bộ phận tính lương|Two new employees were added to the payroll.|Hai nhân viên mới được thêm vào bảng lương.|on the payroll (đang làm việc hưởng lương)
 paycheck|n|ˈpeɪtʃek|ˈpeɪtʃek|PÊI-chek|tiền lương nhận mỗi kỳ|Your paycheck will be sent to your bank account.|Tiền lương sẽ được chuyển vào tài khoản của bạn.|Tiếng Anh Anh viết: pay cheque
-wage|n|weɪdʒ|weɪdʒ|uêịj|tiền công|The company raised wages, so the hourly wage is now fifteen dollars.|Công ty tăng công nên giờ mỗi giờ được mười lăm đô.|hourly wage (tiền công theo giờ); salary tính theo năm hoặc tháng
+wage|n|weɪdʒ|weɪdʒ|uêịj|tiền công|The company raised wages, so the hourly wage is now fifteen dollars.|Công ty tăng tiền công nên giờ mỗi giờ được mười lăm đô.|hourly wage (tiền công theo giờ); salary tính theo năm hoặc tháng
 overtime|n, adv|ˈoʊvərtaɪm|ˈəʊvətaɪm|ÂU-vờ-taim|giờ làm thêm|Staff who work overtime are paid extra.|Nhân viên làm thêm giờ được trả thêm tiền.|work overtime (làm thêm giờ), không dùng do
 compensation|n|ˌkɑːmpenˈseɪʃn|ˌkɒmpenˈseɪʃn|kom-pen-XÊI-shần|tiền bồi thường, thù lao|The airline offered compensation for the long delay.|Hãng bay bồi thường vì chuyến bay trễ lâu.|compensate someone for (bồi thường cho ai về)
 allowance|n|əˈlaʊəns|əˈlaʊəns|ờ-LAO-ần(x)|tiền trợ cấp, mức cho phép|Drivers receive a daily meal allowance.|Tài xế được trợ cấp tiền ăn mỗi ngày.|baggage allowance (mức hành lý cho phép)

@@ -1,7 +1,7 @@
 # 240|Danh từ đuôi -tion, nhóm hai|More nouns in -tion
 application|n|ˌæplɪˈkeɪʃn|ˌæplɪˈkeɪʃn|áp-pli-KÊI-shần|đơn xin; ứng dụng|Your application must be received by May 1.|Đơn của bạn phải tới trước ngày 1 tháng 5.|submit an application (nộp đơn); người nộp: applicant
-donation|n|doʊˈneɪʃn|dəʊˈneɪʃn|đâu-NÊI-shần|khoản quyên góp|Every donation helps the animal shelter.|Mỗi khoản quyên góp đều giúp trạm cứu hộ.|make a donation; động từ: donate
-protection|n|prəˈtekʃn|prəˈtekʃn|prờ-TÉC-shần|sự bảo vệ|These gloves offer protection from heat.|Đôi găng này giúp tránh nóng.|protection from/against + N
+donation|n|doʊˈneɪʃn|dəʊˈneɪʃn|đâu-NÊI-shần|khoản quyên góp|Every donation helps the animal shelter.|Mỗi khoản quyên góp đều giúp trạm cứu hộ động vật.|make a donation; động từ: donate
+protection|n|prəˈtekʃn|prəˈtekʃn|prờ-TÉC-shần|sự bảo vệ|These gloves offer protection from heat.|Đôi găng này giúp chống nóng.|protection from/against + N
 demonstration|n|ˌdemənˈstreɪʃn|ˌdemənˈstreɪʃn|đe-mần-X-TRÊI-shần|buổi trình diễn cách dùng|The chef will give a cooking demonstration.|Đầu bếp sẽ trình diễn nấu ăn.|give a demonstration; động từ: demonstrate
 production|n|prəˈdʌkʃn|prəˈdʌkʃn|prờ-ĐĂC-shần|việc sản xuất, sản lượng|Production will stop for two days next week.|Tuần sau sẽ ngừng sản xuất hai ngày.|production line (dây chuyền sản xuất)
 description|n|dɪˈskrɪpʃn|dɪˈskrɪpʃn|đi-X-CRÍP-shần|bản mô tả|Read the job description carefully.|Hãy đọc kỹ bản mô tả công việc.|động từ: describe
@@ -52,8 +52,8 @@ chance|n|tʃæns|tʃɑːns|CHEN-x|cơ hội; khả năng|This is your last chanc
 piece|n|piːs|piːs|PÍT-x|mẩu, miếng, món|She cut the pie and gave me a piece.|Cô ấy cắt bánh rồi cho tôi một miếng.|a piece of furniture (một món đồ nội thất)
 kind|n, adj|kaɪnd|kaɪnd|CAIN|loại; tử tế|What kind of work do you do?|Bạn làm loại công việc gì?|It's very kind of you. (Bạn thật tử tế.)
 level|n|ˈlevl|ˈlevl|LE-vồ|mức, cấp độ; tầng|Choose the course that fits your level.|Hãy chọn khóa hợp trình độ của bạn.|entry-level job (việc cho người mới)
-sense|n, v|sens|sens|XEN-x|giác quan, cảm giác; ý nghĩa|He has a great sense of humor.|Anh ấy rất có khiếu hài hước.|make sense (hợp lý)
-task|n|tæsk|tɑːsk|TÁT-x-k|nhiệm vụ, việc phải làm|Each task should take ten minutes.|Mỗi việc nên mất mười phút.|assign a task (giao việc)
+sense|n, v|sens|sens|XEN-x|giác quan, cảm giác; khiếu; ý nghĩa|He has a great sense of humor.|Anh ấy rất có khiếu hài hước.|make sense (hợp lý)
+task|n|tæsk|tɑːsk|TÁT-x-k|nhiệm vụ, việc phải làm|Each task should take ten minutes.|Mỗi việc chắc mất khoảng mười phút.|assign a task (giao việc)
 truth|n|truːθ|truːθ|TRÚT-th|sự thật|To tell the truth, I was surprised.|Nói thật thì tôi đã ngạc nhiên.|tính từ: true
 imagination|n|ɪˌmædʒɪˈneɪʃn|ɪˌmædʒɪˈneɪʃn|i-ma-chi-NÊI-shần|trí tưởng tượng|The story shows a lot of imagination.|Câu chuyện giàu trí tưởng tượng.|động từ: imagine
 relief|n|rɪˈliːf|rɪˈliːf|ri-LÍP|sự nhẹ nhõm; cứu trợ|It was a relief to find my passport.|Tìm thấy hộ chiếu tôi nhẹ cả người.|What a relief! (Nhẹ cả người!)
@@ -83,7 +83,7 @@ bleach|n, v|bliːtʃ|bliːtʃ|BLÍT-ch|thuốc tẩy; tẩy trắng|Do not use b
 dryer|n|ˈdraɪər|ˈdraɪə|ĐRAI-ờ|máy sấy|The dryer stops after an hour.|Máy sấy tự dừng sau một tiếng.|hair dryer (máy sấy tóc)
 duster|n|ˈdʌstər|ˈdʌstə|ĐĂT-x-tờ|cây phủi bụi, khăn lau bụi|She cleaned the shelves with a duster.|Cô ấy lau kệ bằng cây phủi bụi.|động từ: dust (phủi bụi)
 dustpan|n|ˈdʌstpæn|ˈdʌstpæn|ĐĂT-x-pen|đồ hốt rác|The broom and dustpan are in the closet.|Chổi và đồ hốt rác ở trong tủ.|đi cặp với broom (cây chổi)
-ironing board|n|ˈaɪərnɪŋ bɔːrd|ˈaɪənɪŋ bɔːd|AI-ờ-ninh-BO|bàn ủi đồ, giá để ủi|There is an ironing board in the closet.|Trong tủ có bàn để ủi đồ.|iron đọc AI-ần, chữ r câm
+ironing board|n|ˈaɪərnɪŋ bɔːrd|ˈaɪənɪŋ bɔːd|AI-ờ-ninh-BO|bàn để ủi đồ|There is an ironing board in the closet.|Trong tủ có bàn để ủi đồ.|iron đọc AI-ần, chữ r câm
 scrub|v|skrʌb|skrʌb|X-CRẮP|chà, cọ mạnh|Scrub the pan gently with warm water.|Cọ chảo nhẹ tay bằng nước ấm.|scrub the floor (cọ sàn)
 sponge|n|spʌndʒ|spʌndʒ|X-PĂN-ch|miếng bọt biển|Wipe the counter with a wet sponge.|Lau quầy bằng miếng bọt biển ướt.|sponge cake (bánh bông lan)
 squeegee|n|ˈskwiːdʒiː|ˈskwiːdʒiː|X-KUI-chi|cây gạt nước lau kính|He is cleaning the glass with a squeegee.|Anh ấy đang lau kính bằng cây gạt nước.|gặp trong ảnh lau cửa sổ

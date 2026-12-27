@@ -77,7 +77,7 @@ picture|n, v|ˈpɪktʃər|ˈpɪktʃə|PÍC-chờ|bức hình, bức tranh; hình
 photograph|n, v|ˈfoʊtəɡræf|ˈfəʊtəɡrɑːf|PHÂU-tờ-gráp|bức ảnh; chụp ảnh|The photograph shows the old station.|Bức ảnh chụp nhà ga cũ.|viết gọn: photo; người chụp: photographer
 map|n, v|mæp|mæp|MÉP|bản đồ|A map of the park is on the back.|Bản đồ công viên ở mặt sau.|look at the map (xem bản đồ)
 note|n, v|noʊt|nəʊt|NÂU-t|lời ghi chú; lưu ý|I left a note on your desk.|Tôi để mẩu ghi chú trên bàn bạn.|Please note that… (Xin lưu ý rằng…)
-text|n, v|tekst|tekst|TÉC-x|văn bản; nhắn tin|Send me a text when you arrive.|Tới nơi nhắn tin cho tôi nhé.|text message (tin nhắn)
+text|n, v|tekst|tekst|TÉC-x|văn bản, tin nhắn; nhắn tin|Send me a text when you arrive.|Tới nơi nhắn tin cho tôi nhé.|text message (tin nhắn)
 # 230|Bữa ăn và thực phẩm|Meals and food
 food|n|fuːd|fuːd|PHÚT|thức ăn|The food here is always fresh.|Đồ ăn ở đây lúc nào cũng tươi.|seafood (hải sản); food court (khu ăn uống)
 meal|n|miːl|miːl|MIU|bữa ăn|A hot meal is included in the ticket.|Vé đã gồm một bữa ăn nóng.|prepare a meal (nấu bữa ăn)
@@ -166,10 +166,10 @@ feel|v|fiːl|fiːl|PHIU|cảm thấy|Please feel free to call me.|Cứ gọi cho
 smell|v, n|smel|smel|X-MEO|có mùi; mùi|These flowers smell wonderful.|Mấy bông hoa này thơm quá.|smell + tính từ: smell good
 sound|v, n|saʊnd|saʊnd|XAO-n|nghe có vẻ; âm thanh|You sound tired today.|Hôm nay nghe bạn có vẻ mệt.|That sounds good (nghe được đó)
 catch|v|kætʃ|kætʃ|KÉT-ch|bắt, bắt kịp|I have to catch the last bus.|Tôi phải bắt kịp chuyến xe cuối.|catch, caught, caught; catch a cold (bị cảm)
-hurt|v, adj|hɜːrt|hɜːt|HỚT|làm đau; bị thương|My feet hurt after the tour.|Đi tham quan về chân tôi đau.|ba thì viết như nhau: hurt, hurt, hurt
+hurt|v, adj|hɜːrt|hɜːt|HỚT|đau, làm đau; bị thương|My feet hurt after the tour.|Đi tham quan về chân tôi đau.|ba thì viết như nhau: hurt, hurt, hurt
 invent|v|ɪnˈvent|ɪnˈvent|in-VEN|phát minh|He hopes to invent a quieter engine.|Ông ấy mong phát minh ra động cơ êm hơn.|invention (phát minh), inventor (nhà phát minh)
 discover|v|dɪˈskʌvər|dɪˈskʌvə|đi-X-CĂ-vờ|khám phá, phát hiện|Visitors can discover the old town on foot.|Khách có thể đi bộ khám phá phố cổ.|danh từ: discovery
-fail|v|feɪl|feɪl|PHÊIU|thất bại; không làm được|If the pump should fail, call this number.|Nếu máy bơm hư, hãy gọi số này.|fail to do (không làm); failure (thất bại)
+fail|v|feɪl|feɪl|PHÊIU|thất bại; không làm được; hỏng, ngừng chạy|If the pump should fail, call this number.|Nếu máy bơm hư, hãy gọi số này.|fail to do (không làm); failure (thất bại)
 laugh|v, n|læf|lɑːf|LÁP|cười|His jokes always make us laugh.|Chuyện đùa của anh ấy luôn làm chúng tôi cười.|laugh at (cười nhạo); danh từ: laughter
 burn|v, n|bɜːrn|bɜːn|BƠN|cháy, làm cháy; vết bỏng|Be careful not to burn the toast.|Cẩn thận đừng làm cháy bánh mì.|burn out (cháy hỏng; kiệt sức)
 earn|v|ɜːrn|ɜːn|ƠN|kiếm được, giành được|Members earn points on every purchase.|Hội viên được cộng điểm mỗi lần mua.|earn money (kiếm tiền), earn a degree (lấy bằng)

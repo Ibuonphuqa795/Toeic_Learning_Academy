@@ -42,7 +42,7 @@ online|adj, adv|ˌɑːnˈlaɪn|ˌɒnˈlaɪn|on-LAIN|trực tuyến|Registration 
 wireless|adj|ˈwaɪərləs|ˈwaɪələs|OAI-ờ-lợx|không dây|Wireless Internet is free for all guests.|Internet không dây miễn phí cho mọi khách.|wire (dây) + less (không)
 privacy|n|ˈpraɪvəsi|ˈprɪvəsi|PRAI-vờ-xi|sự riêng tư|Read our privacy policy before signing up.|Đọc chính sách bảo mật trước khi đăng ký.|privacy policy (chính sách quyền riêng tư)
 function|n, v|ˈfʌŋkʃn|ˈfʌŋkʃn|PHẮNK-shần|chức năng, hoạt động|The search function helps you find old messages.|Chức năng tìm kiếm giúp bạn tìm tin nhắn cũ.|functional (dùng được, tiện dụng). Còn nghĩa: buổi lễ, a company function
-user-friendly|adj|ˌjuːzər ˈfrendli|ˌjuːzə ˈfrendli|iu-zờ-PHREN-li|dễ dùng|The new menu is simple and user-friendly.|Thực đơn mới đơn giản và dễ dùng.|friendly là tính từ dù có đuôi ly
+user-friendly|adj|ˌjuːzər ˈfrendli|ˌjuːzə ˈfrendli|iu-zờ-PHREN-li|dễ dùng|The new menu is simple and user-friendly.|Trình đơn mới đơn giản và dễ dùng.|friendly là tính từ dù có đuôi ly
 automatic|adj|ˌɔːtəˈmætɪk|ˌɔːtəˈmætɪk|o-tờ-ME-tik|tự động|Automatic payments save you time.|Thanh toán tự động giúp bạn đỡ tốn giờ.|automatically (trạng từ); automate (tự động hóa)
 website|n|ˈwebsaɪt|ˈwebsaɪt|UÉB-xait|trang web|The schedule is posted on our website.|Lịch được đăng trên trang web của chúng tôi.|on the website, không dùng in
 connect|v|kəˈnekt|kəˈnekt|kờ-NEK(T)|kết nối|I can't connect my laptop to the projector.|Tôi không nối được laptop với máy chiếu.|connect A to B; connection (kết nối)

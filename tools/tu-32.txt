@@ -35,7 +35,7 @@ cruise ship|n|ˈkruːz ʃɪp|ˈkruːz ʃɪp|CRU-z síp|tàu du lịch lớn|A cr
 marina|n|məˈriːnə|məˈriːnə|mờ-RI-nờ|bến du thuyền|Dozens of sailboats are tied up at the marina.|Hàng chục thuyền buồm đang cột ở bến du thuyền.|chỗ cho thuyền tư nhân; harbor là cảng nói chung
 embark|v|ɪmˈbɑːrk|ɪmˈbɑːk|im-BÁC|lên tàu; bắt tay vào|Passengers may embark two hours before departure.|Hành khách được lên tàu trước giờ chạy hai tiếng.|embark on a project = bắt tay vào dự án
 disembark|v|ˌdɪsɪmˈbɑːrk|ˌdɪsɪmˈbɑːk|đít-xim-BÁC|xuống tàu, xuống máy bay|Please wait for the announcement to disembark.|Xin đợi thông báo rồi hãy xuống tàu.|disembark from the ship; Part 4 hay nghe
-gangway|n|ˈɡæŋweɪ|ˈɡæŋweɪ|GHENG-quây|cầu lên xuống tàu|Hold the handrail as you walk down the gangway.|Đi xuống cầu tàu nhớ vịn tay vịn.|cầu nhỏ nối tàu với bến
+gangway|n|ˈɡæŋweɪ|ˈɡæŋweɪ|GHENG-quây|cầu lên xuống tàu|Hold the handrail as you walk down the gangway.|Đi xuống cầu nối tàu với bờ nhớ vịn tay vịn.|cầu nhỏ nối tàu với bến
 port of call|n|ˌpɔːrt əv ˈkɔːl|ˌpɔːt əv ˈkɔːl|po-t ợv CO|cảng tàu ghé dọc đường|Our next port of call is Nha Trang.|Cảng kế tiếp tàu ghé là Nha Trang.|số nhiều: ports of call
 shore excursion|n|ˈʃɔːr ɪkskɜːrʒn|ˈʃɔːr ɪkskɜːʃn|SO ích-xcơ-giừn|chuyến lên bờ tham quan|You can book a shore excursion at the service desk.|Bạn đặt chuyến lên bờ tham quan ở quầy dịch vụ.|thường phải trả thêm, không nằm trong vé tàu
 set sail|v|ˌset ˈseɪl|ˌset ˈseɪl|xét XÊI-ồ|nhổ neo, ra khơi|The ship will set sail at noon sharp.|Đúng mười hai giờ trưa tàu nhổ neo.|set sail for + nơi đến
@@ -129,7 +129,7 @@ outskirts|n|ˈaʊtskɜːrts|ˈaʊtskɜːts|AO-t-xcớt-x|vùng ven thành phố|
 # 381|Thư viện|At the Library
 library card|n|ˈlaɪbreri kɑːrd|ˈlaɪbrəri kɑːd|LAI-bre-ri ca-d|thẻ thư viện|You need proof of address to get a library card.|Làm thẻ thư viện phải có giấy chứng minh địa chỉ.|apply for a library card = xin làm thẻ
 due date|n|ˈduː deɪt|ˈdjuː deɪt|ĐU đêi-t|ngày tới hạn|The due date is stamped inside the cover.|Ngày phải trả đóng dấu ở mặt trong bìa.|sách là hạn trả; hóa đơn là hạn thanh toán
-circulation desk|n|ˌsɜːrkjəˈleɪʃn desk|ˌsɜːkjəˈleɪʃn desk|xơ-kiu-LÊI-sừn đét-xk|quầy mượn trả sách|Please return all laptops to the circulation desk.|Vui lòng trả máy tính xách tay tại quầy mượn trả.|cũng gọi là checkout desk
+circulation desk|n|ˌsɜːrkjəˈleɪʃn desk|ˌsɜːkjəˈleɪʃn desk|xơ-kiu-LÊI-sừn đét-xk|quầy mượn trả ở thư viện|Please return all laptops to the circulation desk.|Vui lòng trả máy tính xách tay tại quầy mượn trả.|cũng gọi là checkout desk
 reference desk|n|ˈrefrəns desk|ˈrefrəns desk|RÉP-phrừn-x đét-xk|quầy giúp tra cứu|Ask at the reference desk if you can't find a journal.|Tìm không ra tạp chí thì hỏi quầy tra cứu.|reference book = sách tra cứu, thường không cho mượn
 interlibrary loan|n|ˌɪntərlaɪbreri ˈloʊn|ˌɪntəlaɪbrəri ˈləʊn|in-tờ-lai-bre-ri LÂU-n|mượn sách từ thư viện khác|We can get that title through interlibrary loan.|Chúng tôi có thể mượn cuốn đó từ thư viện khác.|title ở câu này là đầu sách
 book drop|n|ˈbʊk drɑːp|ˈbʊk drɒp|BÚC đróp|thùng trả sách|Use the book drop when the library is closed.|Thư viện đóng cửa thì bỏ sách vào thùng trả.|thường đặt ngoài cửa, giờ nào trả cũng được
@@ -140,7 +140,7 @@ shelve|v|ʃelv|ʃelv|seo-v|xếp lên kệ; gác lại|Volunteers shelve returne
 e-book|n|ˈiː bʊk|ˈiː bʊk|I búc|sách điện tử|You can borrow an e-book without visiting the library.|Mượn sách điện tử khỏi cần tới thư viện.|sách in thì nói print book
 audiobook|n|ˈɔːdioʊbʊk|ˈɔːdiəʊbʊk|O-đi-âu-búc|sách nói|She listens to an audiobook on her way to work.|Chị nghe sách nói trên đường đi làm.|viết liền một chữ
 genre|n|ˈʒɑːnrə|ˈʒɒnrə|GION-rờ|thể loại|The novels are arranged by genre.|Tiểu thuyết được xếp theo thể loại.|sách, phim, nhạc đều dùng; g đọc như gi
-nonfiction|n|ˌnɑːnˈfɪkʃn|ˌnɒnˈfɪkʃn|non-PHÍC-sừn|sách viết về người thật, việc thật|Nonfiction is on the second floor.|Sách về người thật việc thật nằm ở tầng hai.|trái nghĩa: fiction = truyện hư cấu
+nonfiction|n|ˌnɑːnˈfɪkʃn|ˌnɒnˈfɪkʃn|non-PHÍC-sừn|sách phi hư cấu, viết về chuyện có thật|Nonfiction is on the second floor.|Sách phi hư cấu nằm ở tầng hai.|trái nghĩa: fiction = truyện hư cấu
 in alphabetical order|adv|ɪn ˌælfəbetɪkl ˈɔːrdər|ɪn ˌælfəbetɪkl ˈɔːdə|in eo-phờ-be-ti-cồ O-đờ|theo thứ tự chữ cái|The authors are listed in alphabetical order.|Tên tác giả được xếp theo thứ tự chữ cái.|theo thời gian: in chronological order
 # 382|Bưu điện và chuyển phát|Post Office and Couriers
 post office|n|ˈpoʊst ɔːfɪs|ˈpəʊst ɒfɪs|PÂU-xt óp-phịt|bưu điện|The post office closes at noon on Saturdays.|Thứ Bảy bưu điện đóng cửa lúc mười hai giờ trưa.|Part 3: hay đi chung với mail a package

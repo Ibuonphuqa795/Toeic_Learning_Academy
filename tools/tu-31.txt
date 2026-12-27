@@ -137,7 +137,7 @@ wholesaler|n|ˈhoʊlseɪlər|ˈhəʊlseɪlə|HÂU-xêi-lờ|nhà bán sỉ|We bu
 distribution center|n|ˌdɪstrɪˈbjuːʃn sentər|ˌdɪstrɪˈbjuːʃn sentə|đít-xtri-BIU-sừn xen-tờ|trung tâm phân phối|The new distribution center will serve ten cities.|Trung tâm phân phối mới sẽ phục vụ mười thành phố.|động từ: distribute; người, hãng phân phối: distributor
 customs clearance|n|ˈkʌstəmz klɪrəns|ˈkʌstəmz klɪərəns|CẮT-xtừm-z cli-rừn-x|thủ tục thông quan|The goods are waiting for customs clearance.|Hàng đang chờ thông quan.|customs = hải quan, luôn có s
 overstock|v|ˌoʊvərˈstɑːk|ˌəʊvəˈstɒk|âu-vờ-XTÓC|trữ hàng quá nhiều|Be careful not to overstock seasonal items.|Cẩn thận đừng trữ quá nhiều hàng theo mùa.|overstocked items = hàng dư, thường bán giảm giá
-reorder|v|ˌriːˈɔːrdər|ˌriːˈɔːdə|ri-O-đờ|đặt thêm hàng cũ|The system will reorder paper automatically.|Hệ thống sẽ tự đặt thêm giấy.|còn nghĩa là sắp lại thứ tự
+reorder|v|ˌriːˈɔːrdər|ˌriːˈɔːdə|ri-O-đờ|đặt mua thêm, đặt lại|The system will reorder paper automatically.|Hệ thống sẽ tự đặt thêm giấy.|còn nghĩa là sắp lại thứ tự
 run low on|v|ˌrʌn ˈloʊ ɑːn|ˌrʌn ˈləʊ ɒn|răn LÂU on|sắp hết|Tell me before we run low on boxes.|Báo tôi trước khi mình sắp hết thùng.|run out of là hết sạch
 in short supply|adj|ɪn ˌʃɔːrt səˈplaɪ|ɪn ˌʃɔːt səˈplaɪ|in sót xờ-PLAI|khan hiếm|Fresh vegetables were in short supply after the flood.|Sau trận lũ, rau tươi khan hiếm.|đứng sau động từ be; danh từ gần nghĩa: shortage
 locally sourced|adj|ˌloʊkəli ˈsɔːrst|ˌləʊkəli ˈsɔːst|lâu-cờ-li XO-xt|lấy từ nguồn trong vùng|The restaurant uses locally sourced ingredients.|Nhà hàng dùng nguyên liệu lấy từ trong vùng.|bài viết về nhà hàng ở Part 7 hay có
@@ -247,7 +247,7 @@ reference number|n|ˈrefrəns nʌmbər|ˈrefrəns nʌmbə|RE-phrừn-x năm-bờ
 automated message|n|ˌɔːtəmeɪtɪd ˈmesɪdʒ|ˌɔːtəmeɪtɪd ˈmesɪdʒ|o-tờ-mêi-tịt MÉT-xịj|lời nhắn tự động|An automated message says the office is closed.|Lời nhắn tự động báo văn phòng đã đóng cửa.|Part 4 hay mở đầu bằng You have reached
 wait time|n|ˈweɪt taɪm|ˈweɪt taɪm|QUÊI-t tai-m|thời gian chờ|The average wait time is about five minutes.|Thời gian chờ trung bình khoảng năm phút.|Anh Anh: waiting time
 response time|n|rɪˈspɑːns taɪm|rɪˈspɒns taɪm|ri-XPON-x tai-m|thời gian phản hồi|Our average response time is under two hours.|Thời gian phản hồi trung bình của chúng tôi là dưới hai giờ.|đi với fast, slow, average
-bear with me|v|ˌber ˈwɪð miː|ˌbeə ˈwɪð miː|be QUÍT mi|xin chờ tôi một chút|Please bear with me while I check your account.|Xin chờ một chút để tôi kiểm tra tài khoản của bạn.|bear ở đây là chịu đựng, không phải con gấu
+bear with me|phr|ˌber ˈwɪð miː|ˌbeə ˈwɪð miː|be QUÍT mi|xin chờ tôi một chút|Please bear with me while I check your account.|Xin chờ một chút để tôi kiểm tra tài khoản của bạn.|bear ở đây là chịu đựng, không phải con gấu
 service outage|n|ˈsɜːrvɪs aʊtɪdʒ|ˈsɜːvɪs aʊtɪdʒ|XƠ-vịt ao-tịj|sự cố mất dịch vụ|The service outage affected thousands of customers.|Sự cố mất dịch vụ ảnh hưởng tới hàng ngàn khách.|cùng kiểu: power outage = cúp điện
 call volume|n|ˈkɔːl vɑːljəm|ˈkɔːl vɒljuːm|CO vo-li-ừm|số cuộc gọi tới|Due to high call volume, please expect a delay.|Do có nhiều cuộc gọi tới, xin quý khách chờ lâu hơn một chút.|volume ở đây là số lượng, không phải âm lượng
 escalate|v|ˈeskəleɪt|ˈeskəleɪt|ÉT-xcờ-lêi-t|chuyển lên cấp trên; leo thang|I will escalate your case to my supervisor.|Tôi sẽ chuyển trường hợp của bạn lên cấp trên.|cùng gốc với escalator = thang cuốn
