@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.67.0',['Ôn từ bằng thẻ: lật thẻ hai mặt, vuốt để chọn đã nhớ hay chưa nhớ, hoặc làm bài kiểm tra ngắn. Mở ở mục Từ vựng.','Đèn thành phố ở Cầu Rồng và Sơn Trà hết chớp.']],
 ['1.66.0',['Có giấy ghi chú: bấm nút cây bút trên đầu trang, ghi lúc đang làm bài, mở đọc lại ở trang nào cũng được.','Giấy ghi có tới 20 trang, bấm mũi tên ở dưới để lật, bấm dấu cộng để thêm trang.','Ghi chú tự lưu và theo tài khoản sang máy khác. Đang thi tính giờ thì giấy được cất đi.']],
 ['1.65.0',['Từ đã nhớ lâu mà trả lời sai thì được hỏi lại ngay ngày mai.','Nút Bài tiếp không còn mở câu của đề chưa thi.','Đề từ Drive: bấm nộp nhiều lần chỉ tính một, xóa tệp nghe vẫn mở lại được bài dở.','Hai máy cùng điền một phiếu mới thì gộp đủ, đổi tài khoản không lẫn bài.']],
 ['1.64.0',['Đang thi mà bấm nút Quay lại thì được hỏi trước, không mất bài.','Hai máy cùng điền một phiếu trả lời thì được gộp lại, không mất câu nào.','Rời bài nghe là tiếng dừng hẳn, không còn phát chồng sang bài khác.','Sửa đồng hồ phần Đọc, chép chính tả gõ thừa từ, nhập ít đáp án và chép mã sao lưu.']],

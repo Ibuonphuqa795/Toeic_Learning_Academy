@@ -83,7 +83,7 @@ function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=
     if(g.kq||g.dang)s.de[k]=g}
   const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{}),...(N(dv.m)?{m:N(dv.m)}:{})};
   for(const[k,v]of Object.entries(vat(o.viec)))if(/^[a-z]\w{0,11}$/.test(k))s.viec[k]=N(v);
-  s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};return s}
+  s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),...(D.cd.the?{the:D.cd.the}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};return s}
 /* ---------- đồng bộ nhiều máy (js/dong-bo.js) ---------- */
 // phần sổ đi theo người học; âm lượng, độ nét, lịch nhắc giữ bản thì mỗi máy một kiểu nên ở lại máy
 const THEO=['giong','thu','phut','mt','thi'],phan=o=>{const s=sach(o);s.cd=Object.fromEntries(THEO.map(k=>[k,s.cd[k]]));return s};
