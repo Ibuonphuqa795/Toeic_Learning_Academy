@@ -13,7 +13,7 @@ twofold|adj, adv|ˈtuːfoʊld|ˈtuːfəʊld|TU-phâuđ|gấp đôi; gồm hai ph
 tenfold|adj, adv|ˈtenfoʊld|ˈtenfəʊld|TEN-phâuđ|gấp mười lần|Visitor numbers have grown tenfold in five years.|Lượng khách tăng gấp mười trong năm năm.|grow tenfold (tăng gấp mười)
 remainder|n|rɪˈmeɪndər|rɪˈmeɪndə|ri-MÂYN-đờ|phần còn lại|Pay half now and the remainder on delivery.|Trả một nửa bây giờ, phần còn lại lúc giao hàng.|the remainder of the year (phần còn lại của năm); động từ: remain
 per capita|adj, adv|pər ˈkæpɪtə|pə ˈkæpɪtə|pờ KE-pi-tờ|tính trên đầu người|The report compares per capita income in ten cities.|Báo cáo so thu nhập đầu người ở mười thành phố.|per capita spending (chi tiêu trên đầu người)
-tally|n, v|ˈtæli|ˈtæli|TE-li|số đếm; cộng lại|Please keep a tally of the visitors at the front gate.|Xin đếm số khách ở cổng trước.|tally up the votes (cộng số phiếu)
+tally|n, v|ˈtæli|ˈtæli|TE-li|số đếm được; đếm, cộng lại|Please keep a tally of the visitors at the front gate.|Xin đếm số khách ở cổng trước.|tally up the votes (cộng số phiếu)
 # 324|Tháng trong năm|Months of the Year
 January|n|ˈdʒænjueri|ˈdʒænjuəri|JE-niu-e-ri|tháng Một|The new prices take effect in January.|Giá mới áp dụng từ tháng Một.|in + tháng, on + ngày; viết tắt Jan.
 February|n|ˈfebrueri|ˈfebruəri|PHE-bru-e-ri|tháng Hai|The course runs from February to May.|Khóa học kéo dài từ tháng Hai tới tháng Năm.|Có chữ r ở giữa: Feb-ru-ary; viết tắt Feb.
@@ -47,7 +47,7 @@ half an hour|n|ˌhæf ən ˈaʊər|ˌhɑːf ən ˈaʊə|HÉP ần AO-ờ|nửa t
 around the clock|adv|əˌraʊnd ðə ˈklɑːk|əˌraʊnd ðə ˈklɒk|ờ-RAO-ần đờ CLÓC|suốt ngày đêm|Our support team works around the clock.|Nhóm hỗ trợ của chúng tôi làm việc suốt ngày đêm.|đồng nghĩa: 24 hours a day
 in no time|adv|ɪn ˌnoʊ ˈtaɪm|ɪn ˌnəʊ ˈtaɪm|in NÂU THAM|rất nhanh, chốc lát|With your help, we will finish in no time.|Có bạn giúp thì loáng cái là xong.|đừng nhầm với at no time (không lúc nào)
 # 326|Hình khối và kiểu dáng|Forms and Outlines
-cube|n|kjuːb|kjuːb|KIUB|khối vuông|Drop one cube of sugar into the tea.|Thả một viên đường vuông vào trà.|ice cube (viên đá lạnh)
+cube|n|kjuːb|kjuːb|KIUB|khối lập phương, viên vuông|Drop one cube of sugar into the tea.|Thả một viên đường vuông vào trà.|ice cube (viên đá lạnh)
 oval|adj, n|ˈoʊvl|ˈəʊvl|ÂU-vồ|hình bầu dục|They bought an oval table for the dining room.|Họ mua cái bàn hình bầu dục cho phòng ăn.|an oval mirror (gương bầu dục)
 circular|adj, n|ˈsɜːrkjələr|ˈsɜːkjələ|XƠ-kiu-lờ|hình tròn; tờ rơi|A circular path goes around the lake.|Có con đường vòng quanh hồ.|danh từ: circle (hình tròn)
 rectangular|adj|rekˈtæŋɡjələr|rekˈtæŋɡjələ|réc-TENG-ghiu-lờ|hình chữ nhật|The parcel is flat and rectangular.|Gói hàng dẹp và hình chữ nhật.|danh từ: rectangle
@@ -99,7 +99,7 @@ sparrow|n|ˈspæroʊ|ˈspærəʊ|X-PE-râu|chim sẻ|A sparrow has built a nest 
 peacock|n|ˈpiːkɑːk|ˈpiːkɒk|PI-cóc|con công|A peacock walks freely around the hotel garden.|Một con công đi lại tự do trong vườn khách sạn.|con mái: peahen
 calf|n|kæf|kɑːf|KÉP|con bê; bắp chân|The farmer is feeding a calf with a bottle.|Người nông dân đang cho con bê bú bình.|số nhiều: calves; chữ l không đọc
 pony|n|ˈpoʊni|ˈpəʊni|PÂU-ni|ngựa giống nhỏ|Children can ride a pony at the fair.|Trẻ con được cưỡi ngựa nhỏ ở hội chợ.|số nhiều: ponies; ponytail (tóc đuôi ngựa)
-hamster|n|ˈhæmstər|ˈhæmstə|HEM-xtờ|chuột cảnh|The class takes turns caring for the hamster.|Cả lớp thay phiên chăm con chuột cảnh.|hamster wheel (bánh xe cho chuột chạy)
+hamster|n|ˈhæmstər|ˈhæmstə|HEM-xtờ|chuột hamster|The class takes turns caring for the hamster.|Cả lớp thay phiên chăm con chuột cảnh.|hamster wheel (bánh xe cho chuột chạy)
 bat|n|bæt|bæt|BÉT|con dơi; gậy bóng chày|A bat flew out of the old barn.|Một con dơi bay ra từ kho cũ.|baseball bat (gậy bóng chày)
 octopus|n|ˈɑːktəpəs|ˈɒktəpəs|ÓC-tờ-pợt|bạch tuộc|The aquarium has a very clever octopus.|Thủy cung có con bạch tuộc rất khôn.|số nhiều: octopuses
 jellyfish|n|ˈdʒelifɪʃ|ˈdʒelifɪʃ|JE-li-phịt-sh|con sứa|Swimmers should watch out for jellyfish.|Người bơi nên coi chừng sứa.|số nhiều thường giữ nguyên: jellyfish
@@ -179,7 +179,7 @@ no kidding|phr|ˌnoʊ ˈkɪdɪŋ|ˌnəʊ ˈkɪdɪŋ|nâu KI-đing|thật hả, k
 good for you|phr|ˌɡʊd fər ˈjuː|ˌɡʊd fə ˈjuː|gút phờ IU|giỏi lắm, mừng cho bạn|You passed the test? Good for you!|Bạn thi đậu hả? Giỏi lắm!|khen người khác làm được việc
 after you|phr|ˌæftər ˈjuː|ˌɑːftə ˈjuː|ép-tờ IU|mời bạn đi trước|"After you," he said, and held the door open.|"Mời bạn đi trước," anh ấy nói và giữ cửa.|nói khi nhường ai vào trước
 way to go|phr|ˌweɪ tə ˈɡoʊ|ˌweɪ tə ˈɡəʊ|uây tờ GÂU|làm tốt lắm|You finished on time. Way to go!|Bạn xong đúng hạn. Làm tốt lắm!|lời khen thân mật, chủ yếu ở Mỹ
-break a leg|v|ˌbreɪk ə ˈleɡ|ˌbreɪk ə ˈleɡ|brâyc ờ LÉC|chúc diễn thành công|Your show starts in five minutes. Break a leg!|Năm phút nữa bạn diễn rồi. Chúc thành công!|lời chúc người sắp lên sân khấu, không có nghĩa gãy chân
+break a leg|phr|ˌbreɪk ə ˈleɡ|ˌbreɪk ə ˈleɡ|brâyc ờ LÉC|chúc diễn thành công|Your show starts in five minutes. Break a leg!|Năm phút nữa bạn diễn rồi. Chúc thành công!|lời chúc người sắp lên sân khấu, không có nghĩa gãy chân
 believe it or not|adv|bɪˌliːv ɪt ər ˈnɑːt|bɪˌliːv ɪt ə ˈnɒt|bi-LIV ít o NÓT|tin hay không thì tùy|Believe it or not, this chair is made of paper.|Tin hay không thì tùy, cái ghế này làm bằng giấy.|đứng đầu câu, trước chuyện lạ
 as far as I know|adv|əz ˌfɑːr əz aɪ ˈnoʊ|əz ˌfɑː əz aɪ ˈnəʊ|ợt PHA ợt ai NÂU|theo tôi biết|As far as I know, the office is open tomorrow.|Theo tôi biết thì mai văn phòng mở cửa.|Part 2: câu trả lời không chắc chắn
 in my opinion|adv|ɪn ˌmaɪ əˈpɪnjən|ɪn ˌmaɪ əˈpɪnjən|in mai ờ-PI-niần|theo ý tôi|In my opinion, the blue design looks better.|Theo ý tôi, mẫu màu xanh đẹp hơn.|đừng nói according to me

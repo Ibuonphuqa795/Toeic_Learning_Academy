@@ -2,7 +2,7 @@
 application|n|ˌæplɪˈkeɪʃn|ˌæplɪˈkeɪʃn|áp-pli-KÊI-shần|đơn xin; ứng dụng|Your application must be received by May 1.|Đơn của bạn phải tới chậm nhất là ngày 1 tháng 5.|submit an application (nộp đơn); người nộp: applicant
 donation|n|doʊˈneɪʃn|dəʊˈneɪʃn|đâu-NÊI-shần|khoản quyên góp|Every donation helps the animal shelter.|Mỗi khoản quyên góp đều giúp trạm cứu hộ động vật.|make a donation; động từ: donate
 protection|n|prəˈtekʃn|prəˈtekʃn|prờ-TÉC-shần|sự bảo vệ|These gloves offer protection from heat.|Đôi găng này giúp chống nóng.|protection from/against + N
-demonstration|n|ˌdemənˈstreɪʃn|ˌdemənˈstreɪʃn|đe-mần-X-TRÊI-shần|buổi trình diễn cách dùng|The chef will give a cooking demonstration.|Đầu bếp sẽ trình diễn nấu ăn.|give a demonstration; động từ: demonstrate
+demonstration|n|ˌdemənˈstreɪʃn|ˌdemənˈstreɪʃn|đe-mần-X-TRÊI-shần|buổi trình diễn, hướng dẫn cách làm|The chef will give a cooking demonstration.|Đầu bếp sẽ trình diễn nấu ăn.|give a demonstration; động từ: demonstrate
 production|n|prəˈdʌkʃn|prəˈdʌkʃn|prờ-ĐĂC-shần|việc sản xuất, sản lượng|Production will stop for two days next week.|Tuần sau sẽ ngừng sản xuất hai ngày.|production line (dây chuyền sản xuất)
 description|n|dɪˈskrɪpʃn|dɪˈskrɪpʃn|đi-X-CRÍP-shần|bản mô tả|Read the job description carefully.|Hãy đọc kỹ bản mô tả công việc.|động từ: describe
 preparation|n|ˌprepəˈreɪʃn|ˌprepəˈreɪʃn|pre-pờ-RÊI-shần|sự chuẩn bị|The dish takes little preparation.|Món này chuẩn bị rất nhanh.|in preparation for (để chuẩn bị cho)
@@ -16,7 +16,7 @@ contribution|n|ˌkɑːntrɪˈbjuːʃn|ˌkɒntrɪˈbjuːʃn|con-tri-BIU-shần|s�
 cooperation|n|koʊˌɑːpəˈreɪʃn|kəʊˌɒpəˈreɪʃn|câu-ó-pờ-RÊI-shần|sự hợp tác|Thank you for your cooperation.|Cảm ơn sự hợp tác của quý vị.|in cooperation with (phối hợp với)
 # 241|Danh từ chung hay gặp|Common nouns from the tests
 idea|n|aɪˈdiːə|aɪˈdɪə|ai-ĐIA|ý tưởng|That's a good idea.|Ý hay đó.|have no idea (không biết gì)
-report|n, v|rɪˈpɔːrt|rɪˈpɔːt|ri-PÓT|bản báo cáo; báo cáo|I'll finish the report by noon.|Trưa tôi xong báo cáo.|report to someone (làm dưới quyền ai)
+report|n, v|rɪˈpɔːrt|rɪˈpɔːt|ri-PÓT|bản báo cáo; báo cáo|I'll finish the report by noon.|Chậm nhất là trưa tôi sẽ xong báo cáo.|report to someone (làm dưới quyền ai)
 activity|n|ækˈtɪvəti|ækˈtɪvəti|ác-TI-vờ-ti|hoạt động|The hotel plans one activity each day.|Khách sạn tổ chức mỗi ngày một hoạt động.|số nhiều: activities
 beauty|n|ˈbjuːti|ˈbjuːti|BIU-ti|vẻ đẹp|The lake is known for its beauty.|Hồ nổi tiếng vì vẻ đẹp.|beauty salon (tiệm làm đẹp)
 entry|n|ˈentri|ˈentri|EN-tri|lối vào; bài dự thi; mục ghi|Send your entry before June 30.|Gửi bài dự thi trước 30 tháng 6.|no entry (cấm vào); entry fee (phí tham dự)
@@ -88,7 +88,7 @@ scrub|v|skrʌb|skrʌb|X-CRẮP|chà, cọ mạnh|Scrub the pan gently with warm 
 sponge|n|spʌndʒ|spʌndʒ|X-PĂN-ch|miếng bọt biển|Wipe the counter with a wet sponge.|Lau quầy bằng miếng bọt biển ướt.|sponge cake (bánh bông lan)
 squeegee|n|ˈskwiːdʒiː|ˈskwiːdʒiː|X-KUI-chi|cây gạt nước lau kính|He is cleaning the glass with a squeegee.|Anh ấy đang lau kính bằng cây gạt nước.|gặp trong ảnh lau cửa sổ
 rag|n|ræɡ|ræɡ|RÉC|giẻ lau|Use an old rag to clean the oil.|Dùng giẻ cũ lau dầu.|gần nghĩa: cloth
-wrinkle|n, v|ˈrɪŋkl|ˈrɪŋkl|RINH-kồ|nếp nhăn; làm nhăn|This fabric does not wrinkle easily.|Loại vải này không dễ nhăn.|w câm; wrinkle-free (không nhăn)
+wrinkle|n, v|ˈrɪŋkl|ˈrɪŋkl|RINH-kồ|nếp nhăn; nhăn, làm nhăn|This fabric does not wrinkle easily.|Loại vải này không dễ nhăn.|w câm; wrinkle-free (không nhăn)
 soak|v|soʊk|səʊk|XÂU-k|ngâm nước|Soak the beans overnight.|Ngâm đậu qua đêm.|soaking wet (ướt sũng)
 hamper|n, v|ˈhæmpər|ˈhæmpə|HEM-pờ|giỏ đựng đồ dơ; cản trở|Put your towels in the hamper.|Bỏ khăn vào giỏ đồ dơ.|Rain hampered the work. (Mưa cản trở.)
 fabric softener|n|ˈfæbrɪk sɔːfnər|ˈfæbrɪk sɒfnə|PHE-brịc-XO-phờ-nờ|nước xả vải|Add the fabric softener last.|Cho nước xả vải vào sau cùng.|softener: chữ t câm
@@ -108,7 +108,7 @@ pin|n, v|pɪn|pɪn|PIN|kim ghim; ghim lại|Pin the notice to the board, please.
 buckle|n, v|ˈbʌkl|ˈbʌkl|BẮC-kồ|khóa cài; cài khóa|The buckle on my belt is broken.|Khóa thắt lưng tôi bị hư.|buckle up (thắt dây an toàn)
 velvet|n|ˈvelvɪt|ˈvelvɪt|VEO-vịt|nhung|The theater seats are covered in velvet.|Ghế nhà hát bọc nhung.|velvet curtain (màn nhung)
 denim|n|ˈdenɪm|ˈdenɪm|ĐE-nim|vải bò, vải jean|The bag is made of old denim.|Cái túi làm từ vải bò cũ.|denim jacket (áo khoác bò)
-polyester|n|ˌpɑːliˈestər|ˌpɒliˈestə|po-li-ÉT-x-tờ|vải sợi tổng hợp|The shirt is half cotton and half polyester.|Áo nửa cotton nửa sợi tổng hợp.|khác với natural fabric (vải tự nhiên)
+polyester|n|ˌpɑːliˈestər|ˌpɒliˈestə|po-li-ÉT-x-tờ|sợi, vải polyester|The shirt is half cotton and half polyester.|Áo nửa cotton nửa sợi tổng hợp.|khác với natural fabric (vải tự nhiên)
 footwear|n|ˈfʊtwer|ˈfʊtweə|PHÚT-ue|giày dép nói chung|Proper footwear must be worn in the plant.|Trong nhà máy phải mang giày dép đúng quy định.|không đếm được
 # 247|Tiệc mừng và quà tặng|Parties and gifts
 balloon|n|bəˈluːn|bəˈluːn|bờ-LUN|bong bóng; khinh khí cầu|A red balloon floated over the crowd.|Một quả bóng đỏ bay trên đám đông.|hot-air balloon (khinh khí cầu)
@@ -119,7 +119,7 @@ congratulate|v|kənˈɡrætʃəleɪt|kənˈɡrætʃəleɪt|cần-GRÁT-chờ-lê
 farewell|n|ˌferˈwel|ˌfeəˈwel|phe-UEO|lời chào tạm biệt, chia tay|We are planning a farewell party for Jim.|Chúng tôi định làm tiệc chia tay Jim.|bid farewell to (chào tạm biệt)
 gift wrap|n, v|ˈɡɪft ræp|ˈɡɪft ræp|GHÍP-t-rép|giấy gói quà; gói quà|Free gift wrap is available at the counter.|Quầy có gói quà miễn phí.|động từ hay viết gift-wrap
 housewarming|n|ˈhaʊswɔːrmɪŋ|ˈhaʊswɔːmɪŋ|HAO-x-uo-minh|tiệc tân gia|They invited us to their housewarming.|Họ mời chúng tôi dự tiệc tân gia.|housewarming gift (quà tân gia)
-toast|n, v|toʊst|təʊst|TÂU-x-t|bánh mì nướng; nâng ly chúc mừng|Let's make a toast to the winners.|Hãy nâng ly mừng người thắng.|propose a toast (mời nâng ly)
+toast|n, v|toʊst|təʊst|TÂU-x-t|bánh mì nướng; lời chúc nâng ly|Let's make a toast to the winners.|Hãy nâng ly mừng người thắng.|propose a toast (mời nâng ly)
 wish|v, n|wɪʃ|wɪʃ|UÝT-sh|ước, chúc, muốn|We wish you a safe trip.|Chúc bạn đi đường bình an.|if you wish (nếu quý vị muốn); best wishes
 greeting card|n|ˈɡriːtɪŋ kɑːrd|ˈɡriːtɪŋ kɑːd|GRI-tinh-CA|thiệp chúc mừng|She painted the greeting card by hand.|Cô ấy tự tay vẽ tấm thiệp chúc mừng.|greet (chào hỏi)
 hostess|n|ˈhoʊstəs|ˈhəʊstəs|HÂU-x-tợt|nữ chủ tiệc; nhân viên đón khách|The hostess showed us to our table.|Cô nhân viên đón khách đưa chúng tôi tới bàn.|host dùng cho cả nam và nữ
@@ -154,7 +154,7 @@ gust|n|ɡʌst|ɡʌst|GĂT-x|cơn gió mạnh|A gust of wind took his hat.|Cơn g
 thunderstorm|n|ˈθʌndərstɔːrm|ˈθʌndəstɔːm|THĂN-đờ-x-tom|mưa giông có sấm|The game was stopped by a thunderstorm.|Trận đấu dừng vì mưa giông.|thunder (sấm), lightning (chớp)
 foggy|adj|ˈfɔːɡi|ˈfɒɡi|PHO-ghi|có sương mù|It was too foggy to see the bridge.|Sương mù dày quá không thấy cầu.|danh từ: fog
 heat wave|n|ˈhiːt weɪv|ˈhiːt weɪv|HÍT-uêiv|đợt nắng nóng|Sales of fans doubled in the heat wave.|Đợt nắng nóng làm quạt bán gấp đôi.|ngược lại: cold spell
-hurricane|n|ˈhɜːrəkeɪn|ˈhʌrɪkən|HƠ-rờ-kêin|bão lớn|The hurricane is moving north.|Cơn bão đang đi về phía bắc.|ở châu Á gọi là typhoon
+hurricane|n|ˈhɜːrəkeɪn|ˈhʌrɪkən|HƠ-rờ-kêin|bão lớn|The hurricane is moving north.|Cơn bão đang đi về phía bắc.|ở Tây Thái Bình Dương gọi là typhoon
 puddle|n|ˈpʌdl|ˈpʌdl|PĂ-đồ|vũng nước|The girl is jumping over a puddle.|Cô bé đang nhảy qua vũng nước.|gặp trong ảnh trời mưa
 rainbow|n|ˈreɪnboʊ|ˈreɪnbəʊ|RÊIN-bâu|cầu vồng|A rainbow appeared after the rain.|Sau mưa cầu vồng hiện ra.|all the colors of the rainbow
 damp|adj|dæmp|dæmp|ĐEM-p|ẩm|Wipe the screen with a damp cloth.|Lau màn hình bằng khăn ẩm.|ít nước hơn wet (ướt)
@@ -179,7 +179,7 @@ untie|v|ʌnˈtaɪ|ʌnˈtaɪ|ăn-TAI|cởi dây, tháo nút|She stopped to untie 
 unlock|v|ʌnˈlɑːk|ʌnˈlɒk|ăn-LÓC|mở khóa|Enter the code to unlock the door.|Nhập mã để mở khóa cửa.|ngược lại: lock
 unfold|v|ʌnˈfoʊld|ʌnˈfəʊld|ăn-PHÂU|mở ra, trải ra|Unfold the chairs and place them in rows.|Mở ghế ra rồi xếp thành hàng.|ngược lại: fold
 unwrap|v|ʌnˈræp|ʌnˈræp|ăn-RÉP|mở lớp gói|The boy could not wait to unwrap the gift.|Cậu bé nôn nóng mở quà.|w câm; ngược lại: wrap
-descend|v|dɪˈsend|dɪˈsend|đi-XEN|đi xuống|Hold the rail as you descend the stairs.|Vịn tay khi đi xuống cầu thang.|Part 1: descending some stairs
+descend|v|dɪˈsend|dɪˈsend|đi-XEN|đi xuống|Hold the rail as you descend the stairs.|Nhớ bám tay vịn khi đi xuống cầu thang.|Part 1: descending some stairs
 ascend|v|əˈsend|əˈsend|ờ-XEN|đi lên|Hikers ascend the hill from the east side.|Người leo núi lên đồi từ phía đông.|gần nghĩa: climb, go up
 applaud|v|əˈplɔːd|əˈplɔːd|ờ-PLO|vỗ tay khen|The crowd began to applaud.|Đám đông bắt đầu vỗ tay.|danh từ: applause
 bow|v, n|baʊ|baʊ|BAO|cúi chào; nơ, cung|The actors came back to bow.|Các diễn viên quay lại cúi chào.|nghĩa cái nơ, cái cung thì đọc BÂU

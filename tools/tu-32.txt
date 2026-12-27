@@ -56,7 +56,7 @@ admission fee|n|ədˈmɪʃn fiː|ədˈmɪʃn fiː|ợt-MI-sừn phi|tiền vé v
 tourist attraction|n|ˈtʊrɪst ətrækʃn|ˈtʊərɪst ətrækʃn|TUA-rịt-xt ờ-tréc-sừn|điểm thu hút khách du lịch|The old market is now a popular tourist attraction.|Khu chợ cũ giờ là điểm rất hút khách du lịch.|động từ: attract = thu hút
 must-see|n|ˌmʌst ˈsiː|ˌmʌst ˈsiː|mắt-xt XI|chỗ nhất định phải xem|The old lighthouse is a must-see for visitors.|Khách tới đây nhất định phải xem ngọn hải đăng cổ.|cùng kiểu: must-have, must-read
 off the beaten path|adj, adv|ˌɔːf ðə ˌbiːtn ˈpæθ|ˌɒf ðə ˌbiːtn ˈpɑːθ|óp đờ bi-từn PÉ-th|xa chỗ đông khách, ít người biết|The guide took us to a café off the beaten path.|Hướng dẫn viên dẫn chúng tôi tới một quán cà phê ít người biết.|beaten path = lối mòn nhiều người đi
-at your own pace|adv|ət jər ˌoʊn ˈpeɪs|ət jɔːr ˌəʊn ˈpeɪs|ợt dờ âu-n PÊI-x|thong thả theo sức mình|You may explore the garden at your own pace.|Bạn cứ thong thả dạo khu vườn.|khóa học trên mạng cũng hay ghi câu này
+at your own pace|adv|ət jər ˌoʊn ˈpeɪs|ət jɔːr ˌəʊn ˈpeɪs|ợt dờ âu-n PÊI-x|theo nhịp của mình, thong thả|You may explore the garden at your own pace.|Bạn cứ thong thả dạo khu vườn.|khóa học trên mạng cũng hay ghi câu này
 weather permitting|adv|ˌweðər pərˈmɪtɪŋ|ˌweðə pəˈmɪtɪŋ|que-đờ pờ-MÍ-ting|nếu thời tiết cho phép|Weather permitting, we will have lunch outdoors.|Nếu thời tiết cho phép, chúng ta sẽ ăn trưa ngoài trời.|đứng đầu hay cuối câu đều được
 subject to change|adj|ˌsʌbdʒɪkt tə ˈtʃeɪndʒ|ˌsʌbdʒɪkt tə ˈtʃeɪndʒ|xắp-jịc tờ CHÊIN-j|có thể thay đổi|The schedule is subject to change without notice.|Lịch trình có thể thay đổi mà không báo trước.|to là giới từ: subject to + danh từ
 en route|adv|ˌɑːn ˈruːt|ˌɒn ˈruːt|on RÚT|trên đường đi|We will stop for lunch en route to the temple.|Trên đường tới đền, chúng ta sẽ dừng ăn trưa.|en route to + nơi đến; gốc tiếng Pháp
@@ -70,7 +70,7 @@ nonrefundable|adj|ˌnɑːnrɪˈfʌndəbl|ˌnɒnrɪˈfʌndəbl|non-ri-PHĂN-đờ
 cancellation policy|n|ˌkænsəˈleɪʃn pɑːləsi|ˌkænsəˈleɪʃn pɒləsi|ken-xờ-LÊI-sừn po-lờ-xi|quy định về hủy đặt chỗ|Read the cancellation policy before you pay.|Đọc quy định hủy trước khi trả tiền.|để ý phải hủy trước bao lâu thì không mất tiền
 room service|n|ˈruːm sɜːrvɪs|ˈruːm sɜːvɪs|RUM xơ-vịt|dịch vụ phục vụ tận phòng|Room service is available until midnight.|Có phục vụ tận phòng tới nửa đêm.|order room service = gọi đồ ăn lên phòng
 wake-up call|n|ˈweɪk ʌp kɔːl|ˈweɪk ʌp kɔːl|QUÊI-k ắp co|cuộc gọi báo thức|I'd like a wake-up call at five thirty.|Nhờ gọi đánh thức tôi lúc năm giờ rưỡi.|nghĩa bóng: lời cảnh tỉnh
-late checkout|n|ˌleɪt ˈtʃekaʊt|ˌleɪt ˈtʃekaʊt|lêi-t CHÉC-ao-t|trả phòng trễ|Late checkout costs an additional twenty dollars.|Trả phòng trễ tốn thêm hai mươi đô.|trái lại: early check-in = nhận phòng sớm
+late checkout|n|ˌleɪt ˈtʃekaʊt|ˌleɪt ˈtʃekaʊt|lêi-t CHÉC-ao-t|trả phòng trễ|Late checkout costs an additional twenty dollars.|Trả phòng trễ tốn thêm hai mươi đô.|trái lại: early checkout = trả phòng sớm
 file a complaint|v|ˌfaɪl ə kəmˈpleɪnt|ˌfaɪl ə kəmˈpleɪnt|phai-ồ ờ cờm-PLÊIN-t|gửi đơn khiếu nại|Guests may file a complaint with the hotel manager.|Khách có thể gửi khiếu nại tới quản lý khách sạn.|with + nơi nhận, about + chuyện khiếu nại; cũng nói make a complaint
 adjoining|adj|əˈdʒɔɪnɪŋ|əˈdʒɔɪnɪŋ|ờ-JOI-ning|liền kề, sát vách|The family requested two adjoining rooms.|Gia đình đó xin hai phòng sát vách.|phòng có cửa thông nhau: connecting rooms
 ocean view|n|ˌoʊʃn ˈvjuː|ˌəʊʃn ˈvjuː|âu-sừn VIU|hướng nhìn ra biển|We asked for a room with an ocean view.|Chúng tôi xin phòng nhìn ra biển.|cùng kiểu: city view, garden view
@@ -133,13 +133,13 @@ circulation desk|n|ˌsɜːrkjəˈleɪʃn desk|ˌsɜːkjəˈleɪʃn desk|xơ-kiu-
 reference desk|n|ˈrefrəns desk|ˈrefrəns desk|RÉP-phrừn-x đét-xk|quầy giúp tra cứu|Ask at the reference desk if you can't find a journal.|Tìm không ra tạp chí thì hỏi quầy tra cứu.|reference book = sách tra cứu, thường không cho mượn
 interlibrary loan|n|ˌɪntərlaɪbreri ˈloʊn|ˌɪntəlaɪbrəri ˈləʊn|in-tờ-lai-bre-ri LÂU-n|mượn sách từ thư viện khác|We can get that title through interlibrary loan.|Chúng tôi có thể mượn cuốn đó từ thư viện khác.|title ở câu này là đầu sách
 book drop|n|ˈbʊk drɑːp|ˈbʊk drɒp|BÚC đróp|thùng trả sách|Use the book drop when the library is closed.|Thư viện đóng cửa thì bỏ sách vào thùng trả.|thường đặt ngoài cửa, giờ nào trả cũng được
-study room|n|ˈstʌdi ruːm|ˈstʌdi ruːm|XTĂ-đi rum|phòng học nhóm|Each study room can be reserved for two hours.|Mỗi phòng học nhóm được đặt tối đa hai tiếng.|reserve, book a study room = đặt phòng
+study room|n|ˈstʌdi ruːm|ˈstʌdi ruːm|XTĂ-đi rum|phòng tự học, phòng học nhóm|Each study room can be reserved for two hours.|Mỗi phòng học nhóm được đặt tối đa hai tiếng.|reserve, book a study room = đặt phòng
 periodical|n|ˌpɪriˈɑːdɪkl|ˌpɪəriˈɒdɪkl|pi-ri-O-đi-cồ|báo, tạp chí ra định kỳ|No periodical may be taken out of the building.|Báo và tạp chí không được đem ra khỏi tòa nhà.|trạng từ periodically = theo định kỳ
 archive|n|ˈɑːrkaɪv|ˈɑːkaɪv|A-cai-v|kho lưu trữ|The newspaper's archive goes back to 1920.|Kho lưu trữ của tờ báo có từ năm 1920.|ch đọc là k; động từ: đem lưu trữ
 shelve|v|ʃelv|ʃelv|seo-v|xếp lên kệ; gác lại|Volunteers shelve returned books every morning.|Sáng nào tình nguyện viên cũng xếp sách trả lên kệ.|shelve a plan = gác kế hoạch lại
 e-book|n|ˈiː bʊk|ˈiː bʊk|I búc|sách điện tử|You can borrow an e-book without visiting the library.|Mượn sách điện tử khỏi cần tới thư viện.|sách in thì nói print book
 audiobook|n|ˈɔːdioʊbʊk|ˈɔːdiəʊbʊk|O-đi-âu-búc|sách nói|She listens to an audiobook on her way to work.|Chị nghe sách nói trên đường đi làm.|viết liền một chữ
-genre|n|ˈʒɑːnrə|ˈʒɒnrə|GION-rờ|thể loại|The novels are arranged by genre.|Tiểu thuyết được xếp theo thể loại.|sách, phim, nhạc đều dùng; g đọc như gi
+genre|n|ˈʒɑːnrə|ˈʒɒnrə|GION-rờ|thể loại|The novels are arranged by genre.|Tiểu thuyết được xếp theo thể loại.|sách, phim, nhạc đều dùng; g đầu đọc như s trong measure
 nonfiction|n|ˌnɑːnˈfɪkʃn|ˌnɒnˈfɪkʃn|non-PHÍC-sừn|sách phi hư cấu, viết về chuyện có thật|Nonfiction is on the second floor.|Sách phi hư cấu nằm ở tầng hai.|trái nghĩa: fiction = truyện hư cấu
 in alphabetical order|adv|ɪn ˌælfəbetɪkl ˈɔːrdər|ɪn ˌælfəbetɪkl ˈɔːdə|in eo-phờ-be-ti-cồ O-đờ|theo thứ tự chữ cái|The authors are listed in alphabetical order.|Tên tác giả được xếp theo thứ tự chữ cái.|theo thời gian: in chronological order
 # 382|Bưu điện và chuyển phát|Post Office and Couriers
@@ -169,7 +169,7 @@ massage|n|məˈsɑːʒ|ˈmæsɑːʒ|mờ-XA-gi|sự xoa bóp, mát xa|New member
 skin care|n|ˈskɪn ker|ˈskɪn keə|XKIN ke|việc chăm sóc da|The store has a whole aisle for skin care.|Tiệm có nguyên một dãy kệ đồ chăm sóc da.|đứng trước danh từ hay viết liền: skincare products
 moisturizer|n|ˈmɔɪstʃəraɪzər|ˈmɔɪstʃəraɪzə|MOI-xchờ-rai-zờ|kem dưỡng ẩm|Apply the moisturizer twice a day.|Thoa kem dưỡng ẩm ngày hai lần.|gốc là moist = ẩm
 cosmetics|n|kɑːzˈmetɪks|kɒzˈmetɪks|co-z-MÉ-tịc-x|mỹ phẩm|The company sells cosmetics in over thirty countries.|Công ty bán mỹ phẩm ở hơn ba mươi nước.|cosmetic không s là tính từ: cosmetic surgery
-fragrance|n|ˈfreɪɡrəns|ˈfreɪɡrəns|PHRÊI-grừn-x|hương thơm; nước hoa|This hand cream contains no added fragrance.|Kem tay này không pha thêm hương thơm.|fragrance-free = không mùi
+fragrance|n|ˈfreɪɡrəns|ˈfreɪɡrəns|PHRÊI-grừn-x|hương thơm; nước hoa|This hand cream contains no added fragrance.|Kem tay này không pha thêm hương thơm.|fragrance-free = không có hương liệu
 soothing|adj|ˈsuːðɪŋ|ˈsuːðɪŋ|XU-đing|êm dịu, làm dịu|Soothing music plays in the treatment rooms.|Các phòng trị liệu mở nhạc êm dịu.|động từ: soothe = làm dịu
 pamper|v|ˈpæmpər|ˈpæmpə|PEM-pờ|chiều chuộng, chăm chút|Pamper yourself with a day at our spa.|Hãy tự thưởng cho mình một ngày ở spa của chúng tôi.|quảng cáo hay viết: pamper yourself
 by appointment only|adv|baɪ əˌpɔɪntmənt ˈoʊnli|baɪ əˌpɔɪntmənt ˈəʊnli|bai ờ-poin-mừn ÂU-n-li|chỉ nhận khách hẹn trước|The studio is open by appointment only.|Tiệm chỉ nhận khách hẹn trước.|trái lại: walk-ins welcome = cứ ghé, khỏi hẹn
@@ -198,7 +198,7 @@ over-the-counter|adj|ˌoʊvər ðə ˈkaʊntər|ˌəʊvə ðə ˈkaʊntə|âu-v�
 generic|adj|dʒəˈnerɪk|dʒəˈnerɪk|jờ-NE-rịc|(thuốc) không mang tên hãng; chung chung|The generic version costs half as much.|Loại không mang tên hãng giá chỉ bằng một nửa.|trái lại: brand-name
 dosage|n|ˈdoʊsɪdʒ|ˈdəʊsɪdʒ|ĐÂU-xịj|liều dùng|The dosage depends on the patient's weight.|Liều dùng tùy vào cân nặng người bệnh.|dose = một liều; dosage = lượng và số lần uống
 as directed|adv|əz dəˈrektɪd|əz dəˈrektɪd|ợz đờ-RÉC-tịt|theo đúng chỉ dẫn|Take the tablets as directed by your doctor.|Uống thuốc theo đúng chỉ dẫn của bác sĩ.|nhãn thuốc hay ghi: use as directed
-on an empty stomach|adv|ɑːn ən ˌempti ˈstʌmək|ɒn ən ˌempti ˈstʌmək|on ừn em-ti XTĂ-mợc|lúc bụng đói|Take this pill on an empty stomach.|Uống viên này lúc bụng đói.|trái lại: with food = uống trong bữa ăn
+on an empty stomach|adv|ɑːn ən ˌempti ˈstʌmək|ɒn ən ˌempti ˈstʌmək|on ừn em-ti XTĂ-mợc|lúc bụng đói|Take this pill on an empty stomach.|Uống viên này lúc bụng đói.|trái lại: with food = uống cùng đồ ăn
 drowsy|adj|ˈdraʊzi|ˈdraʊzi|ĐRAO-zi|buồn ngủ, lừ đừ|This cough medicine may make you drowsy.|Thuốc ho này có thể làm bạn buồn ngủ.|nhãn thuốc hay dặn đừng lái xe; danh từ: drowsiness
 antibiotic|n|ˌæntibaɪˈɑːtɪk|ˌæntibaɪˈɒtɪk|en-ti-bai-O-tịc|thuốc kháng sinh|Finish the antibiotic even if you feel better.|Thấy đỡ rồi cũng phải uống cho hết thuốc kháng sinh.|anti- = chống lại
 vitamin|n|ˈvaɪtəmɪn|ˈvɪtəmɪn|VAI-tờ-min|vitamin, sinh tố|Oranges are a good source of vitamin C.|Cam là nguồn vitamin C tốt.|Anh Anh đọc VI-tờ-min
@@ -236,7 +236,7 @@ gala|n|ˈɡeɪlə|ˈɡɑːlə|GÊI-lờ|dạ tiệc|The annual gala will be held
 tax-deductible|adj|ˌtæks dɪˈdʌktəbl|ˌtæks dɪˈdʌktəbl|téc-x đi-ĐẮC-tờ-bồ|được trừ khi tính thuế|Donations over ten dollars are tax-deductible.|Khoản góp trên mười đô được trừ khi tính thuế.|động từ: deduct = trừ đi
 community service|n|kəˌmjuːnəti ˈsɜːrvɪs|kəˌmjuːnəti ˈsɜːvɪs|cờ-miu-nờ-ti XƠ-vịt|việc phục vụ cộng đồng|Students must complete twenty hours of community service.|Học sinh phải làm đủ hai mươi giờ phục vụ cộng đồng.|đi với do; không được trả lương
 outreach|n|ˈaʊtriːtʃ|ˈaʊtriːtʃ|AO-t-rít-ch|hoạt động đem hỗ trợ tới cộng đồng|The library's outreach program visits nursing homes.|Chương trình cộng đồng của thư viện tới tận viện dưỡng lão.|hay gặp: community outreach, outreach coordinator
-in need|adj|ɪn ˈniːd|ɪn ˈniːd|in NÍT|đang thiếu thốn, cần giúp đỡ|The center provides hot meals for families in need.|Trung tâm nấu bữa ăn nóng cho những gia đình khó khăn.|đứng sau danh từ: people in need; in need of = đang cần
+in need|adj|ɪn ˈniːd|ɪn ˈniːd|in NÍT|đang thiếu thốn, cần giúp đỡ|The center provides hot meals for families in need.|Trung tâm cung cấp bữa ăn nóng cho những gia đình khó khăn.|đứng sau danh từ: people in need; in need of = đang cần
 raise awareness|v|ˌreɪz əˈwernəs|ˌreɪz əˈweənəs|rêi-z ờ-QUE-nợt|giúp nhiều người biết và quan tâm|The walk aims to raise awareness of heart disease.|Buổi đi bộ nhằm giúp nhiều người hiểu và quan tâm tới bệnh tim.|đi với of hoặc about; raise money = gây quỹ
 # 388|Công viên và bảo tồn|Parks and Conservation
 national park|n|ˌnæʃnəl ˈpɑːrk|ˌnæʃnəl ˈpɑːk|ne-sừn-nồ PÁC|vườn quốc gia|The national park attracts a million visitors a year.|Mỗi năm vườn quốc gia đón một triệu khách.|national đọc ne-, không đọc như nation

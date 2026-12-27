@@ -133,7 +133,7 @@ mop|v, n|mɑːp|mɒp|mop|lau sàn; cây lau nhà|A worker is using a mop to clea
 dust|n, v|dʌst|dʌst|đăxt|bụi; phủi bụi|The shelves are covered with dust.|Mấy cái kệ phủ đầy bụi.|dusty (đầy bụi)
 trash|n|træʃ|træʃ|tresh|rác|Please take out the trash before you leave.|Xin đổ rác trước khi về.|giọng Anh: rubbish; trash can (thùng rác)
 detergent|n|dɪˈtɜːrdʒənt|dɪˈtɜːdʒənt|đi-TƠ-jần(t)|chất tẩy rửa|Use a small amount of detergent.|Dùng một ít chất tẩy rửa thôi.|laundry detergent (bột, nước giặt)
-polish|v, n|ˈpɑːlɪʃ|ˈpɒlɪʃ|PO-lish|đánh bóng|Workers polish the marble floor once a month.|Mỗi tháng thợ đánh bóng sàn đá một lần.|Polish viết hoa là người Ba Lan
+polish|v, n|ˈpɑːlɪʃ|ˈpɒlɪʃ|PO-lish|đánh bóng|Workers polish the marble floor once a month.|Mỗi tháng thợ đánh bóng sàn đá một lần.|Polish viết hoa là thuộc Ba Lan, tiếng Ba Lan
 spotless|adj|ˈspɑːtləs|ˈspɒtləs|XPÓT-lợx|sạch bóng|The hotel room was spotless.|Phòng khách sạn sạch bóng.|spot (vết bẩn) + less (không)
 inspection|n|ɪnˈspekʃn|ɪnˈspekʃn|in-XPEK-shần|sự kiểm tra|The restaurant passed its safety inspection.|Nhà hàng đạt đợt kiểm tra an toàn.|inspect (kiểm tra)
 routine|n, adj|ruːˈtiːn|ruːˈtiːn|ru-TIN|thường lệ, định kỳ|The elevator is closed for routine maintenance.|Thang máy đóng để bảo trì định kỳ.|daily routine (việc hằng ngày)
@@ -155,7 +155,7 @@ mix|v, n|mɪks|mɪks|mikx|trộn|Mix the eggs with the sugar.|Trộn trứng v�
 refrigerator|n|rɪˈfrɪdʒəreɪtər|rɪˈfrɪdʒəreɪtə|ri-PHRI-jờ-rêi-tờ|tủ lạnh|Keep the milk in the refrigerator.|Để sữa trong tủ lạnh.|gọi gọn: fridge
 dough|n|doʊ|dəʊ|đâu|bột nhào|Let the dough rest for an hour.|Để bột nghỉ một tiếng.|gh không đọc
 raw|adj|rɔː|rɔː|ro|sống, thô|Do not leave raw meat on the counter.|Đừng để thịt sống trên quầy.|raw materials (nguyên liệu thô)
-ripe|adj|raɪp|raɪp|raip|chín (trái cây)|These bananas are not ripe yet.|Mấy trái chuối này chưa chín.|chỉ dùng cho trái cây, không dùng cho món nấu
+ripe|adj|raɪp|raɪp|raip|chín (trái cây)|These bananas are not ripe yet.|Mấy trái chuối này chưa chín.|dùng cho trái cây, rau củ đã chín, không dùng cho món nấu
 taste|n, v|teɪst|teɪst|têixt|vị; nếm|This sauce has a sweet taste.|Nước xốt này có vị ngọt.|tasty (ngon)
 seasoning|n|ˈsiːznɪŋ|ˈsiːznɪŋ|XI-zờ-ning|gia vị|Add more seasoning if you like.|Thêm gia vị nếu bạn thích.|season cũng là động từ: nêm
 # 95|Nội thất|Furniture
@@ -172,13 +172,13 @@ wooden|adj|ˈwʊdn|ˈwʊdn|UÚ-đần|bằng gỗ|They sat at a long wooden tabl
 cupboard|n|ˈkʌbərd|ˈkʌbəd|CĂ-bợd|tủ chén, tủ|The glasses are in the cupboard.|Ly ở trong tủ.|p không đọc
 comfortable|adj|ˈkʌmftəbl|ˈkʌmftəbl|CĂMPH-tờ-bồl|thoải mái|These chairs are very comfortable.|Mấy cái ghế này rất thoải mái.|danh từ: comfort
 decorate|v|ˈdekəreɪt|ˈdekəreɪt|ĐE-cờ-rêit|trang trí|We will decorate the hall for the party.|Chúng tôi sẽ trang trí sảnh cho bữa tiệc.|decoration (đồ trang trí)
-antique|n, adj|ænˈtiːk|ænˈtiːk|en-TÍK|đồ cổ|The shop sells antique clocks.|Tiệm bán đồng hồ cổ.|antique dealer (người bán đồ cổ)
+antique|n, adj|ænˈtiːk|ænˈtiːk|en-TÍK|đồ cổ; cổ|The shop sells antique clocks.|Tiệm bán đồng hồ cổ.|antique dealer (người bán đồ cổ)
 vase|n|veɪs|vɑːz|vêix|bình hoa|A vase of flowers is on the table.|Có bình hoa trên bàn.|giọng Anh đọc khác hẳn: vaz
 # 96|Nông trại và chợ|Farms and markets
 farm|n, v|fɑːrm|fɑːm|pham|nông trại|The school visited a farm last week.|Tuần trước trường tới thăm một nông trại.|on a farm
 farmer|n|ˈfɑːrmər|ˈfɑːmə|PHA-mờ|nông dân|The farmer sells eggs at the market.|Người nông dân bán trứng ở chợ.|farmers' market (chợ nông sản)
 livestock|n|ˈlaɪvstɑːk|ˈlaɪvstɒk|LAIV-xtok|gia súc|The truck is used to carry livestock.|Xe tải dùng để chở gia súc.|live ở đây đọc laiv
-poultry|n|ˈpoʊltri|ˈpəʊltri|PÂUL-tri|gia cầm|Poultry should be kept cold.|Thịt gia cầm phải giữ lạnh.|gà, vịt, gà tây
+poultry|n|ˈpoʊltri|ˈpəʊltri|PÂUL-tri|gia cầm, thịt gia cầm|Poultry should be kept cold.|Thịt gia cầm phải giữ lạnh.|gà, vịt, gà tây
 vegetable|n|ˈvedʒtəbl|ˈvedʒtəbl|VEJ-tờ-bồl|rau củ|The vegetable soup is very popular.|Món súp rau rất được ưa chuộng.|chỉ có ba âm: vej-tờ-bồl
 honey|n|ˈhʌni|ˈhʌni|HĂ-ni|mật ong|Add a spoon of honey to the tea.|Thêm một muỗng mật ong vào trà.|a jar of honey (hũ mật ong)
 fertilizer|n|ˈfɜːrtəlaɪzər|ˈfɜːtəlaɪzə|PHƠ-tờ-lai-zờ|phân bón|Use this fertilizer once a month.|Dùng phân bón này mỗi tháng một lần.|fertile (màu mỡ)
@@ -220,5 +220,5 @@ monument|n|ˈmɑːnjumənt|ˈmɒnjumənt|MO-niu-mần(t)|đài tưởng niệm, 
 palace|n|ˈpæləs|ˈpæləs|PE-lợx|cung điện|The palace is open to the public on weekends.|Cung điện mở cửa cho khách vào cuối tuần.|đừng nhầm place
 beach|n|biːtʃ|biːtʃ|bich|bãi biển|Some people are walking on the beach.|Vài người đang đi dạo trên bãi biển.|on the beach
 island|n|ˈaɪlənd|ˈaɪlənd|AI-lầnd|hòn đảo|The island can be reached only by boat.|Chỉ đi thuyền mới tới được hòn đảo.|s không đọc
-campsite|n|ˈkæmpsaɪt|ˈkæmpsaɪt|KEMP-xait|khu cắm trại|The campsite has hot showers.|Khu cắm trại có vòi nước nóng.|camping (cắm trại)
+campsite|n|ˈkæmpsaɪt|ˈkæmpsaɪt|KEMP-xait|khu cắm trại|The campsite has hot showers.|Khu cắm trại có vòi sen nước nóng.|camping (cắm trại)
 cancellation|n|ˌkænsəˈleɪʃn|ˌkænsəˈleɪʃn|ken-xờ-LÊI-shần|sự hủy bỏ|There is a fee for late cancellation.|Hủy trễ sẽ bị tính phí.|cancel (hủy)

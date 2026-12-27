@@ -5,7 +5,7 @@ output|n|ˈaʊtpʊt|ˈaʊtpʊt|AO-put|sản lượng|Factory output rose by ten 
 streamline|v|ˈstriːmlaɪn|ˈstriːmlaɪn|XTRIM-lain|tinh gọn, đơn giản hóa|The software will streamline our ordering process.|Phần mềm sẽ tinh gọn quy trình đặt hàng.|Đồng nghĩa Part 7: simplify, make more efficient
 minimize|v|ˈmɪnɪmaɪz|ˈmɪnɪmaɪz|MI-ni-maiz|giảm đến mức thấp nhất|We work at night to minimize noise during business hours.|Chúng tôi làm đêm để giảm ồn trong giờ làm việc.|Trái nghĩa: maximize; minimum (tối thiểu)
 shortage|n|ˈʃɔːrtɪdʒ|ˈʃɔːtɪdʒ|SHO-tịj|sự thiếu hụt|A shortage of parts delayed production.|Thiếu linh kiện làm chậm sản xuất.|a shortage of. Trái nghĩa: surplus (dư thừa)
-surplus|n, adj|ˈsɜːrplʌs|ˈsɜːpləs|XƠ-plợx|phần dư thừa|The surplus stock will be sold at half price.|Hàng dư sẽ được bán nửa giá.|budget surplus (dư ngân sách)
+surplus|n, adj|ˈsɜːrplʌs|ˈsɜːpləs|XƠ-plợx|phần dư thừa; dư thừa|The surplus stock will be sold at half price.|Hàng dư sẽ được bán nửa giá.|budget surplus (dư ngân sách)
 halt|n, v|hɔːlt|hɔːlt|holt|sự dừng lại, dừng|Production came to a halt after the power failure.|Sản xuất dừng lại sau khi mất điện.|come to a halt (dừng hẳn)
 productivity|n|ˌprɑːdʌkˈtɪvəti|ˌprɒdʌkˈtɪvəti|pro-đắk-TI-vờ-ti|năng suất|Flexible hours increased productivity.|Giờ làm linh hoạt giúp tăng năng suất.|productive (năng suất cao); boost productivity (tăng năng suất)
 flaw|n|flɔː|flɔː|phlo|khiếm khuyết|Inspectors found a flaw in the design.|Người kiểm tra tìm thấy lỗi trong thiết kế.|flawless (hoàn hảo). Đồng nghĩa: defect, fault
@@ -39,12 +39,12 @@ sufficient|adj|səˈfɪʃnt|səˈfɪʃnt|xờ-FI-shần(t)|đủ|We have suffici
 rapid|adj|ˈræpɪd|ˈræpɪd|RE-pịt|nhanh chóng|The town has seen rapid growth.|Thị trấn phát triển rất nhanh.|rapidly (trạng từ). rapid growth, rapid change
 previous|adj|ˈpriːviəs|ˈpriːviəs|PRI-vi-ợx|trước đó|Previous experience is helpful but not required.|Có kinh nghiệm trước đó thì tốt, không bắt buộc.|previously (trạng từ). Đồng nghĩa: prior
 current|adj, n|ˈkɜːrənt|ˈkʌrənt|KƠ-rần(t)|hiện tại|Our current office is too small.|Văn phòng hiện tại của chúng tôi quá nhỏ.|currently (trạng từ). Danh từ: dòng nước, dòng điện
-upcoming|adj|ˈʌpkʌmɪŋ|ˈʌpkʌmɪŋ|ẮP-kă-ming|sắp tới|See our website for upcoming events.|Xem trang web để biết sự kiện sắp tới.|Chỉ đứng trước danh từ
+upcoming|adj|ˈʌpkʌmɪŋ|ˈʌpkʌmɪŋ|ẮP-kă-ming|sắp tới|See our website for upcoming events.|Xem trang web để biết sự kiện sắp tới.|Thường đứng trước danh từ
 extensive|adj|ɪkˈstensɪv|ɪkˈstensɪv|ik-XTEN-xiv|rộng, sâu rộng|She has extensive experience in banking.|Cô ấy có kinh nghiệm sâu rộng trong ngân hàng.|extensively (trạng từ). Dễ nhầm: expensive (đắt)
 specific|adj|spəˈsɪfɪk|spəˈsɪfɪk|xpờ-XI-phik|cụ thể|Please give us a specific date.|Vui lòng cho chúng tôi một ngày cụ thể.|specifically (cụ thể là); specify (nêu rõ)
 minor|adj|ˈmaɪnər|ˈmaɪnə|MAI-nờ|nhỏ, không nghiêm trọng|There are a few minor errors in the text.|Có vài lỗi nhỏ trong bài.|Trái nghĩa: major. Dễ nhầm âm: miner (thợ mỏ)
 major|adj|ˈmeɪdʒər|ˈmeɪdʒə|MÊI-giờ|lớn, quan trọng|A major road will be closed for repairs.|Một con đường lớn sẽ đóng để sửa.|majority (đa số): the majority of
-impressive|adj|ɪmˈpresɪv|ɪmˈpresɪv|im-PRE-xiv|ấn tượng|The view from the tower is impressive.|Khung cảnh từ tháp thật ấn tượng.|impressive tả sự vật, impressed tả cảm giác của người
+impressive|adj|ɪmˈpresɪv|ɪmˈpresɪv|im-PRE-xiv|ấn tượng|The view from the tower is impressive.|Khung cảnh từ tháp thật ấn tượng.|impressive: gây ấn tượng; impressed: thấy ấn tượng
 competitive|adj|kəmˈpetətɪv|kəmˈpetətɪv|kầm-PE-tờ-tiv|cạnh tranh|We offer a competitive salary.|Chúng tôi trả mức lương cạnh tranh.|competitive prices (giá cạnh tranh); compete (cạnh tranh)
 # 53|Động từ Part 5, nhóm hai|More key verbs
 allow|v|əˈlaʊ|əˈlaʊ|ờ-LAO|cho phép|The pass will allow you to enter all museums.|Thẻ này cho phép bạn vào mọi bảo tàng.|allow someone to + V; be allowed to
@@ -88,12 +88,12 @@ on time|adv|ˌɑːn ˈtaɪm|ˌɒn ˈtaɪm|on-TAIM|đúng giờ|The package arriv
 at least|adv|ət ˈliːst|ət ˈliːst|ợt-LIX(T)|ít nhất|Arrive at least thirty minutes early.|Hãy đến sớm ít nhất ba mươi phút.|Trái nghĩa: at most. Cùng nghĩa: a minimum of
 free of charge|adv|ˌfriː əv ˈtʃɑːrdʒ|ˌfriː əv ˈtʃɑːdʒ|phri-ờv-CHAJ|miễn phí|Children under six ride free of charge.|Trẻ dưới sáu tuổi đi miễn phí.|Đồng nghĩa Part 7: at no cost, complimentary
 due to|prep|ˈduː tuː|ˈdjuː tuː|ĐIU-tu|do, vì|The flight was canceled due to fog.|Chuyến bay bị hủy do sương mù.|due to + cụm danh từ. Đồng nghĩa: because of, owing to
-as well as|conj|əz ˈwel əz|əz ˈwel əz|ờz-UEO-ờz|cũng như|The room has a desk as well as a sofa.|Phòng có bàn và cả ghế sofa.|Nối hai thành phần ngang hàng, không theo sau bởi mệnh đề
+as well as|conj|əz ˈwel əz|əz ˈwel əz|ờz-UEO-ờz|cũng như|The room has a desk as well as a sofa.|Phòng có bàn và cả ghế sofa.|Nối hai thành phần ngang hàng; động từ chia theo chủ ngữ đứng trước as well as
 as long as|conj|əz ˈlɔːŋ əz|əz ˈlɒŋ əz|ờz-LONG-ờz|miễn là|You may borrow it as long as you return it today.|Bạn mượn được miễn là trả trong hôm nay.|Đồng nghĩa: provided that
 in case|conj|ˌɪn ˈkeɪs|ˌɪn ˈkeɪs|in-KÊIX|phòng khi|Take an umbrella in case it rains.|Mang dù phòng khi trời mưa.|in case + mệnh đề; in case of + danh từ
 such as|prep|ˈsʌtʃ əz|ˈsʌtʃ əz|XẮCH-ờz|chẳng hạn như|We sell office goods such as paper and pens.|Chúng tôi bán đồ văn phòng như giấy và bút.|Đồng nghĩa: including, like
 rather than|conj|ˈræðər ðæn|ˈrɑːðə ðæn|RE-đờ-đen|thay vì, hơn là|Many people walk rather than drive to work.|Nhiều người đi bộ thay vì lái xe đi làm.|Hai vế cùng dạng: walk rather than drive
-as soon as|conj|əz ˈsuːn əz|əz ˈsuːn əz|ờz-XUN-ờz|ngay khi|Call me as soon as you land.|Gọi tôi ngay khi bạn hạ cánh.|Sau as soon as dùng hiện tại đơn, không dùng will
+as soon as|conj|əz ˈsuːn əz|əz ˈsuːn əz|ờz-XUN-ờz|ngay khi|Call me as soon as you land.|Gọi tôi ngay khi bạn hạ cánh.|Nói về tương lai: sau as soon as dùng hiện tại đơn, không dùng will
 # 56|Danh từ trừu tượng hay gặp|Key abstract nouns
 opportunity|n|ˌɑːpərˈtuːnəti|ˌɒpəˈtjuːnəti|o-pờ-TU-nờ-ti|cơ hội|This is a great opportunity to meet new clients.|Đây là cơ hội tốt để gặp khách hàng mới.|an opportunity to + V; job opportunities (cơ hội việc làm)
 purpose|n|ˈpɜːrpəs|ˈpɜːpəs|PƠ-pợx|mục đích|What is the purpose of the memo?|Mục đích của thông báo là gì?|Câu hỏi Part 7 kinh điển: What is the purpose of the e-mail?

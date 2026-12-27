@@ -37,7 +37,7 @@ worry|v|ˈwɜːri|ˈwʌri|QUƠ-ri|lo lắng|Don't worry about the parking fee.|�
 rent|v, n|rent|rent|ren(t)|thuê; tiền thuê|It is cheaper to rent a car for a week.|Thuê xe cả tuần thì rẻ hơn.|pay the rent: trả tiền nhà
 print|v|prɪnt|prɪnt|prin(t)|in|Could you print ten copies of this page?|Bạn in mười bản trang này nhé?|printer: máy in
 pack|v, n|pæk|pæk|pác|gói, xếp đồ|I still have to pack for my trip.|Tôi còn phải xếp đồ cho chuyến đi.|pack a suitcase
-mail|v, n|meɪl|meɪl|mêiu|gửi thư; thư từ|We will mail you a new card.|Chúng tôi sẽ gửi thẻ mới cho bạn qua đường thư.|by mail; Anh: post
+mail|v, n|meɪl|meɪl|mêiu|gửi qua bưu điện; thư từ|We will mail you a new card.|Chúng tôi sẽ gửi thẻ mới cho bạn qua đường thư.|by mail; Anh: post
 lock|v, n|lɑːk|lɒk|lóc|khóa|Remember to lock the storage room.|Nhớ khóa phòng kho.|unlock: mở khóa
 switch|v, n|swɪtʃ|swɪtʃ|xuých|đổi, chuyển; công tắc|Can we switch shifts next Monday?|Thứ Hai tới mình đổi ca được không?|switch off: tắt; light switch
 stay|v, n|steɪ|steɪ|xtêi|ở lại; giữ nguyên|Most guests stay for three nights.|Đa số khách ở ba đêm.|enjoy your stay
@@ -64,7 +64,7 @@ highlight|v, n|ˈhaɪlaɪt|ˈhaɪlaɪt|HAI-lai(t)|làm nổi bật; điểm nổ
 compliment|n, v|ˈkɑːmplɪmənt|ˈkɒmplɪmənt|COM-pli-mần(t)|lời khen; khen|The chef received a compliment from a guest.|Đầu bếp được một vị khách khen.|dễ nhầm với complement (bổ sung)
 # 145|Người thân và người quen|Family and acquaintances
 coworker|n|ˈkoʊwɜːrkər|ˈkəʊwɜːkə|CÂU-quơ-cờ|đồng nghiệp|A coworker recommended this dentist.|Một đồng nghiệp giới thiệu nha sĩ này.|đồng nghĩa: colleague
-cousin|n|ˈkʌzn|ˈkʌzn|CẮ-zần|anh chị em họ|My cousin runs a small hotel.|Anh họ tôi có một khách sạn nhỏ.|không phân biệt nam nữ
+cousin|n|ˈkʌzn|ˈkʌzn|CẮ-zần|anh chị em họ|My cousin runs a small hotel.|Anh họ tôi điều hành một khách sạn nhỏ.|không phân biệt nam nữ
 aunt|n|ænt|ɑːnt|en(t)|cô, dì, bác gái|My aunt taught me how to bake.|Dì dạy tôi làm bánh.|uncle: chú, cậu, bác trai
 nephew|n|ˈnefjuː|ˈnefjuː|NÉ-phiu|cháu trai|My nephew starts college this fall.|Mùa thu này cháu trai tôi vào đại học.|con trai của anh chị em
 niece|n|niːs|niːs|nix|cháu gái|He bought a doll for his niece.|Ông mua búp bê cho cháu gái.|con gái của anh chị em
@@ -73,7 +73,7 @@ husband|n|ˈhʌzbənd|ˈhʌzbənd|HẮZ-bần(đ)|chồng|Her husband will pick 
 couple|n|ˈkʌpl|ˈkʌpl|CẮP-pồ|cặp đôi; một vài|A young couple bought the house.|Một cặp vợ chồng trẻ mua căn nhà đó.|a couple of days: vài ngày
 adult|n|ˈædʌlt|ˈædʌlt|Á-đâu(t)|người lớn|Tickets are twelve dollars for each adult.|Vé mười hai đô mỗi người lớn.|adult education: lớp cho người lớn
 teenager|n|ˈtiːneɪdʒər|ˈtiːneɪdʒə|TIN-ây-jờ|thiếu niên|Every teenager must come with a parent.|Thiếu niên nào cũng phải đi cùng cha mẹ.|từ 13 đến 19 tuổi
-infant|n|ˈɪnfənt|ˈɪnfənt|IN-phần(t)|trẻ sơ sinh|An infant may travel on a parent's lap.|Trẻ sơ sinh được ngồi trong lòng cha mẹ.|dùng nhiều ở sân bay, bệnh viện
+infant|n|ˈɪnfənt|ˈɪnfənt|IN-phần(t)|em bé, trẻ còn ẵm ngửa|An infant may travel on a parent's lap.|Em bé được ngồi trong lòng cha mẹ.|dùng nhiều ở sân bay, bệnh viện
 guardian|n|ˈɡɑːrdiən|ˈɡɑːdiən|GA-đi-ần|người giám hộ|A parent or guardian must sign this form.|Cha mẹ hoặc người giám hộ phải ký mẫu này.|legal guardian
 owner|n|ˈoʊnər|ˈəʊnə|ÂU-nờ|chủ, chủ sở hữu|The owner of the café greets every guest.|Chủ quán chào từng vị khách.|homeowner, business owner
 acquaintance|n|əˈkweɪntəns|əˈkweɪntəns|ờ-QUÊN-tần(x)|người quen|An acquaintance told me about the job.|Một người quen cho tôi biết về việc này.|quen sơ, chưa phải bạn thân
@@ -107,7 +107,7 @@ steak|n|steɪk|steɪk|xtêi(k)|bít tết|I'd like the steak with a salad.|Cho t
 cookie|n|ˈkʊki|ˈkʊki|CÚ-ki|bánh quy|Every guest gets a free cookie.|Khách nào cũng được tặng bánh quy.|Anh: biscuit
 chocolate|n|ˈtʃɔːklət|ˈtʃɒklət|CHOÓC-lợt|sô-cô-la|This chocolate comes from Belgium.|Sô-cô-la này từ Bỉ.|a box of chocolates
 salt|n|sɔːlt|sɔːlt|xoo(t)|muối|Add a little salt to the soup.|Cho thêm chút muối vào súp.|salty: mặn
-sugar|n|ˈʃʊɡər|ˈʃʊɡə|SU-gờ|đường|Would you like sugar in your coffee?|Bạn có cho đường vào cà phê không?|sugar-free: không đường
+sugar|n|ˈʃʊɡər|ˈʃʊɡə|SU-gờ|đường|Would you like sugar in your coffee?|Bạn có muốn cho đường vào cà phê không?|sugar-free: không đường
 cookbook|n|ˈkʊkbʊk|ˈkʊkbʊk|CÚC-búc|sách dạy nấu ăn|Her new cookbook has eighty recipes.|Sách nấu ăn mới của cô có tám mươi công thức.|recipe: công thức
 apron|n|ˈeɪprən|ˈeɪprən|ÂY-prần|tạp dề|The man is wearing a green apron.|Người đàn ông mang tạp dề xanh.|hay gặp trong ảnh Part 1
 # 148|Trang phục và trang sức|Clothing and jewelry
@@ -115,7 +115,7 @@ sweater|n|ˈswetər|ˈswetə|XUÉ-tờ|áo len|Bring a sweater, because it gets 
 suit|n, v|suːt|suːt|xut|bộ com-lê; hợp với|He wore a gray suit to the interview.|Anh mặc bộ com-lê xám đi phỏng vấn.|suit someone: hợp với ai; suitable
 shirt|n|ʃɜːrt|ʃɜːt|sợt|áo sơ mi|The shirt is available in five colors.|Áo sơ mi này có năm màu.|T-shirt: áo thun
 trousers|n|ˈtraʊzərz|ˈtraʊzəz|TRAO-zờz|quần dài|These trousers are a little too long.|Cái quần này hơi dài.|Mỹ: pants; luôn số nhiều
-skirt|n|skɜːrt|skɜːt|xcợt|váy ngắn, chân váy|The skirt comes with a matching belt.|Chân váy có dây nịt đi kèm.|dress: áo đầm
+skirt|n|skɜːrt|skɜːt|xcợt|chân váy|The skirt comes with a matching belt.|Chân váy có dây nịt đi kèm.|dress: áo đầm
 vest|n|vest|vest|vex(t)|áo gi-lê, áo khoác không tay|Workers must wear an orange vest.|Công nhân phải mặc áo gi-lê cam.|safety vest: áo phản quang
 sandals|n|ˈsændlz|ˈsændlz|XEN-đồz|giày xăng-đan|Sandals are not allowed on the factory floor.|Không được mang xăng-đan trong xưởng.|a pair of sandals
 costume|n|ˈkɑːstuːm|ˈkɒstjuːm|CÓX-tum|trang phục diễn|Each dancer needs a new costume.|Mỗi vũ công cần một bộ trang phục mới.|costume designer
@@ -166,7 +166,7 @@ leash|n|liːʃ|liːʃ|lis|dây dắt chó|Dogs must be kept on a leash.|Chó ph�
 cage|n|keɪdʒ|keɪdʒ|kêi(ch)|lồng, chuồng|Clean the cage once a week.|Mỗi tuần dọn lồng một lần.|bird cage
 breed|n, v|briːd|briːd|briđ|giống; gây giống|This breed needs a lot of exercise.|Giống này cần vận động nhiều.|a breed of dog
 bird|n|bɜːrd|bɜːd|bợ(đ)|chim|A rare bird was seen near the river.|Người ta thấy một con chim hiếm gần sông.|bird-watching: ngắm chim
-cattle|n|ˈkætl|ˈkætl|KÉ-tồ|gia súc, bò|The farm raises cattle and sheep.|Nông trại nuôi bò và cừu.|luôn số nhiều: cattle are
+cattle|n|ˈkætl|ˈkætl|KÉ-tồ|đàn bò, bò nuôi|The farm raises cattle and sheep.|Nông trại nuôi bò và cừu.|luôn số nhiều: cattle are
 herd|n|hɜːrd|hɜːd|hợ(đ)|đàn, bầy|A herd of cows is crossing the road.|Một đàn bò đang qua đường.|đọc giống heard
 nest|n|nest|nest|nex(t)|tổ chim|There is a nest under the roof.|Có tổ chim dưới mái nhà.|build a nest
 insect|n|ˈɪnsekt|ˈɪnsekt|IN-xéc(t)|côn trùng|An insect is resting on the leaf.|Một con côn trùng đang đậu trên lá.|insect bite: vết côn trùng cắn
@@ -210,7 +210,7 @@ anytime|adv|ˈenitaɪm|ˈenitaɪm|E-ni-taim|bất cứ lúc nào|You can call ou
 suitcase|n|ˈsuːtkeɪs|ˈsuːtkeɪs|XUT-kêix|va li|My suitcase has a red tag on it.|Va li của tôi có thẻ đỏ.|pack a suitcase
 tour|n, v|tʊr|tʊə|tua|chuyến tham quan; đi tham quan|The tour of the castle lasts an hour.|Chuyến tham quan lâu đài kéo dài một tiếng.|tour guide: hướng dẫn viên
 guesthouse|n|ˈɡesthaʊs|ˈɡesthaʊs|GHÉX(T)-hao(x)|nhà nghỉ, nhà khách|We stayed at a small guesthouse by the sea.|Chúng tôi ở nhà nghỉ nhỏ gần biển.|rẻ hơn khách sạn
-hostel|n|ˈhɑːstl|ˈhɒstl|HÓX-tồ|nhà trọ giường tầng|The hostel is popular with students.|Nhà trọ này được sinh viên ưa thích.|khác hotel
+hostel|n|ˈhɑːstl|ˈhɒstl|HÓX-tồ|nhà trọ giá rẻ, thường có giường tầng|The hostel is popular with students.|Nhà trọ này được sinh viên ưa thích.|khác hotel
 lodge|n|lɑːdʒ|lɒdʒ|lọ(ch)|nhà nghỉ trên núi|The lodge has a fireplace and ten rooms.|Nhà nghỉ có lò sưởi và mười phòng.|ski lodge; lodging: chỗ ở
 tent|n|tent|tent|ten(t)|lều|They are setting up a tent near the lake.|Họ đang dựng lều gần hồ.|set up a tent
 campfire|n|ˈkæmpfaɪər|ˈkæmpfaɪə|KEM(P)-phai-ờ|lửa trại|Put out the campfire before you leave.|Dập lửa trại trước khi rời đi.|put out: dập tắt
@@ -295,8 +295,8 @@ fortune|n|ˈfɔːrtʃən|ˈfɔːtʃuːn|PHO-chần|gia tài; vận may|The repai
 inherit|v|ɪnˈherɪt|ɪnˈherɪt|in-HE-rịt|thừa kế|She will inherit the family hotel.|Cô sẽ thừa kế khách sạn của gia đình.|inheritance: tài sản thừa kế
 repay|v|rɪˈpeɪ|rɪˈpeɪ|ri-PÊI|trả lại, hoàn trả|You have five years to repay the loan.|Bạn có năm năm để trả khoản vay.|repaid; repayment
 penalty|n|ˈpenəlti|ˈpenəlti|PÉ-nồ-ti|tiền phạt, hình phạt|There is a penalty for canceling late.|Hủy trễ thì bị phạt.|penalty fee
-late fee|n|ˈleɪt fiː|ˈleɪt fiː|LÊI(T)-phi|phí trả trễ|Pay by the tenth to avoid a late fee.|Trả trước ngày mười để khỏi bị phí trễ.|avoid a late fee
-rebate|n|ˈriːbeɪt|ˈriːbeɪt|RI-bêi(t)|tiền hoàn lại một phần|Buyers get a rebate of fifty dollars.|Người mua được hoàn lại năm mươi đô.|khác refund (hoàn toàn bộ)
+late fee|n|ˈleɪt fiː|ˈleɪt fiː|LÊI(T)-phi|phí trả trễ|Pay by the tenth to avoid a late fee.|Trả chậm nhất là ngày mười để khỏi bị phí trễ.|avoid a late fee
+rebate|n|ˈriːbeɪt|ˈriːbeɪt|RI-bêi(t)|tiền hoàn lại một phần|Buyers get a rebate of fifty dollars.|Người mua được hoàn lại năm mươi đô.|khác refund (trả lại tiền mua hàng)
 banknote|n|ˈbæŋknoʊt|ˈbæŋknəʊt|BENG(K)-nâu(t)|tờ tiền giấy|The machine does not take this banknote.|Máy không nhận tờ tiền này.|Mỹ: bill
 wire transfer|n|ˈwaɪər trænsfɜːr|ˈwaɪə trænsfɜː|QUAI-ờ-tren(x)-phờ|chuyển khoản|Please pay the invoice by wire transfer.|Vui lòng trả hóa đơn bằng chuyển khoản.|đồng nghĩa: bank transfer
 credit limit|n|ˈkredɪt lɪmɪt|ˈkredɪt lɪmɪt|CRÉ-địt-li-mịt|hạn mức tín dụng|You have reached your credit limit.|Bạn đã dùng hết hạn mức tín dụng.|raise the credit limit
@@ -320,10 +320,10 @@ notary|n|ˈnoʊtəri|ˈnəʊtəri|NÂU-tờ-ri|công chứng viên|The form must
 disclaimer|n|dɪsˈkleɪmər|dɪsˈkleɪmə|đix-CLÊI-mờ|lời miễn trừ trách nhiệm|Read the disclaimer at the bottom of the page.|Đọc lời miễn trừ trách nhiệm ở cuối trang.|hay nằm cuối quảng cáo
 # 161|Xe tải và bến cảng|Trucks and ports
 truck|n|trʌk|trʌk|trắc(k)|xe tải|Workers are loading boxes onto a truck.|Công nhân đang chất thùng lên xe tải.|Anh: lorry
-van|n|væn|væn|ven|xe tải nhỏ, xe mười mấy chỗ|The van holds up to twelve people.|Xe này chở được tới mười hai người.|delivery van: xe giao hàng
+van|n|væn|væn|ven|xe van, xe thùng kín cỡ nhỏ|The van holds up to twelve people.|Xe này chở được tới mười hai người.|delivery van: xe giao hàng
 trailer|n|ˈtreɪlər|ˈtreɪlə|TRÊI-lờ|xe moóc; đoạn giới thiệu phim|The boat is on a trailer behind the car.|Chiếc thuyền nằm trên xe moóc sau xe hơi.|movie trailer: phim giới thiệu
 fleet|n|fliːt|fliːt|phlit|đội xe, đội tàu|The company is adding electric cars to its fleet.|Công ty thêm xe điện vào đội xe.|a fleet of trucks
-vessel|n|ˈvesl|ˈvesl|VÉ-xồ|tàu thủy|The vessel can carry two thousand containers.|Con tàu chở được hai ngàn thùng hàng.|cargo vessel
+vessel|n|ˈvesl|ˈvesl|VÉ-xồ|tàu thủy|The vessel can carry two thousand containers.|Con tàu chở được hai ngàn công-ten-nơ.|cargo vessel
 port|n|pɔːrt|pɔːt|poo(t)|cảng; cổng cắm|The ship will reach the port at noon.|Tàu sẽ tới cảng lúc trưa.|USB port: cổng USB
 depot|n|ˈdiːpoʊ|ˈdepəʊ|ĐI-pâu|kho, bãi xe|Buses return to the depot at midnight.|Nửa đêm xe buýt về bãi.|chữ t câm
 hub|n|hʌb|hʌb|hắb|trung tâm, đầu mối|Chicago is a hub for several airlines.|Chicago là đầu mối của vài hãng bay.|transportation hub
@@ -331,7 +331,7 @@ logistics|n|ləˈdʒɪstɪks|ləˈdʒɪstɪks|lờ-JÍX-tịc(x)|hậu cần, kh
 consignment|n|kənˈsaɪnmənt|kənˈsaɪnmənt|cần-XAI(N)-mần(t)|lô hàng gửi|A consignment of coffee arrived today.|Hôm nay có một lô cà phê tới.|gần nghĩa: shipment
 tracking number|n|ˈtrækɪŋ nʌmbər|ˈtrækɪŋ nʌmbə|TRÉC-king-năm-bờ|mã theo dõi đơn hàng|Your tracking number is in the e-mail.|Mã theo dõi nằm trong email.|track a package
 bubble wrap|n|ˈbʌbl ræp|ˈbʌbl ræp|BẮ-bồ-rép|màng bọc bong bóng|Cover the plates with bubble wrap.|Bọc mấy cái đĩa bằng màng bong bóng.|wrap: gói
-unpack|v|ˌʌnˈpæk|ˌʌnˈpæk|ăn-PÁC|mở thùng, dỡ đồ|Help me unpack these boxes, please.|Giúp tôi dỡ mấy thùng này nhé.|trái nghĩa: pack
+unpack|v|ˌʌnˈpæk|ˌʌnˈpæk|ăn-PÁC|mở thùng, dỡ đồ|Help me unpack these boxes, please.|Giúp tôi dỡ đồ trong mấy thùng này nhé.|trái nghĩa: pack
 stockpile|v, n|ˈstɑːkpaɪl|ˈstɒkpaɪl|XTÓC-paiu|tích trữ; kho dự trữ|Stores often stockpile toys before the holidays.|Trước mùa lễ, cửa hàng hay tích trữ đồ chơi.|pile: đống
 doorstep|n|ˈdɔːrstep|ˈdɔːstep|ĐO-xtép|bậc cửa|We deliver fresh bread to your doorstep.|Chúng tôi giao bánh mì mới tới tận cửa nhà.|hay gặp trong quảng cáo
 # 162|Máy móc và dây chuyền|Machines and production lines
@@ -373,7 +373,7 @@ allergy|n|ˈælərdʒi|ˈælədʒi|É-lờ-ji|dị ứng|Tell the waiter about a
 infection|n|ɪnˈfekʃn|ɪnˈfekʃn|in-PHÉC-sừn|sự nhiễm trùng|Clean the cut to prevent infection.|Rửa vết cắt để tránh nhiễm trùng.|infect: lây nhiễm
 dizzy|adj|ˈdɪzi|ˈdɪzi|ĐI-zi|chóng mặt|Sit down if you feel dizzy.|Thấy chóng mặt thì ngồi xuống.|feel dizzy
 chronic|adj|ˈkrɑːnɪk|ˈkrɒnɪk|CRO-nịc|mạn tính, kéo dài|She treats patients with chronic back pain.|Cô chữa bệnh nhân đau lưng mạn tính.|còn nghĩa: triền miên
-appetite|n|ˈæpɪtaɪt|ˈæpɪtaɪt|É-pi-tai(t)|sự thèm ăn|The medicine may reduce your appetite.|Thuốc có thể làm bạn ăn kém ngon.|lose your appetite
+appetite|n|ˈæpɪtaɪt|ˈæpɪtaɪt|É-pi-tai(t)|sự thèm ăn|The medicine may reduce your appetite.|Thuốc có thể làm bạn bớt thèm ăn.|lose your appetite
 muscle|n|ˈmʌsl|ˈmʌsl|MẮ-xồ|cơ bắp|This exercise makes every muscle stronger.|Bài tập này làm mọi cơ khỏe hơn.|chữ c câm
 sprain|v, n|spreɪn|spreɪn|xprên|bong gân|Be careful not to sprain your ankle.|Coi chừng bong gân mắt cá.|sprain an ankle
 breathe|v|briːð|briːð|briđ|thở|Breathe slowly and relax your shoulders.|Thở chậm và thả lỏng vai.|danh từ: breath
@@ -435,7 +435,7 @@ by the way|adv|ˌbaɪ ðə ˈweɪ|ˌbaɪ ðə ˈweɪ|bai-đờ-QUÊI|nhân tiệ
 so far|adv|ˌsoʊ ˈfɑːr|ˌsəʊ ˈfɑː|xâu-PHA|cho tới giờ|We have sold ninety tickets so far.|Tới giờ mình bán được chín mươi vé.|đi với hiện tại hoàn thành
 no longer|adv|ˌnoʊ ˈlɔːŋɡər|ˌnəʊ ˈlɒŋɡə|nâu-LOONG-gờ|không còn nữa|This model is no longer available.|Mẫu này không còn bán nữa.|đứng trước động từ thường, sau be
 from now on|adv|frəm ˌnaʊ ˈɑːn|frəm ˌnaʊ ˈɒn|phrầm-nao-ON|từ nay trở đi|From now on, please use the side entrance.|Từ nay xin đi cửa hông.|báo quy định mới
-at the moment|adv|æt ðə ˈmoʊmənt|æt ðə ˈməʊmənt|ét-đờ-MÂU-mần(t)|ngay lúc này|Ms. Reed is on another line at the moment.|Lúc này cô Reed đang nghe máy khác.|đi với hiện tại tiếp diễn
+at the moment|adv|æt ðə ˈmoʊmənt|æt ðə ˈməʊmənt|ét-đờ-MÂU-mần(t)|ngay lúc này|Ms. Reed is on another line at the moment.|Lúc này cô Reed đang nghe máy khác.|hay đi với hiện tại tiếp diễn
 in a hurry|adv|ɪn ə ˈhɜːri|ɪn ə ˈhʌri|in-ờ-HỚ-ri|đang vội|He left in a hurry and forgot his coat.|Anh đi vội nên quên áo khoác.|be in a hurry
 in a row|adv|ɪn ə ˈroʊ|ɪn ə ˈrəʊ|in-ờ-RÂU|liên tiếp; thành hàng|Sales have risen for three months in a row.|Doanh số tăng ba tháng liên tiếp.|Part 1: chairs arranged in a row
 in common|adv|ɪn ˈkɑːmən|ɪn ˈkɒmən|in-CO-mần|chung, giống nhau|The two offices have a lot in common.|Hai văn phòng có nhiều điểm giống nhau.|have something in common

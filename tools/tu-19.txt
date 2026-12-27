@@ -1,5 +1,5 @@
 # 211|Phẩm chất và thái độ|Personal qualities
-ambition|n|æmˈbɪʃn|æmˈbɪʃn|em-BI-shần|tham vọng, hoài bão|Her ambition is to run her own hotel.|Hoài bão của cô ấy là tự mở khách sạn.|tính từ: ambitious
+ambition|n|æmˈbɪʃn|æmˈbɪʃn|em-BI-shần|tham vọng, hoài bão|Her ambition is to run her own hotel.|Hoài bão của cô ấy là điều hành khách sạn của riêng mình.|tính từ: ambitious
 attitude|n|ˈætɪtuːd|ˈætɪtjuːd|E-ti-tút|thái độ|He has a positive attitude toward his work.|Anh ấy có thái độ tích cực với công việc.|attitude toward + N
 confidence|n|ˈkɑːnfɪdəns|ˈkɒnfɪdəns|CON-phi-đần|sự tự tin; lòng tin|Practice will give you confidence.|Luyện tập sẽ cho bạn sự tự tin.|have confidence in + N; tính từ: confident
 courage|n|ˈkɜːrɪdʒ|ˈkʌrɪdʒ|CƠ-rịch|lòng can đảm|It takes courage to start a business.|Mở công ty cần có lòng can đảm.|tính từ: courageous
@@ -53,7 +53,7 @@ length|n|leŋθ|leŋθ|lenh|chiều dài; thời lượng|The length of the vide
 width|n|wɪdθ|wɪdθ|uýt|chiều rộng|Measure the width of the door first.|Đo chiều rộng của cửa trước đã.|tính từ: wide
 thickness|n|ˈθɪknəs|ˈθɪknəs|THÍCH-nợt|độ dày|The boards are cut to the same thickness.|Các tấm ván được cắt dày bằng nhau.|tính từ: thick
 diameter|n|daɪˈæmɪtər|daɪˈæmɪtə|đai-E-mi-tờ|đường kính|The table top is one meter in diameter.|Mặt bàn có đường kính một mét.|in diameter (tính theo đường kính)
-circumference|n|sərˈkʌmfərəns|səˈkʌmfərəns|xờ-CĂM-phờ-rần|chu vi hình tròn|The path follows the circumference of the lake.|Con đường chạy quanh hồ.|chỉ dùng cho hình tròn
+circumference|n|sərˈkʌmfərəns|səˈkʌmfərəns|xờ-CĂM-phờ-rần|chu vi, đường vòng quanh|The path follows the circumference of the lake.|Con đường chạy quanh hồ.|thường dùng cho hình tròn
 dimension|n|daɪˈmenʃn|daɪˈmenʃn|đai-MEN-shần|kích thước, chiều|Check each dimension of the box before you order.|Kiểm tra từng chiều của thùng trước khi đặt.|dimensions (dài, rộng, cao)
 weight|n|weɪt|weɪt|quêit|cân nặng|The weight of the package affects the price.|Cân nặng của gói hàng ảnh hưởng tới giá.|động từ: weigh; đọc giống wait
 volume|n|ˈvɑːljuːm|ˈvɒljuːm|VO-lium|thể tích; âm lượng; lượng; tập sách|Could you turn down the volume?|Bạn vặn nhỏ tiếng được không?|sales volume (lượng bán ra)
@@ -82,7 +82,7 @@ contact lenses|n|ˈkɑːntækt lenzɪz|ˈkɒntækt lenzɪz|CON-téc-LEN-zịz|k�
 blender|n|ˈblendər|ˈblendə|BLEN-đờ|máy xay sinh tố|Put the fruit and ice in the blender.|Cho trái cây và đá vào máy xay.|động từ: blend (trộn, xay)
 chopping board|n|ˈtʃɑːpɪŋ bɔːrd|ˈtʃɒpɪŋ bɔːd|CHOP-pinh-bo|cái thớt|Wash the chopping board after cutting meat.|Rửa thớt sau khi thái thịt.|Mỹ hay gọi: cutting board
 cookware|n|ˈkʊkwer|ˈkʊkweə|CÚC-que|nồi niêu xoong chảo|All cookware is half price this week.|Tuần này nồi niêu xoong chảo giảm nửa giá.|không đếm được
-cutlery|n|ˈkʌtləri|ˈkʌtləri|CẮT-lờ-ri|dao, muỗng, nĩa|Clean cutlery is in the top drawer.|Dao muỗng sạch ở ngăn kéo trên cùng.|Mỹ hay gọi: silverware
+cutlery|n|ˈkʌtləri|ˈkʌtləri|CẮT-lờ-ri|dao, muỗng, nĩa|Clean cutlery is in the top drawer.|Dao, muỗng, nĩa sạch ở ngăn kéo trên cùng.|Mỹ hay gọi: silverware
 dice|v, n|daɪs|daɪs|đaix|thái hạt lựu; xúc xắc|Dice the onions and fry them in oil.|Thái hành hạt lựu rồi phi với dầu.|diced tomatoes (cà chua thái hạt lựu)
 grate|v|ɡreɪt|ɡreɪt|grêit|bào, nạo|Grate some cheese over the pasta.|Bào ít phô mai lên mì.|đọc giống great; grater (cái nạo)
 ladle|n|ˈleɪdl|ˈleɪdl|LÊI-đồ|cái vá múc canh|She is using a ladle to serve the soup.|Cô ấy đang dùng vá múc canh.|gần giống spoon nhưng to và sâu
@@ -112,7 +112,7 @@ bin|n|bɪn|bɪn|bin|thùng chứa; thùng rác|Put the empty bottles in the blue
 stool|n|stuːl|stuːl|xtul|ghế đẩu|A man is sitting on a stool at the counter.|Một người đàn ông ngồi ghế đẩu bên quầy.|khác chair ở chỗ không có lưng tựa
 # 218|Xe hơi và đường sá|Cars and roads
 bumper|n|ˈbʌmpər|ˈbʌmpə|BĂM-pờ|cản xe|The rear bumper has a small scratch.|Cản sau có vết xước nhỏ.|động từ: bump (va vào)
-clutch|n, v|klʌtʃ|klʌtʃ|clắch|chân côn; nắm chặt|The clutch in this old truck feels stiff.|Chân côn của chiếc xe tải cũ này hơi cứng.|xe số tự động không có bộ phận này
+clutch|n, v|klʌtʃ|klʌtʃ|clắch|chân côn; nắm chặt|The clutch in this old truck feels stiff.|Chân côn của chiếc xe tải cũ này hơi cứng.|xe số tự động không có bàn đạp này
 dent|n, v|dent|dent|đen|vết lõm|There is a dent in the car door.|Cửa xe có một vết lõm.|dents and scratches (lõm và xước)
 hood|n|hʊd|hʊd|hút|nắp ca-pô; mũ áo khoác|The mechanic opened the hood to check the engine.|Thợ máy mở nắp ca-pô xem động cơ.|Anh gọi nắp ca-pô là bonnet
 horn|n|hɔːrn|hɔːn|hon|còi xe|The driver sounded his horn.|Người lái xe bấm còi.|honk the horn (bấm còi)
@@ -123,7 +123,7 @@ spare tire|n|ˌsper ˈtaɪər|ˌspeə ˈtaɪə|xpe-TAI-ờ|lốp dự phòng|The
 tow truck|n|ˈtoʊ trʌk|ˈtəʊ trʌk|TÂU-trắc|xe kéo xe hỏng|We waited an hour for the tow truck.|Chúng tôi chờ xe kéo cả tiếng đồng hồ.|động từ: tow (kéo xe)
 bypass|n, v|ˈbaɪpæs|ˈbaɪpɑːs|BAI-pét|đường tránh; đi vòng qua|The new bypass keeps trucks out of the town.|Đường tránh mới giúp xe tải không vào thị trấn.|bypass a step (bỏ qua một bước)
 carpool|v, n|ˈkɑːrpuːl|ˈkɑːpuːl|CA-pul|đi chung xe|Four of us carpool to work every day.|Bốn người chúng tôi đi chung xe đi làm mỗi ngày.|carpool lane (làn cho xe chở nhiều người)
-commuter|n|kəˈmjuːtər|kəˈmjuːtə|cờ-MIU-tờ|người đi làm xa hằng ngày|The delay affected every commuter on the line.|Việc chậm tàu ảnh hưởng tới mọi người đi làm trên tuyến.|động từ: commute
+commuter|n|kəˈmjuːtər|kəˈmjuːtə|cờ-MIU-tờ|người đi lại hằng ngày giữa nhà và chỗ làm|The delay affected every commuter on the line.|Việc chậm tàu ảnh hưởng tới mọi người đi làm trên tuyến.|động từ: commute
 tunnel|n|ˈtʌnl|ˈtʌnl|TĂN-nồ|đường hầm|The train went through a long tunnel.|Đoàn tàu đi qua một đường hầm dài.|a tunnel under the river (hầm qua sông)
 parking meter|n|ˈpɑːrkɪŋ miːtər|ˈpɑːkɪŋ miːtə|PA-kinh-MI-tờ|cột thu tiền đỗ xe|She is putting coins into a parking meter.|Cô ấy đang bỏ xu vào cột thu tiền đỗ xe.|hay có trong ảnh Part 1
 # 219|Điện trong nhà và thiết bị|Electricity and devices
@@ -156,7 +156,7 @@ ramp|n|ræmp|ræmp|remp|đường dốc, lối dốc|He is pushing a cart up the
 stairway|n|ˈsterweɪ|ˈsteəweɪ|XTE-quêi|cầu thang|People are walking down the stairway.|Mọi người đang đi xuống cầu thang.|gần nghĩa: staircase, stairs
 bookshelf|n|ˈbʊkʃelf|ˈbʊkʃelf|BÚC-sheo|giá sách|The bookshelf is full of old magazines.|Giá sách đầy tạp chí cũ.|số nhiều: bookshelves
 windowsill|n|ˈwɪndoʊsɪl|ˈwɪndəʊsɪl|QUIN-đâu-xiu|bệ cửa sổ|A cat is lying on the windowsill.|Con mèo đang nằm trên bệ cửa sổ.|sill (bệ dưới khung cửa)
-fireplace|n|ˈfaɪərpleɪs|ˈfaɪəpleɪs|PHAI-ờ-plêix|lò sưởi đốt củi|Two chairs are facing the fireplace.|Hai chiếc ghế hướng về phía lò sưởi.|a stone fireplace (lò sưởi bằng đá)
+fireplace|n|ˈfaɪərpleɪs|ˈfaɪəpleɪs|PHAI-ờ-plêix|lò sưởi xây trong tường|Two chairs are facing the fireplace.|Hai chiếc ghế hướng về phía lò sưởi.|a stone fireplace (lò sưởi bằng đá)
 rooftop|n|ˈruːftɑːp|ˈruːftɒp|RÚP-tóp|sân thượng, nóc nhà|The hotel has a restaurant on the rooftop.|Khách sạn có nhà hàng trên sân thượng.|rooftop garden (vườn sân thượng)
 # 221|Pháp lý và bảo hiểm|Law and insurance
 plaintiff|n|ˈpleɪntɪf|ˈpleɪntɪf|PLÊIN-tịf|nguyên đơn, bên kiện|The plaintiff asked for the return of the deposit.|Nguyên đơn đòi trả lại tiền cọc.|ngược nghĩa: defendant
@@ -165,7 +165,7 @@ jury|n|ˈdʒʊri|ˈdʒʊəri|CHUA-ri|bồi thẩm đoàn; ban giám khảo|The j
 testimony|n|ˈtestɪmoʊni|ˈtestɪməni|TE-xti-mâu-ni|lời khai, lời làm chứng|Her testimony was clear and detailed.|Lời khai của bà ấy rõ ràng và chi tiết.|đừng nhầm testimonial (lời khen của khách)
 affidavit|n|ˌæfəˈdeɪvɪt|ˌæfəˈdeɪvɪt|e-phờ-ĐÊI-vịt|bản khai có tuyên thệ|You must sign the affidavit in front of an official.|Bạn phải ký bản khai trước mặt cán bộ.|a sworn affidavit
 statute|n|ˈstætʃuːt|ˈstætʃuːt|XTE-chút|đạo luật|The statute protects workers' rights.|Đạo luật bảo vệ quyền của người lao động.|đừng nhầm statue (bức tượng)
-bylaw|n|ˈbaɪlɔː|ˈbaɪlɔː|BAI-lo|nội quy, quy định nội bộ|A new bylaw limits noise after ten o'clock.|Quy định mới hạn chế tiếng ồn sau mười giờ.|thường dùng số nhiều: bylaws
+bylaw|n|ˈbaɪlɔː|ˈbaɪlɔː|BAI-lo|quy định của địa phương; nội quy|A new bylaw limits noise after ten o'clock.|Quy định mới hạn chế tiếng ồn sau mười giờ.|thường dùng số nhiều: bylaws
 litigation|n|ˌlɪtɪˈɡeɪʃn|ˌlɪtɪˈɡeɪʃn|li-ti-GÊI-shần|việc kiện tụng|Both sides want to avoid litigation.|Cả hai bên đều muốn tránh kiện tụng.|gần nghĩa: lawsuit
 liability|n|ˌlaɪəˈbɪləti|ˌlaɪəˈbɪləti|lai-ờ-BI-lờ-ti|trách nhiệm pháp lý; khoản nợ|The company accepts no liability for lost items.|Công ty không chịu trách nhiệm về đồ bị mất.|tính từ: liable (for)
 infringement|n|ɪnˈfrɪndʒmənt|ɪnˈfrɪndʒmənt|in-PHRINCH-mần|sự vi phạm (quyền, bản quyền)|Copying the design is an infringement of our patent.|Chép lại thiết kế là vi phạm bằng sáng chế của chúng tôi.|copyright infringement (vi phạm bản quyền)
@@ -191,7 +191,7 @@ cyberattack|n|ˈsaɪbərətæk|ˈsaɪbərətæk|XAI-bờ-ờ-téc|vụ tấn cô
 patch|n, v|pætʃ|pætʃ|péch|bản vá lỗi; miếng vá|Install the patch to fix the problem.|Cài bản vá để sửa lỗi.|a security patch (bản vá bảo mật)
 bug|n|bʌɡ|bʌɡ|bắc|lỗi phần mềm; con bọ|The update fixes a bug in the payment screen.|Bản cập nhật sửa một lỗi ở màn hình thanh toán.|bug repellent (thuốc chống côn trùng)
 # 223|Tòa soạn và xuất bản|Publishing
-best-seller|n|ˌbest ˈselər|ˌbest ˈselə|bét-XE-lờ|sách, món hàng bán chạy nhất|Her first book became a best-seller.|Cuốn sách đầu tay của cô ấy bán rất chạy.|tính từ: best-selling
+best-seller|n|ˌbest ˈselər|ˌbest ˈselə|bét-XE-lờ|sách, món hàng bán rất chạy|Her first book became a best-seller.|Cuốn sách đầu tay của cô ấy bán rất chạy.|tính từ: best-selling
 paperback|n|ˈpeɪpərbæk|ˈpeɪpəbæk|PÊI-pờ-béc|sách bìa mềm|The paperback will be out in March.|Bản bìa mềm sẽ ra vào tháng Ba.|ngược nghĩa: hardcover
 hardcover|n|ˈhɑːrdkʌvər|ˈhɑːdkʌvə|HA-căv-vờ|sách bìa cứng|The hardcover costs twice as much.|Bản bìa cứng đắt gấp đôi.|Anh hay gọi: hardback
 preface|n|ˈprefəs|ˈprefəs|PRE-phợt|lời nói đầu|In the preface, the author thanks her teachers.|Trong lời nói đầu, tác giả cảm ơn các thầy cô.|gần nghĩa: foreword, introduction
@@ -203,7 +203,7 @@ columnist|n|ˈkɑːləmnɪst|ˈkɒləmnɪst|CO-lầm-nịst|người giữ chuy�
 editorial|n, adj|ˌedɪˈtɔːriəl|ˌedɪˈtɔːriəl|e-đi-TO-ri-ồ|bài xã luận; thuộc biên tập|She joined the editorial staff last year.|Năm ngoái cô ấy vào ban biên tập.|editorial staff (ban biên tập)
 reviewer|n|rɪˈvjuːər|rɪˈvjuːə|ri-VIU-ờ|người viết bài đánh giá|One reviewer called the film a must-see.|Một người viết đánh giá gọi đây là phim phải xem.|review (bài đánh giá)
 cover story|n|ˈkʌvər stɔːri|ˈkʌvə stɔːri|CĂV-vờ-XTO-ri|bài chính in ở bìa|The cover story is about electric cars.|Bài trang bìa nói về xe điện.|front cover (bìa trước)
-byline|n|ˈbaɪlaɪn|ˈbaɪlaɪn|BAI-lain|dòng ghi tên tác giả bài báo|His name appeared in the byline.|Tên anh ấy có ở dòng tác giả.|đi sau chữ by trong bài báo
+byline|n|ˈbaɪlaɪn|ˈbaɪlaɪn|BAI-lain|dòng ghi tên tác giả bài báo|His name appeared in the byline.|Tên anh ấy có ở dòng tác giả.|dòng ghi tên tác giả, thường là By + tên
 publication|n|ˌpʌblɪˈkeɪʃn|ˌpʌblɪˈkeɪʃn|pắp-bli-KÊI-shần|việc xuất bản; ấn phẩm|The article was accepted for publication.|Bài viết được nhận đăng.|động từ: publish
 typo|n|ˈtaɪpoʊ|ˈtaɪpəʊ|TAI-pâu|lỗi đánh máy|I found a typo on the first page.|Tôi thấy lỗi đánh máy ở trang đầu.|viết gọn của typographical error
 # 224|Mở rộng công ty, giữ chất lượng|Expansion and quality

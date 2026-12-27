@@ -5,8 +5,8 @@ hang up|v|ˌhæŋ ˈʌp|ˌhæŋ ˈʌp|heng-ẮP|cúp máy, treo lên|Please don'
 hesitate|v|ˈhezɪteɪt|ˈhezɪteɪt|HE-zi-têit|ngần ngại|Please do not hesitate to contact us.|Xin đừng ngần ngại liên hệ với chúng tôi.|do not hesitate to + V: câu kết thư kinh điển
 urgent|adj|ˈɜːrdʒənt|ˈɜːdʒənt|Ơ-giần(t)|khẩn cấp|Mark the e-mail as urgent.|Hãy đánh dấu email này là khẩn.|urgently (trạng từ); urgency (sự khẩn cấp)
 dial|v|ˈdaɪəl|ˈdaɪəl|ĐAI-ồl|quay số|To speak to an agent, dial zero.|Để gặp nhân viên, bấm số không.|press hay thay cho dial trong tin nhắn tự động
-reschedule|v|ˌriːˈskedʒuːl|ˌriːˈʃedjuːl|ri-XKE-giul|dời lịch|I need to reschedule my visit for next week.|Tôi cần dời lịch hẹn sang tuần sau.|reschedule A for B (dời A sang B). Đồng nghĩa: move, push back
-respond|v|rɪˈspɑːnd|rɪˈspɒnd|ri-XPON(Đ)|trả lời, phản hồi|We respond to every message within a day.|Chúng tôi trả lời mọi tin nhắn trong vòng một ngày.|respond to (phải có to); response (câu trả lời)
+reschedule|v|ˌriːˈskedʒuːl|ˌriːˈʃedjuːl|ri-XKE-giul|dời lịch|I need to reschedule my visit for next week.|Tôi cần dời lịch hẹn sang tuần sau.|reschedule A for B (dời A sang B). Đồng nghĩa: move; push back là dời trễ hơn
+respond|v|rɪˈspɑːnd|rɪˈspɒnd|ri-XPON(Đ)|trả lời, phản hồi|We respond to every message within a day.|Chúng tôi trả lời mọi tin nhắn trong vòng một ngày.|respond to + điều được trả lời; response (câu trả lời)
 reach out|v|ˌriːtʃ ˈaʊt|ˌriːtʃ ˈaʊt|rich-AO-T|chủ động liên hệ|Feel free to reach out if you have questions.|Cứ liên hệ nếu bạn có câu hỏi.|reach out to someone. Trang trọng hơn: contact
 follow up|v|ˌfɑːloʊ ˈʌp|ˌfɒləʊ ˈʌp|pho-lâu-ẮP|theo dõi, liên hệ tiếp|I will follow up with the client on Monday.|Thứ Hai tôi sẽ liên hệ lại với khách hàng.|follow up on a request; danh từ, tính từ: follow-up
 interrupt|v|ˌɪntəˈrʌpt|ˌɪntəˈrʌpt|in-tờ-RẮP(T)|ngắt lời, làm gián đoạn|Sorry to interrupt, but you have a visitor.|Xin lỗi đã ngắt lời, nhưng bạn có khách.|interruption (sự gián đoạn): service interruption
@@ -49,7 +49,7 @@ connect|v|kəˈnekt|kəˈnekt|kờ-NEK(T)|kết nối|I can't connect my laptop 
 # 39|Báo chí và truyền thông|News and media
 broadcast|n, v|ˈbrɔːdkæst|ˈbrɔːdkɑːst|BRO-đ-kaxt|chương trình phát sóng, phát sóng|The game will be shown in a live broadcast.|Trận đấu sẽ được phát trực tiếp.|broadcast, broadcast, broadcast; live broadcast
 journalist|n|ˈdʒɜːrnəlɪst|ˈdʒɜːnəlɪst|GIƠ-nờ-lixt|nhà báo|A journalist interviewed the museum director.|Một nhà báo phỏng vấn giám đốc bảo tàng.|journalism (nghề báo); reporter (phóng viên)
-headline|n|ˈhedlaɪn|ˈhedlaɪn|HÉT-lain|tiêu đề báo|The headline caught my attention.|Tiêu đề đó làm tôi chú ý.|make headlines (lên trang nhất)
+headline|n|ˈhedlaɪn|ˈhedlaɪn|HÉT-lain|tiêu đề báo|The headline caught my attention.|Tiêu đề đó làm tôi chú ý.|make headlines (lên báo, thành tin nổi bật)
 editor|n|ˈedɪtər|ˈedɪtə|E-đi-tờ|biên tập viên|Send your article to the editor by noon.|Gửi bài cho biên tập viên chậm nhất là mười hai giờ trưa.|edit (biên tập); edition (ấn bản); editorial (xã luận)
 issue|n, v|ˈɪʃuː|ˈɪʃuː|I-shiu|số báo, vấn đề, phát hành|Our photo appears in the May issue of the magazine.|Ảnh của chúng tôi có trong số tháng Năm của tạp chí.|Ba nghĩa hay hỏi: số báo; vấn đề; issue a refund (cấp hoàn tiền)
 host|n, v|hoʊst|həʊst|hâuxt|người dẫn chương trình, đăng cai|Our host today is Maria Lopez.|Người dẫn chương trình hôm nay là Maria Lopez.|host an event (tổ chức sự kiện)
@@ -73,16 +73,16 @@ consultant|n|kənˈsʌltənt|kənˈsʌltənt|kần-XÂU-tần(t)|chuyên viên t
 pharmacist|n|ˈfɑːrməsɪst|ˈfɑːməsɪst|FA-mờ-xixt|dược sĩ|Ask the pharmacist about side effects.|Hãy hỏi dược sĩ về tác dụng phụ.|pharmacy (nhà thuốc)
 librarian|n|laɪˈbreriən|laɪˈbreəriən|lai-BRE-ri-ần|thủ thư|The librarian can help you find old newspapers.|Thủ thư có thể giúp bạn tìm báo cũ.|library (thư viện)
 real estate agent|n|ˈriːəl əsteɪt ˌeɪdʒənt|ˈrɪəl ɪsteɪt ˌeɪdʒənt|RIA-lờ-xtêit-ÊI-giần(t)|nhân viên môi giới nhà đất|A real estate agent showed them three apartments.|Nhân viên môi giới dẫn họ xem ba căn hộ.|real estate (bất động sản); property manager (người quản lý nhà)
-travel agent|n|ˈtrævl ˌeɪdʒənt|ˈtrævl ˌeɪdʒənt|TRE-vồl-ÊI-giần(t)|nhân viên du lịch|Our travel agent booked the flights.|Nhân viên du lịch đã đặt vé máy bay cho chúng tôi.|travel agency (công ty du lịch)
+travel agent|n|ˈtrævl ˌeɪdʒənt|ˈtrævl ˌeɪdʒənt|TRE-vồl-ÊI-giần(t)|nhân viên đại lý du lịch|Our travel agent booked the flights.|Nhân viên du lịch đã đặt vé máy bay cho chúng tôi.|travel agency (công ty du lịch)
 photographer|n|fəˈtɑːɡrəfər|fəˈtɒɡrəfə|phờ-TO-grờ-phờ|nhiếp ảnh gia|A photographer will take pictures at the ceremony.|Một nhiếp ảnh gia sẽ chụp ảnh buổi lễ.|Trọng âm đổi: PHOtograph, phoTOgrapher, photoGRAphic
 security guard|n|sɪˈkjʊrəti ɡɑːrd|sɪˈkjʊərəti ɡɑːd|xi-KIU-rờ-ti-gat|bảo vệ|The security guard checks every visitor's ID.|Bảo vệ kiểm tra giấy tờ của từng khách.|security desk (bàn bảo vệ)
-caterer|n|ˈkeɪtərər|ˈkeɪtərə|KÊI-tờ-rờ|người phục vụ tiệc|The caterer needs to know the number of guests.|Bên phục vụ tiệc cần biết số khách.|cater (phục vụ tiệc); catering service
+caterer|n|ˈkeɪtərər|ˈkeɪtərə|KÊI-tờ-rờ|bên nhận nấu tiệc|The caterer needs to know the number of guests.|Bên phục vụ tiệc cần biết số khách.|cater (phục vụ tiệc); catering service
 architectural|adj|ˌɑːrkɪˈtektʃərəl|ˌɑːkɪˈtektʃərəl|a-ki-TEK-chờ-rồl|thuộc kiến trúc|She works for an architectural firm downtown.|Cô ấy làm ở công ty kiến trúc trong trung tâm.|architect (kiến trúc sư); architecture (kiến trúc)
 # 41|Đào tạo và học tập|Education and training
 workshop|n|ˈwɜːrkʃɑːp|ˈwɜːkʃɒp|UỚK-shop|buổi học thực hành|The workshop covers basic design skills.|Buổi học dạy kỹ năng thiết kế cơ bản.|attend, lead a workshop. Còn nghĩa: xưởng
 seminar|n|ˈsemɪnɑːr|ˈsemɪnɑː|XE-mi-na|hội thảo|Over fifty people signed up for the seminar.|Hơn năm mươi người đăng ký hội thảo.|Nhỏ hơn conference
 instructor|n|ɪnˈstrʌktər|ɪnˈstrʌktə|in-XTRẮK-tờ|người hướng dẫn|The instructor will hand out the materials.|Người hướng dẫn sẽ phát tài liệu.|instruct (hướng dẫn); instructions (lời hướng dẫn)
-enroll|v|ɪnˈroʊl|ɪnˈrəʊl|in-RÂUL|ghi danh|You can enroll in the course until Friday.|Bạn có thể ghi danh khóa học tới thứ Sáu.|enroll in (phải có in); enrollment (việc ghi danh)
+enroll|v|ɪnˈroʊl|ɪnˈrəʊl|in-RÂUL|ghi danh|You can enroll in the course until Friday.|Bạn có thể ghi danh khóa học tới thứ Sáu.|enroll in a course (ghi danh khóa học); enrollment (việc ghi danh)
 certificate|n|sərˈtɪfɪkət|səˈtɪfɪkət|xờ-TI-phi-kợt|chứng chỉ, giấy chứng nhận|You will receive a certificate at the end of the course.|Bạn nhận chứng chỉ khi kết thúc khóa học.|gift certificate (phiếu quà tặng); certified (được chứng nhận)
 tuition|n|tuˈɪʃn|tjuˈɪʃn|tu-I-shần|học phí|The company pays half of the tuition.|Công ty trả một nửa học phí.|tuition fee; tuition reimbursement (hoàn học phí)
 degree|n|dɪˈɡriː|dɪˈɡriː|đi-GRI|bằng cấp, độ|Applicants must have a degree in biology.|Ứng viên phải có bằng về sinh học.|a degree in + ngành. Còn nghĩa: độ (nhiệt), mức độ

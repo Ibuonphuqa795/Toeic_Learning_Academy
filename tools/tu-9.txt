@@ -2,8 +2,8 @@
 payroll|n|ˈpeɪroʊl|ˈpeɪrəʊl|PÊI-râul|bảng lương, bộ phận tính lương|Two new employees were added to the payroll.|Hai nhân viên mới được thêm vào bảng lương.|on the payroll (đang làm việc hưởng lương)
 paycheck|n|ˈpeɪtʃek|ˈpeɪtʃek|PÊI-chek|tiền lương nhận mỗi kỳ|Your paycheck will be sent to your bank account.|Tiền lương sẽ được chuyển vào tài khoản của bạn.|Tiếng Anh Anh viết: pay cheque
 wage|n|weɪdʒ|weɪdʒ|uêịj|tiền công|The company raised wages, so the hourly wage is now fifteen dollars.|Công ty tăng tiền công nên giờ mỗi giờ được mười lăm đô.|hourly wage (tiền công theo giờ); salary tính theo năm hoặc tháng
-overtime|n, adv|ˈoʊvərtaɪm|ˈəʊvətaɪm|ÂU-vờ-taim|giờ làm thêm|Staff who work overtime are paid extra.|Nhân viên làm thêm giờ được trả thêm tiền.|work overtime (làm thêm giờ), không dùng do
-compensation|n|ˌkɑːmpenˈseɪʃn|ˌkɒmpenˈseɪʃn|kom-pen-XÊI-shần|tiền bồi thường, thù lao|The airline offered compensation for the long delay.|Hãng bay bồi thường vì chuyến bay trễ lâu.|compensate someone for (bồi thường cho ai về)
+overtime|n, adv|ˈoʊvərtaɪm|ˈəʊvətaɪm|ÂU-vờ-taim|giờ làm thêm|Staff who work overtime are paid extra.|Nhân viên làm thêm giờ được trả thêm tiền.|work overtime (làm thêm giờ)
+compensation|n|ˌkɑːmpenˈseɪʃn|ˌkɒmpenˈseɪʃn|kom-pen-XÊI-shần|tiền bồi thường, thù lao|The airline offered compensation for the long delay.|Hãng bay đề nghị bồi thường vì chuyến bay trễ lâu.|compensate someone for (bồi thường cho ai về)
 allowance|n|əˈlaʊəns|əˈlaʊəns|ờ-LAO-ần(x)|tiền trợ cấp, mức cho phép|Drivers receive a daily meal allowance.|Tài xế được trợ cấp tiền ăn mỗi ngày.|baggage allowance (mức hành lý cho phép)
 workforce|n|ˈwɜːrkfɔːrs|ˈwɜːkfɔːs|UỚK-phox|lực lượng lao động|The factory plans to double its workforce.|Nhà máy định tăng gấp đôi số lao động.|Danh từ số ít chỉ cả nhóm người lao động
 turnover|n|ˈtɜːrnoʊvər|ˈtɜːnəʊvə|TƠN-âu-vờ|tỷ lệ nghỉ việc, doanh thu|Better pay has reduced staff turnover.|Lương tốt hơn làm giảm tỷ lệ nghỉ việc.|staff turnover (nhân viên ra vào); annual turnover (doanh thu năm)
@@ -18,7 +18,7 @@ part-time|adj, adv|ˌpɑːrt ˈtaɪm|ˌpɑːt ˈtaɪm|part-TAIM|bán thời gian
 stationery|n|ˈsteɪʃəneri|ˈsteɪʃənri|XTÊI-shần-ne-ri|văn phòng phẩm|Paper and other stationery are kept in this closet.|Giấy và văn phòng phẩm khác để trong tủ này.|Dễ nhầm: stationary (đứng yên)
 folder|n|ˈfoʊldər|ˈfəʊldə|PHÂUL-đờ|bìa đựng hồ sơ, thư mục|The map is in your folder.|Bản đồ nằm trong bìa hồ sơ của bạn.|a shared folder (thư mục dùng chung)
 stapler|n|ˈsteɪplər|ˈsteɪplə|XTÊI-plờ|cái bấm giấy|The stapler is next to the printer.|Cái bấm giấy ở cạnh máy in.|staple (bấm ghim, cái ghim)
-binder|n|ˈbaɪndər|ˈbaɪndə|BAIN-đờ|bìa còng|All receipts are stored in a blue binder.|Mọi biên lai được cất trong bìa còng xanh.|bind (đóng lại, ràng buộc)
+binder|n|ˈbaɪndər|ˈbaɪndə|BAIN-đờ|bìa còng|All receipts are stored in a blue binder.|Mọi biên lai được cất trong bìa còng xanh.|bind (đóng sách, ràng buộc)
 clipboard|n|ˈklɪpbɔːrd|ˈklɪpbɔːd|KLIP-boođ|bảng kẹp giấy|A man is writing on a clipboard.|Người đàn ông đang viết trên bảng kẹp giấy.|Từ hay có trong ảnh Part 1
 shredder|n|ˈʃredər|ˈʃredə|SHRE-đờ|máy hủy giấy|Put confidential papers in the shredder.|Bỏ giấy tờ mật vào máy hủy.|shred (cắt vụn)
 bulletin board|n|ˈbʊlətɪn bɔːrd|ˈbʊlətɪn bɔːd|BU-lờ-tin boođ|bảng thông báo|The schedule is posted on the bulletin board.|Lịch được dán trên bảng thông báo.|Tiếng Anh Anh: notice board
@@ -33,7 +33,7 @@ spreadsheet|n|ˈspredʃiːt|ˈspredʃiːt|XPRED-shit|bảng tính|Enter the figu
 # 59|Họp hành, nhóm hai|More on meetings
 adjourn|v|əˈdʒɜːrn|əˈdʒɜːn|ờ-JƠN|tạm ngừng, kết thúc cuộc họp|The meeting will adjourn at noon.|Cuộc họp sẽ kết thúc lúc mười hai giờ trưa.|The meeting was adjourned (đã dừng họp)
 convene|v|kənˈviːn|kənˈviːn|cần-VIN|triệu tập, họp lại|The committee will convene again in June.|Ủy ban sẽ họp lại vào tháng Sáu.|Danh từ cùng họ: convention (hội nghị lớn)
-unanimous|adj|juˈnænɪməs|juˈnænɪməs|iu-NE-ni-mợx|nhất trí hoàn toàn|The vote was unanimous.|Phiếu bầu nhất trí hoàn toàn.|unanimously approved (được thông qua nhất trí)
+unanimous|adj|juˈnænɪməs|juˈnænɪməs|iu-NE-ni-mợx|nhất trí hoàn toàn|The vote was unanimous.|Cuộc bỏ phiếu đạt nhất trí hoàn toàn.|unanimously approved (được thông qua nhất trí)
 consensus|n|kənˈsensəs|kənˈsensəs|cần-XEN-xợx|sự đồng thuận|The team finally reached a consensus.|Cả nhóm cuối cùng cũng đồng thuận.|reach a consensus (đạt đồng thuận)
 brainstorm|v|ˈbreɪnstɔːrm|ˈbreɪnstɔːm|BRÊIN-xtom|cùng nghĩ ý tưởng|Let's brainstorm names for the new product.|Mình cùng nghĩ tên cho sản phẩm mới đi.|a brainstorming session (buổi tìm ý tưởng)
 objective|n, adj|əbˈdʒektɪv|əbˈdʒektɪv|ợb-JEK-tiv|mục tiêu; khách quan|The main objective is to cut costs.|Mục tiêu chính là cắt giảm chi phí.|Đồng nghĩa Part 7: goal, aim
@@ -63,7 +63,7 @@ wrap|v|ræp|ræp|rep|gói lại|Would you like me to wrap this as a gift?|Chị 
 genuine|adj|ˈdʒenjuɪn|ˈdʒenjuɪn|JE-niu-in|thật, chính hãng|The bag is made of genuine leather.|Chiếc túi làm từ da thật.|Trái nghĩa: fake
 brand-new|adj|ˌbrænd ˈnuː|ˌbrænd ˈnjuː|brend-NIU|mới tinh|They delivered a brand-new refrigerator.|Họ giao một chiếc tủ lạnh mới tinh.|Trái nghĩa: used, secondhand
 # 61|Ăn uống, nhóm hai|More on dining
-chef|n|ʃef|ʃef|shef|bếp trưởng|The chef prepares the soup every morning.|Bếp trưởng nấu súp mỗi sáng.|ch đọc là sh. head chef (bếp trưởng chính)
+chef|n|ʃef|ʃef|shef|đầu bếp, bếp trưởng|The chef prepares the soup every morning.|Đầu bếp nấu súp mỗi sáng.|ch đọc là sh. head chef (bếp trưởng chính)
 menu|n|ˈmenjuː|ˈmenjuː|ME-niu|thực đơn|Three new dishes were added to the menu.|Ba món mới được thêm vào thực đơn.|on the menu (có trong thực đơn)
 dessert|n|dɪˈzɜːrt|dɪˈzɜːt|đi-ZỚT|món tráng miệng|Would you like coffee with your dessert?|Chị dùng cà phê với món tráng miệng không?|Dễ nhầm: desert (sa mạc), nhấn âm đầu
 gourmet|adj, n|ˈɡʊrmeɪ|ˈɡʊəmeɪ|GUA-mêi|cao cấp, sành ăn|The shop sells gourmet chocolate.|Cửa hàng bán sô cô la cao cấp.|t cuối không đọc
@@ -93,7 +93,7 @@ niche|n|nɪtʃ|niːʃ|nịch|thị trường ngách|The brand found a niche in h
 incentive|n|ɪnˈsentɪv|ɪnˈsentɪv|in-XEN-tiv|sự khuyến khích, ưu đãi|Free delivery is an incentive to spend more.|Giao miễn phí là ưu đãi để khách mua nhiều hơn.|offer an incentive (đưa ra ưu đãi)
 prospective|adj|prəˈspektɪv|prəˈspektɪv|prờ-XPEK-tiv|có triển vọng, tương lai|We met with three prospective clients.|Chúng tôi gặp ba khách hàng tiềm năng.|prospective + người: khách, nhân viên tương lai
 questionnaire|n|ˌkwestʃəˈner|ˌkwestʃəˈneə|kues-chờ-NE|bảng câu hỏi|Please complete the questionnaire after your stay.|Vui lòng điền bảng câu hỏi sau kỳ nghỉ.|fill out a questionnaire. Đồng nghĩa: survey
-testimonial|n|ˌtestɪˈmoʊniəl|ˌtestɪˈməʊniəl|tes-ti-MÂU-ni-ồl|lời nhận xét của khách|The Web site includes a testimonial from a happy customer.|Trang web có lời nhận xét của một khách hài lòng.|customer testimonials (lời khen của khách)
+testimonial|n|ˌtestɪˈmoʊniəl|ˌtestɪˈməʊniəl|tes-ti-MÂU-ni-ồl|lời khen, lời giới thiệu của khách|The Web site includes a testimonial from a happy customer.|Trang web có lời nhận xét của một khách hài lòng.|customer testimonials (lời khen của khách)
 # 63|Sân bay, nhóm hai|At the airport
 baggage|n|ˈbæɡɪdʒ|ˈbæɡɪdʒ|BE-gịj|hành lý|Baggage from Flight 20 is on belt three.|Hành lý chuyến 20 ở băng chuyền số ba.|Không đếm được. baggage claim (nơi nhận hành lý)
 boarding pass|n|ˈbɔːrdɪŋ pæs|ˈbɔːdɪŋ pɑːs|BOO-đing pex|thẻ lên máy bay|Please have your boarding pass ready.|Xin chuẩn bị sẵn thẻ lên máy bay.|show your boarding pass
@@ -119,11 +119,11 @@ cruise|n|kruːz|kruːz|kruz|chuyến du thuyền|They booked a river cruise for 
 conductor|n|kənˈdʌktər|kənˈdʌktə|cần-ĐẮK-tờ|người soát vé; nhạc trưởng|The conductor checked every ticket.|Người soát vé kiểm tra từng vé.|Hai nghĩa: trên tàu và trong dàn nhạc
 tire|n|ˈtaɪər|ˈtaɪə|TAI-ờ|lốp xe|One tire needs to be replaced.|Một lốp xe cần thay.|flat tire (xẹp lốp). Tiếng Anh Anh viết: tyre
 brake|n|breɪk|breɪk|brêik|phanh|The mechanic tested each brake.|Thợ máy thử từng phanh.|Đọc giống break nhưng khác nghĩa
-mileage|n|ˈmaɪlɪdʒ|ˈmaɪlɪdʒ|MAI-lịj|số dặm đã đi|The rental price includes unlimited mileage.|Giá thuê xe gồm số dặm không giới hạn.|low mileage (xe đi ít)
+mileage|n|ˈmaɪlɪdʒ|ˈmaɪlɪdʒ|MAI-lịj|số dặm đi được|The rental price includes unlimited mileage.|Giá thuê xe gồm số dặm không giới hạn.|low mileage (xe đi ít)
 gasoline|n|ˈɡæsəliːn|ˈɡæsəliːn|GE-xờ-lin|xăng|The price of gasoline fell last month.|Giá xăng giảm tháng rồi.|gas station (trạm xăng). Tiếng Anh Anh: petrol
 express|adj, n|ɪkˈspres|ɪkˈspres|ik-XPREX|nhanh, tốc hành|The express train stops at only four stations.|Tàu tốc hành chỉ dừng bốn ga.|express delivery (giao nhanh)
-rush hour|n|ˈrʌʃ aʊər|ˈrʌʃ aʊə|RẮSH ao-ờ|giờ cao điểm|Trains are full during rush hour.|Tàu đông nghẹt vào giờ cao điểm.|during rush hour, không có the
-highway|n|ˈhaɪweɪ|ˈhaɪweɪ|HAI-uêi|đường cao tốc|An accident closed the highway this morning.|Tai nạn làm đóng đường cao tốc sáng nay.|Tiếng Anh Anh: motorway
+rush hour|n|ˈrʌʃ aʊər|ˈrʌʃ aʊə|RẮSH ao-ờ|giờ cao điểm|Trains are full during rush hour.|Tàu đông nghẹt vào giờ cao điểm.|during rush hour (vào giờ cao điểm)
+highway|n|ˈhaɪweɪ|ˈhaɪweɪ|HAI-uêi|xa lộ, đường lớn|An accident closed the highway this morning.|Tai nạn làm đóng đường cao tốc sáng nay.|Tiếng Anh Anh: motorway là đường cao tốc
 drive|v, n|draɪv|draɪv|đraiv|lái xe; quãng đường lái|It is a two-hour drive to the coast.|Lái xe ra biển mất hai tiếng.|test drive (lái thử)
 bicycle|n|ˈbaɪsɪkl|ˈbaɪsɪkl|BAI-xi-kồl|xe đạp|A bicycle is leaning against the wall.|Một chiếc xe đạp dựa vào tường.|bicycle rack (giá để xe đạp)
 # 65|Khách sạn, nhóm hai|More on hotels
@@ -167,7 +167,7 @@ binding|adj|ˈbaɪndɪŋ|ˈbaɪndɪŋ|BAIN-đing|có tính ràng buộc|Once sig
 void|adj, v|vɔɪd|vɔɪd|voiđ|không còn hiệu lực|The warranty is void if you open the case.|Tự mở vỏ máy thì bảo hành hết hiệu lực.|null and void (vô hiệu)
 copyright|n|ˈkɑːpiraɪt|ˈkɒpiraɪt|KO-pi-rait|bản quyền|The author owns the copyright to the book.|Tác giả giữ bản quyền cuốn sách.|protected by copyright
 patent|n, v|ˈpætnt|ˈpætnt|PE-tần(t)|bằng sáng chế|The firm holds a patent on this battery.|Công ty có bằng sáng chế loại pin này.|apply for a patent (xin bằng sáng chế)
-trademark|n|ˈtreɪdmɑːrk|ˈtreɪdmɑːk|TRÊID-mak|nhãn hiệu đã đăng ký|The name is a registered trademark.|Tên này là nhãn hiệu đã đăng ký.|registered trademark
+trademark|n|ˈtreɪdmɑːrk|ˈtreɪdmɑːk|TRÊID-mak|nhãn hiệu|The name is a registered trademark.|Tên này là nhãn hiệu đã đăng ký.|registered trademark
 witness|n, v|ˈwɪtnəs|ˈwɪtnəs|UÝT-nợx|nhân chứng; chứng kiến|A witness must sign the form as well.|Người làm chứng cũng phải ký vào đơn.|witness an accident (chứng kiến tai nạn)
 settle|v|ˈsetl|ˈsetl|XE-tồl|giải quyết; thanh toán; ổn định|They hope to settle the dispute this week.|Họ mong giải quyết tranh chấp trong tuần này.|settle a bill (thanh toán hóa đơn); settle in (ổn định chỗ mới)
 liable|adj|ˈlaɪəbl|ˈlaɪəbl|LAI-ờ-bồl|chịu trách nhiệm pháp lý|The hotel is not liable for lost items.|Khách sạn không chịu trách nhiệm về đồ bị mất.|liable for (chịu trách nhiệm về); liability (trách nhiệm)
@@ -187,7 +187,7 @@ alliance|n|əˈlaɪəns|əˈlaɪəns|ờ-LAI-ần(x)|liên minh|The airlines for
 flagship|adj, n|ˈflæɡʃɪp|ˈflæɡʃɪp|PHLEG-ship|chủ lực, tiêu biểu|The flagship store is on Fifth Avenue.|Cửa hàng chủ lực nằm trên đại lộ số Năm.|flagship store, flagship product
 restructure|v|ˌriːˈstrʌktʃər|ˌriːˈstrʌktʃə|ri-XTRẮK-chờ|cơ cấu lại|The new owner plans to restructure the business.|Chủ mới định cơ cấu lại doanh nghiệp.|restructuring (việc cơ cấu lại)
 board of directors|n|ˌbɔːrd əv dəˈrektərz|ˌbɔːd əv dəˈrektəz|boođ ợv đờ-REK-tờz|hội đồng quản trị|The board of directors meets four times a year.|Hội đồng quản trị họp bốn lần mỗi năm.|on the board (là thành viên hội đồng)
-franchise|n|ˈfræntʃaɪz|ˈfræntʃaɪz|PHREN-chaiz|nhượng quyền|He runs a coffee franchise in the city center.|Anh ấy điều hành quán cà phê nhượng quyền ở trung tâm.|franchise owner (chủ cửa hàng nhượng quyền)
+franchise|n|ˈfræntʃaɪz|ˈfræntʃaɪz|PHREN-chaiz|cửa hàng nhượng quyền; nhượng quyền|He runs a coffee franchise in the city center.|Anh ấy điều hành quán cà phê nhượng quyền ở trung tâm.|franchise owner (chủ cửa hàng nhượng quyền)
 reputation|n|ˌrepjuˈteɪʃn|ˌrepjuˈteɪʃn|re-piu-TÊI-shần|danh tiếng|The firm has a reputation for honesty.|Công ty nổi tiếng trung thực.|a reputation for (nổi tiếng về)
 succeed|v|səkˈsiːd|səkˈsiːd|xợk-XIĐ|thành công; kế nhiệm|Ms. Baker will succeed Mr. Ito as director.|Cô Baker sẽ kế nhiệm ông Ito làm giám đốc.|succeed in + V-ing (thành công); successor (người kế nhiệm)
 # 69|Dụng cụ và xưởng|Tools and workshop

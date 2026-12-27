@@ -85,7 +85,7 @@ toner|n|ˈtoʊnər|ˈtəʊnə|TÂU-nờ|mực bột cho máy in, máy photo|The 
 ink cartridge|n|ˈɪŋk kɑːrtrɪdʒ|ˈɪŋk kɑːtrɪdʒ|ING-k ca-trịj|hộp mực in|Replace the ink cartridge when the light turns red.|Đèn chuyển đỏ thì thay hộp mực.|cartridge = hộp gắn vào, dùng hết thì thay
 error message|n|ˈerər mesɪdʒ|ˈerə mesɪdʒ|E-rờ me-xịj|thông báo lỗi|I get an error message every time I log in.|Lần nào đăng nhập tôi cũng thấy báo lỗi.|đi với động từ get, see
 restart|v|ˌriːˈstɑːrt|ˌriːˈstɑːt|ri-XTÁT|khởi động lại|Save your work and restart the computer.|Lưu bài rồi khởi động lại máy.|Part 3: Have you tried restarting it?
-overheat|v|ˌoʊvərˈhiːt|ˌəʊvəˈhiːt|âu-vờ-HÍT|nóng quá mức|The motor may overheat if you run it all day.|Chạy cả ngày thì động cơ có thể nóng quá mức.|over ghép đầu động từ = quá mức
+overheat|v|ˌoʊvərˈhiːt|ˌəʊvəˈhiːt|âu-vờ-HÍT|nóng quá mức|The motor may overheat if you run it all day.|Chạy cả ngày thì động cơ có thể nóng quá mức.|over- ghép đầu từ = quá mức
 work order|n|ˈwɜːrk ɔːrdər|ˈwɜːk ɔːdə|QUỚC o-đờ|phiếu yêu cầu sửa chữa|Submit a work order to have the heater repaired.|Muốn sửa máy sưởi thì nộp phiếu yêu cầu.|gửi cho bộ phận bảo trì; khác purchase order
 service call|n|ˈsɜːrvɪs kɔːl|ˈsɜːvɪs kɔːl|XƠ-vịt co|chuyến tới sửa tận nơi|The technician is out on a service call.|Thợ đang đi sửa cho khách.|nghe như cuộc gọi mà là chuyến đi sửa
 workaround|n|ˈwɜːrkəraʊnd|ˈwɜːkəraʊnd|QUƠ-cờ-rao-n-d|cách xoay xở tạm|We found a workaround until the software is fixed.|Trong lúc chờ sửa phần mềm, chúng tôi có cách xoay xở tạm.|động từ viết rời: work around a problem
@@ -141,7 +141,7 @@ state-of-the-art|adj|ˌsteɪt əv ði ˈɑːrt|ˌsteɪt əv ði ˈɑːt|xtêi-t 
 award-winning|adj|əˈwɔːrd wɪnɪŋ|əˈwɔːd wɪnɪŋ|ờ-QUO-d quin-ning|từng đoạt giải|Dinner is prepared by an award-winning chef.|Bữa tối do một đầu bếp từng đoạt giải nấu.|hay đi với chef, author, design
 one-stop shop|n|ˌwʌn stɑːp ˈʃɑːp|ˌwʌn stɒp ˈʃɒp|quăn xtóp SÓP|một chỗ có đủ mọi thứ|Our website is a one-stop shop for party supplies.|Trang web của chúng tôi có đủ mọi đồ dùng cho tiệc tùng.|không nhất thiết là cửa hàng, dịch vụ cũng được
 family-owned|adj|ˌfæməli ˈoʊnd|ˌfæməli ˈəʊnd|phe-mờ-li ÂU-n-d|do gia đình làm chủ|We are a family-owned bakery with three locations.|Chúng tôi là tiệm bánh gia đình, có ba chi nhánh.|cùng kiểu: locally owned = do người địa phương làm chủ
-introductory offer|n|ˌɪntrəˌdʌktəri ˈɔːfər|ˌɪntrəˌdʌktəri ˈɒfə|in-trờ-đắc-tờ-ri Ó-phờ|ưu đãi ra mắt|As an introductory offer, your first month is free.|Nhân dịp ra mắt, bạn được miễn phí tháng đầu.|dành cho khách mới hoặc sản phẩm mới
+introductory offer|n|ˌɪntrəˌdʌktəri ˈɔːfər|ˌɪntrəˌdʌktəri ˈɒfə|in-trờ-đắc-tờ-ri Ó-phờ|ưu đãi cho khách mới, ưu đãi ra mắt|As an introductory offer, your first month is free.|Ưu đãi cho khách mới: bạn được miễn phí tháng đầu.|dành cho khách mới hoặc sản phẩm mới
 # 414|Bản tin thời tiết và giao thông|Weather and traffic reports
 inclement weather|n|ɪnˌklemənt ˈweðər|ɪnˌklemənt ˈweðə|in-cle-mừn QUÉ-đờ|thời tiết xấu|The outdoor concert was canceled due to inclement weather.|Buổi hòa nhạc ngoài trời bị hủy vì thời tiết xấu.|giọng trang trọng; hay đi sau due to, in case of
 partly cloudy|adj|ˌpɑːrtli ˈklaʊdi|ˌpɑːtli ˈklaʊdi|pát-li CLAO-đi|có mây rải rác|Tomorrow will be partly cloudy with light winds.|Ngày mai trời có mây rải rác, gió nhẹ.|nắng gần cả ngày thì nói mostly sunny
@@ -151,7 +151,7 @@ clear skies|n|ˌklɪr ˈskaɪz|ˌklɪə ˈskaɪz|clia XKAI-z|trời quang|We wil
 visibility|n|ˌvɪzəˈbɪləti|ˌvɪzəˈbɪləti|vi-zờ-BI-lờ-ti|tầm nhìn|Heavy fog has reduced visibility on the highway.|Sương mù dày làm giảm tầm nhìn trên xa lộ.|poor visibility = tầm nhìn kém
 black ice|n|ˌblæk ˈaɪs|ˌblæk ˈaɪs|bléc AI-x|lớp băng mỏng khó thấy trên đường|Drivers should watch for black ice on bridges.|Tài xế nên coi chừng lớp băng mỏng trên cầu.|băng trong suốt nên nhìn ra màu đen của mặt đường
 snowplow|n|ˈsnoʊplaʊ|ˈsnəʊplaʊ|XNÂU-plao|xe ủi tuyết|A snowplow cleared the road before sunrise.|Xe ủi tuyết dọn xong đường trước lúc mặt trời mọc.|Anh Anh viết snowplough, đọc cũng vần với now
-roadwork|n|ˈroʊdwɜːrk|ˈrəʊdwɜːk|RÂU-d-quớc|việc sửa đường|Expect delays on Main Street because of roadwork.|Đường Main sẽ bị chậm vì đang sửa đường.|Anh Anh dùng roadworks
+roadwork|n|ˈroʊdwɜːrk|ˈrəʊdwɜːk|RÂU-d-quớc|việc sửa đường|Expect delays on Main Street because of roadwork.|Đi đường Main sẽ bị chậm vì đang sửa đường.|Anh Anh dùng roadworks
 road closure|n|ˈroʊd kloʊʒər|ˈrəʊd kləʊʒə|RÂU-d clâu-giờ|việc cấm đường|The parade will cause a road closure downtown.|Vì có diễu hành nên khu trung tâm sẽ cấm đường.|cùng kiểu: lane closure = đóng một làn
 alternate route|n|ˌɔːltərnət ˈruːt|ɔːlˌtɜːnət ˈruːt|o-tờ-nợt RÚT|đường khác thay thế|Drivers are advised to take an alternate route.|Tài xế được khuyên nên đi đường khác.|Part 4: lời khuyên hay gặp ở cuối bản tin giao thông
 bumper-to-bumper|adj|ˌbʌmpər tə ˈbʌmpər|ˌbʌmpə tə ˈbʌmpə|băm-pờ tờ BĂM-pờ|kẹt cứng, xe nối đuôi nhau|Traffic is bumper-to-bumper near the stadium.|Gần sân vận động xe kẹt cứng, nối đuôi nhau.|bumper = cản xe
@@ -248,7 +248,7 @@ no rush|phr|ˌnoʊ ˈrʌʃ|ˌnəʊ ˈrʌʃ|nâu RẮT-s|không gấp đâu|"I'll
 sleep on it|v|ˈsliːp ɑːn ɪt|ˈsliːp ɒn ɪt|XLÍP on ít|để qua đêm nghĩ thêm|You don't have to decide now. Sleep on it.|Bạn không cần quyết ngay. Cứ để qua đêm nghĩ thêm.|hay gặp khi bàn chuyện mua lớn, đổi việc
 better safe than sorry|phr|ˌbetər ˌseɪf ðən ˈsɑːri|ˌbetə ˌseɪf ðən ˈsɒri|be-tờ xêi-ph đừn XO-ri|cẩn thận vẫn hơn|Let's bring umbrellas. Better safe than sorry.|Đem dù theo đi. Cẩn thận vẫn hơn.|nói khi khuyên ai phòng trước
 easier said than done|phr|ˌiːziər ˌsed ðən ˈdʌn|ˌiːziə ˌsed ðən ˈdʌn|i-zi-ờ xét đừn ĐĂN|nói thì dễ, làm mới khó|Cutting costs is easier said than done.|Cắt giảm chi phí nói thì dễ, làm mới khó.|said đọc vần với bed
-the thing is|adv|ðə ˈθɪŋ ɪz|ðə ˈθɪŋ ɪz|đờ THING iz|chuyện là, khổ nỗi là|I'd like to come. The thing is, I have to work.|Tôi cũng muốn tới. Khổ nỗi là tôi phải đi làm.|mở đầu lời giải thích hoặc lời từ chối
+the thing is|phr|ðə ˈθɪŋ ɪz|ðə ˈθɪŋ ɪz|đờ THING iz|chuyện là, khổ nỗi là|I'd like to come. The thing is, I have to work.|Tôi cũng muốn tới. Khổ nỗi là tôi phải đi làm.|mở đầu lời giải thích hoặc lời từ chối
 come to think of it|adv|ˌkʌm tə ˈθɪŋk əv ɪt|ˌkʌm tə ˈθɪŋk əv ɪt|căm tờ THING-k ợv ít|giờ nghĩ lại thì|Come to think of it, I haven't seen her since Monday.|Giờ nghĩ lại thì từ thứ Hai tới nay tôi chưa gặp chị ấy.|nói khi chợt nhớ ra điều gì
 what a coincidence|phr|ˌwʌt ə koʊˈɪnsɪdəns|ˌwɒt ə kəʊˈɪnsɪdəns|quắt ờ câu-IN-xi-đừn-x|trùng hợp ghê|"I'm from Hue too." "What a coincidence!"|"Tôi cũng người Huế nè." "Trùng hợp ghê!"|What a + danh từ là câu cảm thán: What a day!
 long time no see|phr|ˌlɔːŋ taɪm noʊ ˈsiː|ˌlɒŋ taɪm nəʊ ˈsiː|long tai-m nâu XI|lâu quá không gặp|Long time no see! How is your new office?|Lâu quá không gặp! Văn phòng mới sao rồi?|chỉ nói với người quen, đừng viết trong thư công việc

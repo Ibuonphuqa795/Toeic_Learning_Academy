@@ -76,14 +76,14 @@ troubleshoot|v|ˈtrʌblʃuːt|ˈtrʌblʃuːt|TRẮ-bồl-shut|tìm và sửa l�
 glitch|n|ɡlɪtʃ|ɡlɪtʃ|glịch|trục trặc nhỏ|A glitch caused some orders to be sent twice.|Một trục trặc làm vài đơn bị gửi hai lần.|technical glitch (trục trặc kỹ thuật)
 cable|n|ˈkeɪbl|ˈkeɪbl|KÊI-bồl|dây cáp|The cable is too short to reach the wall.|Dây cáp ngắn quá, không tới tường.|cable television (truyền hình cáp)
 headphones|n|ˈhedfoʊnz|ˈhedfəʊnz|HED-phâunz|tai nghe|A woman is wearing headphones.|Người phụ nữ đang đeo tai nghe.|Luôn ở số nhiều
-digital|adj|ˈdɪdʒɪtl|ˈdɪdʒɪtl|ĐI-ji-tồl|kỹ thuật số|A digital copy will be sent by e-mail.|Bản điện tử sẽ được gửi qua email.|Trái nghĩa: paper copy, hard copy (bản giấy)
+digital|adj|ˈdɪdʒɪtl|ˈdɪdʒɪtl|ĐI-ji-tồl|kỹ thuật số|A digital copy will be sent by e-mail.|Bản điện tử sẽ được gửi qua email.|Khác paper copy, hard copy (bản giấy)
 artificial|adj|ˌɑːrtɪˈfɪʃl|ˌɑːtɪˈfɪʃl|aa-ti-PHI-shồl|nhân tạo|The drink contains no artificial colors.|Đồ uống không có màu nhân tạo.|artificial intelligence (trí tuệ nhân tạo). Trái nghĩa: natural
 # 76|Số liệu và nghiên cứu|Data and research
 findings|n|ˈfaɪndɪŋz|ˈfaɪndɪŋz|PHAIN-đingz|kết quả nghiên cứu|The findings were published in a science journal.|Kết quả nghiên cứu được đăng trên tạp chí khoa học.|Thường ở số nhiều. Đồng nghĩa: results
 statistics|n|stəˈtɪstɪks|stəˈtɪstɪks|xtờ-TIS-tikx|số liệu thống kê|Recent statistics show a rise in tourism.|Số liệu gần đây cho thấy du lịch tăng.|according to statistics (theo thống kê)
 conduct|v|kənˈdʌkt|kənˈdʌkt|cần-ĐẮKT|tiến hành|We will conduct a survey next month.|Tháng sau chúng tôi sẽ khảo sát.|conduct a survey, an interview, research
 participant|n|pɑːrˈtɪsɪpənt|pɑːˈtɪsɪpənt|par-TI-xi-pần(t)|người tham gia|Each participant will receive a small gift.|Mỗi người tham gia nhận một món quà nhỏ.|participate in (tham gia)
-percentage|n|pərˈsentɪdʒ|pəˈsentɪdʒ|pờ-XEN-tịj|tỷ lệ phần trăm|A large percentage of customers pay by card.|Một tỷ lệ lớn khách trả bằng thẻ.|percent đi sau con số; percentage đi sau tính từ
+percentage|n|pərˈsentɪdʒ|pəˈsentɪdʒ|pờ-XEN-tịj|tỷ lệ phần trăm|A large percentage of customers pay by card.|Một tỷ lệ lớn khách trả bằng thẻ.|percent đi sau con số: 50 percent; percentage hay đi với tính từ: a large percentage
 trial|n|ˈtraɪəl|ˈtraɪəl|TRAI-ồl|cuộc thử nghiệm, dùng thử|Sign up for a free thirty-day trial.|Đăng ký dùng thử miễn phí ba mươi ngày.|free trial (dùng thử miễn phí)
 grant|n, v|ɡrænt|ɡrɑːnt|gren(t)|tiền tài trợ; cấp, cho phép|The school won a grant to build a garden.|Trường được tài trợ để làm vườn.|grant permission (cho phép)
 verify|v|ˈverɪfaɪ|ˈverɪfaɪ|VE-ri-phai|xác minh|Please verify your address before we ship the order.|Xin xác minh địa chỉ trước khi chúng tôi gửi hàng.|Đồng nghĩa: confirm, check
@@ -93,7 +93,7 @@ journal|n|ˈdʒɜːrnl|ˈdʒɜːnl|JƠ-nồl|tạp chí chuyên ngành; nhật k
 breakthrough|n|ˈbreɪkθruː|ˈbreɪkθruː|BRÊIK-thru|bước đột phá|Scientists announced a breakthrough in battery design.|Các nhà khoa học công bố đột phá về thiết kế pin.|a breakthrough in (đột phá về)
 average|n, adj|ˈævərɪdʒ|ˈævərɪdʒ|E-vờ-rịj|trung bình|Deliveries take three days on average.|Giao hàng trung bình mất ba ngày.|on average (tính trung bình)
 chart|n|tʃɑːrt|tʃɑːt|chaat|biểu đồ|She is pointing at a chart.|Cô ấy đang chỉ vào biểu đồ.|flip chart (bảng giấy lật)
-proof|n|pruːf|pruːf|pruph|bằng chứng|Bring proof of purchase if you want a refund.|Mang chứng từ mua hàng nếu muốn hoàn tiền.|proof of purchase (biên lai); proof of identity
+proof|n|pruːf|pruːf|pruph|bằng chứng|Bring proof of purchase if you want a refund.|Mang chứng từ mua hàng nếu muốn hoàn tiền.|proof of purchase (bằng chứng mua hàng, như biên lai); proof of identity
 # 77|Trạng từ Part 5, nhóm ba|Even more adverbs
 largely|adv|ˈlɑːrdʒli|ˈlɑːdʒli|LAAJ-li|phần lớn|The delay was largely due to bad weather.|Việc trễ phần lớn do thời tiết xấu.|largely because of. Đồng nghĩa: mostly
 originally|adv|əˈrɪdʒənəli|əˈrɪdʒənəli|ờ-RI-jờ-nờ-li|ban đầu|The building was originally a school.|Tòa nhà ban đầu là trường học.|originally planned for (ban đầu định vào)

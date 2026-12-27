@@ -22,7 +22,7 @@ winter|n|ˈwɪntər|ˈwɪntə|UYN-tờ|mùa đông|The road is closed all winter
 holiday|n|ˈhɑːlədeɪ|ˈhɒlədeɪ|HO-lờ-đêi|ngày lễ, kỳ nghỉ|The bank is closed for the holiday.|Ngân hàng nghỉ lễ.|public holiday (ngày nghỉ lễ chung)
 weather|n|ˈweðər|ˈweðə|UE-đờ|thời tiết|The flight was delayed by bad weather.|Chuyến bay bị trễ vì thời tiết xấu.|weather forecast (dự báo thời tiết)
 tree|n|triː|triː|TRI|cây|A tree fell across the road.|Một cái cây đổ chắn ngang đường.|Part 1: be lined with trees (có hàng cây)
-flower|n|ˈflaʊər|ˈflaʊə|PHLAO-ờ|bông hoa|She picked a flower from the garden.|Cô ấy hái một bông hoa trong vườn.|flower arrangement (lẵng hoa)
+flower|n|ˈflaʊər|ˈflaʊə|PHLAO-ờ|bông hoa|She picked a flower from the garden.|Cô ấy hái một bông hoa trong vườn.|flower arrangement (hoa cắm trang trí)
 plant|n, v|plænt|plɑːnt|PLEN|cây trồng; trồng; nhà máy|Please water the plant by the window.|Vui lòng tưới chậu cây cạnh cửa sổ.|power plant (nhà máy điện)
 garden|n|ˈɡɑːrdn|ˈɡɑːdn|GA-đần|khu vườn|The café has a small garden in the back.|Quán cà phê có khu vườn nhỏ phía sau.|gardener (người làm vườn)
 grass|n|ɡræs|ɡrɑːs|GRÉT-x|cỏ|Please keep off the grass.|Vui lòng không giẫm lên cỏ.|cut/mow the grass (cắt cỏ)
@@ -95,7 +95,7 @@ egg|n|eɡ|eɡ|ÉC|trứng|Add one egg and mix well.|Cho một quả trứng vào
 tomato|n|təˈmeɪtoʊ|təˈmɑːtəʊ|tờ-MÊI-tâu|cà chua|I'll have the tomato soup.|Cho tôi súp cà chua.|số nhiều: tomatoes
 apple|n|ˈæpl|ˈæpl|E-pồ|quả táo|He eats an apple every day.|Ngày nào anh ấy cũng ăn một quả táo.|apple pie (bánh táo)
 # 231|Người trong gia đình|People and family
-people|n|ˈpiːpl|ˈpiːpl|PI-pồ|người ta, mọi người|Fifty people attended the talk.|Năm mươi người dự buổi nói chuyện.|đi với động từ số nhiều: people are
+people|n|ˈpiːpl|ˈpiːpl|PI-pồ|người; người ta, mọi người|Fifty people attended the talk.|Năm mươi người dự buổi nói chuyện.|đi với động từ số nhiều: people are
 person|n|ˈpɜːrsn|ˈpɜːsn|PƠ-xần|một người|Each person may bring one guest.|Mỗi người được dẫn theo một khách.|in person (đích thân, trực tiếp)
 woman|n|ˈwʊmən|ˈwʊmən|U-mần|người phụ nữ|A woman is reading by the window.|Một phụ nữ đang đọc sách cạnh cửa sổ.|số nhiều: women, đọc UY-mịn
 man|n|mæn|mæn|MEN|người đàn ông|The man is wearing a helmet.|Người đàn ông đang đội mũ bảo hộ.|số nhiều: men
@@ -111,7 +111,7 @@ son|n|sʌn|sʌn|XĂN|con trai|Their son is starting school.|Con trai họ sắp 
 grandmother|n|ˈɡrænmʌðər|ˈɡrænmʌðə|GREN-mă-đờ|bà|The recipe came from my grandmother.|Công thức này của bà tôi.|nói thân mật: grandma
 grandfather|n|ˈɡrænfɑːðər|ˈɡrænfɑːðə|GREN-pha-đờ|ông|My grandfather built this boat.|Ông tôi đóng chiếc thuyền này.|nói thân mật: grandpa
 # 232|Người quanh ta|People around us
-friend|n|frend|frend|PHREN|bạn bè|A friend told me about the job.|Một người bạn kể tôi nghe về công việc này.|tính từ: friendly (thân thiện)
+friend|n|frend|frend|PHREN|bạn, bạn bè|A friend told me about the job.|Một người bạn kể tôi nghe về công việc này.|tính từ: friendly (thân thiện)
 friendship|n|ˈfrendʃɪp|ˈfrendʃɪp|PHREN-ship|tình bạn|Their friendship began at work.|Tình bạn của họ bắt đầu từ chỗ làm.|-ship tạo danh từ: membership
 student|n|ˈstuːdnt|ˈstjuːdnt|X-TIU-đần|sinh viên, học sinh|Students pay half price with a student card.|Sinh viên có thẻ được giảm nửa giá.|student discount (giảm giá cho sinh viên)
 member|n|ˈmembər|ˈmembə|MEM-bờ|thành viên, hội viên|Every member receives a newsletter.|Mỗi hội viên nhận một bản tin.|membership (tư cách hội viên)
@@ -136,7 +136,7 @@ tell|v|tel|tel|THEO|kể, bảo, cho biết|Please tell the driver to wait.|Nh�
 speak|v|spiːk|spiːk|X-PÍC|nói, phát biểu|May I speak with Ms. Lane?|Cho tôi nói chuyện với cô Lane được không?|speak, spoke, spoken; speaker (diễn giả)
 talk|v, n|tɔːk|tɔːk|TÓC|nói chuyện; bài nói|Let's talk about the budget.|Mình bàn về ngân sách nhé.|give a talk (nói chuyện trước đám đông)
 hear|v|hɪr|hɪə|HIA|nghe thấy|I'm sorry to hear that.|Tôi rất tiếc khi nghe chuyện đó.|hear, heard, heard; hear from (nhận tin từ)
-read|v|riːd|riːd|RÍT|đọc|Please read the instructions first.|Vui lòng đọc hướng dẫn trước.|quá khứ viết y vậy, đọc là RÉT
+read|v|riːd|riːd|RÍT|đọc|Please read the instructions first.|Vui lòng đọc hướng dẫn trước.|quá khứ viết y vậy, đọc giống red (màu đỏ)
 write|v|raɪt|raɪt|RAIT|viết|Please write your name in the box.|Vui lòng viết tên vào ô.|write, wrote, written
 see|v|siː|siː|XI|nhìn thấy, gặp; hiểu ra|I can see the river from my room.|Từ phòng tôi nhìn thấy sông.|see, saw, seen; I see (tôi hiểu rồi)
 say|v|seɪ|seɪ|XÊI|nói rằng|The signs say that the road is closed.|Biển báo nói đường đang đóng.|say, said, said; says đọc là XÉ-z
@@ -189,7 +189,7 @@ driveway|n|ˈdraɪvweɪ|ˈdraɪvweɪ|ĐRAI-v-uêi|lối xe vào nhà|A truck is 
 railway|n|ˈreɪlweɪ|ˈreɪlweɪ|RÊIU-uêi|đường sắt|The railway was built in 1890.|Đường sắt được xây năm 1890.|Mỹ hay nói railroad
 transportation|n|ˌtrænspərˈteɪʃn|ˌtrænspɔːˈteɪʃn|tren-x-pờ-TÊI-shần|việc đi lại, phương tiện vận chuyển|Public transportation is free today.|Hôm nay đi xe công cộng miễn phí.|động từ: transport
 timetable|n|ˈtaɪmteɪbl|ˈtaɪmteɪbl|TAIM-têi-bồ|bảng giờ, lịch trình|Check the timetable before you leave.|Xem bảng giờ trước khi đi.|train timetable (bảng giờ tàu)
-sail|v, n|seɪl|seɪl|XÊIU|đi thuyền, ra khơi; cánh buồm|The ferry will sail at dawn.|Phà sẽ rời bến lúc rạng sáng.|sailor (thủy thủ); sailing (môn chèo buồm)
+sail|v, n|seɪl|seɪl|XÊIU|đi thuyền, ra khơi; cánh buồm|The ferry will sail at dawn.|Phà sẽ rời bến lúc rạng sáng.|sailor (thủy thủ); sailing (môn thuyền buồm)
 # 237|Màu sắc, khen chê|Colors and simple adjectives
 blue|adj, n|bluː|bluː|BLU|màu xanh dương|She chose the blue curtains.|Cô ấy chọn rèm xanh dương.|navy blue (xanh đậm)
 green|adj, n|ɡriːn|ɡriːn|GRIN|màu xanh lá; thân thiện môi trường|The green button starts the machine.|Nút xanh lá để bật máy.|green energy (năng lượng sạch)
@@ -221,7 +221,7 @@ healthy|adj|ˈhelθi|ˈhelθi|HEO-thi|khỏe mạnh, tốt cho sức khỏe|The 
 awake|adj|əˈweɪk|əˈweɪk|ờ-UÊI-k|còn thức, tỉnh ngủ|The noise kept me awake all night.|Tiếng ồn làm tôi thức cả đêm.|ngược lại: asleep; không đứng trước danh từ
 asleep|adj|əˈsliːp|əˈsliːp|ờ-X-LÍP|đang ngủ|The children were asleep by nine.|Chín giờ bọn trẻ đã ngủ.|fall asleep (ngủ thiếp đi)
 married|adj|ˈmærid|ˈmærid|ME-rịt|đã kết hôn|They have been married for ten years.|Họ cưới nhau được mười năm.|get married (kết hôn); married to + người
-delicious|adj|dɪˈlɪʃəs|dɪˈlɪʃəs|đi-LI-shợt|ngon miệng|The soup was delicious.|Món súp rất ngon.|đã rất mạnh, không nói very delicious
+delicious|adj|dɪˈlɪʃəs|dɪˈlɪʃəs|đi-LI-shợt|ngon miệng|The soup was delicious.|Món súp rất ngon.|muốn nhấn mạnh thì nói really delicious, absolutely delicious
 # 239|Tính từ hay gặp trong đề|Adjectives from the tests
 attractive|adj|əˈtræktɪv|əˈtræktɪv|ờ-TRÉC-tịv|hấp dẫn, thu hút|The new package is more attractive.|Bao bì mới hấp dẫn hơn.|attract (thu hút), attraction (điểm thu hút)
 powerful|adj|ˈpaʊərfl|ˈpaʊəfl|PAO-ờ-phồ|mạnh, có sức mạnh|This is our most powerful vacuum cleaner.|Đây là máy hút bụi mạnh nhất của chúng tôi.|danh từ: power

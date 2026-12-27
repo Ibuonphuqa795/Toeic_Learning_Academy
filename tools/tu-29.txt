@@ -15,7 +15,7 @@ lens|n|lenz|lenz|lenz|ống kính, tròng kính|Wipe the camera lens with a soft
 on standby|adj|ɑːn ˈstændbaɪ|ɒn ˈstændbaɪ|on XTEN-bai|đang chờ sẵn|A technician is on standby all night.|Có kỹ thuật viên chờ sẵn suốt đêm.|vé máy bay standby là vé chờ chỗ trống
 power button|n|ˈpaʊər ˌbʌtn|ˈpaʊə ˌbʌtn|PAO-ờ bắt-tần|nút nguồn|Hold the power button for five seconds.|Giữ nút nguồn năm giây.|press hoặc hold
 # 336|Cụm động từ hằng ngày|Everyday Phrasal Verbs
-break up|v|ˌbreɪk ˈʌp|ˌbreɪk ˈʌp|brâyc ẮP|chia nhỏ; tan, chia tay|A short walk can break up a long day.|Đi bộ một chút giúp ngày dài bớt nặng.|quá khứ: broke up; điện thoại breaking up là tiếng bị rè
+break up|v|ˌbreɪk ˈʌp|ˌbreɪk ˈʌp|brâyc ẮP|chia nhỏ; tan, chia tay|A short walk can break up a long day.|Đi bộ một chút giúp ngày dài bớt nặng.|quá khứ: broke up; đang gọi điện, breaking up là tiếng bị ngắt quãng
 pass out|v|ˌpæs ˈaʊt|ˌpɑːs ˈaʊt|pét AO-T|phát (giấy); ngất|Please pass out these forms before class.|Phát giúp mấy mẫu đơn này trước giờ học.|nghĩa phát giống hand out
 zoom in|v|ˌzuːm ˈɪn|ˌzuːm ˈɪn|dum IN|phóng to|You can zoom in to read the small print.|Bạn có thể phóng to để đọc chữ nhỏ.|trái nghĩa: zoom out
 act on|v|ˈækt ɑːn|ˈækt ɒn|ÉC on|làm theo (lời khuyên, tin)|The manager promised to act on our suggestions.|Quản lý hứa sẽ làm theo góp ý của chúng tôi.|act on advice, information
@@ -24,7 +24,7 @@ blow out|v|ˌbloʊ ˈaʊt|ˌbləʊ ˈaʊt|blâu AO-T|thổi tắt|Remember to bl
 even out|v|ˌiːvən ˈaʊt|ˌiːvən ˈaʊt|i-vần AO-T|trở nên đều, cân lại|Our workload should even out next month.|Tháng sau khối lượng việc sẽ đều lại.|even ở đây là động từ
 fit in|v|ˌfɪt ˈɪn|ˌfɪt ˈɪn|phít IN|hòa nhập; xếp được vào lịch|New employees fit in quickly here.|Nhân viên mới ở đây hòa nhập nhanh.|The dentist can fit you in at three (nha sĩ xếp được cho bạn lúc ba giờ)
 hang on|v|ˌhæŋ ˈɑːn|ˌhæŋ ˈɒn|heng ON|chờ chút; bám chắc|Hang on, I need to find my keys.|Chờ chút, tôi phải tìm chìa khóa.|thân mật, giống hold on
-look up to|v|ˌlʊk ˈʌp tə|ˌlʊk ˈʌp tə|lúc ẮP tờ|kính trọng, noi theo|Many young designers look up to her.|Nhiều nhà thiết kế trẻ noi theo cô ấy.|khác look up (tra cứu)
+look up to|v|ˌlʊk ˈʌp tə|ˌlʊk ˈʌp tə|lúc ẮP tờ|kính trọng, ngưỡng mộ|Many young designers look up to her.|Nhiều nhà thiết kế trẻ ngưỡng mộ cô ấy.|khác look up (tra cứu)
 open up|v|ˌoʊpən ˈʌp|ˌəʊpən ˈʌp|âu-pần ẮP|mở ra; mở cửa làm ăn|A bakery will open up on this corner.|Một tiệm bánh sắp mở ở góc này.|open up about something là chịu tâm sự
 pack up|v|ˌpæk ˈʌp|ˌpæk ˈʌp|péc ẮP|thu dọn, đóng gói|It took an hour to pack up the booth.|Mất một tiếng mới thu dọn xong gian hàng.|pack up and leave
 pass by|v|ˌpæs ˈbaɪ|ˌpɑːs ˈbaɪ|pét BAI|đi ngang qua|Hundreds of people pass by the shop every day.|Mỗi ngày hàng trăm người đi ngang qua tiệm.|passer-by là người qua đường
@@ -55,7 +55,7 @@ watchmaker|n|ˈwɑːtʃmeɪkər|ˈwɒtʃmeɪkə|UÓT-ch-mây-cờ|thợ đồng 
 animator|n|ˈænɪmeɪtər|ˈænɪmeɪtə|E-ni-mây-tờ|họa sĩ phim hoạt hình|The studio is looking for an animator.|Hãng phim đang tìm họa sĩ hoạt hình.|animation là phim hoạt hình
 copywriter|n|ˈkɑːpiˌraɪtər|ˈkɒpiˌraɪtə|CÓ-pi-rai-tờ|người viết quảng cáo|Our copywriter came up with the new slogan.|Người viết quảng cáo nghĩ ra khẩu hiệu mới.|khác copyright (bản quyền)
 choreographer|n|ˌkɔːriˈɑːɡrəfər|ˌkɒriˈɒɡrəfə|co-ri-O-grờ-phờ|biên đạo múa|The choreographer changed the last dance.|Biên đạo múa đổi điệu múa cuối.|ch đọc là c
-ghostwriter|n|ˈɡoʊstˌraɪtər|ˈɡəʊstˌraɪtə|GÂUXT-rai-tờ|người viết thuê cho người khác đứng tên|The actor hired a ghostwriter for his book.|Diễn viên thuê người viết sách giùm.|không được ghi tên trên bìa
+ghostwriter|n|ˈɡoʊstˌraɪtər|ˈɡəʊstˌraɪtə|GÂUXT-rai-tờ|người viết thuê cho người khác đứng tên|The actor hired a ghostwriter for his book.|Diễn viên thuê người viết sách giùm.|thường không được ghi tên trên bìa
 groundskeeper|n|ˈɡraʊndzˌkiːpər|ˈɡraʊndzˌkiːpə|GRAO-Nz-ki-pờ|người chăm sân cỏ, khuôn viên|The groundskeeper waters the field at dawn.|Người chăm sân tưới cỏ lúc rạng sáng.|the grounds là khuôn viên
 vocalist|n|ˈvoʊkəlɪst|ˈvəʊkəlɪst|VÂU-cờ-lịt|ca sĩ của ban nhạc|The band is searching for a new vocalist.|Ban nhạc đang tìm ca sĩ mới.|vocal là thuộc về giọng hát
 guitarist|n|ɡɪˈtɑːrɪst|ɡɪˈtɑːrɪst|ghi-TA-rịt|người chơi ghi-ta|The guitarist signed posters after the show.|Người chơi ghi-ta ký áp phích sau buổi diễn.|nhấn âm hai
@@ -149,7 +149,7 @@ chord|n|kɔːrd|kɔːd|co-đ|hợp âm|Press these three strings to play the fir
 rock band|n|ˈrɑːk bænd|ˈrɒk bænd|RÓC ben|ban nhạc rock|A rock band will play at the opening.|Một ban nhạc rock sẽ chơi hôm khai trương.|band là ban nhạc, cũng là dải buộc
 record label|n|ˈrekərd ˌleɪbl|ˈrekɔːd ˌleɪbl|RÉC-cợt lây-bồ|hãng đĩa|A small record label signed the group.|Một hãng đĩa nhỏ ký hợp đồng với nhóm.|record danh từ nhấn âm đầu
 curtain call|n|ˈkɜːrtn kɔːl|ˈkɜːtn kɔːl|CƠ-tần col|lượt ra chào cuối buổi diễn|The actors came back for a curtain call.|Diễn viên trở ra chào khán giả.|curtain là màn sân khấu
-open mic|n|ˌoʊpən ˈmaɪk|ˌəʊpən ˈmaɪk|âu-pần MAI-K|đêm ai cũng được lên hát|The café hosts an open mic every Thursday.|Thứ Năm nào quán cũng có đêm hát tự do.|mic là microphone, đọc là mai-k
+open mic|n|ˌoʊpən ˈmaɪk|ˌəʊpən ˈmaɪk|âu-pần MAI-K|đêm diễn ai cũng đăng ký lên được|The café hosts an open mic every Thursday.|Thứ Năm nào quán cũng có đêm diễn tự do.|mic là microphone, đọc là mai-k
 karaoke|n|ˌkæriˈoʊki|ˌkæriˈəʊki|ke-ri-ÂU-ki|karaoke|The team went out for karaoke after work.|Tan làm cả nhóm đi hát karaoke.|người Anh, Mỹ đọc khác người Việt
 busker|n|ˈbʌskər|ˈbʌskə|BẮTX-cờ|người hát rong|A busker was singing near the station.|Một người hát rong đang hát gần nhà ga.|chủ yếu ở Anh; Mỹ nói street musician
 tour bus|n|ˈtʊr bʌs|ˈtʊə bʌs|TUA bắt|xe buýt đi lưu diễn, xe du lịch|The tour bus leaves from the main gate.|Xe du lịch xuất phát ở cổng chính.|tour đọc gần như tua

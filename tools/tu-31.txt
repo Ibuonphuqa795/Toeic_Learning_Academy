@@ -7,7 +7,7 @@ barefoot|adj, adv|ˈberfʊt|ˈbeəfʊt|BE-phút|đi chân không, chân trần|S
 wade|v|weɪd|weɪd|quêi-d|lội nước|At low tide, visitors can wade out to the small island.|Lúc nước ròng, khách có thể lội ra hòn đảo nhỏ.|Part 1: They are wading in the water
 sandcastle|n|ˈsændkæsl|ˈsændkɑːsl|XEN-ké-xồ|lâu đài cát|The children built a sandcastle near the water.|Bọn trẻ xây lâu đài cát gần mép nước.|chữ t trong castle không đọc
 seaside|n|ˈsiːsaɪd|ˈsiːsaɪd|XI-xai-d|vùng ven biển|The couple runs a small hotel at the seaside.|Hai vợ chồng mở một khách sạn nhỏ ở vùng ven biển.|đứng trước danh từ: a seaside town
-rip current|n|ˈrɪp kɜːrənt|ˈrɪp kʌrənt|RÍP cơ-rừn|dòng nước cuốn ra xa bờ|The sign warns swimmers about a strong rip current.|Tấm bảng nhắc người bơi coi chừng dòng nước cuốn mạnh.|current là dòng chảy; tính từ current = hiện tại
+rip current|n|ˈrɪp kɜːrənt|ˈrɪp kʌrənt|RÍP cơ-rừn|dòng nước cuốn ra xa bờ|The sign warns swimmers about a strong rip current.|Tấm bảng nhắc người bơi coi chừng dòng nước mạnh cuốn ra xa bờ.|current là dòng chảy; tính từ current = hiện tại
 changing room|n|ˈtʃeɪndʒɪŋ ruːm|ˈtʃeɪndʒɪŋ ruːm|CHÊIN-jing rum|phòng thay đồ|The changing room is behind the snack bar.|Phòng thay đồ nằm sau quầy đồ ăn nhẹ.|ở tiệm quần áo, người Mỹ gọi là fitting room
 ashore|adv|əˈʃɔːr|əˈʃɔː|ờ-SO|lên bờ, vào bờ|Passengers may go ashore for three hours.|Hành khách được lên bờ ba tiếng.|go ashore; wash ashore = trôi dạt vào bờ
 soak up the sun|v|ˌsoʊk ʌp ðə ˈsʌn|ˌsəʊk ʌp ðə ˈsʌn|xâu-k ắp đờ XĂN|nằm phơi nắng tận hưởng|Bring a book and soak up the sun by the pool.|Đem theo cuốn sách rồi ra hồ bơi nằm phơi nắng.|quảng cáo du lịch hay dùng; soak = ngâm, thấm
@@ -51,7 +51,7 @@ leave a review|v|ˌliːv ə rɪˈvjuː|ˌliːv ə rɪˈvjuː|li-v ờ ri-VIU|vi�
 star rating|n|ˈstɑːr reɪtɪŋ|ˈstɑː reɪtɪŋ|XTA rêi-ting|điểm đánh giá bằng sao|The hotel's star rating rose after the repairs.|Sau đợt sửa chữa, điểm sao của khách sạn tăng lên.|tính từ: a five-star hotel
 rave review|n|ˌreɪv rɪˈvjuː|ˌreɪv rɪˈvjuː|rêi-v ri-VIU|bài khen hết lời|The bakery got a rave review in the local paper.|Tiệm bánh được báo địa phương khen hết lời.|hay gặp số nhiều: receive rave reviews
 mixed reviews|n|ˌmɪkst rɪˈvjuːz|ˌmɪkst rɪˈvjuːz|mít-xt ri-VIUZ|đánh giá có khen có chê|The new menu has received mixed reviews.|Thực đơn mới được đánh giá có khen có chê.|đi với get, receive; luôn dùng số nhiều
-highly recommend|v|ˌhaɪli rekəˈmend|ˌhaɪli rekəˈmend|hai-li re-cờ-MEN-d|hết sức khuyên dùng|I highly recommend the seafood soup.|Tôi hết sức khuyên bạn thử món súp hải sản.|dùng highly, không dùng high; sau recommend là danh từ hoặc V-ing
+highly recommend|v|ˌhaɪli rekəˈmend|ˌhaɪli rekəˈmend|hai-li re-cờ-MEN-d|hết sức khuyên dùng|I highly recommend the seafood soup.|Tôi hết sức khuyên bạn thử món súp hải sản.|dùng highly, không dùng high; sau recommend là danh từ, V-ing hoặc that + câu
 value for money|n|ˌvæljuː fər ˈmʌni|ˌvæljuː fə ˈmʌni|ve-liu phờ MĂ-ni|sự đáng đồng tiền|This tablet offers excellent value for money.|Cái máy tính bảng này rất đáng đồng tiền.|hay đi với good, great, excellent
 overpriced|adj|ˌoʊvərˈpraɪst|ˌəʊvəˈpraɪst|âu-vờ-PRAI-xt|mắc quá so với chất lượng|The food was good but slightly overpriced.|Đồ ăn ngon nhưng giá hơi mắc.|trái nghĩa: reasonably priced
 downside|n|ˈdaʊnsaɪd|ˈdaʊnsaɪd|ĐAO-n-xai-d|điểm trừ, mặt dở|The only downside is the small parking lot.|Điểm trừ duy nhất là bãi xe nhỏ.|gần nghĩa: drawback; trái nghĩa: upside
@@ -79,7 +79,7 @@ service center|n|ˈsɜːrvɪs sentər|ˈsɜːvɪs sentə|XƠ-vịt xen-tờ|trun
 hassle-free|adj|ˌhæsl ˈfriː|ˌhæsl ˈfriː|he-xồ PHRI|dễ dàng, không phiền phức|We offer hassle-free returns on every order.|Đơn nào chúng tôi cũng cho đổi trả dễ dàng.|hassle = chuyện phiền phức; quảng cáo hay dùng
 authorized dealer|n|ˌɔːθəraɪzd ˈdiːlər|ˌɔːθəraɪzd ˈdiːlə|o-thờ-rai-zd ĐI-lờ|đại lý chính hãng|Repairs must be done by an authorized dealer.|Phải để đại lý chính hãng sửa.|authorize = cho phép, ủy quyền
 # 361|Thuê nhà và quản lý tòa nhà|Tenants and building management
-security deposit|n|sɪˈkjʊrəti dɪpɑːzɪt|sɪˈkjʊərəti dɪpɒzɪt|xi-KIU-rờ-ti đi-po-zịt|tiền cọc thuê nhà|The security deposit equals one month's rent.|Tiền cọc bằng một tháng tiền nhà.|dọn đi mà nhà không hư gì thì được trả lại
+security deposit|n|sɪˈkjʊrəti dɪpɑːzɪt|sɪˈkjʊərəti dɪpɒzɪt|xi-KIU-rờ-ti đi-po-zịt|tiền cọc thuê nhà|The security deposit equals one month's rent.|Tiền cọc bằng một tháng tiền nhà.|dọn đi mà nhà không hư, không nợ tiền thuê thì được trả lại
 utility bill|n|juːˈtɪləti bɪl|juːˈtɪləti bɪl|diu-TI-lờ-ti biu|hóa đơn điện, nước, ga|Bring a recent utility bill to show your address.|Đem một hóa đơn điện nước gần đây để chứng minh địa chỉ.|tin cho thuê hay ghi: utilities included
 property manager|n|ˈprɑːpərti mænɪdʒər|ˈprɒpəti mænɪdʒə|PRÓ-pờ-ti me-nịj-ờ|người quản lý nhà cho thuê|Contact the property manager about the broken lock.|Ổ khóa hư thì liên hệ người quản lý nhà.|làm thay cho landlord = chủ nhà
 superintendent|n|ˌsuːpərɪnˈtendənt|ˌsuːpərɪnˈtendənt|xu-pờ-rin-TEN-đừn|người trông coi tòa nhà|The superintendent has a key to every unit.|Người trông coi tòa nhà có chìa khóa mọi căn.|người Mỹ nói tắt: super
@@ -119,7 +119,7 @@ foot traffic|n|ˈfʊt træfɪk|ˈfʊt træfɪk|PHÚT tre-phịc|lượng ngườ
 prime location|n|ˌpraɪm loʊˈkeɪʃn|ˌpraɪm ləʊˈkeɪʃn|prai-m lâu-KÊI-sừn|vị trí đắc địa|The shop is in a prime location across from the park.|Tiệm nằm ở vị trí đắc địa, đối diện công viên.|prime = tốt nhất, hàng đầu
 extended hours|n|ɪkˌstendɪd ˈaʊərz|ɪkˌstendɪd ˈaʊəz|ích-xten-địt AO-ờz|giờ mở cửa kéo dài thêm|We will have extended hours during opening week.|Trong tuần khai trương, chúng tôi mở cửa lâu hơn mọi ngày.|động từ: extend our hours; chữ h trong hours không đọc
 newly opened|adj|ˌnuːli ˈoʊpənd|ˌnjuːli ˈəʊpənd|niu-li ÂU-pừn-d|mới khai trương, mới mở|She manages the newly opened branch on Pine Street.|Chị quản lý chi nhánh mới mở trên đường Pine.|đứng trước danh từ; Part 5 hay hỏi trạng từ newly
-under new management|adj|ˌʌndər nuː ˈmænɪdʒmənt|ˌʌndə njuː ˈmænɪdʒmənt|ăn-đờ niu ME-nịj-mừn|đã đổi chủ, đổi người quản lý|The café is now under new management.|Quán cà phê giờ đã đổi chủ.|hay ghi trên bảng trước tiệm
+under new management|adj|ˌʌndər nuː ˈmænɪdʒmənt|ˌʌndə njuː ˈmænɪdʒmənt|ăn-đờ niu ME-nịj-mừn|có người quản lý mới, đổi chủ|The café is now under new management.|Quán cà phê giờ đã có người quản lý mới.|hay ghi trên bảng trước tiệm
 sister company|n|ˈsɪstər kʌmpəni|ˈsɪstə kʌmpəni|XÍT-xtờ căm-pờ-ni|công ty cùng chung công ty mẹ|Our sister company handles all online sales.|Công ty chị em của chúng tôi lo hết phần bán hàng trên mạng.|công ty mẹ là parent company
 stake|n|steɪk|steɪk|xtêi-k|cổ phần|The firm bought a thirty percent stake in its rival.|Hãng mua ba mươi phần trăm cổ phần của đối thủ.|a stake in; đọc y như steak
 in talks|adj|ˌɪn ˈtɔːks|ˌɪn ˈtɔːks|in TÓC-x|đang đàm phán|The two airlines are in talks to merge.|Hai hãng bay đang đàm phán để sáp nhập.|be in talks with; chữ l trong talks không đọc
@@ -157,7 +157,7 @@ over budget|adj|ˌoʊvər ˈbʌdʒɪt|ˌəʊvə ˈbʌdʒɪt|âu-vờ BẮT-jịt
 completion date|n|kəmˈpliːʃn deɪt|kəmˈpliːʃn deɪt|cờm-PLI-sừn đêi-t|ngày hoàn thành|Heavy rain delayed the completion date by a month.|Mưa lớn làm ngày hoàn thành trễ một tháng.|hay đi với expected, estimated, original
 job site|n|ˈdʒɑːb saɪt|ˈdʒɒb saɪt|JÓP xai-t|công trường|Everyone at the job site must wear a hard hat.|Mọi người ở công trường phải đội mũ bảo hộ.|cũng nói construction site; còn là trang web tìm việc
 feasibility study|n|ˌfiːzəˈbɪləti stʌdi|ˌfiːzəˈbɪləti stʌdi|phi-zờ-BI-lờ-ti xtă-đi|bản nghiên cứu tính khả thi|The feasibility study will take about two months.|Bản nghiên cứu tính khả thi mất chừng hai tháng.|tính từ: feasible = làm được
-upfront|adj|ˌʌpˈfrʌnt|ˌʌpˈfrʌnt|ắp-PHRĂN-t|trả trước|The contractor asked for an upfront payment.|Nhà thầu yêu cầu trả trước một khoản.|trạng từ viết rời: pay up front
+upfront|adj|ˌʌpˈfrʌnt|ˌʌpˈfrʌnt|ắp-PHRĂN-t|trả trước|The contractor asked for an upfront payment.|Nhà thầu yêu cầu trả trước một khoản.|trạng từ viết up front hoặc upfront: pay up front
 # 366|Báo cáo quý|Quarterly reports
 fiscal year|n|ˌfɪskl ˈjɪr|ˌfɪskl ˈjɪə|phít-xcồ DIA|năm tài chính|Our fiscal year ends on June 30.|Năm tài chính của chúng tôi kết thúc ngày 30 tháng 6.|Anh Anh: financial year; không nhất thiết bắt đầu từ tháng 1
 year-over-year|adj, adv|ˌjɪr oʊvər ˈjɪr|ˌjɪər əʊvə ˈjɪə|dia âu-vờ DIA|so với cùng kỳ năm trước|Online sales rose twelve percent year-over-year.|Doanh số trên mạng tăng mười hai phần trăm so với năm trước.|Anh Anh: year-on-year
@@ -257,7 +257,7 @@ disconnect|v|ˌdɪskəˈnekt|ˌdɪskəˈnekt|đít-xcờ-NÉC-t|ngắt kết n�
 # 372|Làm việc từ xa|Remote work
 work from home|v|ˌwɜːrk frəm ˈhoʊm|ˌwɜːk frəm ˈhəʊm|quớc phrừm HÂU-m|làm việc ở nhà|Employees may work from home on Fridays.|Thứ Sáu nhân viên được làm việc ở nhà.|cũng nói work remotely
 telecommute|v|ˈtelikəmjuːt|ˌtelikəˈmjuːt|TÉ-li-cờ-miu-t|làm việc từ xa qua mạng|Half of our designers telecommute twice a week.|Một nửa số người thiết kế làm từ xa hai ngày mỗi tuần.|tele = xa; commute = đi làm
-hybrid|adj|ˈhaɪbrɪd|ˈhaɪbrɪd|HAI-brịt|kết hợp hai kiểu; xe xăng điện|The company offers a hybrid work schedule.|Công ty cho làm xen kẽ ở nhà và ở văn phòng.|hybrid car = xe chạy cả xăng lẫn điện
+hybrid|adj|ˈhaɪbrɪd|ˈhaɪbrɪd|HAI-brịt|kết hợp hai kiểu; (xe) lai xăng điện|The company offers a hybrid work schedule.|Công ty cho làm xen kẽ ở nhà và ở văn phòng.|hybrid car = xe chạy cả xăng lẫn điện
 home office|n|ˌhoʊm ˈɔːfɪs|ˌhəʊm ˈɒfɪs|hâu-m Ó-phịt|phòng làm việc ở nhà|She turned the spare bedroom into a home office.|Chị biến phòng ngủ trống thành phòng làm việc ở nhà.|đôi khi còn là trụ sở chính của công ty
 flexible hours|n|ˌfleksəbl ˈaʊərz|ˌfleksəbl ˈaʊəz|phléc-xờ-bồ AO-ờz|giờ làm linh hoạt|The job offers flexible hours and good pay.|Công việc này có giờ làm linh hoạt và lương tốt.|tin tuyển dụng hay ghi; cũng nói flextime
 core hours|n|ˌkɔːr ˈaʊərz|ˌkɔːr ˈaʊəz|co AO-ờz|khung giờ ai cũng phải làm|Our core hours are from ten to three.|Khung giờ ai cũng phải làm là từ mười giờ tới ba giờ.|core = phần cốt lõi; giờ còn lại tự sắp xếp

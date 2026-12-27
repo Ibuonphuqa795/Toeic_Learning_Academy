@@ -18,7 +18,7 @@ hard copy|n|ˌhɑːrd ˈkɑːpi|ˌhɑːd ˈkɒpi|hát CO-pi|bản in giấy|The 
 wool|n|wʊl|wʊl|wul|len|This coat is made of pure wool.|Áo khoác này làm bằng len nguyên chất.|made of wool
 silk|n|sɪlk|sɪlk|xilk|lụa|The shop sells silk scarves from Hoi An.|Tiệm bán khăn lụa Hội An.|silk tie (cà vạt lụa)
 plastic|n, adj|ˈplæstɪk|ˈplæstɪk|PLEX-tik|nhựa|The café no longer uses plastic cups.|Quán cà phê không dùng ly nhựa nữa.|plastic bag
-metal|n|ˈmetl|ˈmetl|ME-tồl|kim loại|The shelves are made of metal and glass.|Kệ làm bằng kim loại và kính.|metal detector (cổng dò kim loại)
+metal|n|ˈmetl|ˈmetl|ME-tồl|kim loại|The shelves are made of metal and glass.|Kệ làm bằng kim loại và kính.|metal detector (máy dò kim loại)
 steel|n|stiːl|stiːl|xtil|thép|The bridge was built with recycled steel.|Cây cầu được xây bằng thép tái chế.|stainless steel (thép không gỉ)
 aluminum|n|əˈluːmɪnəm|ˌæljəˈmɪniəm|ờ-LU-mi-nầm|nhôm|Aluminum cans can be recycled many times.|Lon nhôm có thể tái chế nhiều lần.|Anh viết aluminium
 rubber|n, adj|ˈrʌbər|ˈrʌbə|RĂ-bờ|cao su|Workers must wear rubber boots in this area.|Công nhân phải mang ủng cao su ở khu này.|rubber band (dây thun)
@@ -42,7 +42,7 @@ sandwich|n|ˈsænwɪtʃ|ˈsænwɪdʒ|XEN-wich|bánh mì kẹp|Each lunch box con
 juice|n|dʒuːs|dʒuːs|jux|nước ép|Orange juice is included with breakfast.|Bữa sáng có kèm nước cam.|a glass of juice
 sauce|n|sɔːs|sɔːs|xox|nước xốt|The fish comes with a lemon sauce.|Món cá có kèm xốt chanh.|soy sauce (nước tương)
 spice|n|spaɪs|spaɪs|xpaix|gia vị|The market sells every kind of spice.|Chợ bán đủ loại gia vị.|spicy (cay)
-dish|n|dɪʃ|dɪʃ|đish|món ăn; cái đĩa|Each dish on the menu can be made without meat.|Món nào trong thực đơn cũng làm chay được.|side dish (món phụ)
+dish|n|dɪʃ|dɪʃ|đish|món ăn; cái đĩa|Each dish on the menu can be made without meat.|Món nào trong thực đơn cũng có thể nấu không thịt.|side dish (món phụ)
 pastry|n|ˈpeɪstri|ˈpeɪstri|PÊIX-tri|bánh ngọt nướng|Coffee and pastry will be served at ten.|Mười giờ có cà phê và bánh ngọt.|đừng nhầm pasta (mì Ý)
 flour|n|ˈflaʊər|ˈflaʊə|PHLAO-ờ|bột mì|Add two cups of flour to the bowl.|Thêm hai chén bột vào tô.|đọc giống flower (hoa)
 nut|n|nʌt|nʌt|nắt|hạt (đậu phộng, hạnh nhân); đai ốc|Tell the waiter if you have a nut allergy.|Hãy báo phục vụ nếu bạn dị ứng các loại hạt.|nuts and bolts (đai ốc và bu lông)
@@ -75,7 +75,7 @@ referee|n|ˌrefəˈriː|ˌrefəˈriː|re-phờ-RI|trọng tài|The referee stopp
 swimming pool|n|ˈswɪmɪŋ puːl|ˈswɪmɪŋ puːl|XWIM-ming pul|hồ bơi|The swimming pool is closed for cleaning.|Hồ bơi đóng cửa để vệ sinh.|indoor swimming pool
 treadmill|n|ˈtredmɪl|ˈtredmɪl|TRET-mil|máy chạy bộ|One treadmill in the fitness room is out of order.|Một máy chạy bộ trong phòng tập bị hỏng.|run on a treadmill
 stretch|v, n|stretʃ|stretʃ|xtrech|duỗi, giãn cơ; kéo dài|Always stretch before you start to run.|Luôn giãn cơ trước khi chạy.|stretch for miles (trải dài nhiều dặm)
-marathon|n|ˈmærəθɑːn|ˈmærəθən|ME-rờ-thon|cuộc chạy đường dài|Several streets will be closed for the marathon.|Vài con đường sẽ đóng vì cuộc chạy marathon.|run a marathon
+marathon|n|ˈmærəθɑːn|ˈmærəθən|ME-rờ-thon|cuộc chạy marathon, dài 42 km|Several streets will be closed for the marathon.|Vài con đường sẽ đóng vì cuộc chạy marathon.|run a marathon
 win|v|wɪn|wɪn|win|thắng, giành được|Which designer will win the award this year?|Năm nay nhà thiết kế nào sẽ đoạt giải?|win, won, won
 opponent|n|əˈpoʊnənt|əˈpəʊnənt|ờ-PÂU-nần(t)|đối thủ|He shook hands with his opponent after the match.|Anh bắt tay đối thủ sau trận.|gần nghĩa: rival
 # 118|Âm nhạc và phim|Music and film
@@ -134,7 +134,7 @@ interest rate|n|ˈɪntrəst reɪt|ˈɪntrəst reɪt|IN-trợt rêit|lãi suất|
 overdraft|n|ˈoʊvərdræft|ˈəʊvədrɑːft|ÂU-vờ-đrép|khoản thấu chi|You will pay a fee for any overdraft.|Bạn phải trả phí nếu rút quá số dư.|rút quá số tiền trong tài khoản
 credit card|n|ˈkredɪt kɑːrd|ˈkredɪt kɑːd|CRE-đit cat|thẻ tín dụng|You can pay by credit card or in cash.|Bạn có thể trả bằng thẻ tín dụng hoặc tiền mặt.|pay by credit card
 debit card|n|ˈdebɪt kɑːrd|ˈdebɪt kɑːd|ĐE-bit cat|thẻ ghi nợ|Your new debit card will arrive by mail.|Thẻ ghi nợ mới sẽ được gửi qua bưu điện.|trừ thẳng vào tài khoản
-coin|n|kɔɪn|kɔɪn|coin|đồng xu|The machine only accepts coins, and each coin must be clean.|Máy chỉ nhận xu, và xu phải sạch.|trái nghĩa: bill (tiền giấy)
+coin|n|kɔɪn|kɔɪn|coin|đồng xu|The machine only accepts coins, and each coin must be clean.|Máy chỉ nhận xu, và xu phải sạch.|khác bill (tiền giấy)
 cashless|adj|ˈkæʃləs|ˈkæʃləs|KESH-lợx|không dùng tiền mặt|The stadium is now completely cashless.|Sân vận động giờ hoàn toàn không dùng tiền mặt.|-less = không có
 exchange rate|n|ɪksˈtʃeɪndʒ reɪt|ɪksˈtʃeɪndʒ reɪt|ix-CHÊNJ rêit|tỷ giá|The exchange rate changes every day.|Tỷ giá thay đổi mỗi ngày.|exchange money (đổi tiền)
 fraud|n|frɔːd|frɔːd|phrot|sự gian lận, lừa đảo|Call us at once if you suspect fraud.|Gọi ngay cho chúng tôi nếu nghi bị lừa đảo.|credit card fraud
@@ -186,14 +186,14 @@ territory|n|ˈterətɔːri|ˈterətri|TE-rờ-to-ri|khu vực phụ trách; lãn
 sales representative|n|ˈseɪlz reprɪˌzentətɪv|ˈseɪlz reprɪˌzentətɪv|XÊILZ re-pri-ZEN-tờ-tiv|nhân viên kinh doanh|A sales representative will visit you on Monday.|Thứ Hai nhân viên kinh doanh sẽ tới gặp bạn.|viết tắt: sales rep
 demo|n|ˈdemoʊ|ˈdeməʊ|ĐE-mâu|buổi dùng thử, trình diễn|Would you like a free demo of the software?|Bạn có muốn dùng thử phần mềm miễn phí không?|viết tắt của demonstration
 follow-up|n, adj|ˈfɑːloʊ ʌp|ˈfɒləʊ ʌp|PHO-lâu-ắp|việc tiếp nối, liên hệ lại; để theo dõi tiếp|The doctor scheduled a follow-up visit.|Bác sĩ hẹn buổi tái khám.|follow-up e-mail; động từ follow up
-trade-in|n|ˈtreɪd ɪn|ˈtreɪd ɪn|TRÊIT-in|việc đổi cũ lấy mới|The dealer offers a good price for a trade-in.|Đại lý trả giá tốt khi đổi xe cũ lấy mới.|trade in (đổi cũ lấy mới)
+trade-in|n|ˈtreɪd ɪn|ˈtreɪd ɪn|TRÊIT-in|món đồ cũ đem đổi; việc đổi cũ lấy mới|The dealer offers a good price for a trade-in.|Đại lý trả giá tốt khi đổi xe cũ lấy mới.|trade in (đổi cũ lấy mới)
 price range|n|ˈpraɪs reɪndʒ|ˈpraɪs reɪndʒ|PRAIX rênj|tầm giá|Is there anything in my price range?|Có món nào trong tầm giá của tôi không?|out of my price range (quá tầm)
 objection|n|əbˈdʒekʃn|əbˈdʒekʃn|ợp-JEC-shần|sự phản đối|If there is no objection, we will begin.|Nếu không ai phản đối thì mình bắt đầu.|objection to; động từ object to
 persuasive|adj|pərˈsweɪsɪv|pəˈsweɪsɪv|pờ-XWÊI-xiv|có sức thuyết phục|She gave a very persuasive presentation.|Cô có bài trình bày rất thuyết phục.|động từ persuade
 # 125|Tiếp thị trên mạng|Online marketing
 follower|n|ˈfɑːloʊər|ˈfɒləʊə|PHO-lâu-ờ|người theo dõi|Every new follower will receive a coupon.|Mỗi người theo dõi mới được một phiếu giảm giá.|gain followers
 social media|n|ˌsoʊʃl ˈmiːdiə|ˌsəʊʃl ˈmiːdiə|xâu-shồl MI-đi-ờ|mạng xã hội|We announced the sale on social media.|Chúng tôi báo đợt giảm giá trên mạng xã hội.|on social media
-influencer|n|ˈɪnfluənsər|ˈɪnfluənsə|IN-phlu-ần-xờ|người có ảnh hưởng trên mạng|A travel influencer stayed at our hotel.|Một người nổi tiếng về du lịch ở khách sạn chúng tôi.|influence (ảnh hưởng)
+influencer|n|ˈɪnfluənsər|ˈɪnfluənsə|IN-phlu-ần-xờ|người có ảnh hưởng trên mạng|A travel influencer stayed at our hotel.|Một người có ảnh hưởng trên mạng về du lịch đã ở khách sạn chúng tôi.|influence (ảnh hưởng)
 click|v, n|klɪk|klɪk|clik|bấm chuột, bấm vào|Please click the link to confirm your order.|Vui lòng bấm vào đường dẫn để xác nhận đơn.|click on
 subscriber|n|səbˈskraɪbər|səbˈskraɪbə|xợp-XCRAI-bờ|người đăng ký|Each subscriber gets two free issues.|Mỗi người đăng ký được tặng hai số báo.|subscribe to
 content|n|ˈkɑːntent|ˈkɒntent|CON-ten(t)|nội dung|The team updates the content of the site daily.|Nhóm cập nhật nội dung trang mỗi ngày.|nhấn đầu; content nhấn cuối là hài lòng
@@ -208,7 +208,7 @@ engagement|n|ɪnˈɡeɪdʒmənt|ɪnˈɡeɪdʒmənt|in-GÊIJ-mần(t)|sự tươn
 giveaway|n|ˈɡɪvəweɪ|ˈɡɪvəweɪ|GI-vờ-wêi|đợt tặng quà|Enter our holiday giveaway for a free trip.|Tham gia đợt tặng quà để có chuyến đi miễn phí.|give away (cho, tặng)
 # 126|An toàn, nhóm hai|Safety, set two
 first aid|n|ˌfɜːrst ˈeɪd|ˌfɜːst ˈeɪd|phơxt ÊIT|sơ cứu|All supervisors are trained in first aid.|Mọi giám sát viên đều được học sơ cứu.|first-aid kit (hộp sơ cứu)
-fire drill|n|ˈfaɪər drɪl|ˈfaɪə drɪl|PHAI-ờ đril|buổi diễn tập báo cháy|There will be a fire drill at ten o'clock.|Mười giờ có diễn tập báo cháy.|drill còn là máy khoan
+fire drill|n|ˈfaɪər drɪl|ˈfaɪə drɪl|PHAI-ờ đril|buổi diễn tập thoát hiểm khi cháy|There will be a fire drill at ten o'clock.|Mười giờ có diễn tập thoát hiểm khi cháy.|drill còn là máy khoan
 emergency exit|n|ɪˌmɜːrdʒənsi ˈeksɪt|ɪˌmɜːdʒənsi ˈeksɪt|i-mơ-jần-xi EC-xit|lối thoát hiểm|Do not leave boxes in front of the emergency exit.|Đừng để thùng trước lối thoát hiểm.|block an exit (chắn lối ra)
 smoke detector|n|ˈsmoʊk dɪtektər|ˈsməʊk dɪtektə|XMÂUK đi-tec-tờ|máy báo khói|Test the smoke detector once a month.|Thử máy báo khói mỗi tháng một lần.|detect (phát hiện)
 sprinkler|n|ˈsprɪŋklər|ˈsprɪŋklə|XPRING-clờ|vòi phun nước tự động|A sprinkler is watering the grass.|Vòi phun đang tưới cỏ.|sprinkler system

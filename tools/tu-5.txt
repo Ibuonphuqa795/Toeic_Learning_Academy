@@ -1,7 +1,7 @@
 # 29|Thời tiết và thiên nhiên|Weather and nature
 forecast|n, v|ˈfɔːrkæst|ˈfɔːkɑːst|FO-kaxt|dự báo|The forecast calls for heavy rain this weekend.|Dự báo nói cuối tuần này mưa to.|weather forecast (dự báo thời tiết); sales forecast (dự báo doanh số)
 temperature|n|ˈtemprətʃər|ˈtemprətʃə|TEM-prờ-chờ|nhiệt độ|Store the medicine at room temperature.|Bảo quản thuốc ở nhiệt độ phòng.|room temperature (nhiệt độ phòng); high, low temperature
-humid|adj|ˈhjuːmɪd|ˈhjuːmɪd|HIU-mịt|ẩm, oi|The greenhouse must stay warm and humid.|Nhà kính phải luôn ấm và ẩm.|Danh từ: humidity (độ ẩm)
+humid|adj|ˈhjuːmɪd|ˈhjuːmɪd|HIU-mịt|ẩm, có độ ẩm cao|The greenhouse must stay warm and humid.|Nhà kính phải luôn ấm và ẩm.|Danh từ: humidity (độ ẩm)
 severe|adj|sɪˈvɪr|sɪˈvɪə|xi-VIA|khắc nghiệt, nghiêm trọng|All flights were canceled because of severe weather.|Mọi chuyến bay bị hủy vì thời tiết khắc nghiệt.|severe weather là cụm rất hay gặp trong thông báo sân bay
 storm|n|stɔːrm|stɔːm|xtom|cơn bão, giông|The storm knocked down several trees near the station.|Cơn bão làm đổ vài cây gần nhà ga.|snowstorm (bão tuyết); thunderstorm (giông sấm)
 flood|n, v|flʌd|flʌd|flắt|lũ lụt, làm ngập|A broken pipe caused a flood in the basement.|Ống nước vỡ làm ngập tầng hầm.|Đọc vần như blood, không đọc như food
@@ -27,7 +27,7 @@ snack|n|snæk|snæk|xnek|đồ ăn nhẹ|A light snack will be served during the
 stir|v|stɜːr|stɜː|xtơ|khuấy|He is going to stir the sauce with a wooden spoon.|Anh ấy sắp khuấy nước xốt bằng thìa gỗ.|stirring a pot là câu tả ảnh hay gặp ở Part 1
 pour|v|pɔːr|pɔː|po|rót, đổ|Please pour the hot water slowly over the tea.|Hãy rót nước nóng từ từ lên trà.|pour coffee into a cup. pouring rain (mưa như trút)
 slice|n, v|slaɪs|slaɪs|xlaix|lát, thái lát|Would you like another slice of cake?|Bạn dùng thêm một lát bánh nữa nhé?|a slice of bread. Part 1: slicing bread
-leftover|adj, n|ˈleftoʊvər|ˈleftəʊvə|LEP-tâu-vờ|đồ thừa, còn lại|The leftover food was packed in boxes.|Thức ăn còn lại được gói vào hộp.|leftovers (đồ ăn thừa) luôn có s khi là danh từ
+leftover|adj, n|ˈleftoʊvər|ˈleftəʊvə|LEP-tâu-vờ|đồ thừa, còn lại|The leftover food was packed in boxes.|Thức ăn còn lại được gói vào hộp.|leftovers (đồ ăn thừa) thường dùng số nhiều
 nutritious|adj|nuˈtrɪʃəs|njuˈtrɪʃəs|nu-TRI-shợx|bổ dưỡng|The school offers a nutritious lunch every day.|Trường có bữa trưa bổ dưỡng mỗi ngày.|nutrition (dinh dưỡng); nutritionist (chuyên gia dinh dưỡng)
 refreshments|n|rɪˈfreʃmənts|rɪˈfreʃmənts|ri-FRE-s-mầnts|đồ ăn uống nhẹ|Refreshments will be available in the lobby.|Đồ ăn uống nhẹ có ở sảnh.|Luôn dùng số nhiều. Hay nằm trong thông báo sự kiện
 # 31|Quần áo và thời trang|Clothing
@@ -61,7 +61,7 @@ lightbulb|n|ˈlaɪtbʌlb|ˈlaɪtbʌlb|LAI-bâub|bóng đèn|Could you change the
 leak|v, n|liːk|liːk|lik|rò rỉ|The pipe under the sink began to leak.|Ống dưới bồn rửa bắt đầu rò rỉ.|a water leak (chỗ rò nước). Dễ nhầm: lick (liếm)
 plumber|n|ˈplʌmər|ˈplʌmə|PLĂM-mờ|thợ sửa ống nước|The plumber will come between nine and noon.|Thợ ống nước sẽ tới từ chín giờ tới trưa.|b câm. plumbing (hệ thống ống nước)
 tidy|adj, v|ˈtaɪdi|ˈtaɪdi|TAI-đi|gọn gàng, dọn gọn|Please keep the break room tidy.|Hãy giữ phòng nghỉ gọn gàng.|tidy up (dọn dẹp). Đồng nghĩa: neat
-household|n, adj|ˈhaʊshoʊld|ˈhaʊshəʊld|HAO-x-hâul|hộ gia đình, dùng trong nhà|The average household uses less water in winter.|Hộ gia đình trung bình dùng ít nước hơn vào mùa đông.|household goods (đồ gia dụng); household name (thương hiệu ai cũng biết)
+household|n, adj|ˈhaʊshoʊld|ˈhaʊshəʊld|HAO-x-hâul|hộ gia đình, dùng trong nhà|The average household uses less water in winter.|Hộ gia đình trung bình dùng ít nước hơn vào mùa đông.|household goods (đồ gia dụng); household name (cái tên ai cũng biết)
 # 33|Động từ tả ảnh Part 1|Photo actions
 lean|v|liːn|liːn|lin|dựa, nghiêng|Some ladders lean against the brick wall.|Vài chiếc thang dựa vào tường gạch.|lean against (dựa vào); lean over (cúi người qua)
 reach|v|riːtʃ|riːtʃ|rich|với tay, đạt tới|She can't reach the box on the top shelf.|Cô ấy không với tới chiếc hộp ở kệ trên cùng.|reaching for an item (với lấy). reach an agreement (đạt thỏa thuận)

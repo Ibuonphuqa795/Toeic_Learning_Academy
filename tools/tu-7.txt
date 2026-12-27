@@ -19,7 +19,7 @@ savings|n|ˈseɪvɪŋz|ˈseɪvɪŋz|XÊI-vingz|tiền tiết kiệm|She opened a
 installment|n|ɪnˈstɔːlmənt|ɪnˈstɔːlmənt|in-XTOL-mần(t)|kỳ trả góp|The last installment is due in June.|Kỳ trả góp cuối đến hạn vào tháng Sáu.|pay in installments (trả góp)
 asset|n|ˈæset|ˈæset|E-xet|tài sản, điểm mạnh|His language skills are a great asset to the team.|Khả năng ngoại ngữ của anh là thế mạnh cho nhóm.|be an asset to (là vốn quý của)
 dividend|n|ˈdɪvɪdend|ˈdɪvɪdend|ĐI-vi-đen(đ)|cổ tức|Shareholders receive a dividend twice a year.|Cổ đông nhận cổ tức hai lần mỗi năm.|pay a dividend. Hay đi cùng shareholder
-balance sheet|n|ˈbæləns ʃiːt|ˈbæləns ʃiːt|BE-lầnx-shit|bảng cân đối kế toán|The balance sheet shows a small loss.|Bảng cân đối kế toán cho thấy lỗ nhẹ.|financial statement (báo cáo tài chính)
+balance sheet|n|ˈbæləns ʃiːt|ˈbæləns ʃiːt|BE-lầnx-shit|bảng cân đối kế toán|The balance sheet lists everything the company owns and owes.|Bảng cân đối kế toán liệt kê mọi thứ công ty có và nợ.|financial statement (báo cáo tài chính)
 afford|v|əˈfɔːrd|əˈfɔːd|ờ-FO(Đ)|đủ tiền mua|Many families cannot afford a new car.|Nhiều gia đình không đủ tiền mua xe mới.|afford to + V; affordable (giá vừa phải)
 wealth|n|welθ|welθ|ueo-th|của cải, sự phong phú|The website offers a wealth of information.|Trang web có rất nhiều thông tin.|a wealth of (rất nhiều); wealthy (giàu)
 deduct|v|dɪˈdʌkt|dɪˈdʌkt|đi-ĐẮK(T)|khấu trừ|The bank will deduct the fee from your account.|Ngân hàng sẽ trừ phí vào tài khoản của bạn.|deduct A from B; deduction (khoản khấu trừ)
@@ -28,7 +28,7 @@ sum|n|sʌm|sʌm|xăm|số tiền, tổng|A large sum was donated to the hospital
 bankrupt|adj|ˈbæŋkrʌpt|ˈbæŋkrʌpt|BENG-krắp(t)|phá sản|The airline went bankrupt last winter.|Hãng bay đã phá sản mùa đông năm ngoái.|go bankrupt; bankruptcy (sự phá sản)
 cash|n, v|kæʃ|kæʃ|kesh|tiền mặt|You get a discount if you pay in cash.|Trả tiền mặt thì được giảm giá.|cash a check (đổi séc ra tiền mặt); in cash (bằng tiền mặt)
 fee|n|fiː|fiː|phi|phí|There is a small fee for late returns.|Trả trễ sẽ mất một khoản phí nhỏ.|entrance fee, registration fee, late fee; free of charge (miễn phí)
-value|n, v|ˈvæljuː|ˈvæljuː|VE-liu|giá trị, coi trọng|The value of the house has doubled.|Giá trị ngôi nhà đã tăng gấp đôi.|valuable (có giá trị); valued customer (khách hàng thân thiết)
+value|n, v|ˈvæljuː|ˈvæljuː|VE-liu|giá trị, coi trọng|The value of the house has doubled.|Giá trị ngôi nhà đã tăng gấp đôi.|valuable (có giá trị); valued customer (khách hàng quý)
 exceed|v|ɪkˈsiːd|ɪkˈsiːd|ik-XIT|vượt quá|Expenses must not exceed two hundred dollars.|Chi phí không được vượt quá hai trăm đô.|exceed expectations (vượt mong đợi); excess (phần dư)
 # 45|Bảo hiểm và an toàn|Insurance and safety
 hazard|n|ˈhæzərd|ˈhæzəd|HE-zợt|mối nguy hiểm|Wet floors are a safety hazard.|Sàn ướt là mối nguy về an toàn.|hazardous materials (vật liệu nguy hiểm)
@@ -40,7 +40,7 @@ protective|adj|prəˈtektɪv|prəˈtektɪv|prờ-TEK-tiv|bảo hộ, bảo vệ|
 policyholder|n|ˈpɑːləsihoʊldər|ˈpɒləsihəʊldə|PO-lờ-xi-hâul-đờ|người mua bảo hiểm|Every policyholder will receive a new card.|Mỗi người mua bảo hiểm sẽ nhận thẻ mới.|insurance policy (hợp đồng bảo hiểm)
 cover|v|ˈkʌvər|ˈkʌvə|KẮ-vờ|chi trả, bao gồm, che phủ; đưa tin|Does the plan cover dental care?|Gói này có chi trả chăm sóc răng không?|Nhiều nghĩa: cover costs (trả chi phí); cover a shift (làm thay ca)
 damage|n, v|ˈdæmɪdʒ|ˈdæmɪdʒ|ĐE-mịj|hư hại, làm hỏng|The storm caused serious damage to the roof.|Cơn bão làm hỏng nặng mái nhà.|Không đếm được khi nghĩa hư hại; damage to something
-accident|n|ˈæksɪdənt|ˈæksɪdənt|EK-xi-đần(t)|tai nạn, sự tình cờ|Traffic is slow because of an accident.|Đường đi chậm vì có tai nạn.|by accident (tình cờ); accidentally (vô tình)
+accident|n|ˈæksɪdənt|ˈæksɪdənt|EK-xi-đần(t)|tai nạn, sự tình cờ|Traffic is slow because of an accident.|Xe cộ đi chậm vì có tai nạn.|by accident (tình cờ); accidentally (vô tình)
 prevent|v|prɪˈvent|prɪˈvent|pri-VEN(T)|ngăn ngừa|Regular checks prevent costly repairs.|Kiểm tra định kỳ giúp tránh sửa chữa tốn kém.|prevent A from + V-ing; prevention (sự phòng ngừa)
 risk|n, v|rɪsk|rɪsk|rixk|rủi ro|Every investment carries some risk.|Khoản đầu tư nào cũng có rủi ro.|at risk (có nguy cơ); risky (rủi ro)
 caution|n, v|ˈkɔːʃn|ˈkɔːʃn|KO-shần|sự cẩn trọng, cảnh báo|Handle the glass with caution.|Hãy cẩn thận khi cầm kính.|with caution; cautious (cẩn thận); cautiously
@@ -75,11 +75,11 @@ raffle|n|ˈræfl|ˈræfl|RE-phồl|xổ số may mắn|Buy a raffle ticket and w
 commemorate|v|kəˈmeməreɪt|kəˈmeməreɪt|kờ-ME-mờ-rêit|kỷ niệm, tưởng nhớ|The statue was built to commemorate the founder.|Bức tượng được dựng để tưởng nhớ người sáng lập.|celebrate là ăn mừng, commemorate là tưởng nhớ
 gather|v|ˈɡæðər|ˈɡæðə|GHE-đờ|tụ tập, thu thập|People gather in the square on New Year's Eve.|Mọi người tụ tập ở quảng trường đêm giao thừa.|gathering (buổi họp mặt); gather information (thu thập thông tin)
 performer|n|pərˈfɔːrmər|pəˈfɔːmə|pờ-FO-mờ|người biểu diễn|Each performer will be on stage for ten minutes.|Mỗi người biểu diễn có mười phút trên sân khấu.|perform (biểu diễn, thực hiện); performance (buổi diễn, hiệu suất)
-attendee|n|əˌtenˈdiː|əˌtenˈdiː|ờ-ten-ĐI|người tham dự|Every attendee will receive a free tote bag.|Mỗi người tham dự nhận một túi vải miễn phí.|Đuôi -ee nhấn cuối: attendee, trainee, employee
+attendee|n|əˌtenˈdiː|əˌtenˈdiː|ờ-ten-ĐI|người tham dự|Every attendee will receive a free tote bag.|Mỗi người tham dự nhận một túi vải miễn phí.|Đuôi -ee thường nhấn cuối: attendee, trainee
 rain or shine|adv|ˌreɪn ər ˈʃaɪn|ˌreɪn ɔː ˈʃaɪn|rêin-o-SHAIN|dù mưa hay nắng|The market takes place every Sunday, rain or shine.|Chợ họp mỗi Chủ Nhật, dù mưa hay nắng.|Cụm hay gặp trong quảng cáo sự kiện
 turnout|n|ˈtɜːrnaʊt|ˈtɜːnaʊt|TƠN-ao(t)|số người đến dự|The turnout was better than we expected.|Số người đến dự đông hơn chúng tôi mong đợi.|a large turnout (đông người dự)
 # 48|Thể thao và thư giãn|Sports and leisure
-membership|n|ˈmembərʃɪp|ˈmembəʃɪp|MEM-bờ-ship|tư cách hội viên|Your membership includes free classes.|Thẻ hội viên của bạn gồm các lớp miễn phí.|membership fee; renew a membership (gia hạn thẻ)
+membership|n|ˈmembərʃɪp|ˈmembəʃɪp|MEM-bờ-ship|tư cách hội viên|Your membership includes free classes.|Gói hội viên của bạn gồm các lớp miễn phí.|membership fee; renew a membership (gia hạn hội viên)
 fitness|n|ˈfɪtnəs|ˈfɪtnəs|PHÍT-nợx|thể lực|The hotel has a fitness center on the second floor.|Khách sạn có phòng tập ở tầng hai.|fitness center = gym. fit (khỏe, vừa)
 athlete|n|ˈæθliːt|ˈæθliːt|ÉTH-lit|vận động viên|The athlete signed shirts for her fans.|Vận động viên ký áo cho người hâm mộ.|athletic (thuộc thể thao)
 stadium|n|ˈsteɪdiəm|ˈsteɪdiəm|XTÊI-đi-ầm|sân vận động|The new stadium seats forty thousand people.|Sân vận động mới có bốn mươi nghìn chỗ.|seat ở đây là động từ: có đủ chỗ cho

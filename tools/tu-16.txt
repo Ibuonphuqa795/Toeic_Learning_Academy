@@ -105,7 +105,7 @@ large|adj|lɑːrdʒ|lɑːdʒ|laj|lớn, rộng|We need a large room for the work
 small|adj|smɔːl|smɔːl|xmol|nhỏ|She runs a small business from home.|Cô ấy có cơ sở kinh doanh nhỏ tại nhà.|small talk (chuyện xã giao)
 short|adj|ʃɔːrt|ʃɔːt|sho(t)|ngắn; thấp|There will be a short break at eleven.|Mười một giờ sẽ nghỉ một lát.|be short of (thiếu)
 long|adj, adv|lɔːŋ|lɒŋ|long|dài, lâu|The line was too long, so we left.|Hàng dài quá nên chúng tôi về.|danh từ: length
-high|adj, adv|haɪ|haɪ|hai|cao|The price is too high for students.|Giá quá cao so với sinh viên.|high season (mùa cao điểm)
+high|adj, adv|haɪ|haɪ|hai|cao|The price is too high for students.|Giá quá cao đối với sinh viên.|high season (mùa cao điểm)
 low|adj|loʊ|ləʊ|lâu|thấp|The battery is low.|Pin sắp hết.|low prices (giá thấp)
 young|adj|jʌŋ|jʌŋ|dăng|trẻ|The program is for young artists.|Chương trình dành cho nghệ sĩ trẻ.|trái nghĩa: old
 old|adj|oʊld|əʊld|âul(đ)|già; cũ|The old bridge was built by hand.|Cây cầu cũ được xây bằng tay.|two years old (hai tuổi)
@@ -149,7 +149,7 @@ below|prep, adv|bɪˈloʊ|bɪˈləʊ|bi-LÂU|phía dưới, thấp hơn|The temp
 beside|prep|bɪˈsaɪd|bɪˈsaɪd|bi-XAI(Đ)|bên cạnh|A lamp is standing beside the sofa.|Cây đèn đứng cạnh ghế sofa.|khác besides (ngoài ra)
 inside|prep, adv|ˌɪnˈsaɪd|ˌɪnˈsaɪd|in-XAI(Đ)|bên trong|The keys are inside the drawer.|Chìa khóa nằm trong ngăn kéo.|trái nghĩa: outside
 outside|prep, adv|ˌaʊtˈsaɪd|ˌaʊtˈsaɪd|aut-XAI(Đ)|bên ngoài|Bicycles are parked outside the café.|Xe đạp đậu bên ngoài quán.|trái nghĩa: inside
-near|prep, adj|nɪr|nɪə|ni-ờ|gần|Is there a bank near the hotel?|Gần khách sạn có ngân hàng không?|không thêm to sau near
+near|prep, adj|nɪr|nɪə|ni-ờ|gần|Is there a bank near the hotel?|Gần khách sạn có ngân hàng không?|thường không thêm to sau near
 before|prep, conj|bɪˈfɔːr|bɪˈfɔː|bi-PHO|trước, trước khi|Please finish the report before noon.|Xin làm xong báo cáo trước trưa.|before + V-ing hoặc mệnh đề
 after|prep, conj|ˈæftər|ˈɑːftə|ÉP-tờ|sau, sau khi|The gallery closes after the last tour.|Phòng tranh đóng cửa sau lượt khách cuối.|after + V-ing hoặc mệnh đề
 across|prep, adv|əˈkrɔːs|əˈkrɒs|ờ-CROX|băng qua; bên kia|People are walking across the bridge.|Người ta đang đi qua cầu.|across from (đối diện)
@@ -167,7 +167,7 @@ percent|n|pərˈsent|pəˈsent|pờ-XEN(T)|phần trăm|Sales rose by ten percen
 dollar|n|ˈdɑːlər|ˈdɒlə|ĐO-lờ|đô la|A bottle of water costs one dollar.|Một chai nước giá một đô.|a ten-dollar bill (tờ mười đô)
 cent|n|sent|sent|xen(t)|xu (một phần trăm đô)|I paid every cent of the bill.|Tôi trả hóa đơn không thiếu một xu.|99 cents
 inch|n|ɪntʃ|ɪntʃ|inch|tấc Anh (2,54 cm)|The shelf is one inch too wide.|Cái kệ bị rộng dư một inch.|số nhiều: inches
-foot|n|fʊt|fʊt|phút|bàn chân; đơn vị dài 30 cm|The snow was one foot deep.|Tuyết dày ba mươi phân.|số nhiều: feet; on foot (đi bộ)
+foot|n|fʊt|fʊt|phút|bàn chân; đơn vị dài khoảng 30 cm|The snow was one foot deep.|Tuyết dày ba mươi phân.|số nhiều: feet; on foot (đi bộ)
 gallon|n|ˈɡælən|ˈɡælən|GHE-lần|đơn vị khoảng 3,8 lít|The car uses a gallon of gas every thirty miles.|Xe chạy ba mươi dặm hết 3,8 lít xăng.|per gallon
 liter|n|ˈliːtər|ˈliːtə|LI-tờ|lít|Add one liter of water to the pot.|Đổ một lít nước vào nồi.|Anh viết: litre
 gram|n|ɡræm|ɡræm|grem|gam|Each gram of saffron is expensive.|Mỗi gam nhụy hoa nghệ tây đều đắt.|viết tắt: g
@@ -181,7 +181,7 @@ wrist|n|rɪst|rɪst|rixt|cổ tay|She wears a watch on her right wrist.|Cô ấy
 ear|n|ɪr|ɪə|i-ờ|tai|He held the phone to his ear.|Ông ấy áp điện thoại vào tai.|earring (bông tai)
 eye|n|aɪ|aɪ|ai|mắt|I have an eye exam on Tuesday.|Thứ Ba tôi đi khám mắt.|keep an eye on (trông chừng)
 shoulder|n|ˈʃoʊldər|ˈʃəʊldə|SHÂU-đờ|vai|A bag is hanging from her shoulder.|Cái túi đeo trên vai cô ấy.|shoulder bag (túi đeo vai)
-knee|n|niː|niː|ni|đầu gối|He hurt his knee while running.|Anh ấy đau đầu gối khi chạy.|chữ k câm; động từ kneel (quỳ)
+knee|n|niː|niː|ni|đầu gối|He hurt his knee while running.|Anh ấy bị thương ở đầu gối khi chạy.|chữ k câm; động từ kneel (quỳ)
 neck|n|nek|nek|nék|cổ|A camera is hanging around his neck.|Máy ảnh đeo trên cổ ông ấy.|necklace (dây chuyền)
 ankle|n|ˈæŋkl|ˈæŋkl|ENG-kồl|mắt cá chân|She twisted her ankle on the stairs.|Cô ấy bị trẹo mắt cá chân ở cầu thang.|twist an ankle (trẹo chân)
 elbow|n|ˈelboʊ|ˈelbəʊ|EO-bâu|khuỷu tay|He is resting one elbow on the counter.|Ông ấy tựa một khuỷu tay lên quầy.|elbow pad (miếng bảo vệ khuỷu tay)
@@ -217,7 +217,7 @@ crust|n|krʌst|krʌst|krăxt|vỏ bánh|The crust is thin and crispy.|Vỏ bánh
 loaf|n|loʊf|ləʊf|lâuf|ổ bánh mì|He bought a loaf of bread and some cheese.|Ông ấy mua một ổ bánh mì và ít phô mai.|số nhiều: loaves
 muffin|n|ˈmʌfɪn|ˈmʌfɪn|MĂ-phin|bánh nướng nhỏ hình cốc|A muffin is included with any large coffee.|Mua ly cà phê lớn được kèm một bánh nướng nhỏ.|blueberry muffin (vị việt quất)
 bagel|n|ˈbeɪɡl|ˈbeɪɡl|BÊI-gồl|bánh mì vòng|I had a bagel with cheese for breakfast.|Bữa sáng tôi ăn bánh mì vòng với phô mai.|toasted bagel (nướng giòn)
-pancake|n|ˈpænkeɪk|ˈpænkeɪk|PEN-kêik|bánh kếp|The first pancake always sticks to the pan.|Cái bánh kếp đầu lúc nào cũng dính chảo.|pancake breakfast (buổi sáng gây quỹ)
+pancake|n|ˈpænkeɪk|ˈpænkeɪk|PEN-kêik|bánh kếp|The first pancake always sticks to the pan.|Cái bánh kếp đầu lúc nào cũng dính chảo.|pancake breakfast (bữa sáng bánh kếp, hay để gây quỹ)
 waffle|n|ˈwɑːfl|ˈwɒfl|WO-phồl|bánh tổ ong|The café serves a hot waffle with fruit.|Quán có bánh tổ ong nóng ăn với trái cây.|waffle iron (khuôn nướng)
 doughnut|n|ˈdoʊnʌt|ˈdəʊnʌt|ĐÂU-năt|bánh rán vòng|There is one doughnut left in the box.|Trong hộp còn một cái bánh rán.|Mỹ còn viết: donut
 baker|n|ˈbeɪkər|ˈbeɪkə|BÊI-kờ|thợ làm bánh|The baker starts work at three in the morning.|Thợ bánh bắt đầu làm lúc ba giờ sáng.|tiệm bánh: bakery

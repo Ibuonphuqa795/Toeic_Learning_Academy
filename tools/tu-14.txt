@@ -153,7 +153,7 @@ exception|n|ɪkˈsepʃn|ɪkˈsepʃn|ic-XEP-shần|ngoại lệ|Everyone must wea
 guideline|n|ˈɡaɪdlaɪn|ˈɡaɪdlaɪn|GAIT-lain|hướng dẫn, quy tắc|The first guideline is about passwords.|Hướng dẫn đầu tiên nói về mật khẩu.|follow the guidelines
 intention|n|ɪnˈtenʃn|ɪnˈtenʃn|in-TEN-shần|ý định|She has no intention of selling the company.|Bà không có ý định bán công ty.|have no intention of; động từ intend
 likelihood|n|ˈlaɪklihʊd|ˈlaɪklihʊd|LAIK-li-hut|khả năng xảy ra|Regular checks reduce the likelihood of an accident.|Kiểm tra đều làm giảm khả năng tai nạn.|likely (có khả năng)
-proportion|n|prəˈpɔːrʃn|prəˈpɔːʃn|prờ-PO-shần|tỷ lệ|A large proportion of our guests come from Asia.|Phần lớn khách của chúng tôi tới từ châu Á.|a large proportion of
+proportion|n|prəˈpɔːrʃn|prəˈpɔːʃn|prờ-PO-shần|tỷ lệ|A large proportion of our guests come from Asia.|Một tỷ lệ lớn khách của chúng tôi tới từ châu Á.|a large proportion of
 scope|n|skoʊp|skəʊp|xcâup|phạm vi|That request is outside the scope of the contract.|Yêu cầu đó nằm ngoài phạm vi hợp đồng.|the scope of the project
 tendency|n|ˈtendənsi|ˈtendənsi|TEN-đần-xi|xu hướng, khuynh hướng|The door has a tendency to stick in wet weather.|Trời ẩm cửa hay bị kẹt.|have a tendency to
 disruption|n|dɪsˈrʌpʃn|dɪsˈrʌpʃn|đix-RĂP-shần|sự gián đoạn|The work will cause little disruption to customers.|Công việc ít làm gián đoạn khách.|động từ disrupt
@@ -172,7 +172,7 @@ integrate|v|ˈɪntɪɡreɪt|ˈɪntɪɡreɪt|IN-ti-grêit|tích hợp|We need to 
 nominate|v|ˈnɑːmɪneɪt|ˈnɒmɪneɪt|NO-mi-nêit|đề cử|You may nominate a coworker for the award.|Bạn có thể đề cử đồng nghiệp nhận giải.|nominee (người được đề cử)
 retain|v|rɪˈteɪn|rɪˈteɪn|ri-TÊIN|giữ lại|Good benefits help us retain our staff.|Phúc lợi tốt giúp giữ chân nhân viên.|retain employees, a receipt
 specify|v|ˈspesɪfaɪ|ˈspesɪfaɪ|XPE-xi-phai|nêu rõ|Please specify the size and color you want.|Vui lòng ghi rõ cỡ và màu bạn muốn.|unless otherwise specified (trừ khi ghi khác)
-surpass|v|sərˈpæs|səˈpɑːs|xờ-PEX|vượt qua|Sales are likely to surpass last year's total.|Doanh số có thể vượt tổng năm ngoái.|gần nghĩa: exceed
+surpass|v|sərˈpæs|səˈpɑːs|xờ-PEX|vượt qua|Sales are likely to surpass last year's total.|Doanh số nhiều khả năng sẽ vượt tổng năm ngoái.|gần nghĩa: exceed
 undertake|v|ˌʌndərˈteɪk|ˌʌndəˈteɪk|ăn-đờ-TÊIK|đảm nhận, tiến hành|The city will undertake repairs this summer.|Hè này thành phố sẽ tiến hành sửa chữa.|undertake, undertook, undertaken
 # 138|Cụm động từ, nhóm bốn|Phrasal verbs, set four
 call back|v|ˌkɔːl ˈbæk|ˌkɔːl ˈbæk|col BEC|gọi lại|I'll call back after lunch.|Ăn trưa xong tôi gọi lại.|call someone back

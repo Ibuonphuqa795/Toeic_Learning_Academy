@@ -168,7 +168,7 @@ seller|n|ˈselər|ˈselə|XÉ-lờ|người bán; món bán chạy|The seller lo
 user|n|ˈjuːzər|ˈjuːzə|IU-zờ|người dùng|Each user has a password.|Mỗi người dùng có một mật khẩu.|user-friendly (dễ dùng)
 boy|n|bɔɪ|bɔɪ|BOI|cậu bé|A boy is feeding the ducks.|Một cậu bé đang cho vịt ăn.|số nhiều: boys
 girl|n|ɡɜːrl|ɡɜːl|GƠL|cô bé|The girl on the left is my niece.|Cô bé bên trái là cháu tôi.|số nhiều: girls
-uncle|n|ˈʌŋkl|ˈʌŋkl|ĂNG-cồ|chú, bác, cậu|My uncle runs a small hotel.|Chú tôi có một khách sạn nhỏ.|dì, cô, bác gái là aunt
+uncle|n|ˈʌŋkl|ˈʌŋkl|ĂNG-cồ|chú, bác, cậu|My uncle runs a small hotel.|Chú tôi điều hành một khách sạn nhỏ.|dì, cô, bác gái là aunt
 vet|n|vet|vet|VÉT|bác sĩ thú y|The vet checked the dog's teeth.|Bác sĩ thú y kiểm tra răng con chó.|viết đủ: veterinarian
 sir|n|sɜːr|sɜː|XƠ|thưa ông|Can I help you, sir?|Tôi giúp gì được cho ông ạ?|với phụ nữ là ma'am
 stranger|n|ˈstreɪndʒər|ˈstreɪndʒə|X-TRÊIN-jờ|người lạ|A stranger helped me with my bags.|Một người lạ giúp tôi xách túi.|cũng là so sánh hơn của strange
@@ -207,7 +207,7 @@ pleasure|n|ˈpleʒər|ˈpleʒə|P-LÉ-giờ|niềm vui, vinh hạnh|It was a ple
 case|n|keɪs|keɪs|KÊIX|trường hợp; hộp, thùng|In that case, let's take a taxi.|Nếu vậy thì mình đi taxi.|in case (phòng khi); glass case (tủ kính)
 puzzle|n, v|ˈpʌzl|ˈpʌzl|PẮ-zồ|câu đố, trò xếp hình; làm bối rối|This puzzle has a thousand pieces.|Bộ xếp hình này có một ngàn mảnh.|crossword puzzle (trò ô chữ)
 # 294|Từ nhỏ hay gặp trong đề|Small words that keep coming up
-supposed to|adj|səˈpoʊst tə|səˈpəʊst tə|xờ-PÂUXT-tờ|đáng lẽ phải, nghe nói là|The bus was supposed to come at nine.|Đáng lẽ xe buýt tới lúc chín giờ.|be supposed to do; hay báo trước một sự cố
+supposed to|phr|səˈpoʊst tə|səˈpəʊst tə|xờ-PÂUXT-tờ|đáng lẽ phải, nghe nói là|The bus was supposed to come at nine.|Đáng lẽ xe buýt tới lúc chín giờ.|be supposed to do; hay báo trước một sự cố
 in spite of|prep|ɪn ˈspaɪt əv|ɪn ˈspaɪt əv|in X-PAIT ợv|mặc dù|We went out in spite of the rain.|Tụi mình vẫn ra ngoài mặc dù mưa.|theo sau là danh từ; cùng nghĩa: despite
 upside down|adv|ˌʌpsaɪd ˈdaʊn|ˌʌpsaɪd ˈdaʊn|ắp-xaiđ ĐAON|lộn ngược|You're holding the map upside down.|Bạn cầm ngược bản đồ rồi.|lộn mặt trong ra ngoài: inside out
 stuck|adj|stʌk|stʌk|X-TẮC|bị kẹt|Two people are stuck in the elevator.|Hai người bị kẹt trong thang máy.|stuck in traffic (kẹt xe)
@@ -217,7 +217,7 @@ cleanup|n|ˈkliːnʌp|ˈkliːnʌp|C-LI-nắp|đợt dọn dẹp|Forty people joi
 lunchtime|n|ˈlʌntʃtaɪm|ˈlʌntʃtaɪm|LĂNCH-taim|giờ ăn trưa|The bank gets busy at lunchtime.|Giờ ăn trưa ngân hàng đông khách.|cùng kiểu: dinnertime, bedtime
 telephone|n, v|ˈtelɪfoʊn|ˈtelɪfəʊn|TÉ-li-phâun|điện thoại; gọi điện|The telephone rang all morning.|Điện thoại reo cả buổi sáng.|gọi tắt: phone
 welcome|v, adj, n|ˈwelkəm|ˈwelkəm|UÉO-cầm|chào mừng; được hoan nghênh|Please welcome our new director.|Xin chào mừng giám đốc mới.|You're welcome (không có chi)
-present|adj, n, v|ˈpreznt|ˈpreznt|PRÉ-zần|có mặt; món quà; trình bày|Everyone was present at the meeting.|Mọi người đều có mặt ở cuộc họp.|động từ (trình bày) nhấn âm sau: pri-ZEN
+present|adj, n, v|ˈpreznt|ˈpreznt|PRÉ-zần|có mặt; món quà; trình bày|Everyone was present at the meeting.|Mọi người đều có mặt ở cuộc họp.|động từ (trình bày) nhấn âm sau: pri-ZENT
 itself|pron|ɪtˈself|ɪtˈself|ít-XÉOPH|chính nó|The machine turns itself off.|Máy tự tắt.|by itself (tự nó); hay ra ở câu đại từ Part 5
 backward|adv, adj|ˈbækwərd|ˈbækwəd|BÉC-uợt|lùi lại; ngược|The clock runs backward.|Cái đồng hồ chạy ngược.|trái nghĩa: forward
 sideways|adv|ˈsaɪdweɪz|ˈsaɪdweɪz|XAIĐ-uêiz|theo chiều ngang|Turn the sofa sideways.|Xoay ngang cái ghế sofa lại.|side (bên cạnh)

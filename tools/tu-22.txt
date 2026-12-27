@@ -9,7 +9,7 @@ worker|n|ˈwɜːrkər|ˈwɜːkə|UƠ-cờ|người lao động, thợ|A worker i
 shop|n, v|ʃɑːp|ʃɒp|SÓP|cửa tiệm; mua sắm|The shop closes at eight.|Tiệm đóng cửa lúc tám giờ.|người Mỹ hay nói store
 floor|n|flɔːr|flɔː|PHLO|sàn nhà; tầng lầu|The lamps are on the third floor.|Đèn bán ở tầng ba.|on the floor (trên sàn); on the second floor (ở tầng hai)
 window|n|ˈwɪndoʊ|ˈwɪndəʊ|UYN-đâu|cửa sổ; quầy kính|Please close the window.|Xin đóng cửa sổ giúp.|a window seat (ghế cạnh cửa sổ)
-seat|n, v|siːt|siːt|XÍT|chỗ ngồi; xếp chỗ|Is this seat taken?|Chỗ này có ai ngồi chưa?|be seated (ngồi xuống), hay gặp ở Part 1
+seat|n, v|siːt|siːt|XÍT|chỗ ngồi; xếp chỗ|Is this seat taken?|Chỗ này có ai ngồi chưa?|be seated (đang ngồi), hay gặp ở Part 1
 card|n|kɑːrd|kɑːd|CAAĐ|thẻ; thiệp|Can I pay by card?|Tôi trả bằng thẻ được không?|business card (danh thiếp)
 name|n, v|neɪm|neɪm|NÊM|tên; đặt tên|Please write your name here.|Xin ghi tên vào đây.|be named after (được đặt theo tên)
 number|n|ˈnʌmbər|ˈnʌmbə|NĂM-bờ|con số; số điện thoại|What's your room number?|Số phòng của bạn là gì?|a number of (nhiều); the number of (số lượng)
@@ -56,7 +56,7 @@ sand|n|sænd|sænd|XENĐ|cát|The children are playing in the sand.|Bọn trẻ 
 stone|n|stoʊn|stəʊn|X-TÂUN|đá|The bridge is made of stone.|Cây cầu làm bằng đá.|a stone wall (tường đá)
 rock|n|rɑːk|rɒk|RÓC|tảng đá|He is sitting on a rock.|Anh ấy đang ngồi trên tảng đá.|tính từ: rocky (nhiều đá)
 air|n|er|eə|E-ờ|không khí|The air is fresh in the mountains.|Không khí trên núi trong lành.|by air (bằng đường hàng không)
-fire|n, v|ˈfaɪər|ˈfaɪə|PHAI-ờ|lửa, đám cháy; sa thải|The fire started in the kitchen.|Đám cháy bắt đầu từ nhà bếp.|fire drill (diễn tập báo cháy)
+fire|n, v|ˈfaɪər|ˈfaɪə|PHAI-ờ|lửa, đám cháy; sa thải|The fire started in the kitchen.|Đám cháy bắt đầu từ nhà bếp.|fire drill (diễn tập thoát hiểm khi cháy)
 ice|n|aɪs|aɪs|AIX|băng, nước đá|Would you like ice in your tea?|Bạn uống trà có đá không?|tính từ: icy (đóng băng, trơn)
 sunset|n|ˈsʌnset|ˈsʌnset|XĂN-xét|hoàng hôn|The boat leaves just before sunset.|Thuyền rời bến ngay trước hoàng hôn.|trái nghĩa: sunrise (bình minh)
 nature|n|ˈneɪtʃər|ˈneɪtʃə|NÊI-chờ|thiên nhiên; bản chất|She writes about nature.|Cô ấy viết về thiên nhiên.|tính từ: natural
@@ -107,7 +107,7 @@ mushroom|n|ˈmʌʃrʊm|ˈmʌʃrʊm|MẮT-sờ-rum|nấm|I'll have the mushroom s
 garlic|n|ˈɡɑːrlɪk|ˈɡɑːlɪk|GAA-lịc|tỏi|Cook the garlic for one minute.|Phi tỏi một phút.|a clove of garlic (một tép tỏi)
 onion|n|ˈʌnjən|ˈʌnjən|ĂN-dần|hành tây|Cut the onion into small pieces.|Cắt hành tây thành miếng nhỏ.|chữ o đọc như ă
 carrot|n|ˈkærət|ˈkærət|KE-rợt|cà rốt|The horse ate a carrot from her hand.|Con ngựa ăn củ cà rốt trên tay cô ấy.|carrot cake (bánh cà rốt)
-lettuce|n|ˈletɪs|ˈletɪs|LÉ-tịt|rau xà lách|Wash the lettuce in cold water.|Rửa xà lách bằng nước lạnh.|chữ tuce đọc là tịt
+lettuce|n|ˈletɪs|ˈletɪs|LÉ-tịt|rau xà lách|Wash the lettuce in cold water.|Rửa xà lách bằng nước lạnh.|chữ tuce đọc nhẹ như “tịs”, cuối là âm s
 cabbage|n|ˈkæbɪdʒ|ˈkæbɪdʒ|KE-bịt-j|bắp cải|The soup is made with cabbage.|Món súp nấu với bắp cải.|không đếm được khi là món ăn
 strawberry|n|ˈstrɔːberi|ˈstrɔːbəri|X-TRO-be-ri|dâu tây|I would like strawberry ice cream.|Cho tôi kem dâu.|số nhiều: strawberries
 # 260|Đồ vật quanh ta|Things around us
@@ -131,7 +131,7 @@ sick|adj|sɪk|sɪk|XÍC|bị ốm|Two employees called in sick today.|Hôm nay h
 ill|adj|ɪl|ɪl|IU|bị bệnh|He was too ill to travel.|Anh ấy bệnh quá không đi được.|danh từ: illness
 sorry|adj|ˈsɑːri|ˈsɒri|XÓ-ri|tiếc, xin lỗi|I'm sorry for the delay.|Tôi xin lỗi vì chậm trễ.|be sorry for + danh từ; be sorry that + câu
 glad|adj|ɡlæd|ɡlæd|G-LÉT|vui, mừng|I'm glad that you could come.|Mừng là bạn tới được.|be glad to + động từ (sẵn lòng làm)
-funny|adj|ˈfʌni|ˈfʌni|PHĂ-ni|buồn cười; kỳ lạ|He told us a funny story.|Anh ấy kể chuyện buồn cười.|danh từ: fun (niềm vui)
+funny|adj|ˈfʌni|ˈfʌni|PHĂ-ni|buồn cười; kỳ lạ|He told us a funny story.|Anh ấy kể chuyện buồn cười.|fun là vui, funny là buồn cười
 fast|adj, adv|fæst|fɑːst|PHÉXT|nhanh|This printer is fast and quiet.|Máy in này nhanh và êm.|trạng từ cũng là fast, không có fastly
 slow|adj, v|sloʊ|sləʊ|X-LÂU|chậm; chậm lại|The Internet is very slow today.|Hôm nay mạng chậm quá.|slow season (mùa vắng khách)
 likely|adj, adv|ˈlaɪkli|ˈlaɪkli|LAI-kli|có khả năng, có lẽ|It is likely to rain this afternoon.|Chiều nay có khả năng mưa.|most likely trong câu hỏi: có lẽ nhất
@@ -154,7 +154,7 @@ unsure|adj|ˌʌnˈʃʊr|ˌʌnˈʃʊə|ăn-SU-ờ|không chắc|I'm unsure about 
 inexpensive|adj|ˌɪnɪkˈspensɪv|ˌɪnɪkˈspensɪv|in-ịc-XPEN-xịv|không đắt|It is an inexpensive way to travel.|Đó là cách đi lại không tốn kém.|cùng nghĩa: affordable
 brief|adj|briːf|briːf|BRÍPH|ngắn gọn|The manager gave a brief speech.|Người quản lý phát biểu ngắn gọn.|in brief (nói ngắn gọn)
 talkative|adj|ˈtɔːkətɪv|ˈtɔːkətɪv|TÓ-cờ-tịv|nói nhiều|The taxi driver was very talkative.|Bác tài taxi nói nhiều lắm.|động từ gốc: talk
-crazy|adj|ˈkreɪzi|ˈkreɪzi|CRÊI-zi|điên, quá sức|It was a crazy week at the shop.|Tuần rồi ở tiệm bận điên đầu.|crazy about (mê cái gì)
+crazy|adj|ˈkreɪzi|ˈkreɪzi|CRÊI-zi|điên; bận rộn, náo loạn|It was a crazy week at the shop.|Tuần rồi ở tiệm bận điên đầu.|crazy about (mê cái gì)
 loose|adj|luːs|luːs|LUX|lỏng, rộng|One of the screws is loose.|Một con ốc bị lỏng.|khác lose (đánh mất) đọc LUZ
 salty|adj|ˈsɔːlti|ˈsɔːlti|XÓL-ti|mặn|The soup is a little salty.|Món súp hơi mặn.|danh từ: salt
 spare|adj, v|sper|speə|X-PE-ờ|dự phòng, rảnh|Is there a spare key?|Có chìa khóa dự phòng không?|spare time (thời gian rảnh); spare tire (lốp dự phòng)
@@ -178,7 +178,7 @@ steal|v|stiːl|stiːl|X-TIL|ăn cắp|Someone tried to steal her bag.|Có ngư�
 admire|v|ədˈmaɪər|ədˈmaɪə|ợt-MAI-ờ|ngưỡng mộ, ngắm nhìn|Visitors stopped to admire the view.|Khách dừng lại ngắm cảnh.|danh từ: admiration
 imitate|v|ˈɪmɪteɪt|ˈɪmɪteɪt|Í-mi-têit|bắt chước|The parrot can imitate a telephone.|Con vẹt bắt chước được tiếng điện thoại.|danh từ: imitation (đồ giả)
 summarize|v|ˈsʌməraɪz|ˈsʌməraɪz|XĂ-mờ-raiz|tóm tắt|Please summarize the report in one page.|Xin tóm tắt báo cáo trong một trang.|danh từ: summary
-consist|v|kənˈsɪst|kənˈsɪst|cần-XÍXT|gồm có|Most dinners here consist of three dishes.|Bữa tối ở đây thường gồm ba món.|luôn đi với of, không dùng bị động
+consist|v|kənˈsɪst|kənˈsɪst|cần-XÍXT|gồm có|Most dinners here consist of three dishes.|Bữa tối ở đây thường gồm ba món.|consist of (gồm có), không dùng bị động
 depart|v|dɪˈpɑːrt|dɪˈpɑːt|đi-PAAT|khởi hành|The train will depart from platform two.|Tàu sẽ khởi hành từ sân ga số hai.|danh từ: departure
 construct|v|kənˈstrʌkt|kənˈstrʌkt|cần-X-TRẮCT|xây dựng|They plan to construct a new bridge.|Họ định xây một cây cầu mới.|danh từ: construction
 resemble|v|rɪˈzembl|rɪˈzembl|ri-ZEM-bồ|trông giống|The lamp was made to resemble a flower.|Cây đèn được làm trông giống bông hoa.|không cần giới từ theo sau

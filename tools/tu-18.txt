@@ -45,7 +45,7 @@ deter|v|dɪˈtɜːr|dɪˈtɜː|đi-TƠ|làm nản lòng, ngăn chặn|Bright lig
 oppose|v|əˈpoʊz|əˈpəʊz|ờ-PÂUZ|phản đối|Many residents oppose the new parking rules.|Nhiều cư dân phản đối quy định đỗ xe mới.|be opposed to + V-ing/N
 resist|v|rɪˈzɪst|rɪˈzɪst|ri-ZÍST|chống lại; cưỡng lại|These boots resist water and dirt.|Đôi ủng này chống nước và bụi bẩn.|water-resistant (chống nước)
 interfere|v|ˌɪntərˈfɪr|ˌɪntəˈfɪə|in-tờ-PHIA|gây cản trở, xen vào|Loud music may interfere with your concentration.|Nhạc to có thể làm bạn mất tập trung.|interfere with + N
-forbid|v|fərˈbɪd|fəˈbɪd|phờ-BÍT|cấm|The rules forbid smoking in the building.|Quy định cấm hút thuốc trong tòa nhà.|quá khứ: forbade, forbidden
+forbid|v|fərˈbɪd|fəˈbɪd|phờ-BÍT|cấm|The rules forbid smoking in the building.|Quy định cấm hút thuốc trong tòa nhà.|quá khứ: forbade; V3: forbidden
 # 200|Gây dựng và vươn lên|Building up and thriving
 foster|v|ˈfɔːstər|ˈfɒstə|PHOS-tờ|nuôi dưỡng, khuyến khích|Team lunches foster good relations.|Bữa trưa chung giúp gây dựng quan hệ tốt.|foster teamwork (khuyến khích làm việc nhóm)
 enrich|v|ɪnˈrɪtʃ|ɪnˈrɪtʃ|in-RÍCH|làm phong phú thêm|Travel can enrich your life.|Đi đây đi đó làm cuộc sống phong phú thêm.|rich (giàu) thêm en- (làm cho)
@@ -88,7 +88,7 @@ ample|adj|ˈæmpl|ˈæmpl|EM-pồ|dư dả, rộng rãi|There is ample parking b
 abundant|adj|əˈbʌndənt|əˈbʌndənt|ờ-BĂN-đần|dồi dào|Fresh fruit is abundant in this region.|Vùng này trái cây tươi rất dồi dào.|danh từ: abundance
 minimal|adj|ˈmɪnɪməl|ˈmɪnɪməl|MI-ni-mồ|ít nhất có thể|The work can be done with minimal noise.|Việc này làm được mà gây rất ít tiếng ồn.|ngược nghĩa: maximal, maximum
 utmost|adj|ˈʌtmoʊst|ˈʌtməʊst|ẮT-mâust|hết mức, cao nhất|Your safety is of the utmost importance.|An toàn của bạn quan trọng hơn hết.|with the utmost care (hết sức cẩn thận)
-sheer|adj|ʃɪr|ʃɪə|shia|hoàn toàn là; dốc đứng; mỏng tang|We were surprised by the sheer size of the crowd.|Chỉ riêng độ đông của đám đông đã làm chúng tôi bất ngờ.|sheer luck (hoàn toàn nhờ may)
+sheer|adj|ʃɪr|ʃɪə|shia|chỉ riêng (nhấn mạnh mức độ); dốc đứng; mỏng tang|We were surprised by the sheer size of the crowd.|Chỉ riêng độ đông của đám đông đã làm chúng tôi bất ngờ.|sheer luck (hoàn toàn nhờ may)
 sparse|adj|spɑːrs|spɑːs|xpax|thưa thớt|Attendance was sparse because of the rain.|Vì mưa nên người tới dự thưa thớt.|ngược nghĩa: dense (dày đặc)
 superb|adj|suːˈpɜːrb|suːˈpɜːb|xu-PƠP|tuyệt vời|The food was superb, and so was the service.|Đồ ăn tuyệt vời, phục vụ cũng vậy.|gần nghĩa: excellent, outstanding
 optimal|adj|ˈɑːptɪməl|ˈɒptɪməl|ÓP-ti-mồ|tối ưu, tốt nhất|Store the wine at the optimal temperature.|Hãy cất rượu ở nhiệt độ tốt nhất.|gần nghĩa: ideal, best
@@ -100,7 +100,7 @@ resilient|adj|rɪˈzɪliənt|rɪˈzɪliənt|ri-ZI-li-ần|mau hồi phục, dẻ
 rational|adj|ˈræʃnəl|ˈræʃnəl|RE-shờ-nồ|có lý trí, hợp lẽ|Take a day to make a rational decision.|Hãy dành một ngày để quyết định cho hợp lẽ.|ngược nghĩa: irrational
 impartial|adj|ɪmˈpɑːrʃl|ɪmˈpɑːʃl|im-PA-shồ|công tâm, không thiên vị|The judges must remain impartial.|Giám khảo phải giữ công tâm.|impartial advice (lời khuyên khách quan)
 hospitable|adj|hɑːˈspɪtəbl|hɒˈspɪtəbl|hót-XPI-tờ-bồ|hiếu khách|The hotel staff were warm and hospitable.|Nhân viên khách sạn nồng hậu và hiếu khách.|danh từ: hospitality (sự hiếu khách, ngành dịch vụ)
-aggressive|adj|əˈɡresɪv|əˈɡresɪv|ờ-GRE-xịv|hung hăng; quyết liệt|The firm used an aggressive marketing campaign.|Công ty dùng chiến dịch tiếp thị quyết liệt.|trong kinh doanh thường mang nghĩa tốt
+aggressive|adj|əˈɡresɪv|əˈɡresɪv|ờ-GRE-xịv|hung hăng; quyết liệt|The firm used an aggressive marketing campaign.|Công ty dùng chiến dịch tiếp thị quyết liệt.|trong kinh doanh có thể là mạnh dạn, quyết liệt
 credible|adj|ˈkredəbl|ˈkredəbl|CRE-đờ-bồ|đáng tin|The report uses only credible sources.|Báo cáo chỉ dùng nguồn đáng tin.|danh từ: credibility
 solitary|adj|ˈsɑːləteri|ˈsɒlətri|XO-lờ-te-ri|một mình, lẻ loi|Writing can be a solitary job.|Viết lách có thể là công việc lẻ loi.|a solitary tree (một cái cây lẻ loi)
 considerate|adj|kənˈsɪdərət|kənˈsɪdərət|cần-XI-đờ-rợt|chu đáo, biết nghĩ cho người khác|It was considerate of you to call first.|Bạn gọi trước như vậy thật chu đáo.|đừng nhầm considerable (đáng kể)
@@ -163,14 +163,14 @@ entirely|adv|ɪnˈtaɪərli|ɪnˈtaɪəli|in-TAI-ờ-li|hoàn toàn|The bag is m
 exceptionally|adv|ɪkˈsepʃənəli|ɪkˈsepʃənəli|ích-XÉP-shờ-nờ-li|đặc biệt, khác thường|This has been an exceptionally busy week.|Tuần này bận khác thường.|đứng trước tính từ: exceptionally good
 greatly|adv|ˈɡreɪtli|ˈɡreɪtli|GRÊIT-li|rất nhiều|Your help is greatly appreciated.|Chúng tôi rất biết ơn sự giúp đỡ của bạn.|greatly improve (cải thiện nhiều)
 partially|adv|ˈpɑːrʃəli|ˈpɑːʃəli|PA-shờ-li|một phần|The road is partially closed for repairs.|Đường bị chặn một phần để sửa.|gần nghĩa: partly; ngược nghĩa: completely
-scarcely|adv|ˈskersli|ˈskeəsli|XKE-xli|hầu như không|There was scarcely enough food for everyone.|Đồ ăn hầu như không đủ cho mọi người.|đã mang nghĩa phủ định, không thêm not
+scarcely|adv|ˈskersli|ˈskeəsli|XKE-xli|hầu như không|There was scarcely enough food for everyone.|Đồ ăn chỉ vừa đủ cho mọi người.|đã mang nghĩa phủ định, không thêm not
 vastly|adv|ˈvæstli|ˈvɑːstli|VÉS-li|vô cùng, hơn hẳn|The new trains are vastly more comfortable.|Tàu mới thoải mái hơn hẳn.|vastly different (khác hẳn)
 virtually|adv|ˈvɜːrtʃuəli|ˈvɜːtʃuəli|VƠ-chu-ờ-li|gần như; qua mạng|The new engine is virtually silent.|Động cơ mới gần như không gây tiếng động.|virtually impossible (gần như không thể)
 annually|adv|ˈænjuəli|ˈænjuəli|E-niu-ờ-li|mỗi năm một lần|The fair is held annually in October.|Hội chợ được tổ chức mỗi năm vào tháng Mười.|gần nghĩa: every year, once a year
 briefly|adv|ˈbriːfli|ˈbriːfli|BRÍP-li|ngắn gọn; trong chốc lát|Please describe the problem briefly.|Vui lòng mô tả sự cố thật ngắn gọn.|speak briefly (nói ngắn gọn)
 constantly|adv|ˈkɑːnstəntli|ˈkɒnstəntli|CON-xtần-li|liên tục, luôn luôn|The menu is constantly changing.|Thực đơn thay đổi liên tục.|gần nghĩa: always, all the time
 continually|adv|kənˈtɪnjuəli|kənˈtɪnjuəli|cần-TI-niu-ờ-li|cứ lặp đi lặp lại|We continually look for ways to save energy.|Chúng tôi luôn tìm cách tiết kiệm năng lượng.|động từ: continue
-momentarily|adv|ˌmoʊmənˈterəli|ˈməʊməntrəli|mâu-mần-TE-rờ-li|trong giây lát; (Mỹ) ngay bây giờ|The doctor will be with you momentarily.|Bác sĩ sẽ gặp bạn ngay.|hay nghe ở phòng khám, trên máy bay
+momentarily|adv|ˌmoʊmənˈterəli|ˈməʊməntrəli|mâu-mần-TE-rờ-li|trong chốc lát; (Mỹ) một lát nữa|The doctor will be with you momentarily.|Bác sĩ sẽ gặp bạn ngay.|hay nghe ở phòng khám, trên máy bay
 presently|adv|ˈprezntli|ˈprezntli|PRE-zần-li|hiện nay; lát nữa|Ms. Ito is presently on leave.|Bà Ito hiện đang nghỉ phép.|gần nghĩa: currently
 seriously|adv|ˈsɪriəsli|ˈsɪəriəsli|XIA-ri-ợt-li|nghiêm túc; nặng, nghiêm trọng|We take every complaint seriously.|Chúng tôi xem trọng mọi lời phàn nàn.|take A seriously (xem trọng); seriously damaged (hư hại nặng)
 undoubtedly|adv|ʌnˈdaʊtɪdli|ʌnˈdaʊtɪdli|ăn-ĐAO-tịt-li|chắc chắn, không nghi ngờ gì|This is undoubtedly her best film.|Đây chắc chắn là phim hay nhất của cô ấy.|doubt (nghi ngờ), chữ b câm
@@ -217,7 +217,7 @@ hurry up|v|ˌhɜːri ˈʌp|ˌhʌri ˈʌp|hơ-ri-ẮP|nhanh lên|Hurry up, or we'
 put away|v|ˌpʊt əˈweɪ|ˌpʊt əˈweɪ|pút-ờ-QUÊI|cất vào chỗ cũ|Please put away your tools when you finish.|Làm xong nhớ cất đồ nghề nhé.|put the dishes away (cất bát đĩa)
 put on|v|ˌpʊt ˈɑːn|ˌpʊt ˈɒn|pút-ON|mặc vào, đeo vào|Put on your helmet before you go in.|Đội mũ bảo hộ trước khi vào.|Part 1: putting on (đang mặc vào) khác wearing (đang mặc sẵn)
 sit down|v|ˌsɪt ˈdaʊn|ˌsɪt ˈdaʊn|xít-ĐAO|ngồi xuống|Would you like to sit down?|Bạn có muốn ngồi xuống không?|ngược nghĩa: stand up
-stand up|v|ˌstænd ˈʌp|ˌstænd ˈʌp|xten-ĐẮP|đứng dậy|Everyone had to stand up on the bus.|Trên xe buýt ai cũng phải đứng.|stand up for (bênh vực)
+stand up|v|ˌstænd ˈʌp|ˌstænd ˈʌp|xten-ĐẮP|đứng dậy; đứng|Everyone had to stand up on the bus.|Trên xe buýt ai cũng phải đứng.|stand up for (bênh vực)
 wake up|v|ˌweɪk ˈʌp|ˌweɪk ˈʌp|quêi-CẮP|thức dậy; đánh thức|I usually wake up at six.|Tôi thường thức dậy lúc sáu giờ.|wake-up call (cuộc gọi báo thức)
 get off|v|ˌɡet ˈɔːf|ˌɡet ˈɒf|ghét-OF|xuống (xe, tàu)|Get off the bus at the library.|Xuống xe buýt ở chỗ thư viện.|ngược nghĩa: get on (lên xe)
 go ahead|v|ˌɡoʊ əˈhed|ˌɡəʊ əˈhed|gâu-ờ-HÉT|cứ làm đi; tiến hành|Go ahead and order without me.|Cứ gọi món trước đi, không cần chờ tôi.|go ahead with + N (tiến hành)

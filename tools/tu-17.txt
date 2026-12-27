@@ -1,7 +1,7 @@
 # 183|Tàu thuyền và phương tiện|Ships and vehicles
 ship|n, v|ʃɪp|ʃɪp|ship|con tàu; gửi hàng đi|A large ship is entering the harbor.|Một con tàu lớn đang vào cảng.|ship an order (gửi đơn hàng)
 plane|n|pleɪn|pleɪn|plêin|máy bay|The plane landed ten minutes early.|Máy bay hạ cánh sớm mười phút.|by plane; đầy đủ: airplane
-taxi|n|ˈtæksi|ˈtæksi|TÉC-xi|xe chở khách tính tiền theo cây số|Let's share a taxi to the airport.|Mình đi chung taxi ra sân bay đi.|taxi stand (bến taxi); gần nghĩa: cab
+taxi|n|ˈtæksi|ˈtæksi|TÉC-xi|xe taxi|Let's share a taxi to the airport.|Mình đi chung taxi ra sân bay đi.|taxi stand (bến taxi); gần nghĩa: cab
 wagon|n|ˈwæɡən|ˈwæɡən|QUE-gần|xe kéo, toa xe|The children are sitting in a wooden wagon.|Bọn trẻ ngồi trong chiếc xe kéo bằng gỗ.|station wagon (xe gia đình đuôi dài)
 motorbike|n|ˈmoʊtərbaɪk|ˈməʊtəbaɪk|MÂU-tờ-baik|xe máy|He parked his motorbike under a tree.|Anh ấy đậu xe máy dưới gốc cây.|gần nghĩa: motorcycle
 scooter|n|ˈskuːtər|ˈskuːtə|XKU-tờ|xe tay ga; xe trượt|You can rent an electric scooter by the hour.|Bạn thuê xe tay ga điện theo giờ được.|electric scooter
@@ -27,7 +27,7 @@ church|n|tʃɜːrtʃ|tʃɜːtʃ|chơch|nhà thờ|The concert will be held in th
 temple|n|ˈtempl|ˈtempl|TEM-pồl|đền, chùa|Visitors must remove their hats in the temple.|Khách phải bỏ nón trong đền.|ancient temple (đền cổ)
 castle|n|ˈkæsl|ˈkɑːsl|KE-xồl|lâu đài|The tour of the castle lasts two hours.|Chuyến tham quan lâu đài kéo dài hai tiếng.|chữ t câm
 tower|n|ˈtaʊər|ˈtaʊə|TAO-ờ|tòa tháp|You can see the whole city from the tower.|Từ tòa tháp nhìn được cả thành phố.|clock tower (tháp đồng hồ)
-cathedral|n|kəˈθiːdrəl|kəˈθiːdrəl|cờ-THI-đrồl|nhà thờ lớn|The cathedral took a hundred years to build.|Nhà thờ lớn mất một trăm năm mới xây xong.|to hơn church
+cathedral|n|kəˈθiːdrəl|kəˈθiːdrəl|cờ-THI-đrồl|nhà thờ lớn|The cathedral took a hundred years to build.|Nhà thờ lớn mất một trăm năm mới xây xong.|nhà thờ của giám mục, thường to hơn church
 courthouse|n|ˈkɔːrthaʊs|ˈkɔːthaʊs|COT-hao-x|tòa án (tòa nhà)|The courthouse is across from the bank.|Tòa án nằm đối diện ngân hàng.|court (tòa, phiên tòa)
 embassy|n|ˈembəsi|ˈembəsi|EM-bơ-xi|đại sứ quán|You must apply for the visa at the embassy.|Bạn phải xin thị thực ở đại sứ quán.|số nhiều: embassies
 # 185|Địa hình và vùng đất|Land and water
@@ -37,7 +37,7 @@ volcano|n|vɑːlˈkeɪnoʊ|vɒlˈkeɪnəʊ|vol-KÊI-nâu|núi lửa|The volcano 
 jungle|n|ˈdʒʌŋɡl|ˈdʒʌŋɡl|JĂNG-gồl|rừng rậm|The path goes deep into the jungle.|Lối đi vào sâu trong rừng rậm.|forest thưa hơn jungle
 canyon|n|ˈkænjən|ˈkænjən|KEN-dần|hẻm núi|The train crosses the canyon on a high bridge.|Tàu qua hẻm núi trên cây cầu cao.|gần nghĩa: gorge
 glacier|n|ˈɡleɪʃər|ˈɡlæsiə|GLÊI-shờ|sông băng|The glacier gets smaller every year.|Sông băng nhỏ lại mỗi năm.|glacier hike (đi bộ trên băng)
-bay|n|beɪ|beɪ|bêi|vịnh nhỏ|Our room looks out over the bay.|Phòng chúng tôi nhìn ra vịnh.|loading bay (chỗ bốc hàng)
+bay|n|beɪ|beɪ|bêi|vịnh|Our room looks out over the bay.|Phòng chúng tôi nhìn ra vịnh.|loading bay (chỗ bốc hàng)
 lagoon|n|ləˈɡuːn|ləˈɡuːn|lờ-GUN|đầm nước, phá|The water in the lagoon is calm and clear.|Nước trong đầm êm và trong.|blue lagoon
 swamp|n|swɑːmp|swɒmp|xuomp|đầm lầy|A wooden walkway crosses the swamp.|Lối đi bằng gỗ bắc qua đầm lầy.|be swamped with work (ngập việc)
 peninsula|n|pəˈnɪnsələ|pəˈnɪnsjələ|pờ-NIN-xơ-lờ|bán đảo|A new road connects the peninsula to the city.|Con đường mới nối bán đảo với thành phố.|có nước bao quanh ba mặt
@@ -77,7 +77,7 @@ haircut|n|ˈherkʌt|ˈheəkʌt|HE-căt|lần cắt tóc, kiểu tóc|I need a ha
 barber|n|ˈbɑːrbər|ˈbɑːbə|BA-bờ|thợ cắt tóc nam|The barber is sweeping the floor.|Người thợ cắt tóc đang quét sàn.|barbershop (tiệm cắt tóc nam)
 salon|n|səˈlɑːn|ˈsælɒn|xơ-LON|tiệm làm tóc, làm đẹp|The salon does not take walk-in customers on Fridays.|Thứ Sáu tiệm làm tóc chỉ nhận khách đặt trước.|beauty salon
 stylist|n|ˈstaɪlɪst|ˈstaɪlɪst|XTAI-lixt|thợ tạo mẫu tóc|My usual stylist is on vacation.|Thợ quen làm tóc cho tôi đang nghỉ phép.|hair stylist
-manicure|n|ˈmænɪkjʊr|ˈmænɪkjʊə|ME-ni-kiua|làm móng tay|A manicure takes about forty minutes.|Làm móng tay mất chừng bốn mươi phút.|manicure and pedicure (móng tay và chân)
+manicure|n|ˈmænɪkjʊr|ˈmænɪkjʊə|ME-ni-kiua|làm móng tay|A manicure takes about forty minutes.|Làm móng tay mất chừng bốn mươi phút.|manicure and pedicure (làm móng tay và móng chân)
 # 188|Các môn thể thao|Kinds of sports
 tennis|n|ˈtenɪs|ˈtenɪs|TE-nịs|quần vợt|The hotel has two tennis courts.|Khách sạn có hai sân quần vợt.|play tennis
 golf|n|ɡɑːlf|ɡɒlf|golf|đánh gôn|The clients would like to play golf on Friday.|Khách hàng muốn đánh gôn thứ Sáu.|golf course (sân gôn)
@@ -93,7 +93,7 @@ surfing|n|ˈsɜːrfɪŋ|ˈsɜːfɪŋ|XƠ-phing|lướt sóng|Surfing is not allo
 diving|n|ˈdaɪvɪŋ|ˈdaɪvɪŋ|ĐAI-ving|lặn|The island is known for diving and fishing.|Hòn đảo nổi tiếng về lặn và câu cá.|scuba diving (lặn có bình khí)
 racket|n|ˈrækɪt|ˈrækɪt|RE-kịt|cây vợt|You can rent a racket at the front desk.|Bạn thuê vợt ở quầy được.|tennis racket
 trophy|n|ˈtroʊfi|ˈtrəʊfi|TRÂU-phi|cúp|The winning team will receive a silver trophy.|Đội thắng nhận cúp bạc.|award a trophy (trao cúp)
-champion|n|ˈtʃæmpiən|ˈtʃæmpiən|CHEM-pi-ần|nhà vô địch|The former champion now teaches children.|Cựu vô địch giờ dạy trẻ em.|giải đấu: championship
+champion|n|ˈtʃæmpiən|ˈtʃæmpiən|CHEM-pi-ần|nhà vô địch|The former champion now teaches children.|Cựu vô địch giờ dạy trẻ em.|giải vô địch: championship
 # 189|Nghề nghiệp, nhóm hai|More occupations
 surgeon|n|ˈsɜːrdʒən|ˈsɜːdʒən|XƠ-jần|bác sĩ phẫu thuật|The surgeon will see you after lunch.|Bác sĩ phẫu thuật sẽ gặp bạn sau bữa trưa.|việc mổ: surgery
 optician|n|ɑːpˈtɪʃn|ɒpˈtɪʃn|op-TI-shần|người bán và làm kính mắt|The optician adjusted my new glasses.|Người làm kính chỉnh lại mắt kính mới cho tôi.|glasses, lenses

@@ -3,7 +3,7 @@ museum|n|mjuˈziːəm|mjuˈziːəm|miu-ZI-ầm|bảo tàng|The museum is free on
 artwork|n|ˈɑːrtwɜːrk|ˈɑːtwɜːk|ÁT-uơk|tác phẩm nghệ thuật|The artwork in the lobby is by a local painter.|Tác phẩm ở sảnh là của họa sĩ địa phương.|gần nghĩa: work of art
 artist|n|ˈɑːrtɪst|ˈɑːtɪst|A-tixt|nghệ sĩ, họa sĩ|The artist will sign copies of her book.|Nghệ sĩ sẽ ký tặng sách.|artistic (có tính nghệ thuật)
 painting|n|ˈpeɪntɪŋ|ˈpeɪntɪŋ|PÊIN-ting|bức tranh; việc sơn, vẽ|A painting is hanging above the fireplace.|Có bức tranh treo trên lò sưởi.|oil painting (tranh sơn dầu)
-craft|n, v|kræft|krɑːft|crepht|nghề thủ công|The market sells local crafts, and each craft has its own street.|Chợ bán hàng thủ công, mỗi nghề có một con phố riêng.|handcrafted (làm thủ công)
+craft|n, v|kræft|krɑːft|crepht|nghề thủ công; đồ thủ công|The market sells local crafts, and each craft has its own street.|Chợ bán hàng thủ công, mỗi nghề có một con phố riêng.|handcrafted (làm thủ công)
 pottery|n|ˈpɑːtəri|ˈpɒtəri|PO-tờ-ri|đồ gốm; nghề gốm|She takes a pottery class on Fridays.|Thứ Sáu cô học lớp làm gốm.|potter (thợ gốm)
 curator|n|ˈkjʊreɪtər|kjʊˈreɪtə|KIU-rêi-tờ|người phụ trách bảo tàng|The curator chose forty photographs for the show.|Người phụ trách chọn bốn mươi bức ảnh cho triển lãm.|làm ở museum, gallery
 masterpiece|n|ˈmæstərpiːs|ˈmɑːstəpiːs|MEX-tờ-pix|kiệt tác|This novel is considered a masterpiece.|Cuốn tiểu thuyết này được coi là kiệt tác.|master (bậc thầy)
@@ -77,7 +77,7 @@ trigger|v, n|ˈtrɪɡər|ˈtrɪɡə|TRI-gờ|kích hoạt, gây ra|Smoke will tr
 depend on|v|dɪˈpend ɑːn|dɪˈpend ɒn|đi-PEND on|phụ thuộc vào|Shipping costs depend on the weight.|Phí gửi phụ thuộc vào cân nặng.|depending on (tùy theo)
 attribute|v|əˈtrɪbjuːt|əˈtrɪbjuːt|ờ-TRI-biut|cho là nhờ, do|Managers attribute the success to good teamwork.|Quản lý cho rằng thành công là nhờ làm việc nhóm tốt.|attribute A to B
 owing to|prep|ˈoʊɪŋ tə|ˈəʊɪŋ tə|ÂU-ing tờ|do, bởi vì|Owing to the rain, the game was postponed.|Do trời mưa, trận đấu bị hoãn.|gần nghĩa: due to + danh từ
-thanks to|prep|ˈθæŋks tə|ˈθæŋks tə|THENKX tờ|nhờ có|Thanks to our volunteers, the event was a success.|Nhờ các tình nguyện viên, sự kiện thành công.|dùng cho kết quả tốt
+thanks to|prep|ˈθæŋks tə|ˈθæŋks tə|THENKX tờ|nhờ có|Thanks to our volunteers, the event was a success.|Nhờ các tình nguyện viên, sự kiện thành công.|thường dùng cho kết quả tốt
 # 104|Từ nối, nhóm hai|More connectors
 since|conj, prep|sɪns|sɪns|xinx|từ khi; vì|Since the elevator is broken, please use the stairs.|Vì thang máy hỏng, xin đi thang bộ.|since + mốc thời gian: hiện tại hoàn thành
 while|conj|waɪl|waɪl|uail|trong khi|Please wait here while I check your order.|Xin đợi ở đây trong lúc tôi kiểm tra đơn.|while + mệnh đề; during + danh từ
@@ -116,7 +116,7 @@ excited|adj|ɪkˈsaɪtɪd|ɪkˈsaɪtɪd|ik-XAI-tịd|háo hức|We are excited a
 exciting|adj|ɪkˈsaɪtɪŋ|ɪkˈsaɪtɪŋ|ik-XAI-ting|thú vị, hấp dẫn|It was an exciting game.|Đó là trận đấu hấp dẫn.|vật gây cảm xúc: -ing
 disappointed|adj|ˌdɪsəˈpɔɪntɪd|ˌdɪsəˈpɔɪntɪd|đix-xờ-POIN-tịd|thất vọng|Customers were disappointed with the service.|Khách thất vọng về dịch vụ.|disappointed with, in
 disappointing|adj|ˌdɪsəˈpɔɪntɪŋ|ˌdɪsəˈpɔɪntɪŋ|đix-xờ-POIN-ting|gây thất vọng|The results were disappointing.|Kết quả gây thất vọng.|tả vật, sự việc
-confusing|adj|kənˈfjuːzɪŋ|kənˈfjuːzɪŋ|cần-PHIU-zing|khó hiểu, gây rối|The map is very confusing.|Bản đồ rất khó hiểu.|người bị rối: confused
+confusing|adj|kənˈfjuːzɪŋ|kənˈfjuːzɪŋ|cần-PHIU-zing|khó hiểu, gây bối rối|The map is very confusing.|Bản đồ rất khó hiểu.|người bị rối: confused
 surprised|adj|sərˈpraɪzd|səˈpraɪzd|xờ-PRAIZD|ngạc nhiên|I was surprised to see him there.|Tôi ngạc nhiên khi gặp anh ấy ở đó.|surprised at, by
 surprising|adj|sərˈpraɪzɪŋ|səˈpraɪzɪŋ|xờ-PRAI-zing|đáng ngạc nhiên|The survey had a surprising result.|Khảo sát có kết quả đáng ngạc nhiên.|trạng từ: surprisingly
 pleased|adj|pliːzd|pliːzd|plizd|vui, hài lòng|We are pleased to announce our new menu.|Chúng tôi vui mừng giới thiệu thực đơn mới.|be pleased to + V: hay ra trong thư
@@ -154,7 +154,7 @@ assignment|n|əˈsaɪnmənt|əˈsaɪnmənt|ờ-XAIN-mần(t)|nhiệm vụ đư�
 investment|n|ɪnˈvestmənt|ɪnˈvestmənt|in-VEXT-mần(t)|khoản đầu tư|A good mattress is a wise investment.|Một tấm nệm tốt là khoản đầu tư khôn ngoan.|invest in
 advertisement|n|ˌædvərˈtaɪzmənt|ədˈvɜːtɪsmənt|ed-vờ-TAIZ-mần(t)|mẩu quảng cáo|I saw your advertisement in the newspaper.|Tôi thấy quảng cáo của bạn trên báo.|giọng Anh nhấn âm hai
 management|n|ˈmænɪdʒmənt|ˈmænɪdʒmənt|ME-nij-mần(t)|sự quản lý, ban quản lý|The restaurant is under new management.|Nhà hàng có ban quản lý mới.|under new management
-renewal|n|rɪˈnuːəl|rɪˈnjuːəl|ri-NIU-ồl|sự gia hạn|Your membership is due for renewal.|Thẻ hội viên của bạn tới lúc gia hạn.|-al ở đây là danh từ, không phải tính từ
+renewal|n|rɪˈnuːəl|rɪˈnjuːəl|ri-NIU-ồl|sự gia hạn|Your membership is due for renewal.|Thẻ hội viên của bạn tới hạn phải gia hạn.|-al ở đây là danh từ, không phải tính từ
 approval|n|əˈpruːvl|əˈpruːvl|ờ-PRU-vồl|sự chấp thuận|You need written approval from your manager.|Bạn cần quản lý chấp thuận bằng văn bản.|approve (chấp thuận)
 removal|n|rɪˈmuːvl|rɪˈmuːvl|ri-MU-vồl|sự dọn đi, loại bỏ|The city is responsible for snow removal.|Thành phố lo việc dọn tuyết.|remove (dọn, bỏ)
 confirmation|n|ˌkɑːnfərˈmeɪʃn|ˌkɒnfəˈmeɪʃn|con-phờ-MÊI-shần|sự xác nhận|You will receive a confirmation by e-mail.|Bạn sẽ nhận xác nhận qua email.|confirmation number (mã xác nhận)

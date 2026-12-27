@@ -39,7 +39,7 @@ anticipate|v|en-TÍ-sờ-pây(t)|dự đoán, lường trước|We anticipate a 
 oversee|v|âu-vờ-SI|giám sát|Mr. Dang will oversee the opening of the new branch.|Ông Đặng sẽ giám sát việc khai trương chi nhánh mới.|oversee = supervise. Dễ nhầm: overlook (bỏ sót; nhìn ra)
 delegate|v, n|ĐÉ-lờ-gây(t)|giao việc; đại biểu|Good managers delegate routine tasks to their staff.|Quản lý giỏi giao việc thường ngày cho nhân viên.|delegate A to B. Danh từ đọc nhẹ âm cuối: ĐÉ-lờ-gợt
 prioritize|v|prai-Ó-rờ-taiz|xếp thứ tự ưu tiên|You should prioritize orders that are already late.|Bạn nên ưu tiên các đơn hàng đã trễ.|priority (n): a top priority (ưu tiên hàng đầu)
-consult|v|kần-SỚLT|hỏi ý kiến; tra cứu|Consult the user guide before you call for help.|Hãy tra sách hướng dẫn trước khi gọi hỗ trợ.|consult a lawyer (không dùng with); consultant (chuyên gia tư vấn)
+consult|v|kần-SỚLT|hỏi ý kiến; tra cứu|Consult the user guide before you call for help.|Hãy tra sách hướng dẫn trước khi gọi hỗ trợ.|consult a lawyer và consult with a lawyer đều đúng; consultant (chuyên gia tư vấn)
 determine|v|đi-TƠ-mìn|xác định, quyết định|The survey will help us determine what guests prefer.|Khảo sát sẽ giúp chúng tôi xác định khách thích gì.|determined (adj): quyết tâm. Đuôi đọc là "min", không đọc "mai"
 indicate|v|ÍN-đi-kây(t)|chỉ ra, cho biết|These signs indicate that the road is closed ahead.|Những biển báo này cho biết đường phía trước bị chặn.|What does the woman indicate? là câu hỏi hay gặp ở Part 3, 7
 remind|v|ri-MAIN(D)|nhắc nhở|Please remind everyone to bring an umbrella.|Vui lòng nhắc mọi người mang theo ô.|remind + người + to V; reminder (lời nhắc)

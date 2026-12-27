@@ -1,12 +1,12 @@
 # 266|Đồ uống ở quán cà phê|Drinks at the café
-caffeine|n|kæˈfiːn|ˈkæfiːn|ke-PHIN|chất cà phê in|This tea has no caffeine.|Trà này không có caffeine.|tính từ: caffeinated
+caffeine|n|kæˈfiːn|ˈkæfiːn|ke-PHIN|chất caffeine|This tea has no caffeine.|Trà này không có caffeine.|tính từ: caffeinated
 cappuccino|n|ˌkæpəˈtʃiːnoʊ|ˌkæpəˈtʃiːnəʊ|ke-pờ-CHI-nâu|cà phê sữa bọt kiểu Ý|I'd like a cappuccino to go.|Cho tôi một ly cappuccino đem đi.|to go (mua mang đi)
 coaster|n|ˈkoʊstər|ˈkəʊstə|CÂUX-tờ|miếng lót ly|Put your glass on a coaster.|Đặt ly lên miếng lót nhé.|roller coaster (tàu lượn siêu tốc)
-decaf|n, adj|ˈdiːkæf|ˈdiːkæf|ĐI-kép|cà phê không caffeine|Is this decaf or regular?|Đây là loại không caffeine hay loại thường?|viết tắt của decaffeinated
+decaf|n, adj|ˈdiːkæf|ˈdiːkæf|ĐI-kép|cà phê đã khử caffeine|Is this decaf or regular?|Đây là loại khử caffeine hay loại thường?|viết tắt của decaffeinated
 espresso|n|eˈspresoʊ|eˈspresəʊ|e-X-PRÉ-xâu|cà phê đậm kiểu Ý|He drinks an espresso after lunch.|Ăn trưa xong ông ấy uống một ly espresso.|không viết là expresso
 herbal|adj|ˈɜːrbl|ˈhɜːbl|Ơ-bồ|thuộc thảo mộc|She offered us herbal tea.|Cô ấy mời chúng tôi trà thảo mộc.|người Mỹ không đọc chữ h
 iced|adj|aɪst|aɪst|AIXT|có đá, ướp lạnh|An iced coffee, please.|Cho một cà phê đá.|iced tea (trà đá)
-latte|n|ˈlɑːteɪ|ˈlɑːteɪ|LAA-têi|cà phê sữa nóng|The latte comes in three sizes.|Latte có ba cỡ.|gốc tiếng Ý, nghĩa là sữa
+latte|n|ˈlɑːteɪ|ˈlɑːteɪ|LAA-têi|cà phê espresso pha sữa|The latte comes in three sizes.|Latte có ba cỡ.|gốc tiếng Ý, nghĩa là sữa
 mug|n|mʌɡ|mʌɡ|MẮC|cốc có quai|She is holding a mug in both hands.|Cô ấy cầm cốc bằng hai tay.|to hơn cup, không có đĩa lót
 refill|n, v|ˈriːfɪl|ˈriːfɪl|RI-phiu|phần rót thêm; rót đầy lại|The second refill is free.|Lần rót thêm thứ hai miễn phí.|động từ nhấn âm sau; refill a prescription (lấy thêm thuốc theo toa)
 saucer|n|ˈsɔːsər|ˈsɔːsə|XO-xờ|đĩa lót tách|The spoon is on the saucer.|Cái muỗng để trên đĩa lót.|a cup and saucer (tách và đĩa)
@@ -44,7 +44,7 @@ sibling|n|ˈsɪblɪŋ|ˈsɪblɪŋ|XÍP-ling|anh chị em ruột|Each sibling own
 in-laws|n|ˈɪn lɔːz|ˈɪn lɔːz|IN-loz|gia đình bên chồng hoặc vợ|My in-laws are visiting this weekend.|Cuối tuần này ba mẹ chồng tôi tới chơi.|mother-in-law (mẹ chồng, mẹ vợ)
 grandparent|n|ˈɡrænperənt|ˈɡrænpeərənt|GREN-pe-rần|ông hoặc bà|A grandparent can sign the form.|Ông hoặc bà ký giấy cũng được.|số nhiều: grandparents (ông bà)
 toddler|n|ˈtɑːdlər|ˈtɒdlə|TÓT-lờ|trẻ mới biết đi|The toddler fell asleep on the bus.|Em bé ngủ quên trên xe buýt.|khoảng một tới ba tuổi
-twins|n|twɪnz|twɪnz|TUYNZ|cặp sinh đôi|The twins run a bakery together.|Hai anh em sinh đôi mở chung tiệm bánh.|twin beds (hai giường đơn)
+twins|n|twɪnz|twɪnz|TUYNZ|cặp sinh đôi|The twins run a bakery together.|Hai anh em sinh đôi cùng điều hành một tiệm bánh.|twin beds (hai giường đơn)
 newborn|adj, n|ˈnuːbɔːrn|ˈnjuːbɔːn|NIU-bon|mới sinh; trẻ sơ sinh|He took a month off for his newborn daughter.|Anh ấy nghỉ một tháng vì con gái mới sinh.|newborn clothes (quần áo sơ sinh)
 # 269|Động tác trong ảnh, nhóm năm|Actions in photos, part five
 crawl|v|krɔːl|krɔːl|CROL|bò, trườn|The baby has just learned to crawl.|Em bé vừa biết bò.|traffic crawls (xe nhích từng chút)
