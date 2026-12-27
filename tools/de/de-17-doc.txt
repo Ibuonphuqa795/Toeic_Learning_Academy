@@ -285,7 +285,7 @@ Beatrix Olander|Beatrix Olander
 + Snail|2|Small stove|$70
 + Turtle|4|Stove and refrigerator|$105
 + Hippo|6|Full kitchen and shower|$160
-Vans may be picked up after 2 P.M. and must be returned by 11 A.M. Please empty the water tank and fill the gas tank. A cleaning fee of $50 is charged if we find sand. We always find sand.|Nhận xe sau 2 giờ chiều và phải trả trước 11 giờ sáng. Xin xả bình nước và đổ đầy xăng. Nếu có cát, chúng tôi tính 50 đô phí dọn. Lúc nào chúng tôi cũng thấy có cát.
+Vans may be picked up after 2 P.M. and must be returned by 11 A.M. Please empty the water tank and fill the gas tank. A cleaning fee of $50 is charged if we find sand. We always find sand.|Nhận xe sau 2 giờ chiều và phải trả chậm nhất là 11 giờ sáng. Xin xả bình nước và đổ đầy xăng. Nếu có cát, chúng tôi tính 50 đô phí dọn. Lúc nào chúng tôi cũng thấy có cát.
 Pets are welcome in the Turtle and the Hippo.|Thú cưng được đi cùng trên xe Turtle và Hippo.
 == E-mail
 : To|hello@wanderwagons.example

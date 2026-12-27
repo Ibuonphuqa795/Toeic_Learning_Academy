@@ -218,7 +218,7 @@ Best wishes, Martin Keller|Thân ái, Martin Keller
 == Riverton Job Fair
 : Date|Thursday, March 14, 10 A.M. to 4 P.M.
 : Place|Riverton Community College, Main Hall
-More than fifty employers will be present this year. Admission is free, but visitors should register online by March 11. Bring several copies of your résumé.|Năm nay có hơn năm mươi nhà tuyển dụng. Vào cửa miễn phí, nhưng khách nên đăng ký trên mạng trước 11 tháng 3. Hãy mang theo vài bản sơ yếu lý lịch.
+More than fifty employers will be present this year. Admission is free, but visitors should register online by March 11. Bring several copies of your résumé.|Năm nay có hơn năm mươi nhà tuyển dụng. Vào cửa miễn phí, nhưng khách nên đăng ký trên mạng chậm nhất là 11 tháng 3. Hãy mang theo vài bản sơ yếu lý lịch.
 From 1 P.M. to 3 P.M., career advisors will review résumés in Room 12. Each review lasts fifteen minutes. No appointment is needed.|Từ 1 tới 3 giờ chiều, cố vấn nghề nghiệp sẽ xem sơ yếu lý lịch ở phòng 12. Mỗi lượt mười lăm phút. Không cần hẹn trước.
 == E-mail
 : To|Colette Baines
@@ -227,7 +227,7 @@ From 1 P.M. to 3 P.M., career advisors will review résumés in Room 12. Each re
 : Subject|Next steps
 Dear Ms. Baines,|Kính gửi cô Baines,
 It was a pleasure to talk with you at the Riverton Job Fair last week. Your experience at your family's guesthouse impressed me, and so did your French.|Rất vui được nói chuyện với cô ở hội chợ việc làm Riverton tuần trước. Kinh nghiệm ở nhà nghỉ gia đình cô làm tôi ấn tượng, cả tiếng Pháp của cô nữa.
-We would like to invite you to interview for the position of front desk assistant. Please choose a time from the attached list and reply by Wednesday. I am sorry, but I will be away on Friday, so my colleague Dina Frost would meet you if you choose that day.|Chúng tôi muốn mời cô phỏng vấn vị trí nhân viên lễ tân. Xin chọn một giờ trong danh sách kèm theo và trả lời trước thứ Tư. Rất tiếc thứ Sáu tôi đi vắng, nên nếu cô chọn ngày đó thì đồng nghiệp Dina Frost sẽ gặp cô.
+We would like to invite you to interview for the position of front desk assistant. Please choose a time from the attached list and reply by Wednesday. I am sorry, but I will be away on Friday, so my colleague Dina Frost would meet you if you choose that day.|Chúng tôi muốn mời cô phỏng vấn vị trí nhân viên lễ tân. Xin chọn một giờ trong danh sách kèm theo và trả lời chậm nhất là thứ Tư. Rất tiếc thứ Sáu tôi đi vắng, nên nếu cô chọn ngày đó thì đồng nghiệp Dina Frost sẽ gặp cô.
 Andre Novak|Andre Novak
 == Interview Times
 + Day|Time|Place
@@ -287,7 +287,7 @@ Ursula Vance, Alder Hiking Club|Ursula Vance, câu lạc bộ Alder
 : Subject|Re: Our order
 Dear Ms. Vance,|Kính gửi cô Vance,
 We have added the bottles to your order. Unfortunately, we have only thirty white ones in stock. We could send the other ten in light blue at the same price. If you would rather have all forty in white, they will be ready on April 24.|Chúng tôi đã thêm bình nước vào đơn. Tiếc là bình trắng chỉ còn ba mươi cái. Mười cái kia chúng tôi có thể gửi màu xanh nhạt với giá như cũ. Nếu cô muốn đủ bốn mươi cái màu trắng thì tới 24 tháng 4 mới có.
-The shirts and caps will arrive on April 18 in either case. Please let us know by tomorrow what you decide.|Dù chọn cách nào, áo và mũ vẫn tới ngày 18 tháng 4. Xin cho chúng tôi biết quyết định trước ngày mai.
+The shirts and caps will arrive on April 18 in either case. Please let us know by tomorrow what you decide.|Dù chọn cách nào, áo và mũ vẫn tới ngày 18 tháng 4. Xin cho chúng tôi biết quyết định chậm nhất là ngày mai.
 ? What is indicated about the original order?|There was no delivery fee|It was placed by telephone|It included jackets|It was paid in cash|Tổng 320 + 200 + 125 = 645 đô, trên 500 đô nên giao miễn phí.
 ? Why was Ms. Vance able to change her order on April 6?|She wrote within three days of ordering|She is a new customer|She ordered more than forty shirts at once|She paid an extra fee|Đặt 4 tháng 4, viết 6 tháng 4, còn trong hạn ba ngày.
 ? How much does one water bottle cost?|$5|$8|$10|$25|125 đô cho 25 cái: mỗi cái 5 đô.

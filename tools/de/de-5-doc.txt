@@ -101,7 +101,7 @@ Sam Okoro (10:04 A.M.): He's always talking about fishing. How about a new fishi
 Lin Zhao (10:05 A.M.): His wife told me that he already has eleven.|Lin Zhao (10:05 A.M.): Vợ ông nói với tôi là ông có mười một cái rồi.
 Sam Okoro (10:06 A.M.): OK, scratch that. Maybe a weekend at a lake, then?|Sam Okoro (10:06 A.M.): Thôi, bỏ ý đó. Vậy hay một cuối tuần ở hồ?
 Dora Whitlock (10:08 A.M.): I love it. There's a nice lodge on Lake Orrin. If everyone gives fifteen dollars, we can pay for two nights.|Dora Whitlock (10:08 A.M.): Tôi thích ý đó. Có nhà nghỉ đẹp ở hồ Orrin. Mỗi người góp mười lăm đô thì đủ hai đêm.
-Lin Zhao (10:09 A.M.): I'll collect the money. Please bring it to my desk by Friday.|Lin Zhao (10:09 A.M.): Tôi thu tiền cho. Mọi người mang tới bàn tôi trước thứ Sáu nhé.
+Lin Zhao (10:09 A.M.): I'll collect the money. Please bring it to my desk by Friday.|Lin Zhao (10:09 A.M.): Tôi thu tiền cho. Mọi người mang tới bàn tôi chậm nhất là thứ Sáu nhé.
 ? Why are the writers planning a gift?|A coworker is leaving his job|A coworker is getting married|A coworker won a prize|A coworker had a birthday|Mr. Beck's retirement lunch: ông sắp nghỉ hưu.
 ? At 10:06 A.M., what does Mr. Okoro mean when he writes, "scratch that"?|He no longer thinks his idea is good|He wants to fix a fishing rod|He made a spelling mistake|He cannot come to the retirement lunch|Ông Beck có mười một cần câu rồi nên Sam bỏ ý đó.
 ? What will Ms. Zhao do?|Collect money|Reserve a room|Speak with Mr. Beck's wife|Order lunch|I'll collect the money.
@@ -113,7 +113,7 @@ Lin Zhao (10:09 A.M.): I'll collect the money. Please bring it to my desk by Fri
 : Subject|Order 5581
 Hello,|Xin chào,
 Yesterday I received six cans of paint from your store. Four of them are correct, but two are labeled "Sea Green" instead of "Sage Green." The names are similar, so I understand how this happened.|Hôm qua tôi nhận sáu lon sơn từ tiệm. Bốn lon đúng, nhưng hai lon ghi "Sea Green" thay vì "Sage Green". Tên gần giống nên tôi hiểu vì sao nhầm.
-However, I am painting the waiting room of a dental clinic, and the clinic reopens on Monday, April 19. I would need the correct cans by Friday in order to finish on time.|Tuy vậy, tôi đang sơn phòng chờ của một phòng nha, mà thứ Hai 19 tháng 4 phòng nha mở lại. Tôi cần đúng loại sơn trước thứ Sáu để kịp xong.
+However, I am painting the waiting room of a dental clinic, and the clinic reopens on Monday, April 19. I would need the correct cans by Friday in order to finish on time.|Tuy vậy, tôi đang sơn phòng chờ của một phòng nha, mà thứ Hai 19 tháng 4 phòng nha mở lại. Tôi cần đúng loại sơn chậm nhất là thứ Sáu để kịp xong.
 I have not opened the two wrong cans. Your driver can pick them up when the new ones are delivered. A photo of the labels is attached.|Tôi chưa mở hai lon sai. Tài xế có thể lấy lại khi giao lon mới. Tôi gửi kèm ảnh chụp nhãn.
 Sincerely, Julian Mercer|Trân trọng, Julian Mercer
 ? What is the problem with the order?|Some items are the wrong color|Some cans were empty|It arrived a week later than promised|The price was too high|Hai lon là Sea Green thay vì Sage Green.
@@ -141,7 +141,7 @@ The smallest package has ten plants and costs $80 a month. You may cancel at any
 Dear Ms. Vandermeer,|Kính gửi bà Vandermeer,
 On behalf of the Hillsborough Arts Council, I would like to invite you to be a judge in our annual photography contest. This year's theme is "Bridges." We admired your recent book about river towns and feel that you would be an excellent choice.|Thay mặt Hội đồng Nghệ thuật Hillsborough, tôi xin mời bà làm giám khảo cuộc thi ảnh hằng năm. Chủ đề năm nay là "Những cây cầu". Chúng tôi rất thích cuốn sách gần đây của bà về các thị trấn ven sông và thấy bà là lựa chọn tuyệt vời.
 Judges will look at about two hundred photographs online between October 10 and October 20 and give each one a score. They will then meet once, on October 24, to choose the three winners. The meeting will take place at our office and should last no longer than two hours.|Giám khảo sẽ xem khoảng hai trăm bức ảnh trên mạng từ 10 đến 20 tháng 10 và chấm điểm từng bức. Sau đó họ gặp nhau một lần vào 24 tháng 10 để chọn ba người thắng. Buổi họp diễn ra ở văn phòng chúng tôi và không quá hai tiếng.
-We can offer a payment of $400 and cover your travel costs. If you are interested, please reply by September 15 so that we can print your name in the program.|Chúng tôi xin gửi bà 400 đô và lo chi phí đi lại. Nếu bà nhận lời, xin trả lời trước 15 tháng 9 để chúng tôi in tên bà vào chương trình.
+We can offer a payment of $400 and cover your travel costs. If you are interested, please reply by September 15 so that we can print your name in the program.|Chúng tôi xin gửi bà 400 đô và lo chi phí đi lại. Nếu bà nhận lời, xin trả lời chậm nhất là 15 tháng 9 để chúng tôi in tên bà vào chương trình.
 Sincerely, Edmund Clarke|Trân trọng, Edmund Clarke
 ? What is Ms. Vandermeer asked to do?|Help to choose contest winners|Enter a photography contest|Teach a class|Write a book about bridges|To be a judge in our annual photography contest.
 ? What is suggested about Ms. Vandermeer?|She is an author|She lives in Hillsborough|She has judged the contest before|She designs bridges|Your recent book about river towns.
@@ -151,7 +151,7 @@ Sincerely, Edmund Clarke|Trân trọng, Edmund Clarke
 The city of Marlow replaced half of its diesel buses with electric ones last January. - [1] -. A year later, the results are better than the transport office had expected.|Thành phố Marlow thay một nửa xe buýt chạy dầu bằng xe điện hồi tháng Giêng năm ngoái. - [1] -. Một năm sau, kết quả tốt hơn sở giao thông mong đợi.
 The city has spent forty percent less on fuel, and the electric buses have needed fewer repairs. - [2] -. The change has also been noticed by people who live along the busiest routes. "I used to wake up at five when the first bus went by," said Main Street resident Paul Everly. "Now I sleep until my alarm rings."|Thành phố tốn ít tiền nhiên liệu hơn bốn mươi phần trăm, và xe điện ít phải sửa hơn. - [2] -. Người sống dọc các tuyến đông xe cũng nhận ra sự thay đổi. "Trước đây tôi hay thức dậy lúc năm giờ khi chuyến đầu chạy qua," ông Paul Everly ở đường Main nói. "Giờ tôi ngủ tới khi chuông reo."
 Not everything has gone smoothly. In very cold weather, the batteries run down faster. - [3] -. To solve this, the city is building a second charging station near the hospital.|Không phải việc gì cũng suôn sẻ. Khi trời rất lạnh, pin hết nhanh hơn. - [3] -. Để giải quyết, thành phố đang xây trạm sạc thứ hai gần bệnh viện.
-If the budget is approved in June, the remaining diesel buses will be replaced by the end of next year. - [4] -.|Nếu ngân sách được duyệt vào tháng Sáu, số xe dầu còn lại sẽ được thay trước cuối năm sau. - [4] -.
+If the budget is approved in June, the remaining diesel buses will be replaced by the end of next year. - [4] -.|Nếu ngân sách được duyệt vào tháng Sáu, số xe dầu còn lại sẽ được thay chậm nhất là cuối năm sau. - [4] -.
 ? What is one result of using electric buses?|Lower fuel costs|Higher ticket prices|Longer routes|More passengers|Forty percent less on fuel.
 ? What does Mr. Everly suggest about the electric buses?|They make little noise|They start too early|They are often late|They are uncomfortable|Trước bị xe đánh thức, giờ ngủ yên tới lúc chuông reo.
 ? What is the city building?|A place to charge buses|A hospital near a station|A repair shop|A bus station|A second charging station.
@@ -277,7 +277,7 @@ Comments: I have been making chairs as a hobby for ten years, and I plan to open
 : Subject|Change to Small Business Day
 Dear Mr. Quill,|Kính gửi ông Quill,
 Thank you for registering. Unfortunately, Ms. Tran is ill and will not be able to speak on Saturday. Mr. Whitaker has kindly agreed to lead her workshop at the same time. He ran an online shoe store for many years, so you will be in good hands.|Cảm ơn ông đã đăng ký. Rất tiếc cô Tran bị bệnh và không thể nói chuyện hôm thứ Bảy. Ông Whitaker đã nhận dẫn buổi của cô, vẫn đúng giờ đó. Ông ấy từng có tiệm giày trên mạng nhiều năm, nên ông cứ yên tâm.
-If you would rather cancel this workshop, let us know by Thursday, and we will return your payment.|Nếu ông muốn hủy buổi này, xin báo trước thứ Năm, chúng tôi sẽ hoàn tiền.
+If you would rather cancel this workshop, let us know by Thursday, and we will return your payment.|Nếu ông muốn hủy buổi này, xin báo chậm nhất là thứ Năm, chúng tôi sẽ hoàn tiền.
 We look forward to seeing you.|Rất mong gặp ông.
 ? How much did Mr. Quill most likely pay for his workshops?|$10|$5|$20|$25|Người Eastgate trả nửa giá: hai buổi, mỗi buổi 5 đô là 10 đô.
 ? What does Mr. Quill plan to do?|Start a business|Write a book|Move to Eastgate|Teach a workshop|I plan to open a shop this fall.

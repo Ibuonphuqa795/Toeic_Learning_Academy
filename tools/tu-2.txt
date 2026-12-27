@@ -3,17 +3,17 @@ departure|n|đi-PÁ-chờ|sự khởi hành|Please arrive two hours before your 
 arrival|n|ờ-RAI-vồ|sự đến nơi|Our estimated arrival time is 6 p.m.|Giờ đến dự kiến của chúng ta là 6 giờ chiều.|upon arrival (ngay khi đến); arrive AT / IN
 luggage|n|LỚ-ghịj|hành lý|Your luggage must weigh less than 23 kilograms.|Hành lý của bạn phải nhẹ hơn 23 kg.|= baggage, không đếm được: a piece of luggage
 customs|n|KỚS-tầm(z)|hải quan|It took an hour to go through customs.|Mất một giờ để qua hải quan.|Luôn có s khi nghĩa là hải quan. custom: phong tục
-delay|n, v|đi-LÂY|sự chậm trễ; làm trễ|The delay was caused by heavy fog.|Sự chậm trễ là do sương mù dày.|be delayed (bị trễ), không dùng be late cho chuyến bay
+delay|n, v|đi-LÂY|sự chậm trễ; làm trễ|The delay was caused by heavy fog.|Sự chậm trễ là do sương mù dày.|be delayed (bị trễ); flight delay (việc chuyến bay bị trễ)
 itinerary|n|ai-TÍ-nờ-re-ri|lịch trình chuyến đi|The travel agent sent us a detailed itinerary.|Đại lý du lịch gửi chúng tôi lịch trình chi tiết.|= travel plan. Từ khó đọc, nhấn âm TÍ
 destination|n|đes-ti-NÂY-shần|điểm đến|Hue is a popular destination for history lovers.|Huế là điểm đến được người yêu lịch sử ưa thích.|tourist destination (điểm du lịch)
 passenger|n|PÉ-sần-jờ|hành khách|Each passenger may bring one small bag.|Mỗi hành khách được mang một túi nhỏ.|Attention, passengers... mở đầu thông báo ở Part 4
 aisle|n|ai-ồ|lối đi giữa các hàng ghế|Would you prefer a window or an aisle seat?|Bạn thích ghế cạnh cửa sổ hay cạnh lối đi?|Chữ s câm. aisle seat (ghế cạnh lối đi)
 connection|n|kờ-NÉK-shần|chuyến nối; kết nối|I missed my connection in Singapore.|Tôi lỡ chuyến nối ở Singapore.|connecting flight (chuyến bay nối)
 board|v, n|bo(d)|lên tàu, máy bay; hội đồng|Passengers may now board the train at platform two.|Hành khách bây giờ có thể lên tàu ở ke số hai.|board of directors (hội đồng quản trị); on board (trên tàu)
-claim|v, n|klâym|nhận lại; yêu cầu bồi thường|You can claim your bags on the lower level.|Bạn có thể nhận hành lý ở tầng dưới.|baggage claim (khu nhận hành lý); insurance claim (yêu cầu bảo hiểm)
+claim|v, n|klâym|nhận lại; yêu cầu bồi thường|You can claim your bags on the lower level.|Bạn có thể nhận hành lý ở tầng dưới.|baggage claim (khu nhận hành lý); insurance claim (yêu cầu bồi thường bảo hiểm)
 overhead|adj|ÂU-vờ-hét|ở phía trên đầu|Put your bag in the overhead compartment.|Hãy để túi vào ngăn phía trên đầu.|overhead bin (ngăn hành lý trên cao); overhead costs (chi phí chung)
 valid|adj|VÉ-lịt|còn hiệu lực|This ticket is valid for one month.|Vé này có hiệu lực trong một tháng.|trái nghĩa: invalid, expired; valid ID (giấy tờ còn hạn)
-fare|n|phe-ờ|giá vé, tiền xe|The train fare is lower on weekdays.|Giá vé tàu thấp hơn vào ngày thường.|fare: vé tàu xe; fee: phí dịch vụ; toll: phí cầu đường
+fare|n|phe-ờ|giá vé, tiền xe|The train fare is lower on weekdays.|Giá vé tàu thấp hơn vào ngày thường.|fare: tiền vé tàu xe; fee: phí dịch vụ; toll: phí cầu đường
 # 10|Khách sạn|Hotels
 accommodation|n|ờ-ko-mờ-ĐÂY-shần|chỗ ở|The price includes accommodation and breakfast.|Giá đã bao gồm chỗ ở và bữa sáng.|Hai chữ c, hai chữ m; accommodate (đủ chỗ cho)
 reserve|v|ri-ZƠV|đặt trước|I would like to reserve a double room.|Tôi muốn đặt một phòng đôi.|= book; reserve the right to (có quyền)
@@ -51,7 +51,7 @@ shipment|n|SHÍP-mần(t)|lô hàng|The shipment left the port on Tuesday.|Lô h
 deliver|v|đi-LÍ-vờ|giao hàng|We deliver to all parts of the city.|Chúng tôi giao hàng khắp thành phố.|delivery (n); deliver a speech (đọc bài phát biểu)
 warehouse|n|WÉR-haus|nhà kho|The boxes are stored in a warehouse near the port.|Các thùng hàng được cất trong nhà kho gần cảng.|warehouse supervisor (quản lý kho)
 package|n, v|PÉ-kịj|gói hàng; đóng gói|A package arrived for you this morning.|Sáng nay có một gói hàng gửi đến cho bạn.|packaging (bao bì); benefits package (gói phúc lợi)
-fragile|adj|FRÉ-jồ|dễ vỡ|These glasses are fragile, so please handle them with care.|Những chiếc ly này dễ vỡ, hãy cầm cẩn thận.|handle with care (nhẹ tay). Anh-Anh đọc FRÉ-jai-ồ
+fragile|adj|FRÉ-jồ|dễ vỡ|These glasses are fragile, so please handle them with care.|Những chiếc ly này dễ vỡ, hãy cầm cẩn thận.|handle with care (nhẹ tay). Anh-Anh đọc âm sau là “jai”: FRÉ-jai(l)
 carrier|n|KÉ-ri-ờ|hãng vận chuyển; người đưa thư|Which carrier did you use to send the documents?|Bạn dùng hãng vận chuyển nào để gửi tài liệu?|carry (v); mail carrier (người đưa thư)
 cargo|n|KÁ-gâu|hàng hóa chở trên tàu, máy bay|Workers are loading cargo onto the ship.|Công nhân đang chất hàng lên tàu.|cargo ship (tàu hàng), hay gặp ở Part 1
 load|v, n|lâu(d)|chất hàng; lượng hàng|It took two hours to load the truck.|Mất hai giờ để chất hàng lên xe tải.|load A onto B; trái nghĩa: unload (dỡ hàng)
@@ -72,7 +72,7 @@ withdraw|v|wiđ-ĐRÓ|rút tiền; rút lui|You can withdraw cash at any branch.
 invest|v|in-VÉS(T)|đầu tư|The firm will invest two million dollars in research.|Công ty sẽ đầu tư hai triệu đô vào nghiên cứu.|invest IN; investor (nhà đầu tư), investment (khoản đầu tư)
 payment|n|PÂY-mần(t)|khoản thanh toán|The first payment is due on May 1.|Khoản thanh toán đầu tiên đến hạn ngày 1 tháng 5.|make a payment (thanh toán); method of payment (cách trả tiền)
 currency|n|KƠ-rần-si|tiền tệ|You can exchange foreign currency at the airport.|Bạn có thể đổi ngoại tệ ở sân bay.|foreign currency (ngoại tệ); đừng nhầm currently (hiện tại)
-mortgage|n|MÓ-ghịj|vay thế chấp mua nhà|Their mortgage will be paid off in ten years.|Khoản vay mua nhà của họ sẽ trả xong trong mười năm.|Chữ t câm
+mortgage|n|MÓ-ghịj|khoản vay thế chấp mua nhà|Their mortgage will be paid off in ten years.|Khoản vay mua nhà của họ sẽ trả xong trong mười năm.|Chữ t câm
 credit|n, v|KRÉ-địt|tín dụng; ghi có|We accept cash and credit cards.|Chúng tôi nhận tiền mặt và thẻ tín dụng.|store credit (tiền giữ lại để mua hàng lần sau)
 debt|n|đet|món nợ|The company paid off its debt last year.|Công ty đã trả hết nợ năm ngoái.|Chữ b câm. in debt (đang nợ)
 statement|n|STÂYT-mần(t)|bản sao kê; lời tuyên bố|Check your bank statement every month.|Hãy kiểm tra sao kê ngân hàng mỗi tháng.|financial statement (báo cáo tài chính)

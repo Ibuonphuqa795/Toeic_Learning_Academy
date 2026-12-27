@@ -279,7 +279,7 @@ M: Most of the pictures are on the wall. The lights in the back room are too str
 W2: I noticed that, too. I have some softer bulbs at my studio. I can bring them over tonight.|Tôi cũng thấy vậy. Ở xưởng tôi có bóng đèn dịu hơn. Tối nay tôi mang qua.
 W: Perfect. And the booklets?|Tuyệt. Còn sách giới thiệu?
 M: They came this morning, but there's a mistake. The photographer's name is spelled wrong on page one.|Sáng nay tới rồi, nhưng có lỗi. Tên nhiếp ảnh gia ở trang một bị viết sai.
-W: We can't hand those out. I'll call the printer right away and ask them to redo the job by Friday.|Vậy không phát được. Tôi gọi nhà in ngay, nhờ họ in lại trước thứ Sáu.
+W: We can't hand those out. I'll call the printer right away and ask them to redo the job by Friday.|Vậy không phát được. Tôi gọi nhà in ngay, nhờ họ in lại chậm nhất là thứ Sáu.
 ? What problem do the speakers have with the back room?|The lighting|The temperature|The size|The color of the walls|The lights in the back room are too strong.
 ? What will be brought to the gallery tonight?|Some light bulbs|Some picture frames|A ladder|A guest list|Bóng đèn dịu hơn từ xưởng.
 ? What is wrong with the booklets?|They contain an error|They have not arrived|They are too expensive|They are missing some pages|Tên nhiếp ảnh gia bị viết sai.
@@ -357,7 +357,7 @@ M: The library will be rebuilt by next summer, but Ms. Tate says that the bus is
 W: Welcome to the Tri-City Medical Conference. Before our first speaker comes on, I have some news about transportation.|Chào mừng tới hội nghị y khoa Tri-City. Trước khi diễn giả đầu tiên lên, tôi có vài tin về việc đi lại.
 W: Free buses run between this center and the four hotels until ten tonight. Each hotel has its own color, so look for the sign in the front window.|Xe buýt miễn phí chạy giữa trung tâm này và bốn khách sạn tới mười giờ tối. Mỗi khách sạn một màu, nên hãy nhìn tấm biển ở kính trước.
 W: One change: because of roadwork on Bay Street, the bus to the Seaview Hotel will leave from the back entrance, not the front.|Có một thay đổi: vì sửa đường Bay, xe tới khách sạn Seaview khởi hành ở cửa sau, không phải cửa trước.
-W: If you're coming to tonight's dinner, please pick up your ticket at the information desk by noon. We've almost run out.|Nếu dự bữa tối nay, xin lấy vé ở bàn thông tin trước trưa. Vé gần hết rồi.
+W: If you're coming to tonight's dinner, please pick up your ticket at the information desk by noon. We've almost run out.|Nếu dự bữa tối nay, xin lấy vé ở bàn thông tin chậm nhất là trưa. Vé gần hết rồi.
 + Hotel Buses
 + Hotel|Bus Color
 + Palm Court|Red
@@ -366,7 +366,7 @@ W: If you're coming to tonight's dinner, please pick up your ticket at the infor
 + Lakeside Inn|White
 ? Who most likely are the listeners?|Medical professionals|Bus drivers|Hotel owners|Road workers|Hội nghị y khoa.
 ? Look at the graphic. Which bus will leave from the back entrance?|The green bus|The red bus|The yellow bus|The white bus|Xe tới Seaview là xe màu xanh lá.
-? What should some listeners do by noon?|Get a ticket|Check out of a hotel|Submit a speech|Move their cars|Lấy vé ăn tối trước trưa.
+? What should some listeners do by noon?|Get a ticket|Check out of a hotel|Submit a speech|Move their cars|Lấy vé ăn tối chậm nhất là trưa.
 @4 Podcast về tiết kiệm tiền | podcast | M:uk
 M: This is Small Change, the podcast that helps you save a little every day. I'm Desmond Fry.|Đây là Small Change, podcast giúp bạn để dành mỗi ngày một ít. Tôi là Desmond Fry.
 M: Last week, I asked you to write down everything you bought for seven days. Hundreds of you did it, and the results were fascinating.|Tuần trước tôi nhờ các bạn ghi lại mọi thứ mình mua trong bảy ngày. Hàng trăm bạn đã làm, và kết quả rất thú vị.

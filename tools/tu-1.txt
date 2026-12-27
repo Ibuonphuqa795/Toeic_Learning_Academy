@@ -2,7 +2,7 @@
 applicant|n|ÁP-li-cần|người nộp đơn, ứng viên|Every applicant must bring two forms of identification.|Mỗi ứng viên phải mang theo hai loại giấy tờ tùy thân.|apply for a job (nộp đơn xin việc); application (đơn). Đuôi -ant chỉ người
 qualified|adj|KUÓ-li-phai|đủ trình độ, đủ điều kiện|We are looking for a qualified accountant to join our team.|Chúng tôi đang tìm một kế toán viên đủ trình độ để gia nhập đội ngũ.|be qualified for + vị trí; qualification (bằng cấp, năng lực)
 resume|n|RÉ-zờ-mây|sơ yếu lý lịch|Please e-mail your resume to the hiring manager.|Vui lòng gửi sơ yếu lý lịch qua email cho quản lý tuyển dụng.|Dễ nhầm: động từ resume đọc ri-ZUM, nghĩa là tiếp tục lại
-candidate|n|KÉN-đi-đợt|ứng viên (đã qua sàng lọc)|The strongest candidate has ten years of sales experience.|Ứng viên mạnh nhất có mười năm kinh nghiệm bán hàng.|a candidate for the position (ứng viên cho vị trí)
+candidate|n|KÉN-đi-đợt|ứng viên|The strongest candidate has ten years of sales experience.|Ứng viên mạnh nhất có mười năm kinh nghiệm bán hàng.|a candidate for the position (ứng viên cho vị trí)
 position|n|pờ-ZÍ-shần|vị trí công việc, chức vụ|The position of store manager is still open.|Vị trí quản lý cửa hàng vẫn đang tuyển.|fill a position (tuyển được người vào vị trí)
 hire|v|HAI-ờ|thuê, tuyển dụng|The hotel plans to hire twenty seasonal workers.|Khách sạn dự định tuyển hai mươi nhân viên thời vụ.|a new hire (nhân viên mới)
 reference|n|RÉ-phờ-rần(s)|thư giới thiệu, người giới thiệu|She listed her former manager as a reference.|Cô ấy ghi quản lý cũ làm người giới thiệu.|letter of reference (thư giới thiệu); refer to (tham khảo)
@@ -10,14 +10,14 @@ interview|n, v|ÍN-tờ-viu|phỏng vấn|Your interview is scheduled for ten o'
 requirement|n|ri-KUAI-ờ-mần(t)|yêu cầu bắt buộc|Fluency in English is a requirement for this job.|Thông thạo tiếng Anh là yêu cầu bắt buộc cho công việc này.|meet the requirements (đáp ứng yêu cầu)
 experience|n, v|ik-SPIA-ri-ần(s)|kinh nghiệm, trải nghiệm|Previous experience in customer service is preferred.|Ưu tiên người có kinh nghiệm chăm sóc khách hàng.|experienced in/with (có kinh nghiệm về)
 vacancy|n|VÂY-kần-si|vị trí trống; phòng trống|There is a vacancy in the marketing department.|Có một vị trí trống ở phòng marketing.|job vacancy; khách sạn ghi "No vacancy" là hết phòng
-submit|v|sợb-MÍT|nộp, gửi|Please submit your application by June 30.|Vui lòng nộp đơn trước ngày 30 tháng 6.|submit A to B; đồng nghĩa: turn in, hand in
+submit|v|sợb-MÍT|nộp, gửi|Please submit your application by June 30.|Vui lòng nộp đơn chậm nhất là ngày 30 tháng 6.|submit A to B; đồng nghĩa: turn in, hand in
 recruit|v, n|ri-KRÚT|tuyển mộ; người mới tuyển|The company will recruit engineers from local universities.|Công ty sẽ tuyển kỹ sư từ các trường đại học trong vùng.|recruiter (nhà tuyển dụng), recruitment (việc tuyển dụng)
 background|n|BÉK-graun(d)|nền tảng, lý lịch; nền ảnh|He has a strong background in finance.|Anh ấy có nền tảng vững về tài chính.|background check (kiểm tra lý lịch); a background in + lĩnh vực
 eligible|adj|É-li-jờ-bồ|đủ tư cách, đủ điều kiện hưởng|Full-time staff are eligible for paid leave.|Nhân viên toàn thời gian đủ điều kiện nghỉ phép có lương.|be eligible for + N, be eligible to + V. Part 5 rất hay hỏi
 # 2|Nhân sự và phúc lợi|Personnel
 employee|n|im-PLOI-i|nhân viên|Each employee receives a security badge.|Mỗi nhân viên nhận một thẻ an ninh.|employer (chủ), employee (người làm). Nghe kỹ đuôi
 benefit|n, v|BÉ-nờ-phịt|phúc lợi, lợi ích|Health insurance is the most popular benefit we offer.|Bảo hiểm y tế là phúc lợi được ưa chuộng nhất của chúng tôi.|benefit from (hưởng lợi từ); beneficial (có lợi)
-salary|n|SÉ-lờ-ri|lương tháng, lương cố định|The starting salary depends on your experience.|Lương khởi điểm tùy vào kinh nghiệm của bạn.|salary: lương cố định; wage: tiền công theo giờ
+salary|n|SÉ-lờ-ri|lương tháng, lương cố định|The starting salary depends on your experience.|Lương khởi điểm tùy vào kinh nghiệm của bạn.|salary: lương cố định; wage: tiền công, thường tính theo giờ hoặc ngày
 promotion|n|prờ-MÂU-shần|sự thăng chức; khuyến mãi|Linda received a promotion after only one year.|Linda được thăng chức chỉ sau một năm.|Hai nghĩa đều hay thi: thăng chức và khuyến mãi
 retire|v|ri-TAI-ờ|nghỉ hưu|Mr. Cole will retire at the end of December.|Ông Cole sẽ nghỉ hưu vào cuối tháng Mười Hai.|retirement party (tiệc chia tay nghỉ hưu), hay gặp ở Part 4
 supervisor|n|SÚ-pờ-vai-zờ|người giám sát, cấp trên trực tiếp|Ask your supervisor to approve the request.|Hãy nhờ cấp trên của bạn duyệt yêu cầu.|supervise (v), supervision (n)
@@ -33,7 +33,7 @@ replace|v|ri-PLÂY(S)|thay thế|We need to replace the old printer.|Chúng ta c
 # 3|Trong văn phòng|At the office
 deadline|n|ĐÉT-lain|hạn chót|The deadline for the report is Friday.|Hạn chót của báo cáo là thứ Sáu.|meet the deadline (kịp hạn), miss the deadline (trễ hạn)
 document|n, v|ĐÓK-iu-mần(t)|tài liệu; ghi chép lại|Please sign the document on the last page.|Vui lòng ký tài liệu ở trang cuối.|documentation (hồ sơ, không đếm được)
-file|n, v|PHAI-ồ|hồ sơ; nộp, lưu hồ sơ|The file is too large to send by e-mail.|Tệp quá lớn nên không gửi qua email được.|file a complaint (nộp đơn khiếu nại); on file (đang lưu trữ)
+file|n, v|PHAI-ồ|tệp, hồ sơ; nộp, lưu hồ sơ|The file is too large to send by e-mail.|Tệp quá lớn nên không gửi qua email được.|file a complaint (nộp đơn khiếu nại); on file (đang lưu trữ)
 copier|n|KÓ-pi-ờ|máy photocopy|The copier on the second floor is out of paper.|Máy photocopy ở tầng hai hết giấy rồi.|đồng nghĩa: photocopier, copy machine
 supplies|n|sờ-PLAI(Z)|vật tư, đồ dùng|Office supplies are kept in the cabinet.|Đồ dùng văn phòng được cất trong tủ.|supplier (nhà cung cấp); supply A with B
 assign|v|ờ-SAIN|giao việc, phân công|The manager will assign each task tomorrow.|Quản lý sẽ phân công từng việc vào ngày mai.|assign A to B; assignment (nhiệm vụ). Chữ g câm
@@ -41,7 +41,7 @@ duplicate|n, v, adj|ĐIÚ-pli-kợt|bản sao; sao chép|Keep a duplicate of the
 organize|v|ÓR-gờ-naiz|sắp xếp, tổ chức|She will organize the files by date.|Cô ấy sẽ sắp xếp hồ sơ theo ngày.|organizer (người tổ chức), organization (tổ chức)
 attach|v|ờ-TÉCH|đính kèm|Did you attach the photo to your e-mail?|Bạn đã đính kèm ảnh vào email chưa?|attached is... (đính kèm là...); attachment (tệp đính kèm)
 notice|n, v|NÂU-tịs|thông báo; nhận thấy|A notice about parking was posted in the lobby.|Một thông báo về chỗ đỗ xe được dán ở sảnh.|until further notice (cho đến khi có thông báo mới)
-access|n, v|ÉK-ses|quyền truy cập, lối vào|You need a password to access the system.|Bạn cần mật khẩu để truy cập hệ thống.|have access to + N; accessible (dễ tiếp cận)
+access|n, v|ÉK-ses|quyền truy cập, lối vào; truy cập|You need a password to access the system.|Bạn cần mật khẩu để truy cập hệ thống.|have access to + N; accessible (dễ tiếp cận)
 secure|v, adj|si-KIÚA|bảo đảm, giữ được; an toàn|Lock the drawer to keep the files secure.|Khóa ngăn kéo để giữ hồ sơ an toàn.|secure a contract (giành được hợp đồng); security (an ninh)
 cabinet|n|KÉ-bi-nợt|tủ đựng hồ sơ|The forms are in the top drawer of the cabinet.|Các mẫu đơn nằm ở ngăn trên cùng của tủ.|filing cabinet (tủ hồ sơ), hay xuất hiện ở Part 1
 department|n|đi-PÁT-mần(t)|phòng ban|The sales department moved to the third floor.|Phòng kinh doanh đã chuyển lên tầng ba.|human resources department (phòng nhân sự)
@@ -73,10 +73,10 @@ bargain|n, v|BÁ-ghìn|món hời; mặc cả|This laptop is a real bargain at t
 retail|n, adj|RÍ-tây-ồ|bán lẻ|The retail price is printed on the box.|Giá bán lẻ được in trên hộp.|retailer (nhà bán lẻ); trái nghĩa: wholesale (bán sỉ)
 brand|n|bren(d)|thương hiệu|This brand is popular with young people.|Thương hiệu này được giới trẻ ưa chuộng.|brand-new (mới tinh), brand name (tên thương hiệu)
 exchange|v, n|iks-CHÂYNJ|đổi, trao đổi|I would like to exchange this shirt for a larger size.|Tôi muốn đổi chiếc áo này lấy cỡ lớn hơn.|exchange A for B; exchange rate (tỉ giá)
-coupon|n|KÚ-pon|phiếu giảm giá|Show this coupon to get a free drink.|Đưa phiếu này để nhận một đồ uống miễn phí.|đồng nghĩa gần: voucher
+coupon|n|KÚ-pon|phiếu ưu đãi, phiếu giảm giá|Show this coupon to get a free drink.|Đưa phiếu này để nhận một đồ uống miễn phí.|đồng nghĩa gần: voucher
 inventory|n|ÍN-vần-to-ri|hàng tồn kho; kiểm kê|The store checks its inventory every month.|Cửa hàng kiểm kê hàng tồn mỗi tháng.|take inventory (kiểm kê hàng); đồng nghĩa: stock
 display|v, n|đi-SPLÂY|trưng bày; màn hiển thị|New shoes are on display near the entrance.|Giày mới được trưng bày gần lối vào.|be on display (đang trưng bày), rất hay gặp ở Part 1
-cashier|n|ke-SHÍA|thu ngân|The cashier is handing change to a shopper.|Thu ngân đang đưa tiền thối cho khách.|Nhấn âm 2, đọc SHÍA
+cashier|n|ke-SHÍA|thu ngân|The cashier is handing change to a shopper.|Thu ngân đang đưa tiền thối cho khách.|Nhấn âm 2: ke-SHÍA
 warranty|n|WÓ-rần-ti|bảo hành|The camera comes with a two-year warranty.|Máy ảnh được bảo hành hai năm.|under warranty (còn bảo hành); extended warranty (bảo hành mở rộng)
 # 6|Nhà hàng và tiệc|Dining and events
 reservation|n|re-zờ-VÂY-shần|sự đặt chỗ|I have a reservation for two under the name Quynh.|Tôi có đặt bàn cho hai người, tên Quỳnh.|make a reservation (đặt chỗ); reserve (v)
@@ -115,7 +115,7 @@ advertise|v|ÉT-vờ-taiz|quảng cáo|We advertise our products on social media
 campaign|n|kem-PÂYN|chiến dịch|The campaign increased sales by twenty percent.|Chiến dịch giúp doanh số tăng hai mươi phần trăm.|launch a campaign (phát động chiến dịch). Chữ g câm
 launch|v, n|lonch|ra mắt, tung ra|The company will launch a new phone in March.|Công ty sẽ ra mắt điện thoại mới vào tháng Ba.|product launch (lễ ra mắt sản phẩm)
 promote|v|prờ-MÂUT|quảng bá; thăng chức|They hired a singer to promote the new drink.|Họ thuê ca sĩ để quảng bá thức uống mới.|be promoted to manager (được thăng chức làm quản lý)
-consumer|n|kần-SIÚ-mờ|người tiêu dùng|Consumer demand for electric bikes is growing.|Nhu cầu của người tiêu dùng với xe điện đang tăng.|consume (tiêu thụ), consumption (sự tiêu thụ)
+consumer|n|kần-SIÚ-mờ|người tiêu dùng|Consumer demand for electric bikes is growing.|Nhu cầu của người tiêu dùng với xe đạp điện đang tăng.|consume (tiêu thụ), consumption (sự tiêu thụ)
 target|n, v|TÁ-ghịt|mục tiêu; nhắm tới|Our target customers are college students.|Khách hàng mục tiêu của chúng tôi là sinh viên.|target audience (nhóm khách mục tiêu)
 competitor|n|kầm-PÉ-ti-tờ|đối thủ cạnh tranh|Our main competitor lowered its prices.|Đối thủ chính của chúng tôi đã hạ giá.|compete with (v), competitive price (giá cạnh tranh)
 strategy|n|STRÉ-tờ-ji|chiến lược|The team developed a new sales strategy.|Nhóm đã xây dựng chiến lược bán hàng mới.|strategic (adj), strategically (adv)
@@ -125,4 +125,4 @@ persuade|v|pờ-SUÂY(D)|thuyết phục|He tried to persuade the client to sign
 feature|n, v|PHÍ-chờ|tính năng; giới thiệu nổi bật|The best feature of this watch is its battery.|Tính năng tốt nhất của chiếc đồng hồ này là pin.|This month's issue features... (số tháng này giới thiệu...)
 trend|n|tren(d)|xu hướng|The report describes a trend toward online shopping.|Báo cáo mô tả xu hướng mua sắm trực tuyến.|current trend (xu hướng hiện nay); trendy (hợp mốt)
 sample|n, v|SÉM-pồ|mẫu thử|Would you like a free sample of our coffee?|Bạn muốn thử một mẫu cà phê miễn phí không?|free sample (mẫu dùng thử miễn phí)
-exclusive|adj|iks-KLÚ-sịv|độc quyền, dành riêng|Members get exclusive access to the sale.|Thành viên được quyền vào mua ưu đãi riêng.|exclusively (chỉ, dành riêng); exclusive to (chỉ có ở)
+exclusive|adj|iks-KLÚ-sịv|độc quyền, dành riêng|Members get exclusive access to the sale.|Đợt giảm giá này chỉ dành riêng cho thành viên.|exclusively (chỉ, dành riêng); exclusive to (chỉ có ở)

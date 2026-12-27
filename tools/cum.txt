@@ -15,7 +15,7 @@ This store = Cửa hàng này | accepts = nhận | credit cards. = thẻ tín d�
 #Thêm ở đâu, khi nào | Cụm chỉ nơi chốn và thời gian đứng cuối câu tiếng Anh. Gặp in, on, at, by thì cắt một nhát ngay trước nó.
 The meeting = Cuộc họp | will start = sẽ bắt đầu | at nine o'clock. = lúc chín giờ => Cuộc họp sẽ bắt đầu lúc chín giờ.
 Mr. Lee = Ông Lee | works = làm việc | in the sales department. = ở phòng kinh doanh => Ông Lee làm việc ở phòng kinh doanh.
-Please submit = Vui lòng nộp | the form = mẫu đơn | by Friday. = trước hết thứ Sáu => Vui lòng nộp mẫu đơn trước hết thứ Sáu.
+Please submit = Vui lòng nộp | the form = mẫu đơn | by Friday. = chậm nhất là thứ Sáu => Vui lòng nộp mẫu đơn chậm nhất là thứ Sáu.
 The package = Gói hàng | arrived = đã tới | on Monday morning. = vào sáng thứ Hai => Gói hàng đã tới vào sáng thứ Hai.
 We = Chúng tôi | opened = đã mở | a second branch = chi nhánh thứ hai | last year. = năm ngoái => Năm ngoái chúng tôi đã mở chi nhánh thứ hai.
 The visitors = Các vị khách | are waiting = đang chờ | in the lobby. = ở sảnh => Các vị khách đang chờ ở sảnh.
@@ -174,6 +174,6 @@ If you are not satisfied = Nếu bạn không hài lòng | with your purchase, =
 The workshop, = Buổi hội thảo, | which is open to the public, = mở cửa cho công chúng, | will be held = sẽ được tổ chức | at the city library = tại thư viện thành phố | on April 10. = vào ngày 10 tháng 4 => Buổi hội thảo mở cửa cho công chúng sẽ tổ chức tại thư viện thành phố ngày 10 tháng 4.
 Mr. Hall = Ông Hall | has worked = đã làm việc | for the company = cho công ty | since it opened = từ khi nó mở cửa | twenty years ago. = hai mươi năm trước => Ông Hall đã làm cho công ty từ khi công ty mở cửa hai mươi năm trước.
 To reserve a table = Để đặt bàn | for more than eight people, = cho hơn tám người, | please call = vui lòng gọi | the restaurant = nhà hàng | at least two days ahead. = trước ít nhất hai ngày => Để đặt bàn cho hơn tám người, vui lòng gọi nhà hàng trước ít nhất hai ngày.
-All employees = Toàn bộ nhân viên | who plan to attend = có ý định tham dự | must register = phải đăng ký | with Ms. Lopez = với cô Lopez | by noon tomorrow. = trước trưa mai => Nhân viên muốn tham dự phải đăng ký với cô Lopez trước trưa mai.
+All employees = Toàn bộ nhân viên | who plan to attend = có ý định tham dự | must register = phải đăng ký | with Ms. Lopez = với cô Lopez | by noon tomorrow. = chậm nhất là trưa mai => Nhân viên muốn tham dự phải đăng ký với cô Lopez chậm nhất là trưa mai.
 Although the building is old, = Mặc dù tòa nhà đã cũ, | it = nó | is located = nằm | in an area = ở một khu vực | that many companies like. = mà nhiều công ty ưa thích => Mặc dù đã cũ, tòa nhà nằm ở khu vực nhiều công ty ưa thích.
 We apologize = Chúng tôi xin lỗi | for any inconvenience = vì mọi bất tiện | caused by the repairs = do việc sửa chữa gây ra | and = và | appreciate your patience. = cảm ơn sự kiên nhẫn của bạn => Chúng tôi xin lỗi vì mọi bất tiện do việc sửa chữa gây ra và cảm ơn sự kiên nhẫn của bạn.

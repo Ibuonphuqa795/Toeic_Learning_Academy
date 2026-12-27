@@ -107,7 +107,7 @@ rapidly|The company is growing ___.|Công ty đang phát triển nhanh.|Bổ ngh
 rapid|The city has seen ___ growth in tourism.|Thành phố có du lịch tăng nhanh.|Đứng trước danh từ growth nên cần tính từ.
 # v:finalize:hoàn tất|n:finality:tính dứt điểm|adj:final:cuối cùng|adv:finally:cuối cùng thì
 final|The ___ version of the report is due today.|Bản cuối của báo cáo phải nộp hôm nay.|Đứng giữa The và danh từ version nên cần tính từ.
-finalize|We hope to ___ the contract by Friday.|Chúng tôi mong hoàn tất hợp đồng trước thứ Sáu.|Sau hope to cần động từ nguyên mẫu.
+finalize|We hope to ___ the contract by Friday.|Chúng tôi mong hoàn tất hợp đồng chậm nhất là thứ Sáu.|Sau hope to cần động từ nguyên mẫu.
 # v:care:quan tâm|n:care:sự cẩn thận|adj:careful:cẩn thận|adv:carefully:một cách cẩn thận
 carefully|Read the instructions ___ before you begin.|Đọc kỹ hướng dẫn trước khi bắt đầu.|Bổ nghĩa cho động từ Read nên cần trạng từ.
 careful|After ___ review, we accepted the offer.|Sau khi xem xét kỹ, chúng tôi nhận lời đề nghị.|Đứng trước danh từ review nên cần tính từ.
@@ -238,7 +238,7 @@ participation|Your ___ in the survey is voluntary.|Việc bạn tham gia khảo 
 conveniently|The office is ___ located near the subway.|Văn phòng nằm ở chỗ thuận tiện gần tàu điện ngầm.|Cụm conveniently located, bổ nghĩa cho located nên cần trạng từ.
 convenience|Please reply at your earliest ___.|Vui lòng trả lời sớm nhất khi bạn tiện.|Cụm at your earliest convenience là câu quen trong thư.
 # v:enter:vào|n:entrance:lối vào|n:entry:sự vào cửa, bài dự thi
-entry|Submit your ___ to the photo contest by May 1.|Hãy nộp bài dự thi ảnh trước ngày 1 tháng 5.|Thứ nộp cho cuộc thi là bài dự thi; entrance là lối vào.
+entry|Submit your ___ to the photo contest by May 1.|Hãy nộp bài dự thi ảnh chậm nhất là ngày 1 tháng 5.|Thứ nộp cho cuộc thi là bài dự thi; entrance là lối vào.
 enter|Visitors must show a ticket to ___ the museum.|Khách phải đưa vé để vào bảo tàng.|Sau to và trước tân ngữ the museum cần động từ.
 # n:responsibility:trách nhiệm|adj:responsible:chịu trách nhiệm|adv:responsibly:một cách có trách nhiệm
 responsible|Mr. Lee is ___ for hiring new staff.|Ông Lee phụ trách tuyển nhân viên mới.|Cụm be responsible for nghĩa là phụ trách.

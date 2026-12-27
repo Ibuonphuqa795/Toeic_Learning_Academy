@@ -159,7 +159,7 @@ break even|v|ˌbreɪk ˈiːvn|ˌbreɪk ˈiːvn|brêik I-vần|hòa vốn|We need
 cost-effective|adj|ˌkɔːst ɪˈfektɪv|ˌkɒst ɪˈfektɪv|coxt i-PHEC-tiv|đáng đồng tiền, tiết kiệm|Online training is more cost-effective than travel.|Đào tạo trên mạng tiết kiệm hơn đi lại.|gần nghĩa: economical
 overspend|v|ˌoʊvərˈspend|ˌəʊvəˈspend|âu-vờ-XPEN(Đ)|chi quá mức|Try not to overspend on decorations.|Cố đừng chi quá tay cho đồ trang trí.|overspend on
 # 123|Công trường, nhóm hai|Construction, set two
-builder|n|ˈbɪldər|ˈbɪldə|BIL-đờ|thợ xây, nhà thầu|The builder promised to finish by June.|Nhà thầu hứa xong trước tháng Sáu.|build (xây)
+builder|n|ˈbɪldər|ˈbɪldə|BIL-đờ|thợ xây, nhà thầu|The builder promised to finish by June.|Nhà thầu hứa xong chậm nhất là tháng Sáu.|build (xây)
 beam|n|biːm|biːm|bim|xà, dầm nhà|A steel beam is being lifted by a crane.|Dầm thép đang được cần cẩu nhấc lên.|wooden beam
 site|n|saɪt|saɪt|xait|địa điểm, công trường|Visitors to the site must wear helmets.|Khách tới công trường phải đội mũ bảo hộ.|construction site
 cement|n|sɪˈment|sɪˈment|xi-MEN(T)|xi măng|Several bags of cement are stacked by the wall.|Mấy bao xi măng xếp cạnh tường.|nhấn âm hai

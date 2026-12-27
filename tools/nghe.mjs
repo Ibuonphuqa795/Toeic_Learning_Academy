@@ -90,7 +90,7 @@ q:[["What problem does the man mention?",["Some equipment is not working","A cli
 {id:'p3-3',ten:'Căn hộ cho thuê',g:[W2,M],l:[
 ["M","Good morning. I'm calling about the two-bedroom apartment you advertised online. Is it still available?","Chào chị. Tôi gọi về căn hộ hai phòng ngủ chị đăng trên mạng. Căn đó còn không?"],
 ["W","Yes, it is. It's fully furnished, and it's only a five-minute walk from the beach.","Còn anh nhé. Căn hộ đầy đủ nội thất và chỉ cách biển năm phút đi bộ."],
-["M","That sounds perfect. I'm starting a new job in Da Nang next month, so I'd like to move in by the first. Are utilities included in the rent?","Tuyệt quá. Tháng sau tôi bắt đầu việc mới ở Đà Nẵng nên muốn dọn vào trước ngày mùng một. Tiền thuê gồm điện nước chưa chị?"],
+["M","That sounds perfect. I'm starting a new job in Da Nang next month, so I'd like to move in by the first. Are utilities included in the rent?","Tuyệt quá. Tháng sau tôi bắt đầu việc mới ở Đà Nẵng nên muốn dọn vào chậm nhất là ngày mùng một. Tiền thuê gồm điện nước chưa chị?"],
 ["W","Water is, but you'd have to pay for electricity yourself. Would you like to see the place this weekend?","Có nước, còn điện anh tự trả. Cuối tuần này anh muốn đến xem không?"]],
 q:[["Why is the man calling?",["To ask about an apartment","To report a repair","To apply for a job","To book a hotel room"],"I'm calling about the two-bedroom apartment. Mục đích cuộc gọi luôn ở câu đầu. New job chỉ là lý do anh chuyển nhà."],
 ["What does the woman say about the apartment?",["It is near the beach","It is newly built","It has a parking space","It is on the top floor"],"Only a five-minute walk from the beach = near the beach. Ba ý còn lại không được nhắc."],

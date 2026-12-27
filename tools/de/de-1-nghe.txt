@@ -165,7 +165,7 @@ M: In that case, we can lend you one of our laptops at no charge. Just bring you
 ? What will the woman do on Wednesday?|Leave on a trip|Give the man a refund|Pick up her laptop|Meet with a supplier|I'm leaving on a business trip on Wednesday. Pin tới thứ Năm nên thứ Tư chưa lấy máy được.
 ? What does the man offer to do?|Lend the woman a computer|Deliver a product|Reduce a fee|Call a different supplier|We can lend you one of our laptops: cho mượn máy. At no charge là miễn phí, không phải giảm phí.
 @3 Thực đơn tiệc công ty | M:us W:uk
-M: Sofia, have you finished the menu for the company anniversary dinner? The caterer needs it by five today.|Sofia, chị làm xong thực đơn cho tiệc kỷ niệm công ty chưa? Bên nấu tiệc cần trước năm giờ hôm nay.
+M: Sofia, have you finished the menu for the company anniversary dinner? The caterer needs it by five today.|Sofia, chị làm xong thực đơn cho tiệc kỷ niệm công ty chưa? Bên nấu tiệc cần chậm nhất là năm giờ hôm nay.
 W: Almost. I'm just worried that there aren't enough vegetarian dishes. Fourteen guests asked for them.|Gần xong rồi. Tôi chỉ lo không đủ món chay. Có mười bốn khách yêu cầu.
 M: Why don't we replace the beef soup with the pumpkin soup? Everyone can eat that.|Hay mình đổi súp bò thành súp bí đỏ? Món đó ai cũng ăn được.
 W: Good thinking. I'll make the change and e-mail the final version to the caterer right away.|Ý hay đấy. Tôi sẽ đổi rồi gửi ngay bản cuối cho bên nấu tiệc.
@@ -184,7 +184,7 @@ M: Each office gets five spaces for free. Additional ones cost sixty dollars a m
 M: Priya, could you do me a favor? I'm scheduled to work at the reception desk on Saturday, but my sister is getting married that day.|Priya, giúp tôi một việc được không? Thứ Bảy tôi có ca ở quầy lễ tân, mà hôm đó em gái tôi cưới.
 W: Congratulations! I'm free on Saturday. I could cover your shift if you take mine on Tuesday evening.|Chúc mừng nhé! Thứ Bảy tôi rảnh. Tôi làm thay ca của anh, nếu anh nhận ca tối thứ Ba của tôi.
 M: Tuesday evening is perfect. Do we need to tell Mr. Grant?|Tối thứ Ba thì tốt quá. Mình có cần báo ông Grant không?
-W: Yes, all changes have to be entered in the online schedule, and he has to approve them by Thursday.|Có, mọi thay đổi phải nhập vào lịch trên mạng, và ông ấy phải duyệt trước thứ Năm.
+W: Yes, all changes have to be entered in the online schedule, and he has to approve them by Thursday.|Có, mọi thay đổi phải nhập vào lịch trên mạng, và ông ấy phải duyệt chậm nhất là thứ Năm.
 ? What does the man ask the woman to do?|Work in his place|Attend a wedding|Train a receptionist|Call his sister|I'm scheduled to work on Saturday, but... rồi cô đáp I could cover your shift: làm thay ca.
 ? When will the man most likely work?|On Tuesday|On Thursday|On Friday|On Saturday|Anh đổi sang ca tối thứ Ba của cô: Tuesday evening is perfect. Thứ Bảy là ca anh muốn nhờ, bẫy.
 ? What does the woman say about schedule changes?|They need a manager's approval|They must be made on paper|They are not allowed on weekends|They cost extra money|He has to approve them by Thursday: cần ông Grant duyệt. Online schedule nên không phải trên giấy.
@@ -192,7 +192,7 @@ W: Yes, all changes have to be entered in the online schedule, and he has to app
 W: Hello, this is Dana from the Lakeside Hotel. We received our furniture order this morning, but there are only thirty chairs. We ordered forty.|Xin chào, tôi là Dana ở khách sạn Lakeside. Sáng nay chúng tôi nhận đơn đồ nội thất, nhưng chỉ có ba mươi cái ghế. Chúng tôi đặt bốn mươi.
 M: I'm sorry about that. It seems the last ten were left in our warehouse. We can ship them tomorrow.|Tôi xin lỗi về việc này. Có vẻ mười cái cuối bị để lại trong kho. Mai chúng tôi gửi đi được.
 W: I'm afraid that's too late. We have a wedding reception here tonight.|Tôi e là quá muộn. Tối nay ở đây có tiệc cưới.
-M: I understand. I'll put them in my own truck and bring them over myself. I can be there by three.|Tôi hiểu. Tôi sẽ chất lên xe tải của tôi và tự chở tới. Tôi tới được trước ba giờ.
+M: I understand. I'll put them in my own truck and bring them over myself. I can be there by three.|Tôi hiểu. Tôi sẽ chất lên xe tải của tôi và tự chở tới. Chậm nhất là ba giờ tôi tới được.
 ? What is the problem?|Some items are missing|A bill is incorrect|Some chairs are damaged|A truck has broken down|Đặt bốn mươi mà chỉ nhận ba mươi: thiếu hàng. Không ai nói ghế hỏng.
 ? What does the woman say will happen tonight?|A wedding event will take place|A new hotel will welcome its first guests|A shipment will arrive|A warehouse will close|We have a wedding reception here tonight.
 ? What does the man say he will do?|Make a delivery himself|Offer a discount|Send a replacement tomorrow|Check a warehouse|Bring them over myself: tự mang tới. Gửi ngày mai là đề nghị lúc đầu đã bị từ chối.
@@ -304,7 +304,7 @@ W: Visit our website and answer five short questions to get a price in seconds.|
 @4 Buổi họp nhân viên cửa hàng | excerpt from a meeting | M:us
 M: Good morning, everyone. Before we open, I have some good news. Last month our store had the highest customer satisfaction score in the whole region.|Chào buổi sáng mọi người. Trước khi mở cửa, tôi có tin vui. Tháng trước cửa hàng mình có điểm hài lòng của khách cao nhất cả vùng.
 M: Many shoppers wrote that our staff helped them find exactly what they needed. That's because of you.|Nhiều khách viết rằng nhân viên đã giúp họ tìm đúng thứ họ cần. Đó là nhờ các bạn.
-M: To celebrate, the head office is buying us lunch on Friday. There's a list in the break room. Please write down what you'd like to eat by the end of the day.|Để ăn mừng, trụ sở chính sẽ đãi bữa trưa thứ Sáu. Có một danh sách ở phòng nghỉ. Mọi người ghi món mình muốn ăn trước cuối ngày nhé.
+M: To celebrate, the head office is buying us lunch on Friday. There's a list in the break room. Please write down what you'd like to eat by the end of the day.|Để ăn mừng, trụ sở chính sẽ đãi bữa trưa thứ Sáu. Có một danh sách ở phòng nghỉ. Mọi người ghi món mình muốn ăn chậm nhất là cuối ngày nhé.
 M: Now, let's talk about the window display for summer.|Giờ mình bàn về cách trưng bày cửa kính cho mùa hè.
 ? What good news does the speaker share?|The store received a high rating|The store will get a new manager|Sales prices were lowered|A new branch is opening|The highest customer satisfaction score: được đánh giá cao.
 ? What are listeners asked to do today?|Choose a meal|Decorate a break room|Complete a survey|Call customers|Write down what you'd like to eat by the end of the day: chọn món.
@@ -330,7 +330,7 @@ M: Coming up next, Sandra has your weekend weather.|Tiếp theo, Sandra sẽ bá
 M: Hi Laura, it's Daniel. I've just looked at the three logo designs you sent for the bakery.|Chào Laura, Daniel đây. Tôi vừa xem ba mẫu logo cô gửi cho tiệm bánh.
 M: The first two are nice, but the one with the little oven? I showed it to the owner, and she couldn't stop smiling.|Hai mẫu đầu đẹp, nhưng mẫu có cái lò nướng nhỏ thì sao nhỉ? Tôi cho chủ tiệm xem, cô ấy cười mãi không thôi.
 M: She only has one request. She'd like the background to be blue instead of gray, to match her shop.|Cô ấy chỉ có một yêu cầu. Cô muốn nền màu xanh dương thay vì xám, cho hợp với tiệm.
-M: The sign maker needs the file by Wednesday, so could you send me the new version tomorrow? Thanks a lot.|Thợ làm bảng hiệu cần tệp trước thứ Tư, nên mai cô gửi tôi bản mới được không? Cảm ơn nhiều.
+M: The sign maker needs the file by Wednesday, so could you send me the new version tomorrow? Thanks a lot.|Thợ làm bảng hiệu cần tệp chậm nhất là thứ Tư, nên mai cô gửi tôi bản mới được không? Cảm ơn nhiều.
 ? Who most likely is the listener?|A graphic designer|A baker|A maker of street signs|A shop owner|The three logo designs you sent: người nghe gửi mẫu logo nên là nhà thiết kế.
 ? What does the speaker imply when he says, "she couldn't stop smiling"?|The owner liked a design|The owner made a joke|A photo was funny|A shop was busy|Nói ngay sau khi cho chủ tiệm xem mẫu có lò nướng: cô ấy rất thích mẫu đó.
 ? What does the speaker ask the listener to change?|A color|A price|A shop name|A delivery address|Blue instead of gray: đổi màu nền.

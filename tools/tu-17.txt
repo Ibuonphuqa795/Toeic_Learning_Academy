@@ -17,7 +17,7 @@ voyage|n|ˈvɔɪɪdʒ|ˈvɔɪɪdʒ|VOI-ịj|chuyến đi biển dài|The voyage 
 # 184|Nơi chốn trong phố|Places in town
 bookstore|n|ˈbʊkstɔːr|ˈbʊkstɔː|BÚC-xto|tiệm sách|The author will sign copies at the bookstore.|Tác giả sẽ ký tặng sách ở tiệm.|Anh dùng: bookshop
 supermarket|n|ˈsuːpərmɑːrkɪt|ˈsuːpəmɑːkɪt|XU-pờ-ma-kịt|siêu thị|The supermarket is open until midnight.|Siêu thị mở tới nửa đêm.|gần nghĩa: grocery store
-florist|n|ˈflɔːrɪst|ˈflɒrɪst|PHLO-rixt|người bán hoa, tiệm hoa|The florist will deliver the roses by noon.|Tiệm hoa sẽ giao hoa hồng trước trưa.|flower shop (tiệm hoa)
+florist|n|ˈflɔːrɪst|ˈflɒrɪst|PHLO-rixt|người bán hoa, tiệm hoa|The florist will deliver the roses by noon.|Tiệm hoa sẽ giao hoa hồng chậm nhất là trưa.|flower shop (tiệm hoa)
 boutique|n|buːˈtiːk|buːˈtiːk|bu-TIIK|cửa hàng thời trang nhỏ|She opened a boutique on a quiet street.|Cô ấy mở tiệm thời trang nhỏ trên con đường yên tĩnh.|boutique hotel (khách sạn nhỏ, sang)
 mall|n|mɔːl|mɔːl|mol|trung tâm mua sắm|The mall has free parking on weekends.|Trung tâm mua sắm cho đậu xe miễn phí cuối tuần.|shopping mall
 kiosk|n|ˈkiːɑːsk|ˈkiːɒsk|KI-oxk|quầy nhỏ; máy tự phục vụ|Print your boarding pass at the kiosk.|In thẻ lên máy bay ở máy tự phục vụ.|self-service kiosk
@@ -61,7 +61,7 @@ whiteboard|n|ˈwaɪtbɔːrd|ˈwaɪtbɔːd|QUAIT-bo(đ)|bảng trắng|The schedu
 chalk|n|tʃɔːk|tʃɔːk|chok|phấn viết|Today's menu is written in chalk by the door.|Thực đơn hôm nay viết bằng phấn cạnh cửa.|chữ l câm
 staple|v, n|ˈsteɪpl|ˈsteɪpl|XTÊI-pồl|bấm ghim; ghim bấm|Please staple the pages together.|Xin bấm các trang lại với nhau.|cái bấm: stapler
 index|n|ˈɪndeks|ˈɪndeks|IN-đéc-x|bảng tra ở cuối sách; chỉ số|Look for the topic in the index at the back.|Tìm đề mục trong bảng tra ở cuối sách.|index finger (ngón trỏ)
-outline|n, v|ˈaʊtlaɪn|ˈaʊtlaɪn|AUT-lain|dàn ý; nêu những ý chính|Send me an outline of your talk by Friday.|Gửi tôi dàn ý bài nói trước thứ Sáu.|outline a plan (nêu nét chính)
+outline|n, v|ˈaʊtlaɪn|ˈaʊtlaɪn|AUT-lain|dàn ý; nêu những ý chính|Send me an outline of your talk by Friday.|Gửi tôi dàn ý bài nói chậm nhất là thứ Sáu.|outline a plan (nêu nét chính)
 # 187|Chăm sóc bản thân|Personal care
 soap|n|soʊp|səʊp|xâup|xà bông|There is no soap in the restroom.|Nhà vệ sinh hết xà bông.|a bar of soap (cục xà bông)
 shampoo|n|ʃæmˈpuː|ʃæmˈpuː|shem-PU|dầu gội|The hotel provides shampoo and towels.|Khách sạn có sẵn dầu gội và khăn.|a bottle of shampoo
@@ -171,7 +171,7 @@ emerge|v|ɪˈmɜːrdʒ|ɪˈmɜːdʒ|i-MƠJ|nổi lên, xuất hiện|Several pro
 exclude|v|ɪkˈskluːd|ɪkˈskluːd|ịk-XCLU(Đ)|loại trừ, không gồm|These prices exclude tax.|Giá này chưa gồm thuế.|trái nghĩa: include
 execute|v|ˈeksɪkjuːt|ˈeksɪkjuːt|ÉC-xi-kiut|thực hiện|The team is ready to execute the plan.|Cả nhóm sẵn sàng thực hiện kế hoạch.|người điều hành: executive
 expose|v|ɪkˈspoʊz|ɪkˈspəʊz|ịk-XPÂUZ|để lộ ra, cho tiếp xúc|Do not expose the film to light.|Đừng để phim tiếp xúc với ánh sáng.|expose A to B
-fulfill|v|fʊlˈfɪl|fʊlˈfɪl|phun-PHIU|hoàn thành, đáp ứng|We can fulfill your order by Thursday.|Chúng tôi có thể giao đủ đơn của bạn trước thứ Năm.|fulfill a requirement (đáp ứng yêu cầu)
+fulfill|v|fʊlˈfɪl|fʊlˈfɪl|phun-PHIU|hoàn thành, đáp ứng|We can fulfill your order by Thursday.|Chúng tôi có thể giao đủ đơn của bạn chậm nhất là thứ Năm.|fulfill a requirement (đáp ứng yêu cầu)
 impress|v|ɪmˈpres|ɪmˈpres|im-PREX|gây ấn tượng|His portfolio is sure to impress the director.|Bộ hồ sơ tác phẩm của anh ấy chắc chắn gây ấn tượng với giám đốc.|be impressed with
 initiate|v|ɪˈnɪʃieɪt|ɪˈnɪʃieɪt|i-NI-shi-êit|khởi đầu, khởi xướng|The city will initiate a recycling program in June.|Tháng Sáu thành phố sẽ khởi xướng chương trình tái chế.|danh từ: initiative
 # 194|Động từ Part 5, nhóm sáu|Part 5 verbs, set six

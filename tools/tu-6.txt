@@ -28,7 +28,7 @@ acknowledge|v|əkˈnɑːlɪdʒ|əkˈnɒlɪdʒ|ợk-NO-lịj|xác nhận đã nh�
 concern|n, v|kənˈsɜːrn|kənˈsɜːn|kần-XƠN|mối quan tâm, lo ngại|Please contact us with any concern.|Hãy liên hệ nếu có điều gì lo ngại.|be concerned about (lo về); To whom it may concern (kính gửi người phụ trách)
 convey|v|kənˈveɪ|kənˈveɪ|kần-VÊI|truyền đạt|Please convey our thanks to your team.|Xin chuyển lời cảm ơn của chúng tôi tới nhóm bạn.|convey a message. conveyor belt (băng chuyền)
 correspondence|n|ˌkɔːrəˈspɑːndəns|ˌkɒrəˈspɒndəns|ko-rờ-XPON-đầnx|thư từ|Keep a copy of all correspondence.|Hãy giữ bản sao mọi thư từ.|Không đếm được. correspond with (trao đổi thư từ với)
-reply|v, n|rɪˈplaɪ|rɪˈplaɪ|ri-PLAI|trả lời|Kindly reply by the end of the day.|Vui lòng trả lời trước cuối ngày.|reply to an e-mail (phải có to). Đồng nghĩa: respond to
+reply|v, n|rɪˈplaɪ|rɪˈplaɪ|ri-PLAI|trả lời|Kindly reply by the end of the day.|Vui lòng trả lời chậm nhất là cuối ngày.|reply to an e-mail (phải có to). Đồng nghĩa: respond to
 invitation|n|ˌɪnvɪˈteɪʃn|ˌɪnvɪˈteɪʃn|in-vi-TÊI-shần|lời mời, thiệp mời|Over three hundred people accepted the invitation.|Hơn ba trăm người đã nhận lời mời.|accept, decline an invitation (nhận, từ chối lời mời)
 # 38|Máy tính và Internet|Computers and the Internet
 password|n|ˈpæswɜːrd|ˈpɑːswɜːd|PEX-uợt|mật khẩu|Change your password every three months.|Hãy đổi mật khẩu ba tháng một lần.|reset a password (đặt lại mật khẩu)
@@ -50,7 +50,7 @@ connect|v|kəˈnekt|kəˈnekt|kờ-NEK(T)|kết nối|I can't connect my laptop 
 broadcast|n, v|ˈbrɔːdkæst|ˈbrɔːdkɑːst|BRO-đ-kaxt|chương trình phát sóng, phát sóng|The game will be shown in a live broadcast.|Trận đấu sẽ được phát trực tiếp.|broadcast, broadcast, broadcast; live broadcast
 journalist|n|ˈdʒɜːrnəlɪst|ˈdʒɜːnəlɪst|GIƠ-nờ-lixt|nhà báo|A journalist interviewed the museum director.|Một nhà báo phỏng vấn giám đốc bảo tàng.|journalism (nghề báo); reporter (phóng viên)
 headline|n|ˈhedlaɪn|ˈhedlaɪn|HÉT-lain|tiêu đề báo|The headline caught my attention.|Tiêu đề đó làm tôi chú ý.|make headlines (lên trang nhất)
-editor|n|ˈedɪtər|ˈedɪtə|E-đi-tờ|biên tập viên|Send your article to the editor by noon.|Gửi bài cho biên tập viên trước mười hai giờ trưa.|edit (biên tập); edition (ấn bản); editorial (xã luận)
+editor|n|ˈedɪtər|ˈedɪtə|E-đi-tờ|biên tập viên|Send your article to the editor by noon.|Gửi bài cho biên tập viên chậm nhất là mười hai giờ trưa.|edit (biên tập); edition (ấn bản); editorial (xã luận)
 issue|n, v|ˈɪʃuː|ˈɪʃuː|I-shiu|số báo, vấn đề, phát hành|Our photo appears in the May issue of the magazine.|Ảnh của chúng tôi có trong số tháng Năm của tạp chí.|Ba nghĩa hay hỏi: số báo; vấn đề; issue a refund (cấp hoàn tiền)
 host|n, v|hoʊst|həʊst|hâuxt|người dẫn chương trình, đăng cai|Our host today is Maria Lopez.|Người dẫn chương trình hôm nay là Maria Lopez.|host an event (tổ chức sự kiện)
 station|n|ˈsteɪʃn|ˈsteɪʃn|XTÊI-shần|đài, nhà ga|You are listening to the city's favorite radio station.|Bạn đang nghe đài được yêu thích nhất thành phố.|radio station; train station; gas station

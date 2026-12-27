@@ -97,7 +97,7 @@ The laundry room will stay closed for the whole day. We are sorry for the troubl
 ? What are tenants advised to do on Tuesday?|Store some water|Leave the building|Call a plumber|Empty the basement|Filling a few bottles the night before: đêm trước thứ Tư là thứ Ba.
 @7 Trò chuyện nhóm | Đơn hàng hoa cho khách sạn
 == Group chat
-Nadia Karim (8:42 A.M.): Good morning. The Regent Hotel just called. They need the table flowers by 2 P.M. instead of 4 P.M.|Nadia Karim (8:42 A.M.): Chào buổi sáng. Khách sạn Regent vừa gọi. Họ cần hoa để bàn trước 2 giờ chiều thay vì 4 giờ.
+Nadia Karim (8:42 A.M.): Good morning. The Regent Hotel just called. They need the table flowers by 2 P.M. instead of 4 P.M.|Nadia Karim (8:42 A.M.): Chào buổi sáng. Khách sạn Regent vừa gọi. Họ cần hoa để bàn chậm nhất là 2 giờ chiều thay vì 4 giờ.
 Leo Marsh (8:44 A.M.): That's tight. We have twenty arrangements to make, and only twelve are finished.|Leo Marsh (8:44 A.M.): Gấp quá. Mình phải làm hai mươi bình mà mới xong mười hai.
 Nadia Karim (8:45 A.M.): I can come to the shop at ten and help.|Nadia Karim (8:45 A.M.): Mười giờ tôi tới tiệm phụ được.
 Leo Marsh (8:46 A.M.): You're a lifesaver. Then we'll be fine. But who will drive? My van is at the garage.|Leo Marsh (8:46 A.M.): Bạn cứu tôi rồi. Vậy là ổn. Nhưng ai lái xe? Xe tải của tôi đang ở gara.
@@ -115,7 +115,7 @@ Nadia Karim (8:56 A.M.): Perfect. I'll let the hotel know.|Nadia Karim (8:56 A.M
 : Subject|A request
 Dear Professor Reeves,|Kính gửi giáo sư Reeves,
 I hope you are well. I was a student in your marketing class two years ago, and I wrote my final paper on small coffee companies. You kindly said it was one of the best in the class.|Mong thầy khỏe. Em là sinh viên lớp tiếp thị của thầy hai năm trước, bài cuối kỳ em viết về các công ty cà phê nhỏ. Thầy từng khen đó là một trong những bài hay nhất lớp.
-I am now applying for a position at Harlan Foods, and they have asked for a letter from a former teacher. Would you be willing to write one for me? The letter should be sent directly to the company by February 20.|Giờ em xin việc ở Harlan Foods và họ cần thư của một giáo viên cũ. Thầy có thể viết giúp em không? Thư cần gửi thẳng tới công ty trước 20 tháng 2.
+I am now applying for a position at Harlan Foods, and they have asked for a letter from a former teacher. Would you be willing to write one for me? The letter should be sent directly to the company by February 20.|Giờ em xin việc ở Harlan Foods và họ cần thư của một giáo viên cũ. Thầy có thể viết giúp em không? Thư cần gửi thẳng tới công ty chậm nhất là 20 tháng 2.
 I have attached my résumé and the job advertisement so that you can see what they are looking for. If you would like to talk, I am free most afternoons.|Em đính kèm sơ yếu lý lịch và tin tuyển dụng để thầy biết họ cần gì. Nếu thầy muốn trao đổi, em rảnh hầu hết các buổi chiều.
 Sincerely, Mina Sorensen|Kính thư, Mina Sorensen
 ? What is the purpose of the e-mail?|To ask for a letter|To apply for a job|To submit a final paper|To register for a class|Would you be willing to write one: one là a letter.
@@ -131,7 +131,7 @@ The studio has already hired forty local people, including carpenters and driver
 ? What is suggested about the chimney?|It is well known to local people|It is still used every day|It will be taken down|It was built less than two years ago|Everyone in town knows it.
 @7 Trang web | Quy định thuê thuyền kayak
 == Pebble Bay Kayaks: Before You Go
-Rentals are available from May through September, 8 A.M. to 5 P.M. All boats must be back by 5:30 P.M. There is a charge of $15 for every half hour that a boat is late.|Cho thuê từ tháng 5 tới tháng 9, 8 giờ sáng tới 5 giờ chiều. Thuyền phải trả trước 5 giờ 30 chiều. Trễ mỗi nửa tiếng tính thêm 15 đô.
+Rentals are available from May through September, 8 A.M. to 5 P.M. All boats must be back by 5:30 P.M. There is a charge of $15 for every half hour that a boat is late.|Cho thuê từ tháng 5 tới tháng 9, 8 giờ sáng tới 5 giờ chiều. Thuyền phải trả chậm nhất là 5 giờ 30 chiều. Trễ mỗi nửa tiếng tính thêm 15 đô.
 The price includes a life jacket, a paddle, and a waterproof bag for your phone. Everyone must wear a life jacket on the water, even strong swimmers.|Giá đã gồm áo phao, mái chèo và túi chống nước cho điện thoại. Ai xuống nước cũng phải mặc áo phao, kể cả người bơi giỏi.
 Children under twelve must share a boat with an adult. First-time paddlers are asked to watch a ten-minute safety video at the office.|Trẻ dưới mười hai tuổi phải đi chung thuyền với người lớn. Người mới chèo lần đầu cần xem video an toàn mười phút ở văn phòng.
 If the wind is strong, we may close without notice. In that case, you will get your money back.|Nếu gió mạnh, chúng tôi có thể đóng cửa mà không báo trước. Khi đó bạn được hoàn tiền.
@@ -200,7 +200,7 @@ You are invited to celebrate the 25th anniversary of Delmar Printing|Trân trọ
 : Date|Friday, May 16
 : Time|6:30 P.M. to 10:00 P.M.
 : Place|The Garden Room, Hotel Marlowe
-Dinner will be served at 7:00 P.M., followed by a short talk by our founder, Oscar Delmar, and live music. Please reply to Tessa Boyd by May 2 and tell her if you would like the fish, the chicken, or the vegetarian meal.|Bữa tối lúc 7 giờ, sau đó là phát biểu ngắn của nhà sáng lập Oscar Delmar và nhạc sống. Vui lòng trả lời Tessa Boyd trước 2 tháng 5 và cho biết bạn chọn món cá, gà hay món chay.
+Dinner will be served at 7:00 P.M., followed by a short talk by our founder, Oscar Delmar, and live music. Please reply to Tessa Boyd by May 2 and tell her if you would like the fish, the chicken, or the vegetarian meal.|Bữa tối lúc 7 giờ, sau đó là phát biểu ngắn của nhà sáng lập Oscar Delmar và nhạc sống. Vui lòng trả lời Tessa Boyd chậm nhất là 2 tháng 5 và cho biết bạn chọn món cá, gà hay món chay.
 Each guest may bring one other person. Parking at the hotel is free for guests of this event.|Mỗi khách được đi cùng một người. Khách dự tiệc đỗ xe miễn phí ở khách sạn.
 == E-mail
 : To|Tessa Boyd

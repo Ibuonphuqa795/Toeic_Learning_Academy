@@ -33,7 +33,7 @@ upgrade|v, n|ấp-GRÂY(D)|nâng cấp|We plan to upgrade our computers next yea
 # 19|Nhà đất và xây dựng|Property
 property|n|PRÓ-pờ-ti|bất động sản, tài sản|The property includes a large garden.|Bất động sản này có một khu vườn lớn.|property manager (quản lý tòa nhà)
 tenant|n|TÉ-nần(t)|người thuê nhà|The new tenant will move in on Sunday.|Người thuê mới sẽ dọn vào Chủ nhật.|tenant (người thuê), landlord (chủ nhà)
-lease|n, v|lis|hợp đồng thuê; cho thuê|The lease ends in December.|Hợp đồng thuê kết thúc vào tháng Mười Hai.|sign a lease (ký hợp đồng thuê), thời hạn dài hơn rent
+lease|n, v|lis|hợp đồng thuê; cho thuê|The lease ends in December.|Hợp đồng thuê kết thúc vào tháng Mười Hai.|sign a lease (ký hợp đồng thuê); lease thường có hợp đồng và thời hạn rõ ràng
 construction|n|kần-STRỚK-shần|việc xây dựng|Construction of the bridge took four years.|Việc xây cầu mất bốn năm.|under construction (đang xây); construction site
 architect|n|Á-ki-tek(t)|kiến trúc sư|The architect showed us three designs.|Kiến trúc sư cho chúng tôi xem ba thiết kế.|ch đọc là k; architecture (kiến trúc)
 landlord|n|LÉN(D)-lo(d)|chủ nhà cho thuê|The landlord agreed to paint the walls.|Chủ nhà đồng ý sơn lại tường.|Hội thoại Part 3 thường là tenant gọi landlord
@@ -41,7 +41,7 @@ utility|n|iu-TÍ-lờ-ti|dịch vụ điện nước|The utility bill arrives ev
 blueprint|n|BLÚ-prin(t)|bản vẽ thiết kế|The workers are looking at a blueprint.|Các công nhân đang xem bản vẽ.|Hay gặp ở Part 1, cảnh công trường
 residential|adj|re-zi-ĐÉN-shồ|thuộc khu dân cư|This is a quiet residential area.|Đây là khu dân cư yên tĩnh.|resident (cư dân), residence (nơi ở); commercial (thương mại)
 furnished|adj|PHƠ-nịsh(t)|có sẵn nội thất|We are looking for a furnished apartment.|Chúng tôi đang tìm căn hộ có sẵn nội thất.|furniture (nội thất, không đếm được)
-contractor|n|KÓN-trek-tờ|nhà thầu|The contractor will finish the kitchen by Friday.|Nhà thầu sẽ làm xong bếp trước thứ Sáu.|subcontractor (thầu phụ)
+contractor|n|KÓN-trek-tờ|nhà thầu|The contractor will finish the kitchen by Friday.|Nhà thầu sẽ làm xong bếp chậm nhất là thứ Sáu.|subcontractor (thầu phụ)
 remodel|v|ri-MÓ-đồ|tu sửa, thiết kế lại|They closed the store to remodel it.|Họ đóng cửa hàng để tu sửa.|đồng nghĩa: renovate
 location|n|lâu-KÂY-shần|vị trí, địa điểm|The cafe has a perfect location by the beach.|Quán cà phê có vị trí tuyệt vời cạnh biển.|be conveniently located (có vị trí thuận tiện)
 adjacent|adj|ờ-JÂY-sần(t)|liền kề|The parking area is adjacent to the museum.|Bãi đỗ xe nằm liền kề bảo tàng.|adjacent TO (= next to), hay thi giới từ
@@ -55,9 +55,9 @@ sustainable|adj|sợs-TÂY-nờ-bồ|bền vững|The hotel uses sustainable bui
 waste|n, v|wây(st)|chất thải; lãng phí|The program aims to cut food waste.|Chương trình nhằm giảm lãng phí thực phẩm.|waste time ON; đọc giống waist (vòng eo)
 emission|n|i-MÍ-shần|khí thải|New buses will lower the emission of harmful gas.|Xe buýt mới sẽ giảm lượng khí thải độc hại.|emit (v): thải ra; carbon emissions
 research|n, v|RÍ-sơch|nghiên cứu|The research shows that sleep improves memory.|Nghiên cứu cho thấy giấc ngủ cải thiện trí nhớ.|không đếm được; conduct research (tiến hành nghiên cứu)
-analysis|n|ờ-NÉ-lờ-sịs|sự phân tích|The analysis will be ready by Thursday.|Bản phân tích sẽ xong trước thứ Năm.|số nhiều: analyses; analyze (v), analyst (nhà phân tích)
+analysis|n|ờ-NÉ-lờ-sịs|sự phân tích|The analysis will be ready by Thursday.|Bản phân tích sẽ xong chậm nhất là thứ Năm.|số nhiều: analyses; analyze (v), analyst (nhà phân tích)
 outcome|n|AUT-kầm|kết quả|We are pleased with the outcome of the talks.|Chúng tôi hài lòng với kết quả đàm phán.|đồng nghĩa: result
-solar|adj|SÂU-lờ|thuộc mặt trời|The roof is covered with solar panels.|Mái nhà được phủ tấm pin mặt trời.|solar power / energy (điện mặt trời)
+solar|adj|SÂU-lờ|thuộc mặt trời|The roof is covered with solar panels.|Mái nhà được phủ tấm pin mặt trời.|solar power (điện mặt trời); solar energy (năng lượng mặt trời)
 consumption|n|kần-SẤMP-shần|sự tiêu thụ|Water consumption goes up in summer.|Lượng nước tiêu thụ tăng vào mùa hè.|energy consumption; consume (v)
 pollution|n|pờ-LÚ-shần|sự ô nhiễm|Air pollution is a serious problem in large cities.|Ô nhiễm không khí là vấn đề nghiêm trọng ở thành phố lớn.|pollute (v), pollutant (chất ô nhiễm)
 laboratory|n|LÉ-brờ-to-ri|phòng thí nghiệm|Samples are sent to the laboratory every morning.|Mẫu được gửi đến phòng thí nghiệm mỗi sáng.|viết tắt: lab; Anh-Anh đọc lờ-BÓ-rờ-tri
@@ -82,7 +82,7 @@ emergency|n|i-MƠ-jần-si|trường hợp khẩn cấp|In an emergency, use the
 exhibition|n|ek-si-BÍ-shần|triển lãm|The exhibition features paintings of old Hue.|Triển lãm trưng bày tranh về Huế xưa.|exhibit (v, n) đọc ig-ZÍ-bịt; = exhibit, show
 gallery|n|GÉ-lờ-ri|phòng tranh|The gallery is free on the first Sunday of the month.|Phòng tranh miễn phí vào Chủ nhật đầu tháng.|art gallery (phòng trưng bày nghệ thuật)
 audience|n|Ó-đi-ần(s)|khán giả|The audience clapped for five minutes.|Khán giả vỗ tay suốt năm phút.|danh từ tập hợp; Part 4 hay hỏi intended audience
-admission|n|ợt-MÍ-shần|vé vào cửa, sự nhận vào|Admission is free for students.|Sinh viên được vào cửa miễn phí.|admission fee (phí vào cửa); admit (v)
+admission|n|ợt-MÍ-shần|sự vào cửa, phí vào cửa; sự nhận vào|Admission is free for students.|Sinh viên được vào cửa miễn phí.|admission fee (phí vào cửa); admit (v)
 author|n|Ó-thờ|tác giả|The author will sign books after the talk.|Tác giả sẽ ký tặng sách sau buổi nói chuyện.|co-author (đồng tác giả). Đừng nhầm authority
 publish|v|PỚ-blịsh|xuất bản|We publish a new issue every month.|Chúng tôi phát hành số mới mỗi tháng.|publisher (nhà xuất bản), publication (ấn phẩm)
 review|n, v|ri-VIÚ|bài đánh giá; xem lại|The film received an excellent review.|Bộ phim nhận được bài đánh giá xuất sắc.|review the contract (xem lại hợp đồng)
@@ -91,7 +91,7 @@ article|n|Á-ti-kồ|bài báo|I read an article about the new train.|Tôi đọ
 donate|v|ĐÂU-nây(t)|quyên góp|Many visitors donate money to the museum.|Nhiều khách tham quan quyên tiền cho bảo tàng.|donate A TO B; donation (n), donor (người tặng)
 volunteer|n, v|vo-lần-TÍA|tình nguyện viên; tình nguyện|Each volunteer will receive a T-shirt.|Mỗi tình nguyện viên sẽ nhận một áo thun.|volunteer TO do; nhấn âm cuối
 award|n, v|ờ-WÓ(D)|giải thưởng; trao tặng|She won an award for best design.|Cô ấy giành giải thiết kế đẹp nhất.|award-winning (đoạt giải); awards ceremony (lễ trao giải)
-register|v|RÉ-jịs-tờ|đăng ký|You must register for the class by Monday.|Bạn phải đăng ký lớp học trước thứ Hai.|register FOR = sign up for; registration (n)
+register|v|RÉ-jịs-tờ|đăng ký|You must register for the class by Monday.|Bạn phải đăng ký lớp học chậm nhất là thứ Hai.|register FOR = sign up for; registration (n)
 renowned|adj|ri-NAUN(D)|nổi tiếng|The city is renowned for its food.|Thành phố nổi tiếng về ẩm thực.|renowned FOR = famous for, well known for
 collection|n|kờ-LÉK-shần|bộ sưu tập; việc thu gom|The museum has a large collection of Cham art.|Bảo tàng có bộ sưu tập lớn về nghệ thuật Chăm.|collect (v), collector (nhà sưu tập)
 # 23|Trạng từ hay gặp ở Part 5|Key adverbs
@@ -115,7 +115,7 @@ although|conj|ol-ĐÂU|mặc dù (+ mệnh đề)|Although it was raining, the t
 despite|prep|đi-SPAIT|mặc dù (+ danh từ)|Despite the rain, the tour continued.|Mặc dù có mưa, chuyến tham quan vẫn tiếp tục.|despite + N / V-ing = in spite of. Không có of sau despite
 however|adv|hau-É-vờ|tuy nhiên|The room is small; however, it has a lovely view.|Phòng nhỏ; tuy nhiên, nó có tầm nhìn rất đẹp.|Trạng từ nối: đứng sau dấu chấm hoặc chấm phẩy, trước dấu phẩy
 therefore|adv|ĐÉ-pho|vì vậy|The road is closed; therefore, we must take a detour.|Đường bị đóng; vì vậy, chúng ta phải đi đường vòng.|= as a result, consequently. Hay thi ở Part 6
-unless|conj|ần-LÉS|trừ khi, nếu không|You cannot enter unless you have a ticket.|Bạn không thể vào trừ khi có vé.|unless = if not, vế sau không phủ định nữa
+unless|conj|ần-LÉS|trừ khi, nếu không|You cannot enter unless you have a ticket.|Bạn không thể vào trừ khi có vé.|unless = if not, nên đổi từ if not sang unless thì bỏ not
 because of|prep|bi-KÓZ ợv|bởi vì (+ danh từ)|The game was canceled because of the storm.|Trận đấu bị hủy vì cơn bão.|because of + N = due to; because + S + V
 instead of|prep|in-STÉT ợv|thay vì|We took the train instead of the bus.|Chúng tôi đi tàu thay vì xe buýt.|instead of + N / V-ing; instead đứng một mình là trạng từ
 regardless of|prep|ri-GÁT-lịs ợv|bất kể|Everyone is welcome, regardless of age.|Ai cũng được chào đón, bất kể tuổi tác.|regardless of + N (bất kể điều gì)

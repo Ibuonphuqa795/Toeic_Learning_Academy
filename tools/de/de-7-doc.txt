@@ -36,7 +36,7 @@ Từ vựng|The tea is sold in ___ boxes, so it makes a lovely gift.|attractive|
 : Subject|Time sheets
 Hello everyone,|Chào mọi người,
 This month, the bank will be closed on Monday, June 30. To make sure that you are paid (1), we need to send your information one day earlier than usual.|Tháng này ngân hàng nghỉ thứ Hai, 30 tháng 6. Để các bạn được trả lương đúng hạn, chúng tôi cần gửi thông tin sớm hơn thường lệ một ngày.
-Please hand in your time sheet by noon on Friday. (2). If you worked any extra hours, do not forget (3) your supervisor's signature.|Vui lòng nộp phiếu giờ làm trước trưa thứ Sáu. Phiếu nộp trễ sẽ được tính vào tháng sau. Nếu có làm thêm giờ, đừng quên xin chữ ký của giám sát.
+Please hand in your time sheet by noon on Friday. (2). If you worked any extra hours, do not forget (3) your supervisor's signature.|Vui lòng nộp phiếu giờ làm chậm nhất là trưa thứ Sáu. Phiếu nộp trễ sẽ được tính vào tháng sau. Nếu có làm thêm giờ, đừng quên xin chữ ký của giám sát.
 Thank you for your (4). I know that Friday is a busy day in the warehouse.|Cảm ơn các bạn đã hợp tác. Tôi biết thứ Sáu ở kho rất bận.
 ? on time|in time for|at times|by the time|on time = đúng hạn.|in time for cần danh từ theo sau; at times = thỉnh thoảng; by the time cần mệnh đề.
 ? Any that arrive later will be paid next month|The bank has a branch near the warehouse|We are looking for a new supervisor|The office was painted last Friday|Câu trước nêu hạn nộp nên câu tiếp nói điều xảy ra khi nộp trễ.|Vị trí ngân hàng, tuyển giám sát và sơn văn phòng đều lạc ý.
@@ -140,7 +140,7 @@ Prices start at $35 for a soft cover. Need it for a birthday? For $15 more, we c
 Dear Ms. Haddad,|Kính gửi cô Haddad,
 On behalf of the Coleman Foundation, I am delighted to tell you that you have been chosen to receive our nursing scholarship. We received more than six hundred applications this year, and yours stood out because of your work with patients at the Hillside Home.|Thay mặt Quỹ Coleman, tôi vui mừng báo cô được chọn nhận học bổng ngành y tá. Năm nay chúng tôi nhận hơn sáu trăm đơn, và đơn của cô nổi bật nhờ việc cô chăm bệnh nhân ở nhà dưỡng Hillside.
 The scholarship will pay your full course fees for two years. Books and housing are not included, but you may apply for a separate grant for these in September.|Học bổng trả toàn bộ học phí hai năm. Sách và chỗ ở không nằm trong đó, nhưng tháng Chín cô có thể xin một khoản hỗ trợ riêng.
-To accept, please sign the enclosed form and return it by July 31. We also hope that you can join us for dinner on August 14, when you will meet Mrs. Coleman, who was a nurse herself for thirty-five years.|Để nhận, xin ký mẫu đơn gửi kèm và gửi lại trước ngày 31 tháng 7. Mong cô tới dự bữa tối ngày 14 tháng 8 để gặp bà Coleman, người từng làm y tá ba mươi lăm năm.
+To accept, please sign the enclosed form and return it by July 31. We also hope that you can join us for dinner on August 14, when you will meet Mrs. Coleman, who was a nurse herself for thirty-five years.|Để nhận, xin ký mẫu đơn gửi kèm và gửi lại chậm nhất là ngày 31 tháng 7. Mong cô tới dự bữa tối ngày 14 tháng 8 để gặp bà Coleman, người từng làm y tá ba mươi lăm năm.
 Congratulations, Philip Drury|Xin chúc mừng, Philip Drury
 ? Why was the letter written?|To give someone good news|To offer someone a job in a hospital|To ask for a donation|To correct a mistake|Báo cô Haddad được nhận học bổng.
 ? What will the scholarship pay for?|Course fees|Books|Housing|Meals|Books and housing are not included.
@@ -218,7 +218,7 @@ Thank you, Dalia Romero|Cảm ơn, Dalia Romero
 @7 Bài đọc ba | Quầy hàng dịp lễ, bảng giá và email
 == Sell Your Products at Northgate Mall!
 From November 15 to December 31, the mall will rent out small stands in its main hall. More than 20,000 people walk through the hall every day during the holiday season. We are looking for sellers of handmade goods such as candles, toys, and jewelry. Food and drinks may not be sold.|Từ 15 tháng 11 đến 31 tháng 12, khu mua sắm cho thuê quầy nhỏ ở sảnh chính. Mùa lễ mỗi ngày có hơn 20.000 người đi qua sảnh. Chúng tôi tìm người bán đồ thủ công như nến, đồ chơi, nữ trang. Không được bán đồ ăn thức uống.
-To apply, send three photographs of your products to stands@northgate.example by October 10.|Để đăng ký, gửi ba tấm ảnh sản phẩm tới stands@northgate.example trước ngày 10 tháng 10.
+To apply, send three photographs of your products to stands@northgate.example by October 10.|Để đăng ký, gửi ba tấm ảnh sản phẩm tới stands@northgate.example chậm nhất là ngày 10 tháng 10.
 == Stand Prices
 + Location|Size|Rent per Week
 + Near the fountain|Large|$400

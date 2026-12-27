@@ -128,7 +128,7 @@ drive|v, n|draɪv|draɪv|đraiv|lái xe; quãng đường lái|It is a two-hour 
 bicycle|n|ˈbaɪsɪkl|ˈbaɪsɪkl|BAI-xi-kồl|xe đạp|A bicycle is leaning against the wall.|Một chiếc xe đạp dựa vào tường.|bicycle rack (giá để xe đạp)
 # 65|Khách sạn, nhóm hai|More on hotels
 check in|v|ˌtʃek ˈɪn|ˌtʃek ˈɪn|chek IN|làm thủ tục nhận phòng, lên máy bay|Guests may check in after three o'clock.|Khách nhận phòng sau ba giờ.|check-in (danh từ, có gạch nối)
-check out|v|ˌtʃek ˈaʊt|ˌtʃek ˈaʊt|chek AOT|trả phòng; mượn sách; xem thử|You must check out by eleven.|Bạn phải trả phòng trước mười một giờ.|check out a book (mượn sách thư viện)
+check out|v|ˌtʃek ˈaʊt|ˌtʃek ˈaʊt|chek AOT|trả phòng; mượn sách; xem thử|You must check out by eleven.|Bạn phải trả phòng chậm nhất là mười một giờ.|check out a book (mượn sách thư viện)
 guest|n|ɡest|ɡest|gest|khách|Each guest receives a free breakfast.|Mỗi khách được một bữa sáng miễn phí.|guest speaker (diễn giả khách mời)
 inn|n|ɪn|ɪn|in|nhà trọ|We stayed at a small inn near the lake.|Chúng tôi ở nhà trọ nhỏ gần hồ.|Đọc giống in
 resort|n|rɪˈzɔːrt|rɪˈzɔːt|ri-ZOT|khu nghỉ dưỡng|The resort has its own beach.|Khu nghỉ dưỡng có bãi biển riêng.|ski resort (khu trượt tuyết)
@@ -171,7 +171,7 @@ trademark|n|ˈtreɪdmɑːrk|ˈtreɪdmɑːk|TRÊID-mak|nhãn hiệu đã đăng k
 witness|n, v|ˈwɪtnəs|ˈwɪtnəs|UÝT-nợx|nhân chứng; chứng kiến|A witness must sign the form as well.|Người làm chứng cũng phải ký vào đơn.|witness an accident (chứng kiến tai nạn)
 settle|v|ˈsetl|ˈsetl|XE-tồl|giải quyết; thanh toán; ổn định|They hope to settle the dispute this week.|Họ mong giải quyết tranh chấp trong tuần này.|settle a bill (thanh toán hóa đơn); settle in (ổn định chỗ mới)
 liable|adj|ˈlaɪəbl|ˈlaɪəbl|LAI-ờ-bồl|chịu trách nhiệm pháp lý|The hotel is not liable for lost items.|Khách sạn không chịu trách nhiệm về đồ bị mất.|liable for (chịu trách nhiệm về); liability (trách nhiệm)
-draft|n, v|dræft|drɑːft|đreft|bản nháp; soạn thảo|Send me the first draft by Friday.|Gửi tôi bản nháp đầu tiên trước thứ Sáu.|a rough draft (bản nháp thô)
+draft|n, v|dræft|drɑːft|đreft|bản nháp; soạn thảo|Send me the first draft by Friday.|Gửi tôi bản nháp đầu tiên chậm nhất là thứ Sáu.|a rough draft (bản nháp thô)
 consent|n, v|kənˈsent|kənˈsent|cần-XENT|sự đồng ý|Photos may not be used without written consent.|Không được dùng ảnh nếu chưa có đồng ý bằng văn bản.|written consent (đồng ý bằng văn bản)
 mandatory|adj|ˈmændətɔːri|ˈmændətəri|MEN-đờ-to-ri|bắt buộc|Safety training is mandatory for all staff.|Mọi nhân viên bắt buộc học an toàn.|Đồng nghĩa: required, compulsory. Trái nghĩa: optional
 # 68|Doanh nghiệp, nhóm hai|More on companies
@@ -201,7 +201,7 @@ goggles|n|ˈɡɑːɡlz|ˈɡɒɡlz|GO-gồlz|kính bảo hộ|Lab workers must we
 conveyor belt|n|kənˈveɪər belt|kənˈveɪə belt|cần-VÊI-ờ belt|băng chuyền|Boxes move along the conveyor belt.|Các thùng chạy trên băng chuyền.|Ảnh nhà máy, sân bay hay có
 assembly line|n|əˈsembli laɪn|əˈsembli laɪn|ờ-XEM-bli lain|dây chuyền lắp ráp|Robots work beside people on the assembly line.|Robot làm cạnh người trên dây chuyền lắp ráp.|on the assembly line
 prototype|n|ˈproʊtətaɪp|ˈprəʊtətaɪp|PRÂU-tờ-taip|mẫu thử đầu tiên|Engineers tested the prototype for six weeks.|Kỹ sư thử mẫu đầu tiên trong sáu tuần.|a working prototype (mẫu chạy được)
-batch|n|bætʃ|bætʃ|bech|mẻ, đợt|The first batch of cookies sold out by noon.|Mẻ bánh đầu tiên bán hết trước buổi trưa.|a batch of (một mẻ)
+batch|n|bætʃ|bætʃ|bech|mẻ, đợt|The first batch of cookies sold out by noon.|Mẻ bánh đầu tiên tới trưa là đã bán hết.|a batch of (một mẻ)
 valve|n|vælv|vælv|velv|cái van|Turn the valve to shut off the water.|Vặn van để khóa nước.|a safety valve (van an toàn)
 workbench|n|ˈwɜːrkbentʃ|ˈwɜːkbentʃ|UỚK-bench|bàn thợ|Several tools are spread out on the workbench.|Vài dụng cụ bày trên bàn thợ.|Ảnh xưởng thợ Part 1
 rope|n|roʊp|rəʊp|râup|dây thừng|The boat is tied up with a rope.|Con thuyền được buộc bằng dây thừng.|be roped off (được chăng dây ngăn lại)
@@ -221,4 +221,4 @@ seal|v, n|siːl|siːl|xil|dán kín, niêm phong; hải cẩu|Seal the envelope 
 stockroom|n|ˈstɑːkruːm|ˈstɒkruːm|XTOK-rum|kho hàng trong tiệm|I'll check the stockroom for your size.|Để tôi vào kho tìm cỡ của chị.|Câu nhân viên cửa hàng hay nói trong Part 3
 back order|n|ˈbæk ɔːrdər|ˈbæk ɔːdə|BEK oo-đờ|đơn chờ vì hết hàng|The red chairs are on back order until May.|Ghế đỏ hết hàng, phải chờ tới tháng Năm.|on back order (đang chờ có hàng)
 loading dock|n|ˈloʊdɪŋ dɑːk|ˈləʊdɪŋ dɒk|LÂU-đing đok|bệ bốc dỡ hàng|A truck is parked at the loading dock.|Xe tải đỗ ở bệ bốc hàng.|Ảnh nhà kho Part 1
-arrive|v|əˈraɪv|əˈraɪv|ờ-RAIV|tới nơi|Your order should arrive by Thursday.|Đơn hàng sẽ tới trước thứ Năm.|arrive at (địa điểm nhỏ); arrive in (thành phố, nước)
+arrive|v|əˈraɪv|əˈraɪv|ờ-RAIV|tới nơi|Your order should arrive by Thursday.|Đơn hàng sẽ tới chậm nhất là thứ Năm.|arrive at (địa điểm nhỏ); arrive in (thành phố, nước)

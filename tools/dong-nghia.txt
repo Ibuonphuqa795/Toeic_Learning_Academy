@@ -22,7 +22,7 @@ n|light refreshments|snacks and drinks|đồ ăn uống nhẹ|Light refreshments
 n|a colleague|a coworker|đồng nghiệp|She went to the conference with a colleague.|Cô ấy đi hội nghị cùng một đồng nghiệp.
 a|annual|held every year|hằng năm|Join us for our annual book fair.|Mời bạn tới hội chợ sách hằng năm của chúng tôi.
 a|biannual|twice a year|hai lần mỗi năm|The biannual inspection takes place in May and November.|Đợt kiểm tra hai lần mỗi năm diễn ra vào tháng Năm và tháng Mười Một.
-n|vehicle|car or truck|xe cộ|Your vehicle must be moved by noon.|Xe của bạn phải dời đi trước trưa.
+n|vehicle|car or truck|xe cộ|Your vehicle must be moved by noon.|Xe của bạn phải dời đi chậm nhất là trưa.
 v|be fluent in|speak very well|nói thành thạo|Applicants must be fluent in Spanish.|Ứng viên phải nói thành thạo tiếng Tây Ban Nha.
 n|prior experience|having done similar work before|kinh nghiệm trước đó|Prior experience is helpful for this position.|Kinh nghiệm trước đó có ích cho vị trí này.
 a|under construction|being built|đang xây dựng|The new terminal is still under construction.|Nhà ga mới vẫn đang xây.
@@ -33,7 +33,7 @@ a|short-staffed|without enough workers|thiếu người làm|The restaurant is s
 v|be in charge of|manage|phụ trách|Ms. Kim will be in charge of the project.|Cô Kim sẽ phụ trách dự án.
 v|take the place of|replace|thay thế|Mr. Cruz will take the place of Ms. Hall.|Ông Cruz sẽ thay cô Hall.
 v|hand out|distribute|phát ra|Volunteers will hand out maps at the gate.|Tình nguyện viên sẽ phát bản đồ ở cổng.
-v|hand in|submit|nộp|Please hand in your timesheet by Friday.|Vui lòng nộp bảng chấm công trước thứ Sáu.
+v|hand in|submit|nộp|Please hand in your timesheet by Friday.|Vui lòng nộp bảng chấm công chậm nhất là thứ Sáu.
 a|attached|included with this message|đính kèm|See the attached schedule for details.|Xem lịch đính kèm để biết chi tiết.
 n|itinerary|travel plan|lịch trình chuyến đi|I will e-mail you the itinerary tonight.|Tối nay tôi sẽ gửi lịch trình cho bạn.
 n|accommodations|a place to stay|chỗ ở|The fee includes accommodations for two nights.|Phí đã gồm chỗ ở hai đêm.

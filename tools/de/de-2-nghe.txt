@@ -215,7 +215,7 @@ M: Good. Let me see the page before you send it to the printer.|Tốt. Cho tôi 
 @3 Đăng bán nhà | W:us M:us
 W: Mr. Bennett, three families came to see your house over the weekend, and one of them made an offer this morning.|Anh Bennett, cuối tuần có ba gia đình tới xem nhà, sáng nay một nhà đã trả giá.
 M: Already? That's fantastic. How much did they offer?|Nhanh vậy à? Tuyệt quá. Họ trả bao nhiêu?
-W: A little less than you're asking, because the roof is old. But they can pay right away and move in by July.|Thấp hơn giá anh đưa một chút vì mái nhà cũ. Nhưng họ trả tiền ngay được và dọn vào trước tháng Bảy.
+W: A little less than you're asking, because the roof is old. But they can pay right away and move in by July.|Thấp hơn giá anh đưa một chút vì mái nhà cũ. Nhưng họ trả tiền ngay được và dọn vào chậm nhất là tháng Bảy.
 M: I'd like to discuss it with my wife first. Can I give you an answer tomorrow?|Tôi muốn bàn với vợ trước. Mai tôi trả lời chị được không?
 ? What is the conversation mainly about?|The sale of a house|The repair of a roof|A family vacation|An apartment rental|Người tới xem nhà và trả giá: bán nhà.
 ? Why is the offer lower than the asking price?|The roof is old|The house is small|The street is noisy|The buyers need a loan|Because the roof is old. Họ trả ngay được nên không cần vay.
@@ -231,7 +231,7 @@ W: You're a lifesaver. Could you also print labels? I want each box to show a na
 @3 Chọn gói tham quan | W:uk M:us
 W: I'd like to visit the old palace tomorrow. Which tour would you recommend?|Mai tôi muốn thăm cung điện cổ. Anh khuyên đi tour nào?
 M: It depends on how much time you have. Are you free all day?|Còn tùy chị có bao nhiêu thời gian. Chị rảnh cả ngày không?
-W: No, I have a train at two, so I need to be finished by one. And I'd really like to have a guide.|Không, hai giờ tôi có chuyến tàu, nên phải xong trước một giờ. Và tôi rất muốn có hướng dẫn viên.
+W: No, I have a train at two, so I need to be finished by one. And I'd really like to have a guide.|Không, hai giờ tôi có chuyến tàu, nên phải xong chậm nhất là một giờ. Và tôi rất muốn có hướng dẫn viên.
 M: Then this one is perfect for you. Shall I book it now?|Vậy tour này hợp với chị nhất. Tôi đặt luôn nhé?
 W: Yes, please. Can I pay with my phone?|Vâng. Tôi trả bằng điện thoại được không?
 + Palace Tours
@@ -285,7 +285,7 @@ W: And a reminder that the store will close at six today instead of nine, becaus
 M: Hello, Ms. Rossi. This is Kevin Shaw from Bluewater Travel. Thank you for coming to our office on Tuesday.|Chào cô Rossi. Tôi là Kevin Shaw ở Bluewater Travel. Cảm ơn cô đã tới văn phòng hôm thứ Ba.
 M: Everyone on the team enjoyed talking with you, and we'd like to offer you the position of tour coordinator.|Cả nhóm đều thích buổi trò chuyện với cô, và chúng tôi muốn mời cô nhận vị trí điều phối tour.
 M: I've sent the details to your e-mail, including the salary and the start date.|Tôi đã gửi chi tiết qua email, gồm mức lương và ngày bắt đầu.
-M: Please read everything carefully and let me know your decision by Monday. I hope you'll join us.|Xin cô đọc kỹ và cho tôi biết quyết định trước thứ Hai. Hy vọng cô sẽ về với chúng tôi.
+M: Please read everything carefully and let me know your decision by Monday. I hope you'll join us.|Xin cô đọc kỹ và cho tôi biết quyết định chậm nhất là thứ Hai. Hy vọng cô sẽ về với chúng tôi.
 ? Why is the speaker calling?|To make a job offer|To arrange a tour|To schedule an interview|To correct an e-mail|We'd like to offer you the position: mời nhận việc. Phỏng vấn đã xong hôm thứ Ba.
 ? What did the speaker send to the listener?|Information about a job|A ticket for a plane or a train|An office map|A list of tours|The details, including the salary and the start date.
 ? What should the listener do by Monday?|Give an answer|Start working|Return a form|Visit an office|Let me know your decision by Monday.

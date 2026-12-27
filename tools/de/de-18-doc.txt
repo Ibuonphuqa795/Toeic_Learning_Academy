@@ -268,7 +268,7 @@ Bruno Keller|Bruno Keller
 @7 Bài đọc ba | Băng ghế vẽ hình ở bệnh viện, tin mời, email và bản tin
 == Lost and Found Art: Call for Local Artists
 The Tilden Hospital garden has twelve plain concrete benches. We would like each of them to be painted by a different local artist. Benches should be cheerful, and nothing on them should look like a needle.|Vườn bệnh viện Tilden có mười hai băng ghế xi măng trơn. Chúng tôi muốn mỗi ghế do một họa sĩ trong vùng vẽ. Hình vẽ phải vui, và không có gì trông giống cây kim.
-We will pay each artist $400 and supply the paint. Send one sketch to garden@tilden.example by February 28. The work must be completed between April 3 and April 21.|Mỗi họa sĩ được trả 400 đô, và chúng tôi lo sơn. Gửi một bản phác thảo tới garden@tilden.example trước ngày 28 tháng 2. Phải vẽ xong trong khoảng từ ngày 3 tới 21 tháng 4.
+We will pay each artist $400 and supply the paint. Send one sketch to garden@tilden.example by February 28. The work must be completed between April 3 and April 21.|Mỗi họa sĩ được trả 400 đô, và chúng tôi lo sơn. Gửi một bản phác thảo tới garden@tilden.example chậm nhất là ngày 28 tháng 2. Phải vẽ xong trong khoảng từ ngày 3 tới 21 tháng 4.
 == E-mail
 : To|garden@tilden.example
 : From|Mirela Popa

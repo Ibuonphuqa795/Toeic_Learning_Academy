@@ -1,5 +1,5 @@
 # 240|Danh từ đuôi -tion, nhóm hai|More nouns in -tion
-application|n|ˌæplɪˈkeɪʃn|ˌæplɪˈkeɪʃn|áp-pli-KÊI-shần|đơn xin; ứng dụng|Your application must be received by May 1.|Đơn của bạn phải tới trước ngày 1 tháng 5.|submit an application (nộp đơn); người nộp: applicant
+application|n|ˌæplɪˈkeɪʃn|ˌæplɪˈkeɪʃn|áp-pli-KÊI-shần|đơn xin; ứng dụng|Your application must be received by May 1.|Đơn của bạn phải tới chậm nhất là ngày 1 tháng 5.|submit an application (nộp đơn); người nộp: applicant
 donation|n|doʊˈneɪʃn|dəʊˈneɪʃn|đâu-NÊI-shần|khoản quyên góp|Every donation helps the animal shelter.|Mỗi khoản quyên góp đều giúp trạm cứu hộ động vật.|make a donation; động từ: donate
 protection|n|prəˈtekʃn|prəˈtekʃn|prờ-TÉC-shần|sự bảo vệ|These gloves offer protection from heat.|Đôi găng này giúp chống nóng.|protection from/against + N
 demonstration|n|ˌdemənˈstreɪʃn|ˌdemənˈstreɪʃn|đe-mần-X-TRÊI-shần|buổi trình diễn cách dùng|The chef will give a cooking demonstration.|Đầu bếp sẽ trình diễn nấu ăn.|give a demonstration; động từ: demonstrate
@@ -7,7 +7,7 @@ production|n|prəˈdʌkʃn|prəˈdʌkʃn|prờ-ĐĂC-shần|việc sản xuất,
 description|n|dɪˈskrɪpʃn|dɪˈskrɪpʃn|đi-X-CRÍP-shần|bản mô tả|Read the job description carefully.|Hãy đọc kỹ bản mô tả công việc.|động từ: describe
 preparation|n|ˌprepəˈreɪʃn|ˌprepəˈreɪʃn|pre-pờ-RÊI-shần|sự chuẩn bị|The dish takes little preparation.|Món này chuẩn bị rất nhanh.|in preparation for (để chuẩn bị cho)
 installation|n|ˌɪnstəˈleɪʃn|ˌɪnstəˈleɪʃn|in-x-tờ-LÊI-shần|việc lắp đặt|Installation is free if you order this week.|Đặt trong tuần này thì được lắp đặt miễn phí.|động từ: install
-translation|n|trænzˈleɪʃn|trænzˈleɪʃn|tren-z-LÊI-shần|bản dịch, việc dịch|The translation will be ready by Monday.|Bản dịch sẽ xong trước thứ Hai.|động từ: translate; người dịch: translator
+translation|n|trænzˈleɪʃn|trænzˈleɪʃn|tren-z-LÊI-shần|bản dịch, việc dịch|The translation will be ready by Monday.|Bản dịch sẽ xong chậm nhất là thứ Hai.|động từ: translate; người dịch: translator
 introduction|n|ˌɪntrəˈdʌkʃn|ˌɪntrəˈdʌkʃn|in-trờ-ĐĂC-shần|lời giới thiệu; việc đưa vào dùng|Thank you for the kind introduction.|Cảm ơn lời giới thiệu tử tế.|the introduction of a new system
 explanation|n|ˌekspləˈneɪʃn|ˌekspləˈneɪʃn|éc-x-plờ-NÊI-shần|lời giải thích|He gave no explanation for the delay.|Ông ấy không giải thích vì sao trễ.|explanation for + N; động từ: explain
 direction|n|dəˈrekʃn|dəˈrekʃn|đờ-RÉC-shần|hướng; lời chỉ dẫn|You are walking in the wrong direction.|Bạn đang đi sai hướng.|give directions (chỉ đường)
@@ -200,7 +200,7 @@ strongly|adv|ˈstrɔːŋli|ˈstrɒŋli|X-TRONG-li|mạnh mẽ, rất|We strongly
 easily|adv|ˈiːzəli|ˈiːzəli|I-zờ-li|dễ dàng|The legs can be easily removed.|Chân bàn tháo ra dễ dàng.|tính từ: easy
 simply|adv|ˈsɪmpli|ˈsɪmpli|XIM-pli|chỉ cần, đơn giản là|To start the machine, simply press the button.|Muốn bật máy chỉ cần bấm nút.|tính từ: simple
 truly|adv|ˈtruːli|ˈtruːli|TRU-li|thật sự|It was a truly memorable evening.|Đó là một buổi tối thật sự đáng nhớ.|bỏ e của true; Yours truly (cuối thư)
-kindly|adv|ˈkaɪndli|ˈkaɪndli|CAIN-li|vui lòng; tử tế|Kindly reply to this invitation by Friday.|Vui lòng trả lời thư mời này trước thứ Sáu.|thay cho please trong thư trang trọng
+kindly|adv|ˈkaɪndli|ˈkaɪndli|CAIN-li|vui lòng; tử tế|Kindly reply to this invitation by Friday.|Vui lòng trả lời thư mời này chậm nhất là thứ Sáu.|thay cho please trong thư trang trọng
 openly|adv|ˈoʊpənli|ˈəʊpənli|ÂU-pần-li|cởi mở, công khai|The team talked openly about the problem.|Cả nhóm nói chuyện cởi mở về vấn đề.|speak openly (nói thẳng thắn)
 positively|adv|ˈpɑːzətɪvli|ˈpɒzətɪvli|PO-zờ-tịv-li|một cách tích cực|Customers responded positively to the change.|Khách phản hồi tích cực với thay đổi.|ngược lại: negatively
 preferably|adv|ˈprefrəbli|ˈprefrəbli|PRE-phrờ-bli|tốt hơn là, ưu tiên là|Send a photo, preferably in color.|Gửi một tấm ảnh, tốt nhất là ảnh màu.|hay gặp trong tin tuyển dụng

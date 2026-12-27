@@ -227,7 +227,7 @@ M: That's very generous! Here, use this tape to close the box again. And if it's
 M: Hi, Ms. Ortega? This is Theo from Blue Door Studio. You asked about recording your audiobook here.|Chào chị Ortega? Tôi là Theo ở phòng thu Blue Door. Chị có hỏi việc thu sách nói ở đây.
 W: Yes! It's a novel of about three hundred pages. How long do people usually need for that?|Vâng! Đó là tiểu thuyết khoảng ba trăm trang. Người ta thường cần bao lâu?
 M: About six days, if you read for four hours a day. More than that, and your voice gets tired.|Khoảng sáu ngày, nếu mỗi ngày đọc bốn tiếng. Đọc nhiều hơn thì giọng mệt.
-W: My publisher wants it by the end of March. Do you have time before then?|Nhà xuất bản cần trước cuối tháng Ba. Trước đó bên anh còn lịch không?
+W: My publisher wants it by the end of March. Do you have time before then?|Nhà xuất bản cần chậm nhất là cuối tháng Ba. Trước đó bên anh còn lịch không?
 M: The mornings are taken, but we're free every afternoon from the tenth. And there's one more thing. Please don't wear a noisy jacket. The microphones pick up everything.|Buổi sáng kín rồi, nhưng từ ngày mười chiều nào cũng trống. Còn một điều nữa. Chị đừng mặc áo khoác kêu sột soạt. Micro bắt hết mọi tiếng.
 W: That's funny. I'd never have thought of that!|Hay thật. Tôi chẳng bao giờ nghĩ tới chuyện đó!
 ? What does the woman want to record?|A book|A song|A radio interview|A film for a publisher|Audiobook là sách nói.

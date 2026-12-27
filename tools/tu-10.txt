@@ -129,7 +129,7 @@ lengthy|adj|ˈleŋθi|ˈleŋθi|LENG-thi|dài, lâu|After a lengthy discussion, 
 # 79|Động từ Part 5, nhóm ba|More key verbs
 maintain|v|meɪnˈteɪn|meɪnˈteɪn|mêin-TÊIN|duy trì, bảo dưỡng|It is expensive to maintain an old building.|Bảo dưỡng tòa nhà cũ rất tốn kém.|maintain quality (giữ chất lượng)
 obtain|v|əbˈteɪn|əbˈteɪn|ợb-TÊIN|có được, xin được|You must obtain a permit before you build.|Bạn phải xin giấy phép trước khi xây.|obtain permission. Đồng nghĩa: get
-achieve|v|əˈtʃiːv|əˈtʃiːv|ờ-CHIV|đạt được|We hope to achieve our goal by June.|Chúng tôi mong đạt mục tiêu trước tháng Sáu.|achieve a goal; achievement (thành tựu)
+achieve|v|əˈtʃiːv|əˈtʃiːv|ờ-CHIV|đạt được|We hope to achieve our goal by June.|Chúng tôi mong đạt mục tiêu chậm nhất là tháng Sáu.|achieve a goal; achievement (thành tựu)
 adapt|v|əˈdæpt|əˈdæpt|ờ-ĐEPT|thích nghi, điều chỉnh|New employees adapt quickly to our system.|Nhân viên mới thích nghi nhanh với hệ thống.|adapt to. Dễ nhầm: adopt (áp dụng)
 enhance|v|ɪnˈhæns|ɪnˈhɑːns|in-HEN(X)|nâng cao|Better lighting will enhance the display.|Ánh sáng tốt hơn sẽ làm gian trưng bày đẹp lên.|Đồng nghĩa: improve
 eliminate|v|ɪˈlɪmɪneɪt|ɪˈlɪmɪneɪt|i-LI-mi-nêit|loại bỏ|The new process will eliminate extra paperwork.|Quy trình mới sẽ loại bỏ giấy tờ thừa.|Đồng nghĩa: remove, get rid of
@@ -157,7 +157,7 @@ make up for|v|ˌmeɪk ˈʌp fər|ˌmeɪk ˈʌp fə|mêik ẮP phờ|bù lại|Th
 point out|v|ˌpɔɪnt ˈaʊt|ˌpɔɪnt ˈaʊt|point AOT|chỉ ra|I would like to point out one small error.|Tôi muốn chỉ ra một lỗi nhỏ.|point out that + mệnh đề
 break down|v|ˌbreɪk ˈdaʊn|ˌbreɪk ˈdaʊn|brêik ĐAON|hỏng máy; chia nhỏ|Old buses often break down in winter.|Xe buýt cũ hay hỏng vào mùa đông.|breakdown (sự hỏng; bảng phân tích)
 turn in|v|ˌtɜːrn ˈɪn|ˌtɜːn ˈɪn|tơn IN|nộp|Please turn in your time sheet today.|Xin nộp bảng chấm công hôm nay.|Đồng nghĩa: submit, hand in
-wrap up|v|ˌræp ˈʌp|ˌræp ˈʌp|rep ẮP|kết thúc|Let's wrap up the meeting by four.|Mình kết thúc họp trước bốn giờ nhé.|Đồng nghĩa: finish, conclude
+wrap up|v|ˌræp ˈʌp|ˌræp ˈʌp|rep ẮP|kết thúc|Let's wrap up the meeting by four.|Mình kết thúc họp chậm nhất là bốn giờ nhé.|Đồng nghĩa: finish, conclude
 # 81|Cụm giới từ, nhóm hai|More phrases
 on schedule|adj, adv|ɑːn ˈskedʒuːl|ɒn ˈʃedjuːl|on XKE-jul|đúng tiến độ|Construction is on schedule.|Việc xây dựng đúng tiến độ.|ahead of schedule (sớm); behind schedule (trễ)
 ahead of schedule|adv|əˌhed əv ˈskedʒuːl|əˌhed əv ˈʃedjuːl|ờ-HEĐ ợv xke-jul|sớm hơn dự định|The bridge opened ahead of schedule.|Cây cầu thông xe sớm hơn dự định.|Hay thay cho: earlier than planned

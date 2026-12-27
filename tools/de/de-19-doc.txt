@@ -194,7 +194,7 @@ Every camera comes with one roll of film and a lesson of twenty minutes. Develop
 Hi,|Chào anh chị,
 My grandmother turns ninety on August 2, and I want to take her portrait with a real film camera. She does not trust the ones on telephones. "How do I know that it's finished?" she says.|Bà tôi tròn chín mươi tuổi ngày 2 tháng 8, và tôi muốn chụp chân dung bà bằng máy phim thật. Bà không tin máy trên điện thoại. "Sao biết là chụp xong chưa?" bà nói.
 I have rented from you before. That was the Robin, and I was the one with the twenty-four black pictures, so you may remember me. I think that I am ready for something better.|Tôi từng thuê bên anh chị rồi. Lần đó là máy Robin, và tôi là người có hai mươi bốn tấm đen thui, chắc anh chị còn nhớ. Tôi nghĩ mình sẵn sàng dùng máy khá hơn.
-I would like to have the camera from August 1 to August 3. The pictures should be ready by August 9, when the whole family will be together. Is that enough time? I would also like two extra rolls of film. She blinks.|Tôi muốn thuê từ ngày 1 tới 3 tháng 8. Hình cần xong trước ngày 9 tháng 8, lúc cả nhà tụ họp. Vậy đủ thời gian không? Tôi cũng muốn thêm hai cuộn phim. Bà hay chớp mắt.
+I would like to have the camera from August 1 to August 3. The pictures should be ready by August 9, when the whole family will be together. Is that enough time? I would also like two extra rolls of film. She blinks.|Tôi muốn thuê từ ngày 1 tới 3 tháng 8. Hình cần xong chậm nhất là ngày 9 tháng 8, lúc cả nhà tụ họp. Vậy đủ thời gian không? Tôi cũng muốn thêm hai cuộn phim. Bà hay chớp mắt.
 Tobias Wren|Tobias Wren
 ? What is included in the rental price?|Some instruction|The cost of developing|A printed photograph|A second roll of film|Kèm hai mươi phút hướng dẫn.
 ? Which camera is most suitable for Mr. Wren's purpose?|The Heron|The Robin|The Falcon|The Owl|Chụp chân dung: Heron.
@@ -205,7 +205,7 @@ Tobias Wren|Tobias Wren
 == Wanted: Two People for a Very Small Island
 The Skerry Trust is looking for two caretakers for Lamb Island from April to October. The island has one house, one café, four hundred sheep, and no electricity after ten at night.|Quỹ Skerry tìm hai người trông đảo Lamb từ tháng Tư tới tháng Mười. Đảo có một căn nhà, một quán cà phê, bốn trăm con cừu, và sau mười giờ đêm thì không có điện.
 Your duties will be to run the café, welcome visitors from the noon boat, and count the sheep once a week. You must be able to cook, handle a small boat, and enjoy the company of the other person. This last point is important. Please apply as a pair.|Việc của bạn là trông quán cà phê, đón khách từ chuyến thuyền trưa, và đếm cừu mỗi tuần một lần. Bạn phải biết nấu ăn, biết lái thuyền nhỏ, và thích ở cạnh người kia. Điểm cuối này quan trọng. Xin nộp đơn theo cặp.
-We offer free housing and $1,900 a month each. Write to jobs@skerrytrust.example by January 31.|Chúng tôi lo chỗ ở và trả mỗi người 1.900 đô một tháng. Viết tới jobs@skerrytrust.example trước ngày 31 tháng 1.
+We offer free housing and $1,900 a month each. Write to jobs@skerrytrust.example by January 31.|Chúng tôi lo chỗ ở và trả mỗi người 1.900 đô một tháng. Viết tới jobs@skerrytrust.example chậm nhất là ngày 31 tháng 1.
 == E-mail
 : To|jobs@skerrytrust.example
 : From|Agnes and Morag Flett

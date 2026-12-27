@@ -209,7 +209,7 @@ M: Ms. Patel, I've made a list of printers for our branch office. All of them ca
 W: Thanks, Greg. We can't go over three hundred dollars, though.|Cảm ơn Greg. Nhưng mình không được vượt ba trăm đô.
 M: That still leaves two. One of them prints only in black and white.|Vậy còn hai máy. Một máy chỉ in đen trắng.
 W: The branch makes its own posters, so they need color.|Chi nhánh tự làm áp phích nên họ cần in màu.
-M: Then there's only one choice. The store can deliver it by Thursday.|Vậy chỉ có một lựa chọn. Cửa hàng giao trước thứ Năm được.
+M: Then there's only one choice. The store can deliver it by Thursday.|Vậy chỉ có một lựa chọn. Chậm nhất là thứ Năm cửa hàng giao được.
 W: Good. Order some extra paper while you're at it.|Tốt. Đặt luôn thêm giấy nhé.
 + Office Printers
 + Model|Price|Prints in
@@ -268,7 +268,7 @@ W: Perfect. Can I pay for the whole season today?|Tuyệt. Hôm nay tôi trả c
 ? What does the woman ask about?|Making a payment|Parking a truck|Bringing a table|Changing a map|Can I pay for the whole season today?
 @3 Đọc lại hợp đồng xuất bản | W:uk M:us
 W: Mr. Lang, have you had a chance to read the contract we sent you?|Ông Lang, ông đã đọc hợp đồng chúng tôi gửi chưa?
-M: Yes, last night. Most of it looks fine, but it says the cookbook has to be finished by August.|Rồi, tối qua. Phần lớn ổn, nhưng trong đó ghi sách nấu ăn phải xong trước tháng Tám.
+M: Yes, last night. Most of it looks fine, but it says the cookbook has to be finished by August.|Rồi, tối qua. Phần lớn ổn, nhưng trong đó ghi sách nấu ăn phải xong chậm nhất là tháng Tám.
 W: Is that too soon?|Vậy có gấp quá không?
 M: I run a restaurant, and summer is our busiest season. I barely have time to sleep.|Tôi có nhà hàng, mà hè là mùa bận nhất. Tôi còn không có thời gian ngủ.
 W: I understand. We could move it to November and still have the book in stores next spring.|Tôi hiểu. Có thể dời sang tháng Mười một mà mùa xuân sau sách vẫn ra tiệm.
