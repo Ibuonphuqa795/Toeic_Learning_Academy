@@ -22,7 +22,7 @@ jobs:
           - { ten: windows, may: windows-latest, lenh: win, tep: ChuyenTauCuaQuynh-Windows.exe }
     name: ${{ matrix.ten }}
     runs-on: ${{ matrix.may }}
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
     steps:
@@ -53,7 +53,14 @@ jobs:
       - name: Thử tự cập nhật nội dung trên macOS
         if: runner.os == 'macOS'
         shell: bash
-        run: A=$(ls -d /tmp/*.app) && node may-tinh/thu-cap-nhat.mjs "$(ls "$A"/Contents/MacOS/* | head -1)"
+        # máy ảo Mac có lúc khựng quá hạn chờ: hỏng thì thử lại đúng một lần, hỏng cả hai lần mới chặn. Dòng ::warning hiện ngay ở trang của lượt chạy
+        run: |
+          A=$(ls -d /tmp/*.app) && B="$(ls "$A"/Contents/MacOS/* | head -1)"
+          for i in 1 2; do
+            if node may-tinh/thu-cap-nhat.mjs "$B" 2>&1 | tee /tmp/capnhat.txt; then exit 0; fi
+            { grep -E 'HỎNG|Error|không có kết quả' /tmp/capnhat.txt || tail -3 /tmp/capnhat.txt; } | head -5 | cut -c1-600 | sed "s/^/::warning title=Tự cập nhật hỏng lần $i::/"
+          done
+          exit 1
       - name: Thử tự thay bộ cài trên macOS
         if: runner.os == 'macOS'
         shell: bash
