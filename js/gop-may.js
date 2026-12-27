@@ -19,8 +19,8 @@ export function gopMay(g,m,k){const co=!!g,G=g||{};
   dem(G.ngay,m.ngay,k.ngay);for(const x of['thi','nd'])m[x]=ds(m[x],k[x]).slice(x=='thi'?-40:-80);
   // đề 200 câu: bài đang làm dở giữ của máy này, kết quả thì lấy lần nộp sau
   ngan(G.de,m.de,k.de,(p,q,r)=>ngan(p,{...q},r,(_,y,z)=>y.t&&z.t&&z.t>y.t?z:y));
-  // hai máy cùng điền một phiếu thì gộp từng câu; khác đề thì giữ phiếu của máy này
-  if(!nhu(m.drive,k.drive)){const a=G.drive||{},b=m.drive,x=k.drive;if(nhu(b,a)||!Object.keys(b).length)m.drive=x;else if(!nhu(x,a)&&x.tl&&b.bo===x.bo&&b.de===x.de&&a.bo===b.bo&&a.de===b.de)for(const i of['tl','key'])b[i]=ngan(a[i]||{},{...b[i]},x[i]||{},giu)}
+  // hai máy cùng điền một phiếu thì gộp từng câu; khác đề thì giữ phiếu của máy này. m: lúc xóa phiếu làm lại, phiếu mới hơn thắng, không trộn đáp án lượt cũ vào
+  if(!nhu(m.drive,k.drive)){const b=m.drive,x=k.drive,cung=(p,q)=>p.bo===q.bo&&p.de===q.de&&(p.m||0)===(q.m||0),a=G.drive&&cung(G.drive,b)?G.drive:{};if((b.m||0)!==(x.m||0)){if((x.m||0)>(b.m||0))m.drive=x}else if(nhu(b,G.drive||{})||!Object.keys(b).length)m.drive=x;else if(!nhu(x,G.drive||{})&&x.tl&&cung(b,x))for(const i of['tl','key'])b[i]=ngan(a[i]||{},{...b[i]},x[i]||{},giu)}
   // việc trong ngày: cùng ngày thì cộng, khác ngày thì lấy ngày mới hơn
   if(m.viec.n===k.viec.n){const n=m.viec.n,a=G.viec?.n===n?G.viec:{};const x=Math.max(m.viec.tcm||0,k.viec.tcm||0);dem(a,m.viec,k.viec);if(x)m.viec.tcm=x;if(n!==undefined)m.viec.n=n}else if((k.viec.n||0)>(m.viec.n||0))m.viec=k.viec;
   // thư: máy nào nhận trước thì tính ngày đó, mở ở máy nào cũng là đã mở. Lá cũ được gửi lại (cách từ 30 ngày) thì lấy lần sau. Không bao giờ bỏ lá nào, kể cả khi máy còn bản cũ gửi lên sổ không có mục thư

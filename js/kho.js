@@ -25,7 +25,7 @@ const CACH=[0,1,2,4,8,16,32];// số ngày chờ của mỗi hộp nhớ
 export const tu=(b,i)=>D.tu[b+'.'+i];
 export const daHoc=(b,i)=>(tu(b,i)?.b||0)>0;
 // lần đầu học xong: đúng ngay thì vào hộp 2, có sai thì hộp 1
-export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(o.b,sai?1:2);o.h=homNay()+CACH[o.b];if(sai)o.x=(o.x||0)+1;delete o.l;D.tu[k]=o;nhip();luu()}
+export function hoc(b,i,sai){const k=b+'.'+i,o=D.tu[k]||{b:0};if(sai)o.b=o.b>3?2:1;else o.b=Math.max(o.b,2);o.h=homNay()+(sai?1:CACH[o.b]);if(sai)o.x=(o.x||0)+1;delete o.l;D.tu[k]=o;nhip();luu()}
 // lọc nhanh: đã biết thì vào hộp 3, hẹn rải từ 4 đến 10 ngày để không dồn về một ngày; chưa biết thì ghi l để lần lọc sau hỏi từ khác trước
 export function loc(b,i,biet){const k=b+'.'+i,o=D.tu[k]||{b:0};if(biet){o.b=Math.max(o.b,3);o.h=homNay()+CACH[3]+Math.floor(Math.random()*7);delete o.l}else o.l=1;D.tu[k]=o;nhip();luu()}
 export function on(b,i,dung){viec('on');const k=b+'.'+i,o=D.tu[k]||{b:1};if(dung)o.b=Math.min(6,o.b+1);else{o.b=o.b>3?2:1;o.x=(o.x||0)+1}o.h=homNay()+(dung?CACH[o.b]:1);/* quên một từ từng nhớ lâu thì mai hỏi lại, nhớ ra thì được nghỉ dài hơn từ mới */D.tu[k]=o;nhip();luu()}
@@ -77,7 +77,7 @@ function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=
     if(tl(v.kq?.tl)){const q=v.kq;g.kq={t:N(q.t),tl:q.tl,kieu:kieu(q.kieu),tg:tg(q.tg),tb:tb(q.tb)};for(const x of['lc','rc','dl','dr','tl2','tr2'])g.kq[x]=N(q[x]);if(q.tn&&q.td){g.kq.tn=N(q.tn);g.kq.td=N(q.td)}}
     if(tl(v.dang?.tl)){const q=v.dang;g.dang={kieu:kieu(q.kieu),ph:q.ph=='doc'?'doc':'nghe',tl:q.tl,q:N(q.q),co:Array.isArray(q.co)?q.co.map(N).slice(0,200):[],con:Math.min(4500,N(q.con)),tg:tg(q.tg),tb:tb(q.tb),xem:N(q.xem)}}
     if(g.kq||g.dang)s.de[k]=g}
-  const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{})};
+  const phieu=x=>Object.fromEntries(Object.entries(vat(x)).filter(([q,c])=>/^\d{1,3}$/.test(q)&&+q>0&&+q<201&&/^[A-D]$/.test(c))),dv=vat(o.drive);if(dv.tl||dv.key)s.drive={bo:Math.max(0,Math.min(20,N(dv.bo))),de:Math.max(1,Math.min(10,N(dv.de)||1)),tl:phieu(dv.tl),key:phieu(dv.key),...(dv.cham?{cham:1}:{}),...(N(dv.m)?{m:N(dv.m)}:{})};
   for(const[k,v]of Object.entries(vat(o.viec)))if(/^[a-z]\w{0,11}$/.test(k))s.viec[k]=N(v);
   s.cd={...rong().cd,...(D.cd.ngt?{ngt:D.cd.ngt}:{}),am:D.cd.am??1,to:D.cd.to??60,dan:D.cd.dan??1,nh:D.cd.nh??2,ton:D.cd.ton??50,hinh:D.cd.hinh??0,giong:N(o.cd?.giong)?1:0,thu:N(o.cd?.thu)||D.cd.thu||0,sl:homNay()/* mã vừa nạp chính là một bản dự phòng */,phut:[20,40,60].includes(N(o.cd?.phut))?N(o.cd.phut):40,mt:Math.max(0,Math.min(990,N(o.cd?.mt))),thi:/^\d{4}-\d\d-\d\d$/.test(o.cd?.thi)?o.cd.thi:''};return s}
 /* ---------- đồng bộ nhiều máy (js/dong-bo.js) ---------- */
@@ -92,4 +92,4 @@ const xep=x=>Array.isArray(x)?x.map(xep):laVat(x)?Object.fromEntries(Object.keys
 export const giong=(a,b)=>!!a&&!!b&&JSON.stringify(xep(JSON.parse(a)))===JSON.stringify(xep(JSON.parse(b)));
 // goc: sổ (chuỗi) lần đồng bộ trước, '' nếu chưa có; xa: sổ lấy trên mạng về. Trả về sổ sau khi gộp và sổ này có gì mới cho máy không
 export function gopXa(goc,xa){xemLai();const cu=xuat(),s=gopMay(goc?phan(JSON.parse(goc)):null,JSON.parse(cu),phan(xa)),ra=JSON.stringify(s);if(nhu(s,JSON.parse(cu)))return{ra:cu,moi:false};
-  const{cd,...con}=s,{pha,het}=D.drive||{};for(const[k,v]of Object.entries(con))if(laVat(v)&&laVat(D[k]))dat(D[k],v);else D[k]=v;Object.assign(D.cd,cd);if(pha&&D.drive)Object.assign(D.drive,{pha,het});luu(true);return{ra,moi:true}}
+  const{cd,...con}=s,{pha,het,bo,de,m}=D.drive||{};for(const[k,v]of Object.entries(con))if(laVat(v)&&laVat(D[k]))dat(D[k],v);else D[k]=v;Object.assign(D.cd,cd);if(pha&&D.drive&&D.drive.bo===bo&&D.drive.de===de&&(D.drive.m||0)===(m||0))Object.assign(D.drive,{pha,het});luu(true);return{ra,moi:true}}

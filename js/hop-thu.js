@@ -24,8 +24,8 @@ const laKe=(L,cach=LAILAI)=>L.find(T=>!so()[T.id])||L.filter(T=>nay()-so()[T.id]
 function canHoi(){const d=K.kho.d,n=nay(),ngay=Object.keys(d.ngay).filter(x=>d.ngay[x]>0&&+x<=n).map(Number);if(!ngay.length)return null;
   const S=so(),toi=(...k)=>Math.max(-1,...k.flatMap(k=>NHAC[k]).map(T=>S[T.id]?.n??-1));if(NHACS.some(T=>S[T.id]&&!S[T.id].m))return null;
   const cuoi=Math.max(...ngay),lau=n-cuoi,T=diemThi(),[a,b]=T.slice(-2);
-  if(b&&n-b.n<3&&b.d-a.d<15&&toi('diem')<b.n)return'diem';
   const hoi=toi(...Object.keys(NHAC));if(hoi==n)return null;
+  if(b&&n-b.n<3&&b.d-a.d<15&&toi('diem')<b.n)return'diem';
   if(lau>=14)return toi('lau')>cuoi?null:'lau';if(lau>=7)return toi('xa')>cuoi?null:'xa';if(lau>=3)return toi('vang')>cuoi?null:'vang';
   if(hoi>=0&&n-hoi<4)return null;
   const dem=(x,y)=>ngay.filter(d=>d>=n-x&&d<=n-y).length;

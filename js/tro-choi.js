@@ -122,7 +122,7 @@ function datChu(i){if(!dang()||p.g!='chu'||p.kq!=null||p.o.includes(i))return;co
   p.loi++;p.lien=0;lien();tieng.sai();const P=p,n=$('#tcchu');n.classList.add('sai');setTimeout(()=>{if(p!==P||P.kq!=null)return;n.classList.remove('sai');let k=0;while(k<P.o.length&&s[P.o[k]]==s[k])k++;P.o=P.o.slice(0,k);khayChu()},520)}
 function boChu(i){if(p?.kq!=null||!p||p.o.length==p.hang[p.n].x.en.length)return;p.o=i==null?p.o.slice(0,-1):p.o.filter(j=>j!=i);khayChu()}
 function goiChu(){if(!dang()||p.kq!=null)return;const s=p.hang[p.n].x.en;if(p.o.length==s.length)return;let k=0;while(k<p.o.length&&s[p.o[k]]==s[k])k++;p.o=p.o.slice(0,k);const i=p.v.find(j=>s[j]==s[k]&&!p.o.includes(j));p.goi++;datChu(i)}
-function xongChu(){const q=p.hang[p.n],ok=!p.loi&&!p.goi;p.kq=ok;if(!q.lai)onLuon(q.x,ok);if(ok){if(!q.lai)p.ngay++;dungMot('tcx',2)}else{if(!q.lai){p.sai++;p.ds.push(q.x)}p.lien=0;if(p.hang.length<16)p.hang.push({x:q.x,lai:1});tieng.dung()}K.luu();veChu();doc(q.x)}
+function xongChu(){const q=p.hang[p.n],ok=!p.loi&&!p.goi;p.kq=ok;if(!q.lai)onLuon(q.x,ok);if(ok){if(!q.lai)p.ngay++;dungMot('tcx',2)}else{p.sai++;if(!q.lai)p.ds.push(q.x);p.lien=0;if(p.hang.length<16)p.hang.push({x:q.x,lai:1});tieng.dung()}K.luu();veChu();doc(q.x)}
 
 /* ---------- chuyến tàu 2 phút & vượt đèo năm tim ---------- */
 function chuyenNhanh(){const ds=kho().slice(0,6);if(ds.length<6)return bao('Học vài từ trước đã, rồi quay lại chơi.');const kieu=tron(['nghia','nguoc','nghe','dien','nghia','dien']),n5=tron(c.cauP5()).slice(0,2);
