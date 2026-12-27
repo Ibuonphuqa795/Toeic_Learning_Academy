@@ -128,7 +128,7 @@ There's no name on it.|Trên đó không ghi tên.|Nêu lý do.
 Do you know if the library has a parking lot?|Bạn có biết thư viện có bãi đậu xe không?
 I always go by bike.|Tôi toàn đi xe đạp.|Gián tiếp: không biết.
 Quite a lot of books.|Khá nhiều sách.|Bẫy hai nghĩa của lot.
-It's next to the park.|Nó cạnh công viên.|Bẫy âm parking và park.
+A walk in the park.|Đi dạo trong công viên.|Bẫy âm parking và park.
 @2 B
 What's taking the printer so long?|Sao máy in lâu vậy?
 Please take as long as you like.|Cứ thong thả nhé.|Bẫy lặp take và long.

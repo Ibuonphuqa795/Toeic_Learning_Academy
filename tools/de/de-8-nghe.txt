@@ -323,7 +323,7 @@ M: Can't come to us? Our repair van visits offices all over the city. If five pe
 M: And every repair comes with a one-year promise: if it breaks again, bring it back. Find us at phonedoctor.example.|Lần sửa nào cũng kèm lời hứa một năm: hỏng lại thì cứ mang tới. Tìm chúng tôi ở phonedoctor.example.
 ? What does the business do?|It repairs phones|It sells used phones|It trains new doctors|It rents out office space|Sửa màn hình điện thoại.
 ? What does the speaker say about most repairs?|They take less than an hour|They are done overnight|They are free for a year|They require an appointment|Ba mươi phút là xong.
-? How can customers get a discount?|By coming with several coworkers|By visiting the Web site|By buying a new phone|By bringing an old receipt|Năm người cùng văn phòng thì giảm 20%.
+? How can customers get a discount?|By getting repairs with several coworkers|By visiting the Web site|By buying a new phone|By bringing an old receipt|Năm người cùng văn phòng thì giảm 20%.
 @4 Hướng dẫn viên ở xưởng đóng thuyền | talk | M:uk
 M: Welcome to Fenwick Boatyard. My family has built wooden boats here since 1911, and I hope that you can smell the oil and the sawdust.|Chào mừng tới xưởng thuyền Fenwick. Gia đình tôi đóng thuyền gỗ ở đây từ năm 1911, mong mọi người ngửi được mùi dầu và mùi mùn cưa.
 M: We only make four boats a year. That may not sound like much, but each one takes about three thousand hours, and nearly all of the work is done by hand.|Mỗi năm chúng tôi chỉ đóng bốn chiếc. Nghe thì ít, nhưng mỗi chiếc mất khoảng ba ngàn giờ, và gần như làm tay hết.

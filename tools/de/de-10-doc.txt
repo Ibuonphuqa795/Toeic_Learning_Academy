@@ -1,5 +1,5 @@
 # Đề 10, phần Đọc. Đáp án đúng luôn viết đầu tiên, ứng dụng tự xáo.
-Từ loại|The museum guide spoke ___ enough for the people at the back to hear.|loudly|loud|loudness|louder|Hướng dẫn viên bảo tàng nói đủ to để người đứng cuối nghe được.|Bổ nghĩa cho động từ spoke nên cần trạng từ: loudly.|loud và louder là tính từ; loudness là danh từ.
+Từ loại|The museum guide explained the painting ___ enough for the children to understand.|simply|simple|simplicity|simpler|Hướng dẫn viên bảo tàng giải thích bức tranh đủ đơn giản để trẻ con hiểu.|Bổ nghĩa cho động từ explained nên cần trạng từ: simply.|simple và simpler là tính từ; simplicity là danh từ.
 Thì và thể|Mr. Osman ___ at the post office since he moved to Bristol.|has worked|works|is working|will work|Ông Osman làm ở bưu điện từ khi chuyển tới Bristol.|since + mốc quá khứ đi với hiện tại hoàn thành.|works, is working và will work không đi với since.
 Giới từ|The keys to the storage room are kept ___ the top drawer.|in|on|to|of|Chìa khóa phòng kho để trong ngăn kéo trên cùng.|in the drawer = trong ngăn kéo.|on = trên mặt; to và of không chỉ vị trí này.
 Từ vựng|Guests are asked to ___ their shoes before entering the tea room.|remove|refuse|remind|repeat|Khách được yêu cầu cởi giày trước khi vào phòng trà.|remove one's shoes = cởi giày.|refuse = từ chối; remind = nhắc; repeat = lặp lại.
@@ -46,12 +46,12 @@ The children in the swimming club have been asked to choose a name. So far, "Bub
 Dear Mr. Weil,|Kính gửi anh Weil,
 Thank you for your interest in the position of lighting assistant. We received your application on March 6, two days (1) the closing date.|Cảm ơn anh đã quan tâm tới vị trí phụ trách ánh sáng. Chúng tôi nhận hồ sơ của anh ngày 6 tháng 3, trễ hai ngày so với hạn chót.
 Normally, we would not be able to consider it. (2), the person we had chosen has just taken a job in another city, so we are looking again.|Thường thì chúng tôi không xét được. Tuy nhiên, người chúng tôi đã chọn vừa nhận việc ở thành phố khác, nên chúng tôi tìm lại từ đầu.
-Your experience with outdoor concerts is exactly (3) we need this summer. (4). If so, please come to the stage door on Mill Lane, not the main entrance.|Kinh nghiệm của anh với các buổi hòa nhạc ngoài trời đúng là thứ chúng tôi cần mùa hè này. Thứ Năm lúc bốn giờ anh rảnh để gặp chứ? Nếu được, xin tới cửa sân khấu ở ngõ Mill, không phải cổng chính.
+Your experience with outdoor concerts is exactly (3) we need this summer. (4). If so, please come to the stage door on Mill Lane, not the main entrance.|Kinh nghiệm của anh với các buổi hòa nhạc ngoài trời đúng là thứ chúng tôi cần mùa hè này. Có lẽ thứ Năm lúc bốn giờ anh rảnh để gặp. Nếu được, xin tới cửa sân khấu ở ngõ Mill, không phải cổng chính.
 Best regards, Helen Ambrose|Trân trọng, Helen Ambrose
 ? after|until|during|toward|Hồ sơ tới trễ hai ngày: two days after.|until = cho tới khi; during = trong suốt; toward = về phía.
 ? However|Therefore|For example|Similarly|Ý trái với câu trước: thường không xét, nhưng lần này có.|Therefore = vì vậy; For example = ví dụ; Similarly = tương tự.
 ? what|that|which|whose|what = thứ mà, làm bổ ngữ cho is.|that và which cần danh từ đứng trước; whose cần danh từ theo sau.
-? Would you be free to meet on Thursday at four|Did you enjoy the concert last summer|The theater has four hundred seats|Tickets are sold at the main entrance|Câu sau If so (nếu được) rồi chỉ chỗ tới: phải là lời hẹn gặp.|Hỏi về buổi nhạc, số ghế và chỗ bán vé không hợp với If so.
+? Perhaps you are free to meet on Thursday at four|We hope that you enjoyed the concert last summer|The theater has four hundred seats|Tickets are sold at the main entrance|Câu sau If so (nếu được) rồi chỉ chỗ tới: phải là lời hẹn gặp.|Buổi nhạc năm ngoái, số ghế và chỗ bán vé không hợp với If so.
 @6 Bài báo | Tiệm mì của hai đối thủ
 == Rivals Become Partners
 PORT ELLIS, October 2. For eleven years, Hana Mori and Luca Conti sold noodles on opposite sides of Dock Street and (1) spoke. Last week they opened a restaurant together.|PORT ELLIS, 2 tháng 10. Suốt mười một năm, Hana Mori và Luca Conti bán mì ở hai bên đường Dock và hầu như không nói chuyện. Tuần rồi họ cùng mở một nhà hàng.

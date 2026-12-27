@@ -139,7 +139,7 @@ It comes out monthly.|Nó ra hằng tháng.|Nói về tạp chí, không phải 
 Isn't this store supposed to open at eight?|Cửa hàng này đáng lẽ mở lúc tám giờ chứ?
 It's a shoe store.|Đó là tiệm giày.|Lặp lại từ store.
 The sign says nine on holidays.|Bảng ghi ngày lễ mở lúc chín giờ.|Giải thích vì sao chưa mở.
-Yes, I'd suppose so.|Vâng, tôi cho là vậy.|Bẫy âm suppose, không khớp tình huống cửa đang đóng.
+She's supposed to call me.|Cô ấy hẹn sẽ gọi cho tôi.|Lặp lại supposed, nói chuyện khác.
 @2 C
 Who approved this change to the floor plan?|Ai duyệt thay đổi này trong bản vẽ mặt bằng?
 On the third floor.|Ở tầng ba.|Lặp lại từ floor.
