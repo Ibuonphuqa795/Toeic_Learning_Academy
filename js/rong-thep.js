@@ -46,16 +46,20 @@ export function rongThep(q,Y){
   /* ----- đầu rồng: bốn tấm thép dựng song song, mõm cuộn vểnh lên, má to, bờm lửa vuốt về sau, râu nhiều lớp buông xuống cổ -----
      Điểm vẽ theo khung 1300x1300; [x,y,1] là góc nhọn, còn lại đi cong. Mõm hướng +x */
   const k=new Khoi(),P=(x,y)=>[(700-x)*1.2/105,(650-y)/105],W=2.5;
-  const cong=(ds,m=nhe?3:5)=>{const n=ds.length,r=[],i0=max(0,ds.findIndex(d=>d[2]));let doan=[ds[i0]];const xa=()=>{if(doan.length>2){const c=new T.CatmullRomCurve3(doan.map(d=>V(d[0],d[1],0)),false,'centripetal'),t=(doan.length-1)*m;for(let i=0;i<t;i++){const p=c.getPoint(i/t);r.push([p.x,p.y])}}else r.push([doan[0][0],doan[0][1]])};
+  const cong=(ds,m=nhe?3:7)=>{const n=ds.length,r=[],i0=max(0,ds.findIndex(d=>d[2]));let doan=[ds[i0]];const xa=()=>{if(doan.length>2){const c=new T.CatmullRomCurve3(doan.map(d=>V(d[0],d[1],0)),false,'centripetal'),t=(doan.length-1)*m;for(let i=0;i<t;i++){const p=c.getPoint(i/t);r.push([p.x,p.y])}}else r.push([doan[0][0],doan[0][1]])};
     for(let i=1;i<=n;i++){const d=ds[(i0+i)%n];doan.push(d);if(d[2]||i==n){xa();doan=[d]}}return hinhTu(r.map(d=>P(...d)))};
   const mot=(ds,z,d,m)=>tam3(k,cong(ds),z,d,m),hai=(ds,z,d,m)=>{const h=cong(ds);for(const s of[-1,1])tam3(k,h,s>0?z:-z-d,d,m)};
   const son=(a,b=.0)=>(v,w)=>abs(w.z)>.6?tron2(CAM,SANG,clamp(a+b*clamp((v.y+4)/9))):tron2(TOI,VANG,clamp(.35+w.y*.6));
   // mõm trên: cuộn tròn ở chóp, mép dưới hai múi răng, gốc chui vào sau má
   const MOM=[[505,190,1],[515,140],[555,100],[610,102],[665,140],[696,205],[712,270],[735,330],[760,420],[700,520,1],[660,485,1],[645,410],[612,330],[588,293,1],[562,304],[532,290],[508,250],[512,222]];
   for(let i=0;i<4;i++){const z=mix(-W,W-.24,i/3);mot(MOM,z,.24,i%3?son(.18,.2):son(.5,.25))}
-  hai([[588,190],[600,150],[640,140],[676,180],[684,232],[660,258],[618,248]],W,.1,son(.62,.2));// vòng cuộn nổi
+  hai(Array.from({length:nhe?18:36},(_,i,n=nhe?18:36)=>{const a=i/n*2*PI;return[635+50*cos(a)+8*sin(a),199+60*sin(a),1]}),W,.1,son(.62,.2));// vòng cuộn nổi
   // môi vàng, vòm miệng và trán: tấm uốn nối ngang bốn tấm dọc
-  const ngang=(ds,m,z0=-W,z1=W)=>{const c=new T.CatmullRomCurve3(ds.map(d=>V(...P(...d),0))),n=nhe?6:10,q=c.getPoints(n);for(let i=0;i<n;i++)for(let j=0;j<4;j++){const a=mix(z0,z1,j/4),b=mix(z0,z1,(j+1)/4),A=q[i],B=q[i+1];k.tam([A.x,A.y,a],[A.x,A.y,b],[B.x,B.y,b],[B.x,B.y,a],m);k.tam([A.x,A.y,b],[A.x,A.y,a],[B.x,B.y,a],[B.x,B.y,b],m)}};
+  // hai mặt cách nhau một lớp mỏng, pháp tuyến mượt theo đường cong: hết loang lổ do hai mặt trùng nhau
+  const ngang=(ds,m,z0=-W,z1=W)=>{const c=new T.CatmullRomCurve3(ds.map(d=>V(...P(...d),0))),n=(nhe?3:5)*(ds.length-1),L=4;
+    for(const s of[1,-1]){const vt=[],nt=[],ix=[];for(let i=0;i<=n;i++){const p=c.getPoint(i/n),t=c.getTangent(i/n),nx=t.y*s,ny=-t.x*s;for(let j=0;j<=L;j++){vt.push(p.x+nx*.03,p.y+ny*.03,mix(z0,z1,j/L));nt.push(nx,ny,0)}}
+      for(let i=0;i<n;i++)for(let j=0;j<L;j++){const a=i*(L+1)+j,b=a+1,d=a+L+1,e=d+1;s>0?ix.push(a,b,d,b,e,d):ix.push(a,d,b,b,d,e)}
+      const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(vt,3));g.setAttribute('normal',new T.Float32BufferAttribute(nt,3));g.setIndex(ix);k.them(g,m)}};
   ngang([[520,190],[522,225],[545,262],[575,268]],mau('#ffe14a'));ngang([[575,268],[610,330],[650,430],[672,490]],mau('#7a2c08'));ngang([[512,196],[520,142],[556,106],[610,106],[664,144],[694,208],[716,300],[770,330],[860,304],[925,272],[985,310],[1010,390],[1090,440]],(v,w)=>tron2(CAM,VANG,clamp(.35+abs(w.y)*.4)));
   ngang([[672,490],[600,462],[545,412],[525,360],[470,330]],mau('#8a3a0a'));
   // má và bờm: tấm ngoài cùng, mỗi ngọn lửa một khe sâu
@@ -76,8 +80,6 @@ export function rongThep(q,Y){
   const nR=nhe?4:7;for(let i=0;i<nR;i++){const u=i/(nR-1),z=mix(-W+.45,W-.6,u),giua=1-abs(u*2-1),l=i%2,dx=-34*giua+l*22,dy=26*giua+l*30;mot(RAU.map(([x,y,g])=>[x+dx*clamp((900-y)/500),y+dy*clamp((y-330)/600)+46*clamp((560-y)/200)*clamp((680-x)/120),g]),z,.16,(v,w)=>abs(w.z)>.6?tron2(TOI,mau('#ff9a1c'),clamp(.28+(v.y+5.5)/9.5)):tron2(TOI,VANG,clamp(.45+w.y*.5)))}
   // lõi giữa hai má cho đầu đặc, không nhìn xuyên qua
   mot([[690,500,1],[720,360],[790,320],[920,292],[990,360],[1040,470],[1090,640],[1040,800],[1010,960],[930,1010],[840,940],[740,820],[680,680]],-W+.3,W*2-.6,(v,w)=>abs(w.z)>.6?TOI:tron2(TOI,CAM,clamp(.4+w.y*.5)));
-  // viên ngọc trắng trong miệng, cũng là chỗ rồng phun lửa và nước
-  k.them(new T.SphereGeometry(.42,16,12),'#f2f0ea',M(...P(455,304),0,0,0,0,1.25,.8,1));
   const md=M(121.4,Y+11.6,0,0,0,.06,1.16);const s2=new Khoi();s2.gop(sang,md);
   const cho=(x,y,z)=>V(...P(x,y),z).applyMatrix4(md);
   // đèn pha rọi thân: từ hai bên mỗi khung và dưới cằm, để nướng thẳng vào mặt thép

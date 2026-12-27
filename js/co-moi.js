@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.59.0',['Đầu rồng ở Cầu Rồng: mõm cuộn thành tấm thép cong liền, hết loang lổ, và bỏ quả cầu trắng lơ lửng trong miệng.']],
 ['1.58.0',['Sửa hơn 110 câu dịch chữ by đi với hạn chót: “by Friday” là chậm nhất là thứ Sáu, tính cả thứ Sáu.','Sửa nghĩa và ghi chú của 17 từ trong 24 chủ đề đầu.']],
 ['1.57.0',['Giải thử lại bộ câu luyện lẻ 680 câu: sửa một câu đọc bị đặt sai đáp án và một câu nghe dễ gây tranh cãi.']],
 ['1.56.0',['Đề 1 tới 15 đã được giải thử lại trọn 2.910 câu, đáp án khớp hết. Sửa 11 câu còn mơ hồ hoặc bài đọc chưa ăn khớp.']],
