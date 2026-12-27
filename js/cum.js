@@ -16,7 +16,7 @@ const bangCum=ds=>`<ul class="cmb">${ds.map(([a,b])=>`<li><b lang="en">${e(a)}</
 /* ---------- lượt luyện ---------- */
 // tối đa hai câu còn sai từ lượt trước, rồi câu chưa làm theo đúng thứ tự bài; hết câu mới thì lấy câu cũ ngẫu nhiên
 function chon(b){const L=G.flatMap((x,n)=>b<0||n==b?x.c.map((_,i)=>({b:n,i})):[]),s=q=>so()[ma(q.b,q.i)],sai=tron(L.filter(q=>s(q)==1&&!vuaGap.has(ma(q.b,q.i)))).slice(0,2),moi=L.filter(q=>!s(q)).slice(0,MOI-sai.length),cu=tron(L.filter(q=>s(q)&&!sai.includes(q))).slice(0,MOI-sai.length-moi.length);return[...sai,...moi,...cu]}
-async function lam(n){if(!await nap())return;const b=+(n?.dataset.n??-1),ds=chon(b);c.dat({loai:'cum',b,ds,goc:ds.length,n:0,dung:0,sai:[]});batCau()}
+async function lam(n){const h=location.hash;if(!await nap()||location.hash!=h)return;const b=+(n?.dataset.n??-1),ds=chon(b);c.dat({loai:'cum',b,ds,goc:ds.length,n:0,dung:0,sai:[]});batCau()}
 function batCau(){const p=P(),q=p.ds[p.n],m=G[q.b].c[q.i][0].length;p.buoc=1;p.x=[];p.loi=0;p.kq=null;p.goi=0;p.o=xao(m);vuaGap.add(ma(q.b,q.i));veCau()}
 const xao=m=>{const a=[...Array(m).keys()];let v=tron(a);for(let g=0;g<20&&v.every((x,i)=>x==i);g++)v=tron(a);return v};
 const tien=p=>{const pc=Math.round((p.n+(p.kq!=null?1:p.buoc==2?.5:0))/p.ds.length*100);return`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`};

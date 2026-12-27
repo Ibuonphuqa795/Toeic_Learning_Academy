@@ -24,7 +24,7 @@ const layXa=async mat=>{try{return await goi(cho('so/'+S.uid)+(mat?'?mask.fieldP
 // Mỗi tài khoản một sổ. Máy đang giữ sổ của tài khoản khác thì cất sổ đó lại trên máy (kể cả phần chưa kịp gửi lên), rồi mở sổ của tài khoản vừa vào.
 // Phần học lúc máy chưa từng đăng nhập ai thì thuộc về tài khoản đăng nhập đầu tiên, và được cộng vào sổ của tài khoản đó.
 function doiSo(){const k=O+'.'+S.cu,m=O+'.'+S.uid,g=JSON.stringify({ra:K.xuat(),goc:S.cg||'',ban:S.cb||''});localStorage.setItem(k,g);const n=doc(m);
-  K.thay(n?JSON.parse(n.ra):{});S.goc=n?.goc||'';S.ban=n?.ban||'';S.cu=S.uid;delete S.cg;delete S.cb;luuS();ghi(m,null);c.veLai();bao('Đang dùng sổ của '+(S.thu||S.ten))}
+  K.thay(n?JSON.parse(n.ra):{});S.goc=n?.goc||'';S.ban=n?.ban||'';S.cu=S.uid;delete S.cg;delete S.cb;luuS();ghi(m,null);c.veLai(true);bao('Đang dùng sổ của '+(S.thu||S.ten))}
 async function chay(){await layThe();if(S.cu&&S.cu!=S.uid&&!S.goc)doiSo();if(S.cu==S.uid&&S.cg&&!S.goc){S.goc=S.cg;S.ban=S.cb}delete S.cg;delete S.cb;
   for(let lan=0;lan<4;lan++){let moi=false,ra=K.xuat();let x=await layXa(1);
     if(x&&x.updateTime!==S.ban||!x&&S.goc){x=await layXa(0);if(x){const xa=await K.moMa(x.fields.d.stringValue);
@@ -37,7 +37,7 @@ async function chay(){await layThe();if(S.cu&&S.cu!=S.uid&&!S.goc)doiSo();if(S.c
   throw new Loi('ban',409)}
 let lai=false;
 async function chayMot(){if(!co||!vao())return;if(dang){lai=true;return}clearTimeout(hen);hen=0;dang=true;tt='dang';veTT();
-  try{const f=()=>{S={...S,...(doc(O)||{})};return vao()?chay():'xong'};tt=await(navigator.locks?navigator.locks.request('chuyentau-db',f):f())}
+  try{const f=()=>{const r=S.rt;S=doc(O)||S;if(S.rt!==r)the=null;return vao()?chay():'xong'};tt=await(navigator.locks?navigator.locks.request('chuyentau-db',f):f())}
   catch(x){tt=x.message=='hetphien'?'het':x.ma==403?'cam':x.ma==429||x.message=='RESOURCE_EXHAUSTED'?'day':x.ma?'loi':'mang'}
   dang=false;veKhung();if(tt=='xong')c.xong?.();if(lai){lai=false;hoan(3000)}}
 const hoan=(ms=12000)=>{if(!co||!vao())return;clearTimeout(hen);hen=setTimeout(chayMot,ms)};

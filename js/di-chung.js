@@ -16,7 +16,7 @@ document.addEventListener('toggle',ev=>{const n=ev.target;if(!n.matches?.('detai
 /* ---------- lượt luyện ---------- */
 // câu sai đến hạn trước, rồi câu chưa gặp, câu sai chưa đến hạn, sau cùng là câu gặp ít nhất
 const chonCau=g=>{const n=K.homNay(),bac=o=>!o?1:o.k&&o.h<=n?0:o.k?2:3;return tron(C.map((_,i)=>i).filter(i=>g<0||C[i].n==g)).sort((a,b)=>bac(nho(a))-bac(nho(b))||(nho(a)?.n||0)-(nho(b)?.n||0)).slice(0,MOI)};
-async function lam(n){if(!await nap())return;const g=+(n?.dataset.n??-1);c.dat({loai:'dc',g,hang:tron(chonCau(g)).map(i=>({i,o:tron([C[i].y[3],...C[i].y[4]])})),n:0,dung:0,goc:MOI,kq:null});veCau()}
+async function lam(n){const h=location.hash;if(!await nap()||location.hash!=h)return;const g=+(n?.dataset.n??-1);c.dat({loai:'dc',g,hang:tron(chonCau(g)).map(i=>({i,o:tron([C[i].y[3],...C[i].y[4]])})),n:0,dung:0,goc:MOI,kq:null});veCau()}
 function veCau(){const P=c.V(),q=P.hang[P.n];if(!q)return het();const y=C[q.i].y,xong=P.kq!=null,d=q.o[P.kq]==y[3],pc=Math.round(P.n/P.hang.length*100);
   bang(`Từ đi chung<small>${q.lai?'Hỏi lại câu sai':`Câu ${P.n+1} trên ${P.goc}`}</small>`,`<div class="vd" style="border:0;margin:0 0 12px;padding:0">${xong?loa(y,'Nghe câu này'):''}<p class="cau" lang="en">${e(y[2]).replace('___',`<span class="trong">${xong?e(y[3]):'&nbsp;'}</span>`)}${xong?`<small lang="vi">${e(y[5])}</small>`:''}</p></div>
   <div class="lc">${q.o.map((t,n)=>`<button data-a="dcchon" data-i="${n}"${xong?' disabled':''} class="${xong?t==y[3]?'d':P.kq==n?'s':'':''}"><span class="k">${n+1}</span><span lang="en">${e(t)}</span></button>`).join('')}</div>`,

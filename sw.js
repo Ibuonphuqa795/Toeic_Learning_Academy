@@ -1,6 +1,6 @@
 // Bộ nhớ ngoại tuyến. Mọi tệp: có bản đã lưu thì dùng ngay, không hỏi mạng, nên mở ứng dụng là vào liền.
 // Bản mới được tải trọn gói vào kho LOI mới ở phía sau, lần mở kế tiếp mới dùng, nên không bao giờ lẫn tệp cũ với tệp mới. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-829bcec031',KHO='kho-6956af9c69',BAN='3a7bbfa55535041e';
+const LOI='loi-e5057a9d4e',KHO='kho-6956af9c69',BAN='e911a9797dbab61e';
 const NHA=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);// chạy thử trên máy mình thì luôn lấy tệp vừa sửa
 const TIENG='tieng-1';// giọng thu sẵn: nghe tới đâu giữ tới đó, không mất khi có bản mới. Thu lại tệp cũ thì đổi số này
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);

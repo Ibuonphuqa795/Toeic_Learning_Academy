@@ -10,7 +10,8 @@ export const noi=b=>{clearTimeout(hNoi);clearTimeout(hMax);hMax=setTimeout(()=>{
 export const MOC={},moKhoa=()=>{mo()};
 const lay=id=>{if(kho.has(id))return kho.get(id);const p=(async()=>{const x=await fetch(tep(id));if(!x.ok)throw Error('Không tải được tệp '+id);const b=await x.arrayBuffer();return await new Promise((a,z)=>{const q=mo().decodeAudioData(b,a,z);q?.then?.(a,z)})})();p.catch(()=>kho.delete(id));kho.set(id,p);while(kho.size>3)kho.delete(kho.keys().next().value);return p};
 export const napTruoc=id=>{try{if(ac&&MOC[id])lay(id).catch(()=>{})}catch(e){}};
-export function dung(){if(dang){const d=dang;dang=null;try{d.s.onended=null;d.s.stop()}catch(e){}d.x(false)}try{const s=window.speechSynthesis;if(s?.speaking||s?.pending)s.cancel()}catch(e){}}
+export const kemDung=[];// việc phải dừng cùng: máy đọc chậm
+export function dung(){phien++;for(const f of kemDung)f();if(dang){const d=dang;dang=null;try{d.s.onended=null;d.s.stop()}catch(e){}d.x(false)}try{const s=window.speechSynthesis;if(s?.speaking||s?.pending)s.cancel()}catch(e){}}
 // phát đoạn thứ k của tệp id; nếu không tải được thì nhờ giọng có sẵn của máy
 let phien=0;
 export async function phat(...a){noi(true);try{return await phat0(...a)}finally{noi(false)}}

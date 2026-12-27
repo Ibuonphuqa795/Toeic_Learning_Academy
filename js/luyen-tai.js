@@ -66,7 +66,7 @@ const deSo=l=>{const L=SO.map((x,i)=>i).filter(i=>SO[i][0]==l),i=mot(L),[,k,v,d,
 const deCap=i=>{const[en,vi,T,meo]=CAP[i],j=so(T.length);return{i,am:amCap(i,j),l:'c'+i,v:T[j][0],o:tronDay(T.map(x=>x[0])),en,doc:en.replace('___',T[j][0]),meo,T,vi:vi.replace('___',T[j][1])}};
 // nhóm hay nhầm trước, rồi nhóm chưa gặp, sau cùng là nhóm đã nghe đúng
 const chonCap=()=>{const bac=i=>{const o=soTai()['c'+i];return!o?1:o[0]*2<=o[1]?0:o[0]<o[1]?1.5:2+o[1]};return tronDay(CAP.map((_,i)=>i)).sort((a,b)=>bac(a)-bac(b)).slice(0,MOI)};
-async function lam(k){if(k=='cap')try{CAP??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}else try{SO??=await nap('so-noi')}catch(x){}
+async function lam(k){const h=location.hash;if(k=='cap')try{CAP??=await nap()}catch(x){return bao('Chưa mở được phần này. Kiểm tra mạng rồi thử lại.')}else try{SO??=await nap('so-noi')}catch(x){}if(location.hash!=h)return;
   const L=Object.keys(LOAI),co=new Set(),ds=[];if(k=='cap')ds.push(...tronDay(chonCap()).map(deCap));else{const th=tronDay([...L,...L]);for(let i=0,g=0;ds.length<MOI&&g<200;g++){const q=(SO?deSo:raDe)(k=='so'?th[i%th.length]:k);if(co.has(q.v)||q.o.length<3)continue;co.add(q.v);ds.push(q);i++}}
   for(const q of ds)q.g=mot(GIONG);c.dat({loai:'tai',k,ds,n:0,dung:0,kq:null,sai:[]});veCau();nghe()}
 const P=()=>{const v=c.V();return v?.loai=='tai'?v:null};

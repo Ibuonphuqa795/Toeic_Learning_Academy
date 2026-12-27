@@ -92,4 +92,4 @@ const xep=x=>Array.isArray(x)?x.map(xep):laVat(x)?Object.fromEntries(Object.keys
 export const giong=(a,b)=>!!a&&!!b&&JSON.stringify(xep(JSON.parse(a)))===JSON.stringify(xep(JSON.parse(b)));
 // goc: sổ (chuỗi) lần đồng bộ trước, '' nếu chưa có; xa: sổ lấy trên mạng về. Trả về sổ sau khi gộp và sổ này có gì mới cho máy không
 export function gopXa(goc,xa){xemLai();const cu=xuat(),s=gopMay(goc?phan(JSON.parse(goc)):null,JSON.parse(cu),phan(xa)),ra=JSON.stringify(s);if(nhu(s,JSON.parse(cu)))return{ra:cu,moi:false};
-  const{cd,...con}=s;for(const[k,v]of Object.entries(con))if(laVat(v)&&laVat(D[k]))dat(D[k],v);else D[k]=v;Object.assign(D.cd,cd);luu(true);return{ra,moi:true}}
+  const{cd,...con}=s,{pha,het}=D.drive||{};for(const[k,v]of Object.entries(con))if(laVat(v)&&laVat(D[k]))dat(D[k],v);else D[k]=v;Object.assign(D.cd,cd);if(pha&&D.drive)Object.assign(D.drive,{pha,het});luu(true);return{ra,moi:true}}

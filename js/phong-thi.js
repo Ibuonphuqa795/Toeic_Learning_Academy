@@ -63,7 +63,7 @@ export function phongThi(T){
     // chỉ thi một nửa mà nửa kia đã có kết quả thì ghép lại cho đủ đề, không ghi đè mất
     let tg=P.tg,tb=P.tb,ghep={};if(P.kieu!='ca'&&cu&&(cu.kieu||'ca')!=P.kieu){const n=P.kieu=='nghe';tl=n?tl.slice(0,100)+cu.tl.slice(100):cu.tl.slice(0,100)+tl.slice(100);kieu='ca';nap(P.bo,tl);r=tinh(P.n,tl,kieu,P.bo);if(n){tg=cu.tg||{};tb=cu.tb||{}}ghep={tn:n?t:cu.tn||cu.t,td:n?cu.td||cu.t:t}}
     o.kq={t,tl,kieu,lc:r.lc,rc:r.rc,dl:r.dl,dr:r.dr,tl2:r.tl2,tr2:r.tr2,tg:tron(tg),tb:tron(tb),...ghep};delete o.dang;
-    K.kho.d.thi.push({t,lc:nay.lc,rc:nay.rc,dl:nay.dl,tl:nay.tl2,dr:nay.dr,tr:nay.tr2,ten:`Đề ${P.n}${P.kieu=='ca'?'':P.kieu=='nghe'?', phần Nghe':', phần Đọc'}`});K.viec('thi');K.luu();T.dat(null);amCanh.cam(false);T.vui();history.replaceState(null,'',`#xem-de-${P.n}`);xemDe(P.n)}
+    K.kho.d.thi.push({t,lc:nay.lc,rc:nay.rc,dl:nay.dl,tl:nay.tl2,dr:nay.dr,tr:nay.tr2,ten:`Đề ${P.n}${P.kieu=='ca'?'':P.kieu=='nghe'?', phần Nghe':', phần Đọc'}`});if(ghep.tn)K.kho.d.thi.push({t:t+1,lc:r.lc,rc:r.rc,dl:r.dl,tl:r.tl2,dr:r.dr,tr:r.tr2,ten:`Đề ${P.n}, ghép Nghe và Đọc`});K.viec('thi');K.luu();T.dat(null);amCanh.cam(false);T.vui();history.replaceState(null,'',`#xem-de-${P.n}`);xemDe(P.n)}
   const tinh=(n,tl,kieu,bo)=>{const ph=day(7).map(i=>[i+1,0,CAU[i+1],0]);for(const B of bo)for(const q of B.qs){if(dungCau(q))ph[B.p-1][1]++;if(q.c==null)ph[B.p-1][3]++}const g=(a,b)=>ph.slice(a,b).reduce((s,x)=>s+x[1],0),dl=g(0,4),dr=g(4,7);return{ph:ph.filter(x=>kieu=='ca'||(kieu=='nghe')==(x[0]<5)),dl,dr,tl2:kieu=='doc'?0:100,tr2:kieu=='nghe'?0:100,lc:kieu=='doc'?0:quy(QL,dl),rc:kieu=='nghe'?0:quy(QR,dr)}};
 
   /* ---------- màn hình làm bài ---------- */
