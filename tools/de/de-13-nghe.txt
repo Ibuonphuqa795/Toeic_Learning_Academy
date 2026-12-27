@@ -2,7 +2,7 @@
 @1 1-3 C
 A waiter is lighting candles on a table.|Người phục vụ đang thắp nến trên bàn.|Không có nến, anh đang bưng khay nước.
 Some customers are putting on their jackets.|Mấy vị khách đang mặc áo khoác vào.|Khách ngồi yên trò chuyện.
-A man is drinking from a cup.|Người đàn ông đang uống bằng tách.|Đúng: anh mặc áo xanh đậm bên phải đang nâng tách trắng.
+A man is holding a cup.|Người đàn ông đang cầm một chiếc tách.|Đúng: anh mặc áo xanh đậm bên phải đang cầm tách trắng.
 Leaves are being raked into a pile.|Lá đang được cào thành đống.|Không ai cào lá.
 @1 1-6 A
 There are two glasses on the table.|Trên bàn có hai cái ly.|Đúng: hai ly nước đặt cạnh hai tập hồ sơ.

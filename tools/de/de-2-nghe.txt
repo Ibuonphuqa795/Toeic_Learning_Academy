@@ -20,7 +20,7 @@ Some chairs are stacked in a corner.|Vài chiếc ghế được xếp chồng �
 Chairs are arranged around a table.|Ghế được xếp quanh một cái bàn.|Đúng: tả trạng thái đồ vật khi không có người.
 A screen is being installed.|Màn hình đang được lắp.|Không có người lắp nên loại being + V3.
 @1 2-5 B
-A man is riding a bicycle.|Người đàn ông đang đạp xe.|Xe đang lật ngược, anh không đạp.
+A man is riding a bicycle.|Người đàn ông đang đạp xe.|Anh đang quỳ sửa xe, không đạp.
 A man is kneeling next to a bicycle.|Người đàn ông đang quỳ cạnh chiếc xe đạp.|Đúng: tả đúng tư thế của anh.
 A man is closing a garage door.|Người đàn ông đang đóng cửa nhà xe.|Anh không chạm vào cửa.
 A man is carrying a toolbox.|Người đàn ông đang xách hộp dụng cụ.|Hộp dụng cụ đặt dưới đất.

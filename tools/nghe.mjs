@@ -13,7 +13,7 @@ export const p1=[
 ["Cars are lined up at a traffic light.","Ô tô xếp hàng ở đèn giao thông.","Không có ô tô hay đèn giao thông."],
 ["People are swimming in the river.","Mọi người đang bơi trên sông.","Không có ai bơi. Bẫy: đúng là có sông."]]},
 {id:'p1-3',anh:'thuyen',a:2,o:[
-["The boats are being loaded with cargo.","Các con thuyền đang được chất hàng.","Không có người và hàng hóa."],
+["The boats are being loaded with cargo.","Các con thuyền đang được chất hàng.","Không thấy ai chất hàng lên thuyền."],
 ["A boat is being pulled onto the shore.","Một chiếc thuyền đang được kéo lên bờ.","Thuyền đang ở giữa sông, không ở trên bờ."],
 ["Some boats are floating on the water.","Vài chiếc thuyền đang nổi trên mặt nước.","Đúng: chỉ tả đúng những gì nhìn thấy."],
 ["Passengers are getting off a boat.","Hành khách đang rời thuyền.","Không thấy ai bước xuống thuyền."]]},

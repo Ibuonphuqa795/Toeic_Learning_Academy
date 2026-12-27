@@ -10,7 +10,7 @@ A basket is being filled with flowers.|Cái giỏ đang được bỏ đầy hoa
 Some bicycles are parked in the middle of a road.|Mấy chiếc xe đạp đậu giữa đường.|Xe dựng sát tường, trên vỉa hè.
 A brick wall is being painted.|Bức tường gạch đang được sơn.|Không có ai sơn tường.
 @1 1-6 D
-Some people are applauding a speaker.|Vài người đang vỗ tay cho người nói.|Tay mọi người để trên bàn, không ai vỗ tay.
+Some people are applauding a speaker.|Vài người đang vỗ tay cho người nói.|Một người đang ghi chép, những người khác ngồi nghe, không ai vỗ tay.
 A man is erasing a whiteboard.|Người đàn ông đang xóa bảng.|Không ai xóa bảng, người đứng cạnh bảng là phụ nữ.
 Some glasses are being filled with water.|Ly đang được rót nước.|Hai ly nước có sẵn trên bàn.
 A man is writing in a notebook.|Người đàn ông đang viết vào sổ.|Đúng: người ngồi bên trái cầm bút trên cuốn sổ mở.

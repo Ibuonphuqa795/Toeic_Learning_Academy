@@ -6,7 +6,7 @@ He's planting a tree outdoors.|Anh ấy đang trồng cây ngoài trời.|Anh �
 He's putting on a pair of boots.|Anh ấy đang mang ủng vào.|Anh đang tưới cây.
 @1 1-6 C
 The audience is applauding a speaker.|Khán giả đang vỗ tay cho diễn giả.|Họ ngồi nghe và ghi chép.
-Laptops are being packed into bags.|Máy tính đang được cất vào túi.|Máy tính nằm trên bàn.
+Laptops are being packed into bags.|Máy tính đang được cất vào túi.|Trên bàn chỉ có sổ, bút và ly nước, không có máy tính.
 A woman is standing next to a chart.|Một người phụ nữ đứng cạnh biểu đồ.|Đúng: cô chỉ vào bảng lật.
 They're moving chairs into a circle.|Họ đang xếp ghế thành vòng tròn.|Mọi người đang ngồi quanh bàn.
 @1 2-4 A

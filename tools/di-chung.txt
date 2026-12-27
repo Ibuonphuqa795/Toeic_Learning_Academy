@@ -12,14 +12,14 @@ make sure|bảo đảm, kiểm lại cho chắc|Please ___ sure the door is lock
 take place|diễn ra|The ceremony will ___ place in the garden.|take|make, have, hold|Buổi lễ sẽ diễn ra trong vườn.|take place không có tân ngữ, không dùng bị động.
 take a break|nghỉ giải lao|Let's ___ a break at three.|take|do, make, put|Ba giờ mình nghỉ giải lao nhé.|
 take advantage of|tận dụng|Shoppers can ___ advantage of lower prices.|take|make, get, do|Người mua có thể tận dụng giá thấp.|
-take notes|ghi chép|Ms. Ito ___ notes during every meeting.|takes|does, gives, holds|Cô Ito ghi chép trong mọi cuộc họp.|
+take notes|ghi chép|Ms. Ito ___ notes during every meeting.|takes|does, puts, tells|Cô Ito ghi chép trong mọi cuộc họp.|
 take responsibility|nhận trách nhiệm|The manager agreed to ___ responsibility for the mistake.|take|make, do, pay|Quản lý chịu nhận trách nhiệm về lỗi đó.|
 take part in|tham gia|More than fifty people will ___ part in the race.|take|make, do, join|Hơn năm mươi người sẽ tham gia cuộc đua.|join thì không có part: join the race.
 take action|hành động|The city must ___ action before the bridge becomes unsafe.|take|do, make, give|Thành phố phải hành động trước khi cây cầu thành nguy hiểm.|
 do business|làm ăn|Our firm has ___ business with them for ten years.|done|made, taken, paid|Công ty tôi làm ăn với họ mười năm rồi.|
 conduct a survey|làm khảo sát|The store will ___ a survey of its customers.|conduct|happen, behave, commit|Cửa hàng sẽ khảo sát khách hàng.|conduct còn đi với interview, research, inspection.
 do a favor|giúp một việc|Could you ___ me a favor and print this?|do|make, give, take|Bạn giúp tôi in cái này được không?|
-do the paperwork|làm giấy tờ|Someone has to ___ the paperwork by Friday.|do|make, take, hold|Phải có người làm giấy tờ trước thứ Sáu.|
+do the paperwork|làm giấy tờ|Someone has to ___ the paperwork by Friday.|do|make, take, hold|Phải có người làm giấy tờ chậm nhất là thứ Sáu.|
 have trouble doing|gặp khó khi làm gì|Many users ___ trouble opening the file.|have|do, make, take|Nhiều người dùng gặp khó khi mở tệp.|Sau trouble là động từ thêm -ing.
 have access to|được vào, được dùng|All employees ___ access to the gym.|have|do, take, make|Mọi nhân viên đều được dùng phòng tập.|
 meet a deadline|kịp hạn|We worked late to ___ the deadline.|meet|arrive, join, find|Chúng tôi làm trễ để kịp hạn.|trái nghĩa: miss a deadline
@@ -32,12 +32,12 @@ give a presentation|thuyết trình|Mr. Cho will ___ a presentation on solar ene
 give notice|báo trước|Tenants must ___ thirty days' notice before moving out.|give|tell, say, inform|Người thuê phải báo trước ba mươi ngày khi dọn đi.|
 hold a meeting|tổ chức họp|The department ___ a meeting every Monday.|holds|takes, happens, does|Phòng họp mỗi thứ Hai.|
 raise money|gây quỹ|The school is trying to ___ money for a new roof.|raise|rise, grow, lift|Trường đang gây quỹ làm mái mới.|raise cần tân ngữ, rise thì không.
-raise awareness|nâng cao nhận thức|The campaign hopes to ___ awareness of road safety.|raise|rise, arise, lift|Chiến dịch mong nâng cao nhận thức về an toàn giao thông.|
-run a business|điều hành cơ sở kinh doanh|They ___ a small bakery near the station.|run|go, work, walk|Họ mở một tiệm bánh nhỏ gần ga.|
+raise awareness|nâng cao nhận thức|The campaign hopes to ___ awareness of road safety.|raise|rise, arise, ascend|Chiến dịch mong nâng cao nhận thức về an toàn giao thông.|
+run a business|điều hành cơ sở kinh doanh|They ___ a small bakery near the station.|run|go, work, walk|Họ điều hành một tiệm bánh nhỏ gần ga.|
 run out of|hết|The printer has ___ out of paper.|run|gone, come, done|Máy in hết giấy rồi.|run, ran, run
 set a goal|đặt mục tiêu|Each team should ___ a goal for the year.|set|put, do, place|Mỗi nhóm nên đặt mục tiêu cho cả năm.|
 set a record|lập kỷ lục|The store ___ a sales record last December.|set|put, did, stood|Tháng Mười hai năm ngoái cửa hàng lập kỷ lục doanh số.|Quá khứ của set vẫn là set.
-fill a position|tuyển người vào vị trí|The company hopes to ___ the position by March.|fill|complete, full, pour|Công ty mong tuyển được người trước tháng Ba.|
+fill a position|tuyển người vào vị trí|The company hopes to ___ the position by March.|fill|complete, full, pour|Công ty mong tuyển được người chậm nhất là tháng Ba.|
 solve a problem|giải quyết vấn đề|Restarting the machine usually ___ the problem.|solves|answers, finishes, decides|Khởi động lại máy thường là hết lỗi.|answer đi với question.
 express concern|bày tỏ lo ngại|Several residents ___ concern about the traffic.|expressed|said, told, talked|Vài cư dân bày tỏ lo ngại về xe cộ.|
 play a role|đóng vai trò|Good packaging ___ an important role in sales.|plays|does, acts, makes|Bao bì đẹp đóng vai trò quan trọng trong bán hàng.|
@@ -67,7 +67,7 @@ invest in|đầu tư vào|The airline invested ___ new planes.|in|at, to, for|H�
 believe in|tin vào|Ms. Novak believes ___ giving people second chances.|in|to, at, for|Cô Novak tin là nên cho người ta cơ hội thứ hai.|
 agree with|đồng ý với|I agree ___ most of your suggestions.|with|for, at, of|Tôi đồng ý với đa số đề nghị của bạn.|agree with ai hoặc ý kiến, agree to một đề nghị làm gì
 deal with|xử lý|The front desk deals ___ guest complaints.|with|for, at, of|Quầy lễ tân xử lý lời than phiền của khách.|
-provide with|cung cấp cho|The hotel provides guests ___ free umbrellas.|with|for, to, by|Khách sạn cho khách mượn dù miễn phí.|provide người with đồ, provide đồ to người
+provide with|cung cấp cho|The hotel provides guests ___ free umbrellas.|with|for, to, by|Khách sạn cung cấp dù miễn phí cho khách.|provide người with đồ, provide đồ to người
 replace with|thay bằng|They replaced the carpet ___ wooden floors.|with|to, for, of|Họ thay thảm bằng sàn gỗ.|
 share with|chia sẻ với|Please share this schedule ___ your team.|with|for, at, of|Xin gửi lịch này cho nhóm của bạn.|
 look for|tìm|He is looking ___ a quieter apartment.|for|to, of, by|Anh ấy đang tìm căn hộ yên tĩnh hơn.|look at là nhìn, look after là chăm sóc.
@@ -75,7 +75,7 @@ ask for|xin, hỏi xin|A customer asked ___ a smaller size.|for|to, at, of|Một
 pay for|trả tiền cho|Who is paying ___ the flowers?|for|of, to, at|Ai trả tiền hoa vậy?|
 charge for|tính tiền cho|The café charges two dollars ___ oat milk.|for|of, to, by|Quán tính hai đô cho sữa yến mạch.|
 thank for|cảm ơn vì|Thank you ___ replying so quickly.|for|of, to, by|Cảm ơn bạn đã trả lời nhanh vậy.|thank you for + V-ing
-register for|đăng ký|Please register ___ the workshop by Friday.|for|of, on, by|Xin đăng ký buổi học trước thứ Sáu.|cùng nghĩa: sign up for
+register for|đăng ký|Please register ___ the workshop by Friday.|for|of, on, by|Xin đăng ký buổi học chậm nhất là thứ Sáu.|cùng nghĩa: sign up for
 account for|chiếm; giải thích cho|Online sales account ___ half of our income.|for|to, of, with|Bán trên mạng chiếm nửa thu nhập của chúng tôi.|
 subscribe to|đăng ký nhận định kỳ|Over two million people subscribe ___ the magazine.|to|for, of, at|Hơn hai triệu người đặt mua tạp chí này.|
 object to|phản đối|Nobody objected ___ the new plan.|to|for, of, with|Không ai phản đối kế hoạch mới.|object to + danh từ hoặc V-ing
@@ -95,7 +95,7 @@ critical of|chỉ trích|Some readers were critical ___ the new design.|of|for, 
 good at|giỏi về|She is good ___ remembering names.|at|on, to, of|Cô ấy giỏi nhớ tên người.|good at + V-ing
 similar to|giống với|Your idea is similar ___ mine.|to|with, as, of|Ý của bạn giống ý tôi.|the same thì đi với as.
 equal to|bằng|One cup is equal ___ eight ounces.|to|with, as, of|Một cốc bằng tám ounce.|
-accustomed to|quen với|New staff soon become accustomed ___ the early hours.|to|with, for, of|Nhân viên mới mau quen giờ làm sớm.|cùng nghĩa: used to + V-ing
+accustomed to|quen với|New staff soon become accustomed ___ the early hours.|to|with, for, of|Nhân viên mới mau quen giờ làm sớm.|cùng nghĩa: be used to + V-ing
 close to|gần|The hostel is close ___ the beach.|to|from, at, of|Nhà trọ gần bãi biển.|near thì không cần to.
 open to|mở cho|The garden is open ___ the public on weekends.|to|with, at, of|Cuối tuần khu vườn mở cho mọi người vào.|
 related to|liên quan tới|Questions related ___ billing go to extension five.|to|of, for, at|Câu hỏi về hóa đơn xin gọi số nội bộ năm.|
@@ -122,9 +122,9 @@ separate from|tách khỏi|Keep raw meat separate ___ other food.|from|of, with,
 far from|xa|The hotel is not far ___ the airport.|from|of, to, at|Khách sạn không xa sân bay.|
 based on|dựa trên|The price is based ___ weight.|on|at, to, for|Giá tính theo cân nặng.|
 dependent on|phụ thuộc vào|The town is dependent ___ tourism.|on|of, to, with|Thị trấn sống nhờ du lịch.|dependent on, nhưng independent of
-involved in|có tham gia vào|Three departments are involved ___ the project.|in|on, to, for|Ba phòng cùng tham gia dự án.|
+involved in|có tham gia vào|Three departments are involved ___ the project.|in|at, to, for|Ba phòng cùng tham gia dự án.|
 located in|nằm ở|The factory is located ___ an industrial park.|in|to, of, from|Nhà máy nằm trong khu công nghiệp.|
-# Danh từ và giới từ|Tăng giảm thì đi với in, ảnh hưởng lên cái gì thì đi với on, cách giải quyết hay đường vào thì đi với to.
+# Danh từ và giới từ|Tăng giảm cái gì thì đi với in, ảnh hưởng lên cái gì thì đi với on, cách giải quyết hay đường vào thì đi với to.
 increase in|sự tăng về|There was a sharp increase ___ ticket sales.|in|on, to, at|Doanh số vé tăng mạnh.|
 decline in|sự giảm về|The report shows a decline ___ paper use.|in|on, to, at|Báo cáo cho thấy lượng giấy dùng giảm.|cùng kiểu: drop in, rise in, change in
 demand for|nhu cầu về|The demand ___ electric bikes keeps growing.|for|to, at, on|Nhu cầu xe đạp điện cứ tăng.|
@@ -155,7 +155,7 @@ tax on|thuế đánh vào|There is a new tax ___ plastic bags.|on|to, at, by|Có
 discount on|giảm giá cho|Members get a discount ___ shipping.|on|to, by, from|Hội viên được giảm phí giao hàng.|
 report on|báo cáo về|Ms. Wolfe wrote a report ___ water quality.|on|to, at, by|Cô Wolfe viết báo cáo về chất lượng nước.|
 ban on|lệnh cấm|The city announced a ban ___ loud music after ten.|on|to, at, by|Thành phố ra lệnh cấm mở nhạc lớn sau mười giờ.|
-difference between|sự khác nhau giữa|What's the difference ___ the two models?|between|among, of, from|Hai mẫu này khác nhau chỗ nào?|between cho hai thứ, among cho ba trở lên.
+difference between|sự khác nhau giữa|What's the difference ___ the two models?|between|among, of, from|Hai mẫu này khác nhau chỗ nào?|between cho từng thứ riêng, thường là hai; among cho một nhóm từ ba trở lên.
 in charge of|phụ trách|Who is in charge ___ the music?|of|for, with, to|Ai phụ trách phần nhạc?|cùng nghĩa: responsible for
 on behalf of|thay mặt|I'm calling ___ behalf of Mr. Stein.|on|at, for, by|Tôi gọi thay mặt ông Stein.|
 with regard to|về việc|I'm writing with regard ___ your order.|to|of, for, at|Tôi viết về đơn hàng của bạn.|regard ở đây không có s.
@@ -166,7 +166,7 @@ under warranty|còn bảo hành|The laptop is still ___ warranty.|under|on, at, 
 in person|trực tiếp|You must pick up the key ___ person.|in|by, on, at|Bạn phải tới lấy chìa khóa trực tiếp.|
 on display|đang trưng bày|The costumes are ___ display until May.|on|at, by, to|Trang phục được trưng bày tới tháng Năm.|
 # Từ dễ lẫn|Mấy từ này viết hoặc nghĩa gần nhau, Part 5 hay đặt cạnh nhau để gài. Nhìn xem chỗ trống cần loại từ nào trước, rồi mới xét nghĩa.
-affect|ảnh hưởng tới (động từ)|The weather may ___ our delivery times.|affect|effect, affection, effective|Thời tiết có thể ảnh hưởng giờ giao hàng.|affect là động từ, effect là danh từ.
+affect|ảnh hưởng tới (động từ)|The weather may ___ our delivery times.|affect|effect, affection, effective|Thời tiết có thể ảnh hưởng giờ giao hàng.|affect thường là động từ, effect thường là danh từ.
 take effect|có hiệu lực|The new rule takes ___ next month.|effect|affect, effective, affection|Quy định mới có hiệu lực từ tháng sau.|
 rise|tăng lên (tự nó tăng)|Prices are expected to ___ again this winter.|rise|raise, arise, arouse|Giá dự kiến lại tăng trong mùa đông này.|rise không có tân ngữ.
 raise|tăng cái gì lên|The landlord plans to ___ the rent.|raise|rise, arise, grow|Chủ nhà định tăng tiền thuê.|raise phải có tân ngữ.
@@ -177,15 +177,15 @@ advise|khuyên (động từ)|We ___ guests to book early.|advise|advice, sugges
 economical|tiết kiệm, đỡ tốn|A smaller car is more ___ to run.|economical|economic, economy, economist|Xe nhỏ chạy đỡ tốn hơn.|
 economic|thuộc về kinh tế|The minister spoke about ___ growth.|economic|economical, economize, economically|Bộ trưởng nói về tăng trưởng kinh tế.|
 personnel|nhân sự, nhân viên|All ___ must wear badges.|personnel|personal, personality, personally|Mọi nhân viên phải đeo thẻ.|personnel nhấn âm cuối: per-son-NEL.
-personal|cá nhân, riêng|Please don't use the office printer for ___ documents.|personal|personnel, person, personally|Xin đừng dùng máy in văn phòng cho giấy tờ riêng.|
+personal|cá nhân, riêng|Please don't use the office printer for ___ documents.|personal|personality, person, personally|Xin đừng dùng máy in văn phòng cho giấy tờ riêng.|
 principal|hiệu trưởng; chính|The school ___ welcomed the new teachers.|principal|principle, principles, principally|Hiệu trưởng chào đón giáo viên mới.|principle là nguyên tắc.
 complement|hợp, bổ sung cho nhau|The sauce ___ the fish perfectly.|complements|compliments, complaints, complies|Nước sốt rất hợp với món cá.|compliment là khen.
 complimentary|miễn phí, tặng kèm|Guests receive a ___ breakfast.|complimentary|complementary, complaining, completed|Khách được bữa sáng miễn phí.|Hay gặp trong bài về khách sạn, máy bay.
 ensure that|bảo đảm rằng|Please check the list to ___ that nothing is missing.|ensure|assure, reassure, secure|Xin kiểm danh sách để bảo đảm không thiếu gì.|ensure that + câu, assure + người
-assure|cam đoan với ai|Let me ___ you that your data is safe.|assure|ensure, insure, secure|Tôi cam đoan với bạn là dữ liệu an toàn.|assure cần có người theo sau.
+assure|cam đoan với ai|Let me ___ you that your data is safe.|assure|ensure, insure, secure|Tôi cam đoan với bạn là dữ liệu an toàn.|assure thường có người theo sau: assure you that.
 lately|dạo gần đây|The manager has been very busy ___.|lately|late, later, latest|Dạo này quản lý bận lắm.|late là trễ, lately đi với thì hiện tại hoàn thành.
 hardly|hầu như không|It was so foggy that we could ___ see the road.|hardly|hard, harder, hardy|Sương dày tới mức hầu như không thấy đường.|hard là chăm chỉ, hardly mang nghĩa phủ định.
-nearly|gần như|The tank is ___ empty.|nearly|near, nearby, nearer|Bình gần cạn rồi.|cùng nghĩa: almost
+nearly|gần như|The tank is ___ empty.|nearly|nearness, nearby, nearer|Bình gần cạn rồi.|cùng nghĩa: almost
 besides|ngoài ra còn|___ English, she speaks Korean and Thai.|Besides|Beside, Next, Between|Ngoài tiếng Anh, cô ấy nói được tiếng Hàn và tiếng Thái.|Có s là ngoài ra, không s là bên cạnh.
 beside|bên cạnh|The photographer stood ___ the statue.|beside|besides, next, aside|Người chụp hình đứng cạnh bức tượng.|next phải có to: next to.
 fewer|ít hơn (đếm được)|There are ___ tourists in winter.|fewer|less, little, least|Mùa đông ít khách du lịch hơn.|fewer đi với danh từ số nhiều.
@@ -193,7 +193,7 @@ less|ít hơn (không đếm được)|The new printer uses ___ ink.|less|fewer,
 a number of|một số lượng (đếm được)|A large ___ of people signed the petition.|number|amount, deal, much|Rất nhiều người ký tên vào đơn.|
 an amount of|một lượng (không đếm được)|Add a small ___ of salt.|amount|number, few, many|Thêm một chút muối.|
 accept|nhận, chấp nhận|The store does not ___ coupons.|accept|except, expect, exception|Cửa hàng không nhận phiếu giảm giá.|
-except|trừ|The museum is open every day ___ Monday.|except|accept, expect, besides|Bảo tàng mở mỗi ngày trừ thứ Hai.|
+except|trừ|The museum is open every day ___ Monday.|except|accept, expect, beside|Bảo tàng mở mỗi ngày trừ thứ Hai.|
 quiet|yên lặng|Please be ___ in the reading room.|quiet|quite, quit, quietly|Xin giữ yên lặng trong phòng đọc.|quite là khá, quit là nghỉ, bỏ.
 lose|làm mất|Keep your receipt so you don't ___ it.|lose|loose, loss, lost|Cất hóa đơn đi để khỏi mất.|loose là lỏng, loss là danh từ.
 yet|chưa (câu hỏi, câu phủ định)|Has the package arrived ___?|yet|still, until, ever|Gói hàng tới chưa?|yet thường đứng cuối câu.
