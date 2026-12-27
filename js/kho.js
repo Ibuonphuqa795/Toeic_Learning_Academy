@@ -1,6 +1,6 @@
-import {gopMay} from './gop-may.js';
+import {gopGhi,gopTrang,gonGhi,gopMay} from './gop-may.js';
 // Sổ hành trình: lưu trong trình duyệt của máy đang dùng, có mã sao lưu để mang sang máy khác.
-const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},cu:{},thu:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{},do:{},mac:{x:'',c:''},an:0},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
+const K='chuyentau.v1',rong=()=>({tu:{},bai:{},cau:{},thi:[],drive:{},ngay:{},viec:{},chep:{},de:{},nd:[],tai:{},gc:{},gs:{},cu:{},thu:{},tc:{ngay:{},kl:{},ve:0,giu:{},tieu:0,ch:{},do:{},mac:{x:'',c:''},an:0},gn:{t:'',s:0},cd:{giong:0,am:1,to:60,dan:1,nh:2,ton:50,hinh:0,phut:40,thi:'',mt:0}});
 const mo=s=>{const r=rong(),d={...r,...JSON.parse(s||'{}')};d.tc={...r.tc,...d.tc,do:{...(d.tc?.do||{})},mac:{...r.tc.mac,...(d.tc?.mac||{})},an:d.tc?.an||0};return d};
 let D=rong(),luuDuoc=true,goc='';/* goc: bản đang nằm trong bộ nhớ trình duyệt mà tab này biết */try{const s=localStorage.getItem(K);if(s){D=mo(s);goc=s}}catch(e){luuDuoc=false}
 // Ứng dụng có thể đang mở ở hai tab. Trước khi ghi, gộp phần tab kia vừa ghi vào sổ của tab này: chỗ nào chỉ một bên đổi thì lấy bên đó,
@@ -10,6 +10,7 @@ export function gop(g,m,k,cong){for(const x of new Set([...Object.keys(m),...Obj
   if(cong&&x!='n'&&typeof b=='number'&&typeof c=='number'){m[x]=Math.max(0,b+c-(a||0));continue}
   if((x=='ngay'||x=='viec'&&b?.n==c?.n)&&laVat(b)&&laVat(c)){gop(laVat(a)&&a.n==b.n?a:{},b,c,1);continue}// hai bên đếm ra cùng một số vẫn phải cộng
   if(nhu(b,c)||!nhu(b,a)&&nhu(c,a))continue;
+  if(x=='gn'){m[x]=gopGhi(a,b,c)||{t:'',s:0};continue}
   if(nhu(b,a)){if(c===undefined)delete m[x];else m[x]=c}
   else if((x=='thi'||x=='nd')&&Array.isArray(b)&&Array.isArray(c))m[x]=[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
   else if(x=='viec'&&laVat(b)&&laVat(c)&&b.n!=c.n){if((c.n||0)>(b.n||0))m[x]=c}
@@ -52,6 +53,8 @@ export function viec(k,n=1){const h=homNay();if(D.viec.n!=h)D.viec={n:h};D.viec[
 export const viecNay=()=>D.viec.n==homNay()?D.viec:{};
 // bản cũ chưa có sổ câu sai: đưa các câu đang sai vào sổ, hẹn ngay hôm nay
 for(const o of Object.values(D.cau))if(o.d===0&&!o.k){o.k=1;o.h=homNay()}
+// giấy ghi chú. nen: chữ trong sổ lúc ô ghi khớp với sổ lần cuối; sổ đã đổi từ đó thì gộp từng trang theo dòng. Trả về chữ đang nằm trong sổ
+export function ghiChu(t,nen){xemLai();const o=D.gn??={t:'',s:0},r=o.t===nen?gonGhi(t):gopTrang(nen,t,o.t);if(r!==o.t){D.gn={t:r,s:Math.max(Date.now(),(o.s||0)+1)};luu()}return D.gn.t}
 // mã sao lưu
 const b64=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const ong=async(u,x)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(x)).arrayBuffer());
@@ -66,6 +69,7 @@ function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
+  if(typeof o.gn?.t=='string'&&N(o.gn.s)>0)s.gn={t:gonGhi(o.gn.t),s:N(o.gn.s)};
   if(Array.isArray(o.nd))s.nd=o.nd.slice(-80).map(x=>({t:N(x?.t),p:N(x?.p)==6?6:7,q:N(x?.q),s:N(x?.s),d:N(x?.d)})).filter(x=>x.q>0&&x.s>0);
   for(const[k,v]of Object.entries(vat(o.gc)))if(/^(ngan|vua|dai|p5)$/.test(k)&&Array.isArray(v)&&N(v[1])>0)s.gc[k]=[Math.max(0,Math.min(N(v[0]),N(v[1]))),N(v[1])];
   for(const k of Object.keys(vat(o.gs)))if(/^(\d+\.\d+|p5-\d+)$/.test(k))s.gs[k]=1;

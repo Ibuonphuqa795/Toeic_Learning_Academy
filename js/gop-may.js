@@ -8,7 +8,15 @@ const tu=(a,b,c)=>{const x=lanOn(b),y=lanOn(c),n=y>x||y==x&&c.b>b.b?{...c}:{...b
 const cau=(a,b,c,g)=>{const n=c.n>b.n||c.n==b.n&&c.k&&!b.k?{...c}:{...b};n.n=cong(a?.n,b.n,c.n,g);return n};
 const cap=(a,b,c,g)=>g?[0,1].map(i=>cong(a?.[i],b[i],c[i],1)):c[1]>b[1]?c:b;
 const ds=(b,c)=>[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
-export function gopMay(g,m,k){const co=!!g,G=g||{};
+// giấy ghi chú: gộp theo dòng. a gốc chung, b bản đang giữ, c bản kia. Dòng bên nào xóa thì bỏ, dòng bên nào thêm thì giữ, cùng sửa một dòng thì để cả hai
+export function gopDong(a,b,c){if(b===c||c===a)return b;if(b===a)return c;const A=new Set(a.split('\n')),B=b.split('\n'),C=c.split('\n'),coB=new Set(B),coC=new Set(C);
+  const r=B.filter(x=>!x.trim()||!A.has(x)||coC.has(x)),them=C.filter(x=>x.trim()&&!A.has(x)&&!coB.has(x));if(them.length&&r.length&&!r[r.length-1].trim())r.pop();return[...r,...them].join('\n')}
+// nhiều trang nằm chung một chuỗi, cách nhau bằng \f. Trang không xóa được nên số thứ tự không đổi, gộp từng trang một
+export const gonGhi=t=>t.split('\f').slice(0,20).map(x=>x.slice(0,8000)).join('\f').replace(/\f+$/,'');
+export function gopTrang(a,b,c){const[A,B,C]=[a,b,c].map(x=>x.split('\f'));return gonGhi(Array.from({length:Math.max(B.length,C.length)},(_,i)=>gopDong(A[i]||'',B[i]||'',C[i]||'')).join('\f'))}
+// s: lúc sửa cuối, 0 là chưa từng ghi. Máy còn bản cũ gửi lên sổ không có mục này thì không phải là đã xóa
+export const gopGhi=(a,b,c)=>!(c?.s>0)?b:!(b?.s>0)||a?.s&&b.s===a.s?c:b.t===c.t?(c.s>b.s?c:b):a?.s&&c.s===a.s?b:{t:gopTrang(a?.t||'',b.t,c.t),s:Math.max(b.s,c.s)+1};
+export function gopMay(g,m,k){const co=!!g,G=g||{};m.gn=gopGhi(G.gn,m.gn,k.gn)||{t:'',s:0};
   // từng mục trong một ngăn; hai: luật khi cả hai máy cùng đổi một mục
   const ngan=(a,b,c,hai)=>{a=vat(a)?a:{};for(const x of new Set([...Object.keys(b),...Object.keys(c)])){const p=a[x],q=b[x],r=c[x];if(nhu(q,r))continue;
     if(nhu(r,p))continue;if(nhu(q,p)){if(r===undefined)delete b[x];else b[x]=r;continue}
