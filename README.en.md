@@ -15,6 +15,8 @@ Free, no account needed, works offline.
 <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-ChipM.dmg"><img src="docs/anh/github/mac-apple.png" alt="Download for Mac with Apple silicon, macOS 13 or later" width="225"></a>
 <a href="https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Windows.exe"><img src="docs/anh/github/windows.png" alt="Download for Windows 10 or 11" width="225"></a>
 
+[Mac Intel (macOS 12 Monterey+)](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest/download/ChuyenTauCuaQuynh-Mac-Intel-Monterey.dmg)
+
 <a href="#install">On an iPad or iPhone?</a>
 
 </div>
@@ -23,12 +25,16 @@ Free, no account needed, works offline.
 
 | Full tests | Practice questions | Vocabulary | Grammar guide |
 | :---: | :---: | :---: | :---: |
-| **15 × 200 questions** | **688** | **5,325 words** | **17 topics** |
+| **20 × 200 questions** | **688** | **6,300 words** | **17 topics** |
 
 - **Full tests** run like the real exam: audio plays by itself, then a 75-minute Reading section. The estimated score appears as soon as you submit.
 - **Every question is explained**: why the answer is right, and why each other option is wrong.
+- **Replay the answer segment** directly from a Listening explanation to hear the part that gives you the answer.
 - **Daily plan** built from your test date, target score and study time.
 - **Spaced repetition** brings back words and missed questions just before you forget them.
+- **Flip flashcards** to check meanings, compare US and UK audio and phonetic transcriptions, then swipe to mark words you remember.
+- **“Em đoán” (I guessed)** lets you flag a guess during practice. A correct guess still counts and comes back the next day. Record why you got a question wrong to see what cost you the most points each week.
+- **Scratchpad** with up to 20 pages of notes that save automatically and sync across devices when you sign in. It stays hidden during timed tests.
 - **Tap to look up**: after grading, tap a word in any passage or script to see its meaning and add it to your reviews.
 - **Part 7 paraphrases**: 120 pairs of phrases the test likes to swap.
 - **Part 2 by question type**: 147 practice questions sorted into nine types, each with its own rule and typical traps.
@@ -41,6 +47,7 @@ Free, no account needed, works offline.
 - **Six short games** built from the words you have learned, with three small missions a day.
 - **Word partners**: 200 questions on words that go together, such as *make a decision* or *responsible for*, and on pairs that are easy to mix up.
 - **Sentence building**: put scattered words in the right order, from short example sentences to real Part 5 sentences.
+- **Reading practice** includes *Ghế số 41* (Seat 41), an 84-episode story built around newly learned words, and 160 sentences for phrase-by-phrase translation.
 - **Dictation** shows exactly which words you missed.
 - **Your own tests**: load PDF and audio files once. The app reads the answer key, plays the audio and scores you. Files stay on your device.
 
@@ -60,6 +67,8 @@ The interface and explanations are in Vietnamese.
 ## The route
 
 Eight landmarks from Hội An to Huế, each a live 3D scene with its own music. Every word learned lights a lantern at that station.
+
+A ninth scene, **Vũng Tàu**, is available to preview before the station opens.
 
 <img src="docs/anh/github/tam-ga.webp" alt="The eight stations: Hội An, Dragon Bridge, Sơn Trà Peninsula, Golden Bridge, Hải Vân Pass, Ngọ Môn Gate, Trường Tiền Bridge and Thiên Mụ Pagoda" width="100%">
 

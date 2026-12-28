@@ -2,6 +2,124 @@
 
 [Về trang chính](../README.md) · [Tải bản mới nhất](https://github.com/Ibuonphuqa795/Toeic_Learning_Academy/releases/latest)
 
+## 1.74.0
+
+- **Nghe lại đoạn có đáp án**: trong lời giải bài Nghe, bấm nút này để nghe lại đúng đoạn có thông tin giúp chọn đáp án, khỏi phải dò từ đầu bài.
+- **Học trên điện thoại dễ hơn**: chỉnh lại giao diện Từ vựng, Sổ từ, Học từ, Sổ câu sai và Cài đặt.
+- Sửa và thu lại giọng đọc 4 câu Nghe trong các đề 3, 12, 15 và 16.
+- Tinh chỉnh trang xem tiến độ dành cho tài khoản có quyền chỉ xem.
+
+## 1.72.4
+
+- **Sửa lỗi trên Safari**: mở thẳng trang xem tiến độ không còn bị chuyển về trang chính.
+
+## 1.72.3
+
+- **Trang xem tiến độ**: tài khoản được cấp quyền có thể mở trang này để theo dõi tiến độ, không thể chỉnh sửa.
+
+## 1.72.2
+
+- Rà lại cả 20 đề thi thử, sửa 33 chỗ về đáp án, bài đọc và lời giải cho chính xác hơn.
+
+## 1.72.1
+
+- Đối chiếu lại với từ điển và sửa thêm cách đọc của 6 từ *download*, *telecommute*, *overhead*, *magazine*, *saucepan* và *transaction*.
+
+## 1.72.0
+
+- **Sửa cách đọc 280 từ** cho đúng với từ điển, trong đó có *excursion*, *scissors* và *archipelago*.
+- **Hai giọng đọc trên thẻ từ**: giọng Mỹ và giọng Anh có nút loa và phiên âm riêng để nghe và so sánh.
+- **Xem lại bài dễ hơn**: chấm xong thấy ngay câu hỏi, đáp án và ý chính. Trang Hôm nay chỉ rõ việc nên làm tiếp.
+
+## 1.71.0
+
+- **Em đoán**: khi luyện bài, nếu chưa chắc thì bấm nút này. Đoán trúng vẫn được tính đúng, hôm sau tàu sẽ hỏi lại.
+- **Chọn lý do sai** chỉ bằng một chạm. Trang Hôm nay cho biết tuần này bạn hay mất điểm vì đâu.
+
+## 1.70.0
+
+- **Nghe, Đọc và Thi thử** có thêm chỉ dẫn nên bắt đầu từ đâu, tên các nút cũng rõ hơn.
+- Bài Nghe chỉ hiện đáp án sau khi giọng đọc đã đọc xong câu.
+- **Giấy ghi chú** báo khi máy hết chỗ lưu. Khi gộp ghi chú từ hai máy, những dòng viết trùng nhau vẫn được giữ đủ.
+
+## 1.69.0
+
+- **Sửa giọng đọc**: *Ms.* được đọc là “miz”, không còn đánh vần từng chữ M-S. Giọng đọc cũng không ngắt hơi sau *Mr.*, *Mrs.* và *Dr.* nữa.
+- **Sổ từ gộp vào Từ vựng**: mở một mục là thấy hai thẻ **Học** và **Sổ từ**.
+- Lật thẻ nhẹ máy hơn, theo kịp tốc độ làm mới của màn hình.
+
+## 1.68.0
+
+- Lật thẻ và vuốt thẻ trên điện thoại mượt hơn.
+- **Trang Từ vựng gọn hơn**: việc nên làm nằm trên cùng, các chủ đề được nhóm theo từng ga và có thể gập lại.
+
+## 1.67.0
+
+- **Ôn từ bằng thẻ**: vào Từ vựng, lật thẻ hai mặt rồi vuốt để chọn đã nhớ hay chưa nhớ. Cũng có thể làm một bài kiểm tra ngắn.
+- Đèn thành phố ở Cầu Rồng và Sơn Trà không còn chớp.
+
+## 1.66.0
+
+- **Giấy ghi chú**: bấm nút cây bút trên đầu trang để ghi ngay lúc đang làm bài. Sang trang nào cũng mở ra đọc lại được.
+- Giấy có tới 20 trang, bấm mũi tên bên dưới để lật, bấm dấu cộng để thêm trang.
+- Ghi chú tự lưu và theo tài khoản sang máy khác. Khi thi tính giờ, giấy được cất đi.
+
+## 1.65.0
+
+- Từ đã nhớ lâu mà trả lời sai thì ngay hôm sau được hỏi lại.
+- Nút **Bài tiếp** không còn mở câu của đề chưa thi.
+- **Đề từ Drive**: bấm nộp nhiều lần cũng chỉ tính một lần. Xóa tệp nghe rồi vẫn mở lại được bài đang làm dở.
+- Hai máy cùng điền một phiếu trả lời mới thì các câu được gộp đủ. Đổi tài khoản không còn lẫn bài của nhau.
+
+## 1.64.0
+
+- **Tránh mất bài khi đang thi**: bấm nút Quay lại thì ứng dụng hỏi trước khi cho rời bài.
+- Hai máy cùng điền một phiếu trả lời thì các câu được gộp lại, không mất câu nào.
+- Rời bài Nghe là tiếng dừng hẳn, không còn phát chồng sang bài khác.
+- Sửa lỗi đồng hồ phần Đọc, lỗi khi gõ thừa từ lúc chép chính tả, khi nhập ít đáp án và khi chép mã sao lưu.
+
+## 1.63.0
+
+- **Rà lại toàn bộ tranh Part 1**: các đáp án đều đúng, sửa 6 lời giải mô tả chưa đúng với tranh.
+- Rà lại bài Từ đi chung, sửa 16 chỗ.
+
+## 1.62.0
+
+- **Rà lại 20 đề thi thử**: sửa 166 chỗ trong lời giải và bản dịch.
+- Đổi một số phương án để mỗi câu chỉ có một đáp án đúng, thu lại giọng đọc cho khớp.
+
+## 1.61.0
+
+- Rà lại truyện, họ từ, cụm từ, Part 2 và Part 5, sửa hơn 70 chỗ trong bản dịch và lời giải.
+- Sửa những câu luyện có hai đáp án cùng đúng.
+
+## 1.60.0
+
+- Rà lại lần nữa 396 chủ đề từ vựng, sửa nghĩa, câu dịch hoặc ghi chú ở gần 200 chỗ.
+- Sửa câu ví dụ của *balance sheet* và thu lại giọng đọc.
+
+## 1.59.0
+
+- **Đầu rồng ở Cầu Rồng**: phần mõm cuộn thành một tấm thép cong liền, hết loang lổ. Bỏ quả cầu trắng lơ lửng trong miệng rồng.
+
+## 1.58.0
+
+- **Sửa hơn 110 câu dịch có chữ *by* đi với hạn chót**: *by Friday* nghĩa là chậm nhất là thứ Sáu, tính cả thứ Sáu.
+- Sửa nghĩa và ghi chú của 17 từ trong 24 chủ đề đầu.
+
+## 1.57.0
+
+- Giải thử lại bộ 680 câu luyện lẻ, sửa một câu Đọc bị đặt sai đáp án và một câu Nghe dễ gây tranh cãi.
+
+## 1.56.0
+
+- **Giải thử lại đề 1 tới 15**: cả 2.910 câu đều khớp đáp án. Sửa 11 câu còn mơ hồ hoặc có bài đọc chưa ăn khớp với câu hỏi.
+
+## 1.55.0
+
+- **Rà lại cả 396 chủ đề từ mở rộng**: chỉnh hơn 150 từ để nghĩa sát với câu ví dụ hơn, câu dịch tự nhiên hơn.
+- Những câu cửa miệng như *no kidding*, *so do I* giờ được ghi là cụm từ, không còn lẫn với danh từ hay trạng từ.
+
 ## 1.54.0
 
 - **Giọng đọc mới, tự nhiên hơn hẳn**: 396 chủ đề từ mở rộng, truyện Ghế số 41, Luyện tai, Ghép câu, Dịch theo cụm, Từ đi chung, Họ từ, Cụm đồng nghĩa và bài nghe của mọi đề đều có giọng Mỹ, Anh, nam, nữ tạo sẵn bằng bộ giọng [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). Trước đây các phần này nhờ giọng có sẵn của máy nên nghe đều đều.

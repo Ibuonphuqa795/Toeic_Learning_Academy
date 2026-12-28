@@ -24,31 +24,33 @@ Xem đầy đủ: [Cài đặt và xử lý sự cố](https://github.com/Ibuonp
 
 ## Mới trong bản này
 
-- **Giọng đọc mới, tự nhiên hơn hẳn**: 396 chủ đề từ mở rộng, truyện Ghế số 41, Luyện tai, Ghép câu, Dịch theo cụm, Từ đi chung, Họ từ, Cụm đồng nghĩa và bài nghe của mọi đề đều có giọng Mỹ, Anh, nam, nữ tạo sẵn bằng bộ giọng [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). Trước đây các phần này nhờ giọng có sẵn của máy nên nghe đều đều.
-- **Đủ 20 đề thi thử**: thêm đề 16 tới 20, mỗi đề 200 câu, có dịch và giải thích từng câu.
-- **Bộ cài không nặng thêm**: giọng đọc nằm trên mạng, nghe tới đâu máy tải tới đó rồi giữ lại. Muốn nghe cả khi mất mạng thì vào **Cài đặt**, bấm **Tải hết giọng đọc**. Chưa tải mà mất mạng thì giọng của máy đọc thay, không bị ngắt giữa chừng.
-- **Sửa lỗi trên điện thoại**: bấm một đáp án rồi sang câu khác, ô cùng chỗ không còn sáng như đã chọn.
+**Bản 1.74.0**
+
+- **Nghe lại đoạn có đáp án**: khi xem lời giải bài Nghe, bấm nút này để nghe lại đúng đoạn có thông tin giúp bạn chọn đáp án, khỏi phải dò từ đầu bài.
+- **Học trên điện thoại dễ hơn**: chỉnh lại giao diện Từ vựng, Sổ từ, Học từ, Sổ câu sai và Cài đặt cho dễ xem, dễ bấm hơn trên màn hình nhỏ.
+- **Sửa 4 câu Nghe** trong các đề 3, 12, 15 và 16, đồng thời thu lại giọng đọc cho từng câu.
+- **Trang xem tiến độ** được tinh chỉnh cho dễ theo dõi hơn. Tài khoản được cấp quyền chỉ có thể xem, không chỉnh sửa tiến độ.
 
 <details>
 <summary><b>Ba bản gần đây</b></summary>
 
-**Từ bản 1.53.0**
+**Từ bản 1.72.0 – 1.72.4**
 
-- **Hộp thư của Quỳnh**: đi xong mỗi chặng là có một lá thư mới. Có 15 lá trên đường: toa đầu tiên, trọn một chủ đề, từng ga trong tám ga, đủ cả tám ga, chuỗi 7 và 30 ngày, lần thi thử đầu, điểm nhích lên, ngọn đèn thứ 1.000. Hộp thư cho biết còn bao nhiêu toa nữa là tới lá kế tiếp.
-- **Thư hỏi thăm**: nghỉ từ 3 ngày, học thưa hẳn so với tuần trước, có nhiều từ quên tới quên lui, hay điểm thi thử chưa nhích thì có thư động viên. Mỗi ngày nhiều nhất một lá.
-- **Hôm nay em hơi nản**: một nút trong hộp thư, bấm lúc nào có thư lúc đó.
-- Thư đi theo tài khoản: mở ở điện thoại rồi thì máy tính cũng biết là đã đọc.
+- **Thẻ từ có hai giọng đọc**: giọng Mỹ và giọng Anh có nút loa và phiên âm riêng. Đã đối chiếu với từ điển và sửa cách đọc 280 từ, rồi sửa thêm 6 từ *download*, *telecommute*, *overhead*, *magazine*, *saucepan* và *transaction*.
+- **Xem lại bài dễ hơn**: chấm xong thấy ngay câu hỏi, đáp án và ý chính. Trang Hôm nay chỉ rõ việc nên làm tiếp.
+- Rà lại cả 20 đề thi thử, sửa 33 chỗ về đáp án, bài đọc và lời giải.
+- Có thêm **trang xem tiến độ** dành cho tài khoản được cấp quyền, chỉ để xem. Mở thẳng trang này bằng Safari cũng không còn bị chuyển về trang chính.
 
-**Từ bản 1.52.0**
+**Từ bản 1.71.0**
 
-- **Đổi ga liền và mượt**: bấm ga nào là cảnh ga đó hiện ngay, tan sang nhau qua một màn sương mềm trôi theo chiều tàu chạy; tên ga và câu ca dao cũng tan theo thay vì nhảy chữ.
-- Điện thoại dựng sẵn hai ga mỗi bên thay vì chỉ một ga kế tiếp, máy Mac chip M và card rời dựng sẵn đủ chín ga. Bấm ga ở xa thì cảnh cũ vẫn chuyển động cho tới khi cảnh mới sẵn sàng.
-- Đổi ga chỉ vẽ lại phần thay đổi, không xóa cả màn hình rồi dựng lại như trước, nên hết khựng ngay lúc chạm.
+- **Em đoán**: khi luyện bài, nếu chưa chắc thì bấm nút này. Đoán trúng vẫn được tính đúng, hôm sau tàu sẽ hỏi lại.
+- **Chọn lý do sai** chỉ bằng một chạm. Trang Hôm nay cho biết tuần này bạn hay mất điểm vì đâu.
 
-**Từ bản 1.51.0**
+**Từ bản 1.70.0**
 
-- **Thả hoa đăng**: cuối ngày, tối đa bảy từ vừa học thành bảy chiếc đèn giấy trên sông Hoài. Tự nhớ nghĩa rồi mới xem; nhớ được thì đèn trôi ra giữa sông, chưa nhớ thì đọc câu ví dụ và được hỏi thêm một lần, mai gặp lại. Khoảng một phút, hợp lúc trước khi ngủ. Mở ở trang **Hôm nay** hoặc cuối mỗi toa.
-- **Bán đảo Sơn Trà về đêm** có trăng treo trên vịnh Đà Nẵng và trời đầy sao, tốc độ vẫn như trước.
+- Các trang **Nghe, Đọc và Thi thử** có chỉ dẫn nên bắt đầu từ đâu, tên các nút cũng rõ hơn.
+- Bài Nghe chỉ hiện đáp án sau khi giọng đọc đã đọc xong câu.
+- **Giấy ghi chú** báo khi máy hết chỗ lưu. Khi gộp ghi chú từ hai máy, những dòng viết trùng nhau vẫn được giữ đủ.
 
 </details>
 

@@ -82,6 +82,10 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 <details>
 <summary><b>Xem đủ các phần luyện</b></summary>
 
+- **Thẻ từ lật**: nghe giọng Mỹ và giọng Anh với phiên âm riêng, lật thẻ xem nghĩa rồi vuốt để chọn đã nhớ hay chưa nhớ.
+- **Giấy ghi chú**: ghi ngay lúc làm bài, có tới 20 trang, tự lưu và đồng bộ theo tài khoản. Khi thi tính giờ, giấy được cất đi.
+- **Em đoán & chọn lý do sai**: đoán trúng vẫn tính đúng, hôm sau tàu hỏi lại. Câu sai thì chọn lý do để biết tuần này bạn hay mất điểm vì đâu.
+- **Nghe lại đoạn có đáp án**: trong lời giải bài Nghe, bấm một nút để nghe đúng đoạn giúp bạn chọn đáp án.
 - **Part 2 theo loại câu**: 147 câu chia chín loại, mỗi loại có quy tắc và bẫy hay gặp. App chỉ ra bẫy nào bạn mắc nhiều nhất.
 - **Part 3, 4, 7 theo loại câu**: ý chính, suy luận, biểu đồ, hàm ý, chèn câu.
 - **Nhịp đọc**: đo thời gian từng bài Part 6, 7 rồi so với tốc độ cần có khi thi.
