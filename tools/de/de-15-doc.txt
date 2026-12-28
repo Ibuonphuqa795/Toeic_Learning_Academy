@@ -9,7 +9,7 @@ Từ nối|The café stays open until midnight, ___ the kitchen closes at nine.|
 Đại từ|These gloves are too small, so I would like to try larger ___.|ones|one|them|their|Đôi găng này chật quá, tôi muốn thử đôi lớn hơn.|Thay cho danh từ số nhiều gloves sau tính từ: ones.|one là số ít; them không đứng sau tính từ; their cần danh từ theo sau.
 Thì và thể|The mayor is looking forward to ___ the new library next month.|opening|open|opened|be opened|Thị trưởng mong tới ngày khai trương thư viện mới tháng sau.|look forward to + V-ing: opening.|open, opened và be opened không đi sau cụm này.
 Từ vựng|The hotel runs a free ___ to the airport every half hour.|shuttle|shutter|shoulder|shelter|Khách sạn có xe đưa đón miễn phí ra sân bay mỗi nửa tiếng.|shuttle = xe đưa đón chạy tới lui.|shutter = cửa chớp; shoulder = vai; shelter = chỗ trú.
-Giới từ|Ms. Ortiz succeeded ___ finding a cheaper supplier.|in|at|on|for|Cô Ortiz đã tìm được nhà cung cấp rẻ hơn.|succeed in + V-ing = làm được việc gì.|at, on và for không đi với succeed ở nghĩa này.
+Giới từ|Ms. Ortiz succeeded ___ finding a cheaper supplier.|in|to|on|for|Cô Ortiz đã tìm được nhà cung cấp rẻ hơn.|succeed in + V-ing = làm được việc gì.|to, on và for không đi với succeed ở nghĩa này.
 Từ loại|Please answer the questions in this survey as ___ as possible.|honestly|honest|honesty|most honest|Xin trả lời các câu hỏi khảo sát thật lòng hết mức.|Bổ nghĩa cho động từ answer cần trạng từ: honestly.|honest là tính từ; honesty là danh từ; most honest không nằm giữa as ... as.
 Từ vựng|A volunteer ___ the roses in the square twice a week.|waters|warns|wastes|wanders|Một tình nguyện viên tưới hoa hồng ở quảng trường hai lần mỗi tuần.|water (động từ) = tưới nước.|warn = cảnh báo; waste = phí phạm; wander = đi lang thang.
 Thì và thể|If the package ___ damaged, do not sign for it.|is|will be|being|to be|Nếu gói hàng bị hư thì đừng ký nhận.|Mệnh đề if loại 1 dùng hiện tại đơn: is.|will be không đứng sau if ở đây; being và to be không chia thì.
@@ -36,7 +36,7 @@ A new motor is on its way from Finland. (2). Until then, please walk on the left
 Passengers with heavy bags or small children should use the elevator (3) the flower shop. If you reach the top without stopping, tell our staff, and they will be (4) impressed.|Hành khách có hành lý nặng hoặc dẫn trẻ nhỏ nên dùng thang máy cạnh tiệm hoa. Nếu bạn lên tới nơi mà không dừng nghỉ, hãy nói với nhân viên, họ sẽ nể thật lòng.
 ? works|working|worker|to work|Chủ ngữ it cần động từ chia thì: works.|working và to work không chia thì; worker là danh từ chỉ người.
 ? It should arrive in about ten days|Finland has many beautiful lakes|The flower shop sells roses in winter|Trains leave from platform four|It là cái mô-tơ mới; câu sau có Until then.|Hồ, hoa hồng và sân ga đều lạc ý.
-? beside|between|along|into|beside = bên cạnh.|between cần hai vật; along = dọc theo; into = vào trong.
+? beside|between|along|into|beside = bên cạnh.|between cần ít nhất hai vật/mốc (ở đây chỉ có một địa điểm the flower shop); along = dọc theo; into = vào trong.
 ? genuinely|genuine|genuineness|more genuine|Bổ nghĩa cho impressed cần trạng từ: genuinely.|genuine và more genuine là tính từ; genuineness là danh từ.
 @6 Email | Quyển sách trả trễ năm mươi năm
 : To|Mr. Laszlo Brandt
@@ -250,7 +250,7 @@ Magda Olsen|Magda Olsen
 + Tour|Leaves|Depth|What you may see
 + Morning Reef|9:00|15 m|Small fish, bright colors
 + The Wreck|11:30|40 m|A ship from 1911
-+ Deep Blue|2:00|75 m|Very little, but beautifully
++ Deep Blue|2:00|75 m|Very little, but what you see is beautiful
 + Night Dive|7:30|20 m|Things that make their own light
 Please arrive thirty minutes early. There is no toilet on board, and we will mention this three times. Tours are canceled if the waves are higher than two meters. In that case, you may change to another day at no cost.|Xin tới sớm ba mươi phút. Trên tàu không có nhà vệ sinh, và chúng tôi sẽ nhắc chuyện này ba lần. Sóng cao hơn hai mét thì hủy chuyến. Khi đó bạn được đổi sang ngày khác miễn phí.
 == Ticket
@@ -266,7 +266,7 @@ I am a retired bus driver, and I am not a brave man. I bought the ticket because
 The captain turned off the engine, and we hung in the green water beside it. Nobody spoke. Through my window, I saw the kitchen. There was still a pot. A large gray fish was living in it, and it looked at me as if I were late.|Thuyền trưởng tắt máy, và chúng tôi lơ lửng trong làn nước xanh bên cạnh con tàu. Không ai nói gì. Qua cửa sổ, tôi thấy gian bếp. Vẫn còn một cái nồi. Một con cá xám to đang sống trong đó, và nó nhìn tôi như thể tôi tới trễ.
 The seats are hard, and the man behind me had not listened about the toilet. I would go again tomorrow. Before we went up, I told the captain about the soup. She was silent for a moment, and then she rang the ship's bell for him.|Ghế thì cứng, và ông ngồi sau tôi không chịu nghe vụ nhà vệ sinh. Ngày mai cho đi nữa tôi cũng đi. Trước khi nổi lên, tôi kể cho thuyền trưởng nghe chuyện món súp. Chị im lặng một lát, rồi chị kéo chuông tàu cho ông.
 ? Which tour goes the deepest?|Deep Blue|Morning Reef|The Wreck|Night Dive|Deep Blue xuống 75 mét.
-? What was most likely true on April 21?|The sea was rough|The boat was full|Mr. Whitlock was ill|A window had been broken|Vé ghi đổi từ 21 tháng 4, mà chuyến chỉ hủy khi sóng cao.
+? What was most likely true on April 21?|The sea was rough|The boat was full|Mr. Whitlock was ill|A window had been broken|Vé ghi đổi từ ngày 21 tháng 4; bài đọc cho biết chuyến bị hủy và được đổi ngày miễn phí nếu sóng cao hơn 2 mét, nên biển động là khả năng cao nhất.
 ? Which tour did Mr. Whitlock take?|The Wreck|Morning Reef|Deep Blue|Night Dive|Có mặt lúc 11 giờ, tức chuyến 11 giờ 30, xem con tàu năm 1911.
 ? What does Mr. Whitlock say about his great-grandfather?|He left the ship before it sank|He was the captain of the ship|He drove a bus|He sold soup at the pier|Ông xuống trước một chặng nên thoát nạn.
 ? What did the captain do at the end of the tour?|She honored a person from the past|She apologized for the seats|She fed a fish from the window|She offered the passengers some soup|Chị kéo chuông tàu cho ông cố của khách.

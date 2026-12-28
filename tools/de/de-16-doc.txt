@@ -18,7 +18,7 @@ Từ loại|The company is looking for a ___ accountant with at least five years
 Thì và thể|If we had ordered the parts earlier, we ___ the machine by now.|would have repaired|will repair|have repaired|repaired|Nếu mình đặt linh kiện sớm hơn thì giờ đã sửa xong máy rồi.|If + had + V3, mệnh đề chính: would have + V3.|will repair, have repaired và repaired không đi với điều kiện loại 3.
 Từ vựng|Due to a ___ of qualified drivers, some deliveries may be late.|shortage|shortcut|storage|passage|Do thiếu tài xế đủ trình độ, vài chuyến giao có thể trễ.|shortage = sự thiếu hụt.|shortcut = đường tắt; storage = việc lưu kho; passage = lối đi.
 Từ loại|Customers responded ___ to the simpler menu.|favorably|favorable|favor|favored|Khách phản hồi tốt với thực đơn gọn hơn.|Bổ nghĩa cho động từ responded cần trạng từ: favorably.|favorable là tính từ; favor là danh từ; favored là động từ.
-Giới từ|The cafeteria will be closed ___ the holiday weekend.|throughout|among|between|onto|Căn tin đóng cửa suốt kỳ nghỉ lễ cuối tuần.|throughout + khoảng thời gian = suốt.|among và between chỉ vị trí giữa nhiều hoặc hai thứ; onto = lên trên.
+Giới từ|The cafeteria will be closed ___ the holiday weekend.|throughout|among|between|onto|Căn tin đóng cửa suốt kỳ nghỉ lễ cuối tuần.|throughout + khoảng thời gian = suốt.|among chỉ giữa nhiều thứ; between dùng giữa hai (hoặc nhiều hơn hai) đối tượng/mốc riêng biệt, không dùng cho một khoảng thời gian đơn; onto = lên trên.
 Từ vựng|The two companies have reached an ___ on the price of the land.|agreement|argument|appointment|assignment|Hai công ty đã thỏa thuận được giá miếng đất.|reach an agreement = đạt thỏa thuận.|argument = cuộc tranh cãi; appointment = cuộc hẹn; assignment = nhiệm vụ.
 So sánh|This printer uses ___ ink than the model we bought last year.|less|fewer|least|little|Máy in này tốn ít mực hơn loại mình mua năm ngoái.|ink không đếm được, có than: less.|fewer đi với danh từ đếm được; least là so sánh nhất; little chưa so sánh.
 Từ vựng|Mr. Kowalski was ___ to regional director after only two years.|promoted|provided|protected|produced|Ông Kowalski được thăng làm giám đốc vùng chỉ sau hai năm.|be promoted to = được thăng chức lên.|provided = được cung cấp; protected = được bảo vệ; produced = được sản xuất.
@@ -249,7 +249,7 @@ Stellan Voss|Stellan Voss
 ? What is indicated about the courses?|The materials are part of the fee|They are held on weekends|They are all the same length|They are only for beginners|Giá đã gồm gỗ và dụng cụ.
 ? Why does Dr. Farouk want to take a course?|To make a gift|To change her career|To repair a birdhouse|To meet other dentists|Bà muốn tự tay làm món quà cho cháu.
 ? How much will Dr. Farouk most likely pay?|$210|$140|$230|$380|Khóa Wooden Toys tối thứ Tư: 210 đô.
-? What is suggested about Mr. Voss?|He makes an exception for Dr. Farouk|He used to be a dentist|He teaches every evening|He will be away in October|Bình thường người mới phải học khóa thứ Hai trước.
+? What is suggested about Mr. Voss?|He makes an exception for Dr. Farouk|He used to be a dentist|He teaches every evening|He will be away in October|Thông thường người mới nên/được ông khuyên học khóa thứ Hai trước, nhưng ông ngoại lệ cho bác sĩ Farouk học thẳng khóa thứ Tư.
 ? What does Mr. Voss imply about the birdhouse?|There may have been a design problem|It should be painted again|It was built very recently|He would like to buy it|Ông đoán cái cửa làm chim không vào.
 @7 Bài đọc ba | Tour xe đạp, lịch trình, email và nhận xét
 == Coast by Bike: Five Days, Four Inns
@@ -287,7 +287,7 @@ The operator must open by 6 A.M. every day of the year, offer at least three hea
 : From|Marisol Vega, The Second Cup
 : Date|April 2
 I run a small café on Dover Road, and I know your lobby well. My father spent five weeks on your fourth floor last winter. I drank coffee from the machine by the elevator every night. I would like to do better than that machine.|Tôi có quán cà phê nhỏ trên đường Dover, và tôi rành cái sảnh của quý vị. Mùa đông rồi ba tôi nằm tầng bốn năm tuần. Đêm nào tôi cũng uống cà phê từ cái máy cạnh thang máy. Tôi muốn làm ngon hơn cái máy đó.
-I can meet all of your conditions except one. I cannot open at six. I would like to open at four. That is when the night nurses begin to fade, and when families who have not slept come down to look for something warm.|Tôi đáp ứng được mọi điều kiện, trừ một. Tôi không mở lúc sáu giờ được. Tôi muốn mở lúc bốn giờ. Đó là lúc y tá ca đêm bắt đầu đuối, và người nhà bệnh nhân thức trắng đi xuống tìm chút gì ấm.
+I can meet all of your conditions. In fact, I would like to open at four rather than six. That is when the night nurses begin to fade, and when families who have not slept come down to look for something warm.|Tôi đáp ứng được mọi điều kiện của quý vị. Thật ra, tôi muốn mở lúc bốn giờ thay vì sáu giờ. Đó là lúc y tá ca đêm bắt đầu đuối, và người nhà bệnh nhân thức trắng đi xuống tìm chút gì ấm.
 My staff price would be $1.50. For anyone who is wearing a visitor's badge after midnight, the first cup would be free.|Giá cho nhân viên là 1,50 đô. Ai đeo thẻ người nhà sau nửa đêm thì ly đầu tiên miễn phí.
 == Notes from the Meeting of April 22
 + Business|Staff price|Opens|Notes

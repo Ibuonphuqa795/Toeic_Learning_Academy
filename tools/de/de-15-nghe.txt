@@ -73,7 +73,7 @@ Twenty of them should be enough.|Hai mươi cái chắc là đủ.|Bẫy âm twi
 Could you water my plants while I'm in Peru?|Lúc tôi ở Peru bạn tưới cây giùm được không?
 The plant closes at five.|Nhà máy đóng cửa lúc năm giờ.|Bẫy hai nghĩa của plant.
 I've never been there.|Tôi chưa tới đó bao giờ.|Bẫy chủ đề Peru.
-You remember what happened last time.|Bạn nhớ lần trước ra sao rồi đó.|Từ chối khéo: lần trước cây chết.
+You remember what happened last time.|Bạn nhớ lần trước ra sao rồi đó.|Từ chối khéo: nhắc lại một trải nghiệm/sự cố không tốt lần trước.
 @2 A
 I thought that you were a vegetarian.|Tôi tưởng bạn ăn chay.
 Not when there's bacon.|Có thịt xông khói thì không.|Trả lời vui: gặp bacon là chịu thua.
