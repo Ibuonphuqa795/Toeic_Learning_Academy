@@ -9,6 +9,15 @@ export function theTu(c) {
   let hen = 0, boCam = null, vuaKeo = 0;
   let theDOM = null, datLaiCam = null, xongBay = null;
   const giamDong = matchMedia('(prefers-reduced-motion: reduce)');
+  const manNho = matchMedia('(max-width: 900px)');
+  let uuLuc = -Infinity;
+  const uuTienThe = () => {
+    if (!manNho.matches) return;
+    const now = performance.now();
+    if (now - uuLuc < 32) return;
+    uuLuc = now;
+    window.dispatchEvent(new Event('the-tu-tuong-tac'));
+  };
 
   const P = () => { const v = c.V(); return v?.loai == 'the' ? v : null; };
   const loc = f => Object.entries(K.kho.d.tu)
@@ -60,23 +69,18 @@ export function theTu(c) {
     if (!sauLat && (!p.doc || !hienAnh)) return;
     const cho = () => {
       hen = 0;
-      if (P() !== p || p.pha != 'lat' || p.n !== n || p.lat !== matLat || !the?.isConnected || document.hidden) {
-        the?.classList.remove('danglat');
-        return;
-      }
-      if (the.closest('.thekeo')?.classList.contains('dangkeo') || sauLat && !giamDong.matches && the.querySelector('.themat.truoc')?.getAnimations?.().some(a => a.pending || a.playState == 'running')) {
+      if (P() !== p || p.pha != 'lat' || p.n !== n || p.lat !== matLat || !the?.isConnected || document.hidden) return;
+      if (the.closest('.thekeo')?.classList.contains('dangkeo')) {
         hen = setTimeout(cho, 32);
         return;
       }
-      the.classList.remove('danglat');
       if (p.doc && hienAnh) docTu(x);
     };
-    hen = setTimeout(cho, giamDong.matches ? 0 : sauLat ? 400 : moBang ? 340 : 40);
+    hen = setTimeout(cho, giamDong.matches ? 0 : sauLat ? 340 : moBang ? 340 : 40);
   }
 
   function don() {
     huyDoc();
-    theDOM?.classList.remove('danglat');
     boCam?.();
     boCam = datLaiCam = xongBay = theDOM = null;
   }
@@ -196,7 +200,6 @@ export function theTu(c) {
 
   function veLat() {
     huyDoc();
-    theDOM?.classList.remove('danglat');
     const p = P();
     if (!p || p.pha != 'lat') {
       don();
@@ -262,19 +265,20 @@ export function theTu(c) {
   function lat() {
     const p = P();
     if (!p || p.pha != 'lat' || xongBay || Date.now() - vuaKeo < 250) return;
+    uuTienThe();
     huyDoc();
     p.lat = !p.lat;
-    const the = $('.thethe');
-    if (the) {
-      if (!giamDong.matches) the.classList.add('danglat');
-      const tr = the.querySelector('.themat.truoc'), sa = the.querySelector('.themat.sau');
+    const the = theDOM;
+    if (the?.isConnected) {
+      const tr = the.firstElementChild, sa = the.lastElementChild;
       if ((p.lat ? tr : sa)?.contains(document.activeElement)) the.focus({ preventScroll: true });
-      the.classList.toggle('lat', p.lat);
       if (tr) {
+        tr.style.transform = p.lat ? 'rotateY(180deg)' : 'rotateY(0deg)';
         tr.toggleAttribute('inert', p.lat);
         if (p.lat) tr.setAttribute('aria-hidden', 'true'); else tr.removeAttribute('aria-hidden');
       }
       if (sa) {
+        sa.style.transform = p.lat ? 'rotateY(0deg)' : 'rotateY(-180deg)';
         sa.toggleAttribute('inert', !p.lat);
         if (!p.lat) sa.setAttribute('aria-hidden', 'true'); else sa.removeAttribute('aria-hidden');
       }
@@ -287,7 +291,7 @@ export function theTu(c) {
   }
 
   function traLat(nho) {
-    xongBay?.();
+    if (xongBay) return xongBay();
     const p = P();
     if (!p || p.pha != 'lat' || p.n >= p.ds.length) return;
     dung();
@@ -313,6 +317,7 @@ export function theTu(c) {
     const el = $('.thekeo'), khung = $('.thekhung');
     if (!el || !khung) return;
     let keo = null, raf = 0, anim = null, henBay = 0;
+    let huong = 0, duNguong = false;
 
     const datLai = () => {
       const id = keo?.id;
@@ -323,7 +328,9 @@ export function theTu(c) {
       xongBay = null;
       anim?.cancel();
       anim = null;
-      el.style.transform = '';
+      if (el.style.transform) el.style.transform = '';
+      huong = 0;
+      duNguong = false;
       el.classList.remove('trai', 'phai', 'san', 'dangkeo', 'dangbay');
       if (id != null && khung.hasPointerCapture?.(id)) {
         try { khung.releasePointerCapture(id); } catch (_) {}
@@ -331,15 +338,23 @@ export function theTu(c) {
     };
     datLaiCam = datLai;
 
-    const bienDoi = dx => `translateX(${dx}px) rotate(${Math.max(-12, Math.min(12, dx / 22))}deg)`;
+    const bienDoi = dx => `translate3d(${dx}px,0,0) rotateZ(${Math.max(-12, Math.min(12, dx / 22))}deg)`;
     const veKeo = () => {
       raf = 0;
       if (!keo?.khoa) return;
       const dx = keo.dx;
       el.style.transform = bienDoi(dx);
-      el.classList.toggle('trai', dx < -24);
-      el.classList.toggle('phai', dx > 24);
-      el.classList.toggle('san', Math.abs(dx) >= NGUONG);
+      const h = dx < -24 ? -1 : dx > 24 ? 1 : 0;
+      const du = Math.abs(dx) >= NGUONG;
+      if (h !== huong) {
+        el.classList.toggle('trai', h === -1);
+        el.classList.toggle('phai', h === 1);
+        huong = h;
+      }
+      if (du !== duNguong) {
+        el.classList.toggle('san', du);
+        duNguong = du;
+      }
     };
     const hoat = (tu, den, opacity, xong) => {
       if (giamDong.matches || !el.animate) return xong();
@@ -358,12 +373,14 @@ export function theTu(c) {
       const tu = el.style.transform || 'none';
       datLai();
       if (tu == 'none' || giamDong.matches) return;
+      uuTienThe();
       el.classList.add('dangkeo');
       hoat(tu, 'none', 1, datLai);
     };
     const xuong = ev => {
       if (keo || (ev.pointerType == 'mouse' && ev.button !== 0)) return;
       if (ev.target.closest('button, a, input, select')) return;
+      uuTienThe();
       // Cử chỉ mới đến sớm vẫn hoàn tất đúng một lượt trước đó.
       xongBay?.();
       if (!khung.isConnected || P()?.pha != 'lat') return;
@@ -382,6 +399,7 @@ export function theTu(c) {
         try { khung.setPointerCapture?.(ev.pointerId); } catch (_) {}
       }
       keo.dx = dx;
+      uuTienThe();
       if (!raf) raf = requestAnimationFrame(veKeo);
     };
     const len = ev => {

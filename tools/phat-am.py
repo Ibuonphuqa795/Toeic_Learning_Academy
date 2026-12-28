@@ -33,6 +33,11 @@ L=[
  ('alternate',lambda t,s:bool(re.match(r'\s(route|plan|day|days|date|way)',s)),r"[ˈˌ]?(ɔː|ɒ)lt[ˈˌ]?(ɜː|ɚ|ə)nət",lambda m:'ˈɔːltənət'),
  ('excuse',lambda t,s:True,r"[ɛɪ]ksk[ˈˌ]?j[ˈˌ]?uː[sz]",None),
 ]
+# danh xưng: espeak đọc "Ms." thành từng chữ M-S, còn dấu chấm sau Mr., Mrs., Dr. và A.M., P.M. giữa câu thì làm giọng ngắt hơi như hết câu. Trả về chữ đưa cho máy phiên âm, chữ hiện trên màn hình giữ nguyên
+def chu(c):
+    c=re.sub(r"\bMs\.?(?=\s+[A-Z])",'Miz',c)
+    c=re.sub(r"\bMr\.(?=\s+[A-Z])",'Mister',c);c=re.sub(r"\bMrs\.(?=\s+[A-Z])",'Mrs',c);c=re.sub(r"\bDr\.(?=\s+[A-Z])",'Doctor',c)
+    return re.sub(r"\b([AaPp])\.([Mm])\.(?=\s+[a-z])",lambda m:(m[1]+m[2]).upper(),c)
 def cau(c,ph):
     for tu,dk,mau,doi in L:
         v=[m for m in re.finditer(r"(?<![A-Za-z'’])"+tu+r"(?![A-Za-z'’])",c,re.I)]

@@ -17,8 +17,8 @@ export function chonGiong(v='W:us'){const ds=(S()?.getVoices()||[]).filter(x=>/^
   nho.m.set(v,r);return r}
 export const coGiong=()=>!!S()&&S().getVoices().some(x=>/^en/i.test(x.lang));
 const SO=['zero','one','two','three','four','five','six','seven','eight','nine'];
-// số điện thoại đọc từng chữ số; nhãn A, B, C, D đọc rời
-const loi=t=>t.replace(/\b(\d{3})-(\d{4})\b/g,(_,a,b)=>[...a].map(x=>SO[x]).join(' ')+', '+[...b].map(x=>SO[x]).join(' '));
+// số điện thoại đọc từng chữ số; nhãn A, B, C, D đọc rời. "Ms." có máy đọc thành từng chữ M-S nên đưa chữ viết theo âm
+export const loi=t=>t.replace(/\bMs\.?(?=\s+[A-Z])/g,'Miz').replace(/\bMr\.(?=\s+[A-Z])/g,'Mister').replace(/\b(\d{3})-(\d{4})\b/g,(_,a,b)=>[...a].map(x=>SO[x]).join(' ')+', '+[...b].map(x=>SO[x]).join(' '));
 export const docLen=(t,v,nhanh=1)=>{const u=new SpeechSynthesisUtterance(loi(t)),g=chonGiong(v);u.lang=g.giong?.lang||(/uk/.test(v)?'en-GB':'en-US');u.voice=g.giong;u.pitch=g.cao;u.rate=.95*nhanh;return u};
 // ghi một bài chỉ có lời: doan theo thứ tự đọc {t, v, n: nghỉ sau câu, k: chỗ của câu trong bảng mốc}
 export function dangKy(id,doan,MOC){let t=.1;const m=[];const L=doan.map(d=>{const a=t,z=a+Math.max(.6,d.t.length/14.5+.25);t=z+(d.n??.3);m[d.k*2]=Math.round(a*100);m[d.k*2+1]=Math.round(z*100);return{t:d.t,v:d.v,a,z,k:d.k}});GIA.set(id,Object.assign(L,{dai:t}));MOC[id]=m}

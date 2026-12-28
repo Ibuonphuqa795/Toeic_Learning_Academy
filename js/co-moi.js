@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.69.0',['Sửa giọng đọc: Ms. được đọc là miz chứ không còn đọc rời từng chữ M-S, và không ngắt hơi sau Mr., Mrs., Dr. nữa.','Sổ từ gộp vào Từ vựng: một mục, hai thẻ Học và Sổ từ.','Lật thẻ nhẹ máy hơn để chạy trọn tốc độ màn hình.']],
 ['1.68.0',['Lật thẻ và vuốt thẻ trên điện thoại mượt hơn.','Trang Từ vựng gọn lại: việc nên làm nằm trên cùng, chủ đề gập theo từng ga.']],
 ['1.67.0',['Ôn từ bằng thẻ: lật thẻ hai mặt, vuốt để chọn đã nhớ hay chưa nhớ, hoặc làm bài kiểm tra ngắn. Mở ở mục Từ vựng.','Đèn thành phố ở Cầu Rồng và Sơn Trà hết chớp.']],
 ['1.66.0',['Có giấy ghi chú: bấm nút cây bút trên đầu trang, ghi lúc đang làm bài, mở đọc lại ở trang nào cũng được.','Giấy ghi có tới 20 trang, bấm mũi tên ở dưới để lật, bấm dấu cộng để thêm trang.','Ghi chú tự lưu và theo tài khoản sang máy khác. Đang thi tính giờ thì giấy được cất đi.']],

@@ -41,7 +41,7 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   if(r){cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(r){if(dang>=0)hienAnh(dang,true);hong(true)}});
     // iPad hay thu hồi card khi ứng dụng nằm nền lâu: tạm dùng ảnh, về màn hình ga thì mở lại cảnh 3D
     cv.addEventListener('webglcontextrestored',()=>{if(!cv.hidden)return;matCard=true;if(!ban)moLai()})}
-  const co=()=>{W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r){if(dang>=0&&anh.getAttribute('src')!=anhNen(dang)){anhGa.length=0;anh.src=anhNen(dang)}return}const dpr=Math.min(devicePixelRatio||1,2),m=Math.min(devicePixelRatio||1,nho?2.4:2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?mucDau(m):Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const tyNet=pp/dpr;hk.gh.uniforms.net.value=tyNet>=.98?0:Math.max(.05,Math.min(.24,(1-tyNet)*.6));const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));const doi=cv.width!=w||cv.height!=h;if(doi){r.setSize(w,h,false);nuocLuc=-1e9;if(ch<1)ch=1}hk.co(w,h);if(c)gomKhung(c,W,H);dat();veLai=true;if(doi&&c)ve(0,performance.now())};// đổi cỡ là khung tranh bị xóa trắng: vẽ lại ngay, không thì cả cảnh tắt đen một khung hình
+  const co=()=>{doLuc=dai=0;W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;if(!r){if(dang>=0&&anh.getAttribute('src')!=anhNen(dang)){anhGa.length=0;anh.src=anhNen(dang)}return}const dpr=Math.min(devicePixelRatio||1,2),m=Math.min(devicePixelRatio||1,nho?2.4:2,Math.sqrt(DIEM/(W*H)));if(Math.abs(m-ppMax)>.01){pp=pp>=ppMax?mucDau(m):Math.min(pp,m);ppMax=m}pp=Math.min(pp,ppMax);const tyNet=pp/dpr;hk.gh.uniforms.net.value=tyNet>=.98?0:Math.max(.05,Math.min(.24,(1-tyNet)*.6));const w=Math.max(2,Math.round(W*pp)),h=Math.max(2,Math.round(H*pp));const doi=cv.width!=w||cv.height!=h;if(doi){r.setSize(w,h,false);nuocLuc=-1e9;if(ch<1)ch=1}hk.co(w,h);if(c)gomKhung(c,W,H);dat();veLai=true;if(doi&&c)ve(0,performance.now())};// đổi cỡ là khung tranh bị xóa trắng: vẽ lại ngay, không thì cả cảnh tắt đen một khung hình
   // góc máy: khi mở bảng học, dời khung hình để danh thắng nằm trong phần còn trống; lúc ngắm cảnh máy trôi rất chậm (không cấp phát vector mỗi khung)
   const dat=()=>{if(!c||!cam)return;const K=c.khung,{k,fov,x0,y0,x1,y1}=gocMay(K,W,H),troi=giam.matches?0:1;cam.fov=fov;cam.aspect=W/H;cam.near=K.gan||.3;
     const x=rx*.5+Math.sin(t*.07)*.55*troi,y=ry*.35+Math.sin(t*.053+1)*.3*troi;
@@ -93,33 +93,62 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   const anhU=()=>{const m=c.mt;for(const k of['sun','fa','fb'])U[k].value.copy(m[k]);U.fd.value=m.fd;U.fh.value=m.fh||0;U.fy.value=m.fy||0;U.gio.value=m.gio??1;U.den.value=m.den??1};
   // Điện thoại: bảng học che gần kín màn thì cảnh vẫn chạy đủ nhịp, chỉ tô kỹ dải còn nhìn thấy phía trên bảng, để dành sức cho thẻ và nút bấm.
   // Bảng vừa đổi còn đang mờ dần vào thì tô trọn màn trong giây lát.
-  let banLuc=0,doLuc=0,dai=0,nhuong=false;
-  const catDai=now=>{const A=hk.A;let h=0;
-    if(ban&&W<=900&&ch>=1&&vao>=1&&now-banLuc>900){if(now-doLuc>500){doLuc=now;const b=document.querySelector('.bang')?.getBoundingClientRect();dai=b&&b.width>=W-2&&b.bottom>H*.8?Math.max(0,b.top)+44:0}h=dai}
-    if(h>0&&h<H){const y=Math.min(A.height,Math.ceil(h/H*A.height));A.scissor.set(0,A.height-y,A.width,y);A.scissorTest=true}else A.scissorTest=false};
-  const ve=(dt,now=performance.now())=>{if(!r||!c)return;catDai(now);t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt,cam,c.khung);c.den?.chay(t,dt);
+  let banLuc=0,doLuc=0,dai=0,nhuong=false,uuTienDen=0,henVe=0;
+  const catDai=(now,uuTien)=>{
+    if(!ban||W>900||ch<1||vao<1||now-banLuc<=900)return 0;
+    if(!uuTien&&(!doLuc||now-doLuc>500)){
+      doLuc=now;dai=0;
+      const el=document.querySelector('.bang');if(!el)return 0;
+      const a=cv.getBoundingClientRect(),b=el.getBoundingClientRect(),s=getComputedStyle(el);
+      const bk=v=>Math.max(...v.split(/\s+/).map(x=>(parseFloat(x)||0)*(x.endsWith('%')?Math.max(b.width,b.height)/100:1)));
+      const tl=bk(s.borderTopLeftRadius),tr=bk(s.borderTopRightRadius),bl=bk(s.borderBottomLeftRadius),br=bk(s.borderBottomRightRadius);
+      if(!a.height||b.left>a.left||b.right<a.right||b.bottom<a.bottom)return 0;
+      if(b.bottom-a.bottom<bl&&a.left-b.left<bl)return 0;
+      if(b.bottom-a.bottom<br&&b.right-a.right<br)return 0;
+      const h=Math.max(0,b.top-a.top)+Math.max(44,tl,tr);
+      if(h+32<a.height)dai=h/a.height;
+    }
+    return dai;
+  };
+  const ve=(dt,now=performance.now(),uuTien=false)=>{if(!r||!c)return;const dai=catDai(now,uuTien);t+=dt;U.t.value=t;anhU();if(!uuTien)c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt,cam,c.khung);c.den?.chay(t,dt);
     // bóng đổ động (tàu Hải Vân, cầu Trường Tiền) cập nhật theo thời gian thực (~6 lần/giây) thay vì theo số khung hình, tránh vẽ thừa 24 lần/giây trên màn 120 Hz
-    if(c.khung.bongDong&&now-bongLuc>=c.khung.bongDong*32){bongLuc=now;r.shadowMap.needsUpdate=true}
+    if(!uuTien&&c.khung.bongDong&&now-bongLuc>=Math.max(dai?250:0,c.khung.bongDong*32)){bongLuc=now;r.shadowMap.needsUpdate=true}
     // mặt nước gợn sóng và lấp lánh ở trọn nhịp màn hình (60–120+ hình/giây), còn ảnh phản chiếu lật ngược vẽ lại mỗi ~30 ms là mượt không phân biệt được
-    if(c.nuoc&&(nuocLuc<0||now-nuocLuc>=(ban?nhuong?110:55:30)||Math.hypot(rx-camCuX,ry-camCuY)>.14)){nuocLuc=now;camCuX=rx;camCuY=ry;const rMax=nhe?512:cao?960:768,ty=Math.min(nhe?.36:cao?.46:.42,rMax/Math.max(1,hk.w,hk.h));c.nuoc.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*ty)),Math.max(256,Math.round(hk.h*ty)))}
-    hk.ve(c.sc,cam,c.mt.sac||{},nang,ch)};
+    if(!uuTien&&c.nuoc&&(nuocLuc<0||now-nuocLuc>=(dai?220:ban?nhuong?110:55:30)||!dai&&Math.hypot(rx-camCuX,ry-camCuY)>.14)){nuocLuc=now;camCuX=rx;camCuY=ry;const rMax=dai?384:nhe?512:cao?960:768,ty=Math.min(dai?.25:nhe?.36:cao?.46:.42,rMax/Math.max(1,hk.w,hk.h));c.nuoc.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*ty)),Math.max(256,Math.round(hk.h*ty)))}
+    const bongCho=uuTien&&r.shadowMap.needsUpdate;
+    if(bongCho)r.shadowMap.needsUpdate=false;
+    try{hk.ve(c.sc,cam,c.mt.sac||{},nang,ch,dai,ban&&W<=900)}finally{if(bongCho)r.shadowMap.needsUpdate=true}};
   // máy vẫn chậm dù đã hạ độ nét: hạ bậc để giữ trọn nhịp màn hình mượt nhất có thể
   const haCao=()=>{cao=false;hk.tatAO();datMuc();ppMax=0;co()};
   const haBac=()=>{if(nhe||chonHinh==1)return;nhe=true;datMuc();try{localStorage.setItem(NHO_MAY,'1')}catch(e){}for(const k of[...kho.values()])if(k.c!=c||!k.xong)bo(k);else kho.delete(k.i);cuBo=c;hk.haNhe();const i=dang;dang=-1;chon(i)};
   const vong=now=>{requestAnimationFrame(vong);
     // tự đo tần số quét thật của màn hình (60 Hz, 120 Hz ProMotion, 144 Hz...); không khóa 30 hay 60 hình/giây trên màn hình ga ở bất kỳ chế độ nào
     {const d=now-rt0;rt0=now;if(d>2&&d<40){rf+=d;if(++rn>=30){hzMs=Math.max(4,Math.min(20,rf/rn));rf=rn=0}}}
-    if(document.hidden||!r){cu=now;return}if(!c||che&&dang!=c.i&&now-che>PHU){lam(12);cu=now;return}
+    const uuTien=ban&&W<=900&&now<uuTienDen;
+    if(uuTien){
+      // Nhường toàn bộ callback rAF hiện tại cho giao diện trước khi giao việc vẽ cảnh.
+      if(!henVe&&now-cu>=48)henVe=setTimeout(()=>{
+        henVe=0;
+        if(ban&&W<=900&&performance.now()<uuTienDen)buoc(now,true);
+      },0);
+      return;
+    }
+    if(henVe){clearTimeout(henVe);henVe=0}
+    buoc(now,false);
+  };
+  const buoc=(now,uuTien)=>{
+    if(document.hidden||!r){cu=now;return}if(!c||che&&dang!=c.i&&now-che>PHU){if(!uuTien)lam(12);cu=now;return}
     const that=(now-cu)/1000||.016,dt=Math.min(.1,that),lang=giam.matches;const mt=ban?1:0;if(Math.abs(mt-ro)>.002){ro=lang?mt:ro+(mt-ro)*Math.min(1,dt*4);veLai=true}
-    if(lang){lam(8);if(!veLai&&now-kq<1200)return;kq=now;cu=now;veLai=false;dat();ve(0,now);return}
+    if(lang){if(!uuTien)lam(8);if(!veLai&&now-kq<1200)return;kq=now;cu=now;veLai=false;dat();ve(0,now,uuTien);return}
     // màn hình ga chạy trọn tần số quét tối đa của màn hình (kể cả bản Nhẹ máy); khi mở bảng học phủ kín phần lớn màn hình thì hạ nhẹ nhịp nền để mát máy
-    const gioi=ban&&ch>=1?(W<=900?31:hzMs<11?15:0):0;
-    if(gioi&&now-cu<gioi){if(viec.length)lam(4);return}
-    cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);soVe++;if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/CHUYEN);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt,now);
+    const gioi=uuTien?48:ban&&ch>=1?(W<=900?31:hzMs<11?15:0):0;
+    if(gioi&&now-cu<gioi){if(!uuTien&&viec.length)lam(4);return}
+    cu=now;rx+=(mx-rx)*Math.min(1,dt*2);ry+=(my-ry)*Math.min(1,dt*2);soVe++;if(ch<1)ch=Math.min(1,ch+Math.min(dt,.04)/CHUYEN);if(vao<1)vao=Math.min(1,vao+Math.min(dt,.04)/4.5);dat();ve(dt,now,uuTien);
+    if(uuTien){tong=dem=treo=0;return}
     // tự cân độ nét theo nhịp thực tế; không đo lúc đang nạp cảnh
     if(viec.length){if(ch>=1||viec.some(v=>v.i==dang))lam(Math.max(ch<1?2:4,dt*220));tong=dem=0;return}
     if(that>1.2&&++treo<3){tong=dem=0;return}if(that<=1.2)treo=0;
-    tong+=that;if(tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){if(doCard()<120){tong=dem=0;return}console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');hienAnh(dang,true);hong();return}
+    tong+=that;if(!nhuong&&tong>8&&dem<24&&nhe&&!chonHinh&&!/[?&]ve=1/.test(location.search)){if(doCard()<120){tong=dem=0;return}console.warn('Máy không kham nổi cảnh 3D, chuyển sang ảnh tĩnh');hienAnh(dang,true);hong();return}
     if(++dem>=45){const tb=tong/dem;tong=dem=0;if(!ban)canNet(tb)}};
   // Cân độ nét theo tb (giây/khung) so với tần số quét thật của màn hình để luôn giữ hình/giây cao nhất mà máy kham nổi
   const san=()=>(devicePixelRatio||1)*(day_>2?.34:.46),SAN=()=>Math.min(ppMax,Math.max(.65,san()));
@@ -138,9 +167,15 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   // quay lại ứng dụng: đo lại từ đầu, và nếu trước đó đã phải hạ thì thử lại mức nét ban đầu
   document.addEventListener('visibilitychange',()=>{if(document.hidden)return;cu=performance.now();tong=dem=treo=cham=day_=nen=0;ha=null;leo=false;deu=0;tran=9;nuocLuc=bongLuc=-1e9;if(r&&W&&pp<mucDau(ppMax)-.01){pp=mucDau(ppMax);co()}});
   addEventListener('resize',co);addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2}},{passive:true});
+  addEventListener('the-tu-tuong-tac',()=>{
+    if(!ban||!nhuong||W>900)return;
+    const now=performance.now();
+    if(now>=uuTienDen)tong=dem=0;
+    uuTienDen=now+520;
+  });
   co();requestAnimationFrame(vong);
   return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},nghieng(x,y){mx=Math.max(-1,Math.min(1,x));my=Math.max(-1,Math.min(1,y))},
   // một điểm trong cảnh nằm ở đâu trên màn hình (điểm ảnh), và một mét ở đó dài bao nhiêu điểm ảnh; cảnh 3D chưa hiện thì trả null
   chieu(x,y,z){if(!c||!cam||cv.hidden)return null;const o=cv.getBoundingClientRect(),p=(a,b)=>{const v=cam.position.clone().set(a,b,z).project(cam);return[o.left+(v.x+1)/2*o.width,o.top+(1-v.y)/2*o.height]},A=p(x,y),B=p(x,y+1);return[...A,Math.abs(B[1]-A[1])]},
-  nhuong(b){nhuong=!!b},ban(b){ban=b;banLuc=performance.now();doLuc=0;if(!b)nhuong=false;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  nhuong(b){nhuong=!!b;if(!b)uuTienDen=0},ban(b){ban=b;banLuc=performance.now();doLuc=dai=0;if(!b){nhuong=false;uuTienDen=0}veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }
