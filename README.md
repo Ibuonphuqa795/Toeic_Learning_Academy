@@ -101,7 +101,7 @@ Một ứng dụng học TOEIC miễn phí, làm riêng cho Quỳnh rồi mở c
 
 ### Học trên điện thoại
 
-<img src="docs/anh/github/dien-thoai.webp" alt="Bốn màn hình trên điện thoại: ga tàu, thẻ từ vựng, việc hôm nay và trò chơi" width="100%">
+<img src="docs/anh/github/dien-thoai.webp" alt="Bốn màn hình trên điện thoại: ga tàu Phố cổ Hội An, thẻ từ lật, trang Hôm nay và trang Từ vựng" width="100%">
 
 Đăng nhập cùng một tài khoản Google trên điện thoại, iPad và máy tính thì học ở máy này, mở máy kia thấy tiếp. Không đăng nhập vẫn học đủ mọi phần.
 
