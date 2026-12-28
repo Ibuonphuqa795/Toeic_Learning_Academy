@@ -91,11 +91,17 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
     catch(e){console.error(e)}
     if(i==dang)bao?.(false)}
   const anhU=()=>{const m=c.mt;for(const k of['sun','fa','fb'])U[k].value.copy(m[k]);U.fd.value=m.fd;U.fh.value=m.fh||0;U.fy.value=m.fy||0;U.gio.value=m.gio??1;U.den.value=m.den??1};
-  const ve=(dt,now=performance.now())=>{if(!r||!c)return;t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt,cam,c.khung);c.den?.chay(t,dt);
+  // Điện thoại: bảng học che gần kín màn thì cảnh vẫn chạy đủ nhịp, chỉ tô kỹ dải còn nhìn thấy phía trên bảng, để dành sức cho thẻ và nút bấm.
+  // Bảng vừa đổi còn đang mờ dần vào thì tô trọn màn trong giây lát.
+  let banLuc=0,doLuc=0,dai=0,nhuong=false;
+  const catDai=now=>{const A=hk.A;let h=0;
+    if(ban&&W<=900&&ch>=1&&vao>=1&&now-banLuc>900){if(now-doLuc>500){doLuc=now;const b=document.querySelector('.bang')?.getBoundingClientRect();dai=b&&b.width>=W-2&&b.bottom>H*.8?Math.max(0,b.top)+44:0}h=dai}
+    if(h>0&&h<H){const y=Math.min(A.height,Math.ceil(h/H*A.height));A.scissor.set(0,A.height-y,A.width,y);A.scissorTest=true}else A.scissorTest=false};
+  const ve=(dt,now=performance.now())=>{if(!r||!c)return;catDai(now);t+=dt;U.t.value=t;anhU();c.troi?.ve(r,cam,hk.w,hk.h,now);c.chay?.(t,dt,cam,c.khung);c.den?.chay(t,dt);
     // bóng đổ động (tàu Hải Vân, cầu Trường Tiền) cập nhật theo thời gian thực (~6 lần/giây) thay vì theo số khung hình, tránh vẽ thừa 24 lần/giây trên màn 120 Hz
     if(c.khung.bongDong&&now-bongLuc>=c.khung.bongDong*32){bongLuc=now;r.shadowMap.needsUpdate=true}
     // mặt nước gợn sóng và lấp lánh ở trọn nhịp màn hình (60–120+ hình/giây), còn ảnh phản chiếu lật ngược vẽ lại mỗi ~30 ms là mượt không phân biệt được
-    if(c.nuoc&&(nuocLuc<0||now-nuocLuc>=(ban?55:30)||Math.hypot(rx-camCuX,ry-camCuY)>.14)){nuocLuc=now;camCuX=rx;camCuY=ry;const rMax=nhe?512:cao?960:768,ty=Math.min(nhe?.36:cao?.46:.42,rMax/Math.max(1,hk.w,hk.h));c.nuoc.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*ty)),Math.max(256,Math.round(hk.h*ty)))}
+    if(c.nuoc&&(nuocLuc<0||now-nuocLuc>=(ban?nhuong?110:55:30)||Math.hypot(rx-camCuX,ry-camCuY)>.14)){nuocLuc=now;camCuX=rx;camCuY=ry;const rMax=nhe?512:cao?960:768,ty=Math.min(nhe?.36:cao?.46:.42,rMax/Math.max(1,hk.w,hk.h));c.nuoc.ve(r,c.sc,cam,Math.max(256,Math.round(hk.w*ty)),Math.max(256,Math.round(hk.h*ty)))}
     hk.ve(c.sc,cam,c.mt.sac||{},nang,ch)};
   // máy vẫn chậm dù đã hạ độ nét: hạ bậc để giữ trọn nhịp màn hình mượt nhất có thể
   const haCao=()=>{cao=false;hk.tatAO();datMuc();ppMax=0;co()};
@@ -136,5 +142,5 @@ export function sanKhau(cv,anh,bao,chonHinh=0){
   return{chon,moi,den(n){so=n;c?.den?.dat(n);veLai=true},vui(){c?.vui?.()},nghieng(x,y){mx=Math.max(-1,Math.min(1,x));my=Math.max(-1,Math.min(1,y))},
   // một điểm trong cảnh nằm ở đâu trên màn hình (điểm ảnh), và một mét ở đó dài bao nhiêu điểm ảnh; cảnh 3D chưa hiện thì trả null
   chieu(x,y,z){if(!c||!cam||cv.hidden)return null;const o=cv.getBoundingClientRect(),p=(a,b)=>{const v=cam.position.clone().set(a,b,z).project(cam);return[o.left+(v.x+1)/2*o.width,o.top+(1-v.y)/2*o.height]},A=p(x,y),B=p(x,y+1);return[...A,Math.abs(B[1]-A[1])]},
-  ban(b){ban=b;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
+  nhuong(b){nhuong=!!b},ban(b){ban=b;banLuc=performance.now();doLuc=0;if(!b)nhuong=false;veLai=true;if(!b&&matCard)moLai()},get co3d(){return!!r},get nhe(){return nhe&&!nho},get intelCu(){return intelCu},get bac(){return nhe?0:cao?2:1},get so_(){return{trong:()=>({r,c,cam,hk,ve}),bac:nhe?0:cao?2:1,san:[...kho.values()].filter(k=>k.xong).map(k=>k.i),p3:hk?.gh.uniforms.p3.value,viec:viec.length,dang,co:!!c,pp:+pp.toFixed(2),nhe,intelCu,w:hk?.w,h:hk?.h,hz:Math.round(1000/hzMs)}},get soVe(){return soVe},get dang(){return dang},get san(){return[...kho.values()].filter(k=>k.c).map(k=>k.i)}}
 }

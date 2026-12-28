@@ -63,7 +63,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi'],['so','Sổ từ','so']];
 
 /* ---------- trạng thái ---------- */
-const MB=86;const MBT=317;const PB='1.67.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=86;const MBT=317;const PB='1.68.0';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,THE=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,CUM=null,TR=null,TD=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};
@@ -167,15 +167,42 @@ function xetThu(dua){const id=HOP.xet();if(id==null||!$('.ga'))return;veGa();if(
 /* ---------- danh sách từ vựng ---------- */
 function duongChang(g){const ds=chinh(g).length?chinh(g):them(g).slice(0,4),ke=baiKe(g),mr=them(g),mrXong=mr.filter(b=>(K.kho.d.bai[b]?.toa||0)>=3).length;
   return`<div class="chang" role="group" aria-label="Đường chặng ở ${GA[g].ten}">${ds.map((b,i)=>{const t=K.kho.d.bai[b]?.toa||0,x=t>=3,dang=b==ke&&!x;return`<a class="chang-o${x?' x':dang?' ke':t?' do':''}" href="#hoc-${b}" title="${e(TU[b-1].vi)}"><i>${x?ic('dungr'):i+1}</i><span>${e(TU[b-1].vi)}</span></a>`}).join('')}</div>${mr.length?`<p class="chang-phu">Từ mở rộng: đã sáng ${mrXong}/${mr.length} chủ đề</p>`:''}`}
-function veTu(){const h=K.denHan().length;bang('Từ vựng',`<div class="haio"><a class="o" href="#on"><b>${h}</b>từ cần ôn hôm nay</a><a class="o v" href="#so"><b>${tongThuoc()}/${TONG()}</b>từ đã thuộc, mở sổ từ</a></div>
-  <a class="hang" href="#nhanh"><span>Chuyến tàu 2 phút<small>8 câu ngắn trộn từ vựng &amp; Part 5, Phộng với Mai cổ vũ từng câu</small></span>${ic('ga')}</a>
-  <a class="hang" href="#truyen"><span>Truyện dài kỳ: Ghế số 41<small>${TR.nhan()}</small></span>${ic('tu')}</a>
-  <a class="hang" href="#the-tu"><span>Ôn bằng thẻ từ<small>lật thẻ hai mặt, vuốt để chọn đã nhớ hay chưa, rồi làm bài kiểm tra ngắn</small></span>${ic('ghep')}</a>
-  <a class="hang" href="#nghe-tu"><span>Nghe từ rảnh tay<small>máy đọc từ, nghĩa và câu ví dụ nối tiếp, hợp lúc đi đường hay làm việc nhà</small></span>${ic('nghe')}</a>
-  <a class="hang" href="#choi"><span>Trò chơi &amp; Tiệm của Phộng &amp; Mai<small>${TC.nhan()}</small></span>${ic('choi')}</a>
-  <a class="hang" href="#loc-tu"><span>Lọc nhanh từ đã biết<small>mỗi từ vài giây, bài học sẽ bỏ qua từ em đã biết</small></span>${ic('dungr')}</a>
-  <p class="luat">Mỗi chủ đề có 3 toa, mỗi toa 5 từ: <b>đoán nghĩa</b> trước, nghe và đọc to theo, rồi tự nhớ lại bằng cách gõ. Từ học xong thắp một hoa đăng ở ga đó và tích điểm thưởng cho Phộng với Mai. Học <b>từ chính</b> của các ga trước, còn thời gian thì học thêm <b>từ mở rộng</b>.</p>
-  ${GA.map((G,g)=>G.sap?'':`<div class="nhom"><figure><img src="img/nen-${G.anh}.webp" alt="" loading="lazy"></figure><div><h2>${G.ten}</h2>${duongChang(g)}${chuDe(g).map((b,k)=>{const t=K.kho.d.bai[b]?.toa||0;return`${k==chinh(g).length?'<h3 class="nho">Từ mở rộng</h3>':''}<a class="hang" href="#hoc-${b}"><span>${e(TU[b-1].vi)}<small>${e(TU[b-1].en)}${t>=3?', đã xong':t?`, xong ${t}/3 toa`:''}</small></span>${lo(b)}</a>`}).join('')}</div></div>`).join('')}`)}
+function veTu(){
+  const h=K.denHan().length,ke=baiKe(),thuoc=tongThuoc(),tong=TONG(),pt=tong?Math.min(100,thuoc*100/tong):0;
+  const toa=b=>K.kho.d.bai[b]?.toa||0;
+  const keT=ke?toa(ke):0;
+  const viec=h>0
+    ?{href:'#on',nhan:'Cần ôn hôm nay',ten:`Ôn ${h} từ đến hạn`}
+    :ke&&TU[ke-1]
+      ?{href:`#hoc-${ke}`,nhan:keT?`Đang học dở · xong ${keT}/3 toa`:'Chủ đề tiếp theo',ten:`Học tiếp: ${e(TU[ke-1].vi)}`}
+      :{href:'#the-tu',nhan:'Đã xong các chủ đề',ten:'Ôn bằng thẻ từ'};
+  const oKhac=[
+    ['#the-tu','ghep','Thẻ từ','Lật và kiểm tra'],
+    ['#nghe-tu','nghe','Nghe rảnh tay','Đọc nối tiếp'],
+    ['#nhanh','ga','Chuyến tàu 2 phút','8 câu ngắn'],
+    ['#truyen','tu','Truyện Ghế số 41','Đọc từng tập'],
+    ['#choi','choi','Trò chơi','Và tiệm Phộng & Mai'],
+    ['#loc-tu','dungr','Lọc từ đã biết','Bỏ qua lúc học']
+  ];
+  const gaKe=ke?GA.findIndex((G,g)=>!G.sap&&chuDe(g).includes(ke)):-1;
+  const gaMo=gaKe>-1?gaKe:GA.findIndex(G=>!G.sap);
+  const hang=b=>{
+    const t=toa(b);
+    return `<a class="hang" href="#hoc-${b}"><span>${e(TU[b-1].vi)}<small>${e(TU[b-1].en)}${t>=3?', đã xong':t?`, xong ${t}/3 toa`:''}</small></span>${lo(b)}</a>`;
+  };
+  const gaHtml=GA.map((G,g)=>{
+    if(G.sap)return '';
+    const ch=chinh(g),mr=them(g),ds=[...ch,...mr];
+    const xong=ds.filter(b=>toa(b)>=3).length,mrXong=mr.filter(b=>toa(b)>=3).length;
+    return `<details class="tvga"${g===gaMo?' open':''}><summary class="tvga-dau"><img class="tvga-anh" src="img/nen-${e(G.anh)}.webp" alt="" loading="lazy"><span class="tvga-ten"><b>${G.ten}</b><small>đã xong ${xong}/${ds.length} chủ đề</small></span></summary><div class="tvga-than">${duongChang(g)}${ch.map(hang).join('')}${mr.length?`<details class="tvmr"><summary class="tvmr-dau"><span>Từ mở rộng</span><small>${mrXong}/${mr.length}</small></summary><div class="tvmr-than">${mr.map(hang).join('')}</div></details>`:''}</div></details>`;
+  }).join('');
+  bang('Từ vựng',`<section class="tvchinh"><p class="tvnhan">${viec.nhan}</p><a class="tvviec" href="${viec.href}"><span>${viec.ten}</span></a><a class="tvso" href="#so"><span class="tvso-hang"><span>Đã thuộc ${thuoc}/${tong} từ</span><span>Sổ từ</span></span><span class="tvthanh" aria-hidden="true"><i style="width:${pt.toFixed(1)}%"></i></span></a></section>
+  <h2 class="tvtieu">Cách ôn khác</h2>
+  <div class="tvluoi">${oKhac.map(([href,icon,ten,phu])=>`<a class="tvo" href="${href}"><span class="tvo-ic" aria-hidden="true">${ic(icon)}</span><b>${ten}</b><small>${e(phu)}</small></a>`).join('')}</div>
+  <h2 class="tvtieu">Học theo chủ đề</h2>
+  <div class="tvds">${gaHtml}</div>
+  <details class="tvluat"><summary>Cách học một chủ đề</summary><p>Mỗi chủ đề có 3 toa, mỗi toa 5 từ: <b>đoán nghĩa</b> trước, nghe và đọc to theo, rồi tự nhớ lại bằng cách gõ. Từ học xong thắp một hoa đăng ở ga đó và tích điểm thưởng cho Phộng với Mai. Học <b>từ chính</b> của các ga trước, còn thời gian thì học thêm <b>từ mở rộng</b>.</p></details>`);
+}
 
 /* ---------- bài học chủ động ---------- */
 const nghiaTach=s=>s.toLowerCase().split(/[,;()]/).map(x=>x.trim()).filter(Boolean),trung=(a,b)=>{const y=nghiaTach(b.vi);return a.en==b.en||nghiaTach(a.vi).some(p=>y.some(q=>p==q||(p.length>3&&q.includes(p))||(q.length>3&&p.includes(q))))};
@@ -500,7 +527,7 @@ P2=part2({e,ic,K,bang,tron,kho7,mo,dungCau,moLuot:(ds,yeu)=>moSai(ds,yeu),vui:()
 LC=loaiCauHoi({e,ic,K,bang,tron,kho7,mo,dungCau,hetBai:()=>SODE.filter(n=>!PT.daThi(n,3)&&!PT.daThi(n,7)).length,moLuot:(ds,yeu)=>moSai(ds,yeu),vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,LC.HD);
 LT=luyenThem({$,$$,e,ic,K,bang,bao,tron,day,w,loaT,giong,nutSao,loaiVi,tieng,phat,TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,LT.HD);
 NT=ngheTu({$,e,ic,K,bang,bao,tron,day,w,giong,nutSao,loaiVi,gat,phat,dung,noi,TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,NT.HD);
-THE=theTu({$,e,ic,K,bang,bao,tron,day,w,giong,nutSao,loaiVi,gat,phat,dung,loaT,TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,THE.HD);
+THE=theTu({$,e,ic,K,bang,bao,tron,day,w,giong,nutSao,loaiVi,gat,phat,dung,loaT,nhuong:b=>sk?.nhuong?.(b),TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,THE.HD);
 LO=locTu({$,e,ic,K,bang,bao,tron,day,w,giong,loaiVi,loaT,nhieuTu,tieng,LOI,TU:()=>TU,V:()=>V,dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,LO.HD);
 TS=tuSai({$,e,ic,K,bang,bao,w,giong,loaT,kho7,tim:t=>LT.tim(t),tienToa:b=>LO.tienToa(b),saiDe:n=>PT.saiDe(n),dat:v=>{V=v},vui:()=>{sk?.vui();tieng.xong()}});Object.assign(HD,TS.HD);
 ND=nhipDoc({K});

@@ -7,6 +7,8 @@ const posChinh = s => String(s || '').split(',')[0].trim();
 export function theTu(c) {
   const { $, e, ic, K, bang, bao, tron, day, w, giong, nutSao, loaiVi, gat, phat, dung, loaT } = c;
   let hen = 0, boCam = null, vuaKeo = 0;
+  let theDOM = null, datLaiCam = null, xongBay = null;
+  const giamDong = matchMedia('(prefers-reduced-motion: reduce)');
 
   const P = () => { const v = c.V(); return v?.loai == 'the' ? v : null; };
   const loc = f => Object.entries(K.kho.d.tu)
@@ -46,11 +48,37 @@ export function theTu(c) {
     try { phat('t' + x.b, x.i * 4 + g, x.en, g == 1)?.catch?.(() => {}); } catch (_) {}
   };
 
-  function don() {
+  function huyDoc() {
     clearTimeout(hen);
     hen = 0;
+  }
+
+  function henDoc(p, x, sauLat = false, moBang = false) {
+    huyDoc();
+    const n = p.n, matLat = p.lat, the = theDOM;
+    const hienAnh = (p.mat == 'en' && !matLat) || (p.mat == 'vi' && matLat);
+    if (!sauLat && (!p.doc || !hienAnh)) return;
+    const cho = () => {
+      hen = 0;
+      if (P() !== p || p.pha != 'lat' || p.n !== n || p.lat !== matLat || !the?.isConnected || document.hidden) {
+        the?.classList.remove('danglat');
+        return;
+      }
+      if (the.closest('.thekeo')?.classList.contains('dangkeo') || sauLat && !giamDong.matches && the.querySelector('.themat.truoc')?.getAnimations?.().some(a => a.pending || a.playState == 'running')) {
+        hen = setTimeout(cho, 32);
+        return;
+      }
+      the.classList.remove('danglat');
+      if (p.doc && hienAnh) docTu(x);
+    };
+    hen = setTimeout(cho, giamDong.matches ? 0 : sauLat ? 400 : moBang ? 340 : 40);
+  }
+
+  function don() {
+    huyDoc();
+    theDOM?.classList.remove('danglat');
     boCam?.();
-    boCam = null;
+    boCam = datLaiCam = xongBay = theDOM = null;
   }
 
   // Mỗi từ chỉ ghi một lần khi hết lượt hoặc rời trang, nhờ vậy lùi lại sửa được câu vừa bấm
@@ -74,6 +102,7 @@ export function theTu(c) {
   }
 
   function roi() {
+    c.nhuong?.(false);
     ghiOn();
     don();
     dung();
@@ -81,6 +110,7 @@ export function theTu(c) {
 
   /* ---------- trang chọn ---------- */
   function veChon() {
+    c.nhuong?.(false);
     don();
     const o = cd();
     if (!demNguon(o.nguon)) o.nguon = demNguon('han') ? 'han' : 'chude';
@@ -130,6 +160,8 @@ export function theTu(c) {
   /* ---------- lật thẻ ---------- */
   function batLat(ds, o, daGhi) {
     if (!ds.length) return ve();
+    don();
+    vuaKeo = 0;
     c.dat({ loai: 'the', pha: 'lat', ds, n: 0, lat: false, tl: Array(ds.length), daGhi, mat: o.mat, doc: o.doc, xao: o.xao });
     veLat();
   }
@@ -137,33 +169,40 @@ export function theTu(c) {
   function matAnh(x, an, truoc) {
     const g = giong(), dai = x.en.length > 20 ? ' dai2' : x.en.length > 12 ? ' dai' : '';
     return `<div class="themat ${truoc ? 'truoc' : 'sau'}"${an ? ' aria-hidden="true" inert' : ''}>
-      <div class="thecuong"><span>Tiếng Anh</span><small>Chủ đề ${x.b}</small></div>
+      <div class="theruot"><div class="thecuong"><span>Tiếng Anh</span><small>Chủ đề ${x.b}</small></div>
       <div class="thend">
         <p class="thetu${dai}" lang="en">${e(x.en)}</p>
         <p class="ipa theipa">/${e(g ? x.uk : x.us)}/</p>
         <div class="thenutmat">${loaT(x.b, x.i, g, 'Nghe ' + x.en)}${nutSao(x.b, x.i)}</div>
       </div>
       <p class="thegoi">${truoc ? 'Chạm thẻ để lật' : 'Chạm thẻ để lật lại'}</p>
+      </div>
     </div>`;
   }
 
   function matViet(x, an, truoc) {
     const dai = x.vi.length > 36 ? ' dai' : '', vdDai = x.cau.length > 85 ? ' dai' : '';
     return `<div class="themat ${truoc ? 'truoc' : 'sau'}"${an ? ' aria-hidden="true" inert' : ''}>
-      <div class="thecuong"><span>Tiếng Việt</span><small>Chủ đề ${x.b}</small></div>
+      <div class="theruot"><div class="thecuong"><span>Tiếng Việt</span><small>Chủ đề ${x.b}</small></div>
       <div class="thend">
         <p class="theloai">${e(loaiVi(x.pos))}</p>
         <p class="thenghia${dai}">${e(x.vi)}</p>
         <p class="thevd${vdDai}" lang="en">${e(x.cau)}</p>
       </div>
       <p class="thegoi">${truoc ? 'Chạm thẻ để lật' : 'Chạm thẻ để lật lại'}</p>
+      </div>
     </div>`;
   }
 
   function veLat() {
-    don();
+    huyDoc();
+    theDOM?.classList.remove('danglat');
     const p = P();
-    if (!p || p.pha != 'lat') return;
+    if (!p || p.pha != 'lat') {
+      don();
+      c.nhuong?.(false);
+      return;
+    }
     if (p.n >= p.ds.length) return hetLat();
     const x = w(...p.ds[p.n]), pc = Math.round(p.n / p.ds.length * 100);
     let nho = 0, chua = 0;
@@ -171,6 +210,28 @@ export function theTu(c) {
     const truoc = p.mat == 'en' ? matAnh(x, p.lat, true) : matViet(x, p.lat, true);
     const sau = p.mat == 'en' ? matViet(x, !p.lat, false) : matAnh(x, !p.lat, false);
     const tb = `Thẻ ${p.n + 1} trên ${p.ds.length}: ${p.mat == 'en' ? x.en : x.vi}`;
+    if (theDOM?.isConnected && $('.thethe') === theDOM) {
+      const the = theDOM, bd = the.closest('.bang');
+      const lui = bd.querySelector('.thelui'), focus = document.activeElement;
+      const doiFocus = (the.contains(focus) && focus !== the) || (focus === lui && !p.n);
+      datLaiCam?.();
+      the.classList.toggle('lat', p.lat);
+      // Hai mặt mới được tạo ở góc cuối cùng, không có hiệu ứng xoay ngược.
+      the.innerHTML = truoc + sau;
+      bd.querySelector('.bdau h1 small').textContent = `Thẻ ${p.n + 1} trên ${p.ds.length}`;
+      bd.querySelector('.thedem .d b').textContent = nho;
+      bd.querySelector('.thedem .s b').textContent = chua;
+      lui.disabled = !p.n;
+      const tien = bd.querySelector('.thetien');
+      tien.setAttribute('aria-label', `Xong ${pc} phần trăm`);
+      tien.firstElementChild.style.transform = `scaleX(${pc / 100})`;
+      bd.querySelector('#thebao').textContent = tb;
+      if (doiFocus) the.focus({ preventScroll: true });
+      c.nhuong?.(true);
+      henDoc(p, x);
+      return;
+    }
+    don();
     bang(`Thẻ từ<small>Thẻ ${p.n + 1} trên ${p.ds.length}</small>`,
       `<div class="thevung">
         <div class="thethanh">
@@ -189,21 +250,26 @@ export function theTu(c) {
       {
         lam: 1,
         lui: 'the-tu',
-        phai: `<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,
+        phai: `<div class="tien thetien" role="img" aria-label="Xong ${pc} phần trăm"><i style="transform:scaleX(${pc / 100})"></i></div>`,
         chan: `<div class="chan hai thenut"><button class="nut thechua" data-a="thechua">Chưa nhớ</button><button class="nut thenho" data-a="thenho">Đã nhớ</button></div>`
       });
+    theDOM = $('.thethe');
     ganCam();
-    if (p.doc && ((p.mat == 'en' && !p.lat) || (p.mat == 'vi' && p.lat))) docTu(x);
+    c.nhuong?.(true);
+    henDoc(p, x, false, true);
   }
 
   function lat() {
     const p = P();
-    if (!p || p.pha != 'lat' || Date.now() - vuaKeo < 250) return;
+    if (!p || p.pha != 'lat' || xongBay || Date.now() - vuaKeo < 250) return;
+    huyDoc();
     p.lat = !p.lat;
     const the = $('.thethe');
     if (the) {
-      the.classList.toggle('lat', p.lat);
+      if (!giamDong.matches) the.classList.add('danglat');
       const tr = the.querySelector('.themat.truoc'), sa = the.querySelector('.themat.sau');
+      if ((p.lat ? tr : sa)?.contains(document.activeElement)) the.focus({ preventScroll: true });
+      the.classList.toggle('lat', p.lat);
       if (tr) {
         tr.toggleAttribute('inert', p.lat);
         if (p.lat) tr.setAttribute('aria-hidden', 'true'); else tr.removeAttribute('aria-hidden');
@@ -217,10 +283,11 @@ export function theTu(c) {
     const hienAnh = (p.mat == 'en' && !p.lat) || (p.mat == 'vi' && p.lat);
     const baoLive = $('#thebao');
     if (baoLive) baoLive.textContent = `${p.lat ? 'Mặt sau' : 'Mặt trước'}: ${hienAnh ? x.en : x.vi}`;
-    if (p.doc && hienAnh) docTu(x);
+    henDoc(p, x, true);
   }
 
   function traLat(nho) {
+    xongBay?.();
     const p = P();
     if (!p || p.pha != 'lat' || p.n >= p.ds.length) return;
     dung();
@@ -231,6 +298,7 @@ export function theTu(c) {
   }
 
   function luiLat() {
+    xongBay?.();
     const p = P();
     if (!p || p.pha != 'lat' || !p.n) return;
     dung();
@@ -242,58 +310,122 @@ export function theTu(c) {
 
   // Kéo ngang để đánh dấu nhớ/chưa nhớ, nhưng vẫn nhường cử chỉ dọc cho cuộn trang
   function ganCam() {
-    const el = $('.thekeo');
-    if (!el) return;
-    let keo = null;
+    const el = $('.thekeo'), khung = $('.thekhung');
+    if (!el || !khung) return;
+    let keo = null, raf = 0, anim = null, henBay = 0;
+
     const datLai = () => {
-      el.style.transition = '';
-      el.style.transform = '';
-      el.classList.remove('trai', 'phai', 'san');
+      const id = keo?.id;
       keo = null;
+      cancelAnimationFrame(raf);
+      clearTimeout(henBay);
+      raf = henBay = 0;
+      xongBay = null;
+      anim?.cancel();
+      anim = null;
+      el.style.transform = '';
+      el.classList.remove('trai', 'phai', 'san', 'dangkeo', 'dangbay');
+      if (id != null && khung.hasPointerCapture?.(id)) {
+        try { khung.releasePointerCapture(id); } catch (_) {}
+      }
+    };
+    datLaiCam = datLai;
+
+    const bienDoi = dx => `translateX(${dx}px) rotate(${Math.max(-12, Math.min(12, dx / 22))}deg)`;
+    const veKeo = () => {
+      raf = 0;
+      if (!keo?.khoa) return;
+      const dx = keo.dx;
+      el.style.transform = bienDoi(dx);
+      el.classList.toggle('trai', dx < -24);
+      el.classList.toggle('phai', dx > 24);
+      el.classList.toggle('san', Math.abs(dx) >= NGUONG);
+    };
+    const hoat = (tu, den, opacity, xong) => {
+      if (giamDong.matches || !el.animate) return xong();
+      let a;
+      try {
+        a = el.animate([{ transform: tu, opacity: 1 }, { transform: den, opacity }], {
+          duration: 140, easing: 'ease-out', fill: 'forwards'
+        });
+      } catch (_) { return xong(); }
+      anim = a;
+      const ket = () => { if (anim === a) xong(); };
+      a.onfinish = ket;
+      henBay = setTimeout(ket, 175);
+    };
+    const troVe = () => {
+      const tu = el.style.transform || 'none';
+      datLai();
+      if (tu == 'none' || giamDong.matches) return;
+      el.classList.add('dangkeo');
+      hoat(tu, 'none', 1, datLai);
     };
     const xuong = ev => {
       if (keo || (ev.pointerType == 'mouse' && ev.button !== 0)) return;
       if (ev.target.closest('button, a, input, select')) return;
+      // Cử chỉ mới đến sớm vẫn hoàn tất đúng một lượt trước đó.
+      xongBay?.();
+      if (!khung.isConnected || P()?.pha != 'lat') return;
+      datLai();
+      vuaKeo = 0;
       keo = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, dx: 0, khoa: 0 };
     };
     const chay = ev => {
       if (!keo || ev.pointerId !== keo.id) return;
       const dx = ev.clientX - keo.x, dy = ev.clientY - keo.y;
       if (!keo.khoa) {
-        if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { keo = null; return; }
-        if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) {
-          keo.khoa = 1;
-          el.style.transition = 'none';
-        } else return;
+        if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { datLai(); return; }
+        if (Math.abs(dx) <= 10 || Math.abs(dx) <= Math.abs(dy)) return;
+        keo.khoa = 1;
+        el.classList.add('dangkeo');
+        try { khung.setPointerCapture?.(ev.pointerId); } catch (_) {}
       }
       keo.dx = dx;
-      const xoay = Math.max(-12, Math.min(12, dx / 22));
-      el.style.transform = `translateX(${dx}px) rotate(${xoay}deg)`;
-      el.classList.toggle('trai', dx < -24);
-      el.classList.toggle('phai', dx > 24);
-      el.classList.toggle('san', Math.abs(dx) >= NGUONG);
+      if (!raf) raf = requestAnimationFrame(veKeo);
     };
     const len = ev => {
       if (!keo || ev.pointerId !== keo.id) return;
-      const { dx, khoa } = keo;
-      datLai();
-      if (!khoa) return;
+      chay(ev);
+      if (!keo) return;
+      if (!keo.khoa) return datLai();
       vuaKeo = Date.now();
-      if (dx >= NGUONG) traLat(true);
-      else if (dx <= -NGUONG) traLat(false);
+      const dx = keo.dx;
+      cancelAnimationFrame(raf);
+      raf = 0;
+      if (Math.abs(dx) < NGUONG) return troVe();
+      const p = P();
+      if (!p || p.pha != 'lat' || p.n >= p.ds.length) return datLai();
+      veKeo();
+      keo = null;
+      const n = p.n, nho = dx > 0;
+      // Ghi nhận ngay để rời trang giữa hiệu ứng vẫn giữ câu trả lời.
+      p.tl[n] = nho;
+      huyDoc();
+      el.classList.add('dangbay');
+      xongBay = () => {
+        datLai();
+        if (P() === p && p.pha == 'lat' && p.n === n) traLat(nho);
+      };
+      const xa = Math.sign(dx) * (Math.max(innerWidth, Math.abs(dx)) + 80);
+      hoat(bienDoi(dx), bienDoi(xa), 0, xongBay);
     };
     const huy = ev => {
       if (!keo || ev.pointerId !== keo.id) return;
-      datLai();
+      // chuyển quyền giữ ngón tay từ chữ bên trong sang khung cũng báo mất quyền: không phải hủy vuốt
+      if (ev.type == 'lostpointercapture' && ev.target !== khung) return;
+      if (keo.khoa) vuaKeo = Date.now();
+      troVe();
     };
-    el.addEventListener('pointerdown', xuong);
-    el.addEventListener('pointercancel', huy);
-    window.addEventListener('pointermove', chay);
+    khung.addEventListener('pointerdown', xuong, { passive: true });
+    khung.addEventListener('lostpointercapture', huy);
+    window.addEventListener('pointermove', chay, { passive: true });
     window.addEventListener('pointerup', len);
     window.addEventListener('pointercancel', huy);
     boCam = () => {
-      el.removeEventListener('pointerdown', xuong);
-      el.removeEventListener('pointercancel', huy);
+      datLai();
+      khung.removeEventListener('pointerdown', xuong);
+      khung.removeEventListener('lostpointercapture', huy);
       window.removeEventListener('pointermove', chay);
       window.removeEventListener('pointerup', len);
       window.removeEventListener('pointercancel', huy);
@@ -301,6 +433,7 @@ export function theTu(c) {
   }
 
   function hetLat() {
+    c.nhuong?.(false);
     don();
     dung();
     const p = P();
@@ -345,6 +478,8 @@ export function theTu(c) {
   }
 
   function batKt(ds, o, daGhi) {
+    c.nhuong?.(false);
+    don();
     if (!ds.length) return ve();
     const dau = Math.floor(Math.random() * 3);
     const dangs = tron(ds.map((_, k) => ['nghia', 'nghe', 'go'][(k + dau) % 3]));
@@ -357,6 +492,7 @@ export function theTu(c) {
   }
 
   function veKt() {
+    c.nhuong?.(false);
     don();
     const p = P();
     if (!p || p.pha != 'kt') return;

@@ -33,9 +33,13 @@ jobs:
         working-directory: may-tinh
         shell: bash
         run: |
-          npm install --no-audit --no-fund
-          npm run ${{ matrix.lenh }}
-          ls -la ra
+          # tải thư viện hay tạo tệp dmg trên máy ảo có lúc hỏng ngẫu nhiên: thử lại đúng một lần, vẫn hỏng mới chặn
+          for i in 1 2; do
+            if (set -eo pipefail; npm install --no-audit --no-fund && npm run ${{ matrix.lenh }}) 2>&1 | tee ../dong-goi.txt; then ls -la ra; exit 0; fi
+            { grep -iE 'error|⨯|failed|busy' ../dong-goi.txt || tail -3 ../dong-goi.txt; } | head -5 | cut -c1-600 | sed "s/^/::warning title=Đóng gói hỏng lần $i::/"
+            rm -rf ra; sleep 15
+          done
+          exit 1
       - name: Mở thử từ tệp dmg
         if: runner.os == 'macOS'
         shell: bash
