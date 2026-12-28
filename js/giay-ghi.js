@@ -93,6 +93,10 @@ export function giayGhi({$,doc,luu,thi,bao,ic}) {
     dangLuu = true;
     try {
       const r = luu(ca(), nen);
+      if (r === null) {
+        tt.textContent = 'Chưa lưu được';
+        return;
+      }
       thay(trangCua(r));
       nen = r;
       tt.textContent = 'Đã lưu';

@@ -16,7 +16,7 @@ export function gop(g,m,k,cong){for(const x of new Set([...Object.keys(m),...Obj
   else if(x=='viec'&&laVat(b)&&laVat(c)&&b.n!=c.n){if((c.n||0)>(b.n||0))m[x]=c}
   else if(laVat(b)&&laVat(c)&&x!='dang'&&x!='kq')gop(laVat(a)?a:{},b,c)}return m}
 const nhan=s=>{if(s&&s!==goc)try{gop(mo(goc),D,mo(s));goc=s}catch(e){}};
-export const luu=de=>{try{if(de!==true)nhan(localStorage.getItem(K));goc=JSON.stringify(D);localStorage.setItem(K,goc);luuDuoc=true;dispatchEvent(new Event('so-luu'))}catch(e){luuDuoc=false}return luuDuoc};
+export const luu=de=>{try{if(de!==true)nhan(localStorage.getItem(K));const s=JSON.stringify(D);localStorage.setItem(K,s);goc=s;luuDuoc=true;dispatchEvent(new Event('so-luu'))}catch(e){luuDuoc=false}return luuDuoc};
 const xemLai=()=>{try{nhan(localStorage.getItem(K))}catch(e){}};
 addEventListener('storage',e=>{if(e.key==K)xemLai()});// tin báo có thể tới trễ và mang bản cũ, nên luôn đọc lại sổ hiện tại
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)xemLai()});
@@ -54,7 +54,7 @@ export const viecNay=()=>D.viec.n==homNay()?D.viec:{};
 // bản cũ chưa có sổ câu sai: đưa các câu đang sai vào sổ, hẹn ngay hôm nay
 for(const o of Object.values(D.cau))if(o.d===0&&!o.k){o.k=1;o.h=homNay()}
 // giấy ghi chú. nen: chữ trong sổ lúc ô ghi khớp với sổ lần cuối; sổ đã đổi từ đó thì gộp từng trang theo dòng. Trả về chữ đang nằm trong sổ
-export function ghiChu(t,nen){xemLai();const o=D.gn??={t:'',s:0},r=o.t===nen?gonGhi(t):gopTrang(nen,t,o.t);if(r!==o.t){D.gn={t:r,s:Math.max(Date.now(),(o.s||0)+1)};luu()}return D.gn.t}
+export function ghiChu(t,nen){xemLai();const o=D.gn??={t:'',s:0},r=o.t===nen?gonGhi(t):gopTrang(nen,t,o.t);if(r!==o.t)D.gn={t:r,s:Math.max(Date.now(),(o.s||0)+1)};return luu()?D.gn.t:null}
 // mã sao lưu
 const b64=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const ong=async(u,x)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(x)).arrayBuffer());

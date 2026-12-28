@@ -24,19 +24,25 @@ function lam(k){const ds=kho(k),ut=y=>(ganDay.includes(y.en)?2:0)+(y.hoc?-1:0);
   c.dat({loai:'ny',k,hang:tron(hang),goc:hang.length,n:0,dung:0,ngay:0,kq:null});veCau();nghe(0)}
 const P=()=>{const v=c.V();return v?.loai=='ny'?v:null};
 async function doc(x,cham,nut){const m=++ma;document.querySelectorAll('.keu').forEach(n=>n.classList.remove('keu'));nut?.classList.add('keu');const xong=()=>{if(m==ma)nut?.classList.remove('keu')};
-  if(!cham){await phat(x[0],x[1],x[2]);return xong()}
+  if(!cham){const ok=await phat(x[0],x[1],x[2]);xong();return ok}
   // bản thu sẵn thì phát chậm lại, còn lại nhờ giọng máy đọc chậm
   if(c.coThu(x[0])){await docCham(x,nut);return}
   dung();const S=window.speechSynthesis;if(!S)return xong();noi(true);const u=doc.u=docLen(x[2],GIA.get(x[0])?.find(d=>d.k==x[1])?.v||'W:us',.72);u.onend=u.onerror=()=>{noi(false);xong()};S.speak(u)}
-const nghe=cham=>{const p=P(),q=p?.hang[p.n];if(!q)return;if(p.kq==null)q.nghe++;doc(q.y.x,cham,$(`[data-a=nynghe][data-n="${cham?1:0}"]`))};
+const nghe=async cham=>{const p=P(),q=p?.hang[p.n];if(!q)return;if(p.kq==null)q.nghe++;
+  // đáp án chỉ mở khi câu đã đọc xong; mạng quá chậm hay máy không phát được thì sau 8 giây vẫn mở, không để kẹt
+  const doi=doc(q.y.x,cham,$(`[data-a=nynghe][data-n="${cham?1:0}"]`)),m=ma,ok=await Promise.race([Promise.resolve(doi).catch(()=>false),new Promise(r=>setTimeout(r,8000))]);
+  if(ok===false&&m!==ma)return;// bấm nghe lại giữa chừng: lần nghe sau sẽ mở đáp án
+  if(P()!==p||p.hang[p.n]!==q||p.kq!=null||q.daNghe)return;
+  if(ok===false)bao('Chưa phát được tiếng. Bấm Nghe lại.');
+  q.daNghe=true;document.querySelectorAll('[data-a=nychon]').forEach(n=>n.disabled=false)};
 const loa=q=>`<button class="loa t" data-a="nynoi" data-c="${e(JSON.stringify(q.y.x))}" aria-label="Nghe câu này">${ic('loa')}</button>`;
 function veCau(){const p=P(),q=p.hang[p.n];if(!q)return het();const xong=p.kq!=null,d=q.o[p.kq]==q.y.vi,pc=Math.round(p.n/p.hang.length*100);c.dongTra();
   bang(`Nghe hiểu ý<small>${q.lai?'Nghe lại câu đã nhầm':`Câu ${p.n+1} trên ${p.goc}`}</small>`,`<div class="nghe2"><button class="loa to" data-a="nynghe" data-n="0">${ic('loa')}Nghe lại</button><button class="loa to" data-a="nynghe" data-n="1">${ic('cham')}Nghe chậm</button></div>
   ${xong?`<p class="cau" lang="en" style="margin:0 0 14px">${c.gach(e(q.y.en))}</p>`:'<p class="hoi">Câu vừa nghe nói gì?</p>'}
-  <div class="lc">${q.o.map((t,n)=>`<button data-a="nychon" data-i="${n}"${xong?' disabled':''} class="${xong?t==q.y.vi?'d':p.kq==n?'s':'':''}"><span class="k">${n+1}</span><span>${e(t)}</span></button>`).join('')}</div>`,
+  <div class="lc">${q.o.map((t,n)=>`<button data-a="nychon" data-i="${n}"${xong||!q.daNghe?' disabled':''} class="${xong?t==q.y.vi?'d':p.kq==n?'s':'':''}"><span class="k">${n+1}</span><span>${e(t)}</span></button>`).join('')}</div>`,
   {lam:1,lui:'nghe-y',phai:`<div class="tien" role="img" aria-label="Xong ${pc} phần trăm"><i style="width:${pc}%"></i></div>`,chan:xong?`<div class="chan ${d?'d':'s'}"><b class="kq">${ic(d?'dungr':'sair')}${d?'Đúng':'Chưa đúng'}</b><div class="gt">${d?q.nghe<2?'Hiểu ngay từ lần nghe đầu.':'Bấm Nghe lại, lần này vừa nghe vừa nhìn chữ.':`Câu này nghĩa là: <b>${e(q.y.vi)}</b> Bấm Nghe lại và để ý chỗ vừa hụt.`}</div><button class="nut" data-a="nytiep">Tiếp tục</button></div>`:''});
   $(xong?'.chan .nut':'.than')?.focus({preventScroll:true})}
-function chon(n){const p=P(),q=p?.hang[p.n];if(!q||p.kq!=null)return;p.kq=+n.dataset.i;const d=q.o[p.kq]==q.y.vi;ma++;dung();
+function chon(n){const p=P(),q=p?.hang[p.n];if(!q||p.kq!=null||!q.daNghe)return;p.kq=+n.dataset.i;const d=q.o[p.kq]==q.y.vi;ma++;dung();
   if(!q.lai){const o=so()[p.k]||[0,0];so()[p.k]=[o[0]+(d?1:0),o[1]+1];K.viec('tai');K.nhip();K.luu();if(d){p.dung++;if(q.nghe<2)p.ngay++}}
   if(!d)p.hang.push({y:q.y,o:tron(q.o),nghe:0,lai:1});d?tieng.dung():tieng.sai();veCau()}
 function tiep(){const p=P();if(!p||p.kq==null)return;p.n++;p.kq=null;veCau();nghe(0)}

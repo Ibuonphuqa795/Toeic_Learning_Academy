@@ -54,7 +54,7 @@ export function theTu(c) {
   const docTu = x => {
     const g = giong();
     dung();
-    try { phat('t' + x.b, x.i * 4 + g, x.en, g == 1)?.catch?.(() => {}); } catch (_) {}
+    try { return Promise.resolve(phat('t' + x.b, x.i * 4 + g, x.en, g == 1)).catch(() => false); } catch (_) { return Promise.resolve(false); }
   };
 
   function huyDoc() {
@@ -224,7 +224,7 @@ export function theTu(c) {
       bd.querySelector('.bdau h1 small').textContent = `Thẻ ${p.n + 1} trên ${p.ds.length}`;
       bd.querySelector('.thedem .d b').textContent = nho;
       bd.querySelector('.thedem .s b').textContent = chua;
-      lui.disabled = !p.n;
+      lui.disabled = p.n <= (p.chot || 0);
       const tien = bd.querySelector('.thetien');
       tien.setAttribute('aria-label', `Xong ${pc} phần trăm`);
       tien.firstElementChild.style.transform = `scaleX(${pc / 100})`;
@@ -239,7 +239,7 @@ export function theTu(c) {
       `<div class="thevung">
         <div class="thethanh">
           <div class="thedem"><span class="d">Đã nhớ <b>${nho}</b></span><span class="s">Chưa nhớ <b>${chua}</b></span></div>
-          <button class="nut p n thelui" data-a="thelui"${p.n ? '' : ' disabled'}>${ic('lui')}Lùi lại một thẻ</button>
+          <button class="nut p n thelui" data-a="thelui"${p.n > (p.chot || 0) ? '' : ' disabled'}>${ic('lui')}Lùi lại một thẻ</button>
         </div>
         <div class="thekhung">
           <div class="thekeo">
@@ -304,7 +304,7 @@ export function theTu(c) {
   function luiLat() {
     xongBay?.();
     const p = P();
-    if (!p || p.pha != 'lat' || !p.n) return;
+    if (!p || p.pha != 'lat' || p.n <= (p.chot || 0)) return;
     dung();
     p.n--;
     p.tl[p.n] = undefined;
@@ -529,7 +529,7 @@ export function theTu(c) {
       tb = xong ? (dg ? `Đúng. ${x.en}: ${x.vi}` : `Chưa đúng. Đáp án: ${x.en}`) : `Câu ${p.n + 1} trên ${p.cau.length}: nghe rồi chọn từ`;
       than = `<p class="thetag">Nghe rồi chọn từ</p>
         <button class="loa to theloa" data-a="thenghe" aria-label="Nghe từ">${ic('loa')}<span>Nghe từ</span></button>
-        <div class="lc thelc">${q.o.map((y, k) => `<button data-a="thetl" data-i="${k}"${xong ? ' disabled' : ''} class="${xong ? (chuan(y.en) == chuan(x.en) ? 'd' : p.chon == k ? 's' : '') : ''}"><span class="k">${k + 1}</span><span lang="en">${e(y.en)}</span></button>`).join('')}</div>`;
+        <div class="lc thelc">${q.o.map((y, k) => `<button data-a="thetl" data-i="${k}"${xong || !q.daNghe ? ' disabled' : ''} class="${xong ? (chuan(y.en) == chuan(x.en) ? 'd' : p.chon == k ? 's' : '') : ''}"><span class="k">${k + 1}</span><span lang="en">${e(y.en)}</span></button>`).join('')}</div>`;
     } else {
       tb = xong ? (dg ? `Đúng. ${x.en}: ${x.vi}` : `Chưa đúng. Đáp án: ${x.en}`) : `Câu ${p.n + 1} trên ${p.cau.length}: gõ từ tiếng Anh cho ${x.vi}`;
       than = `<p class="thetag">Gõ từ tiếng Anh</p>
@@ -556,17 +556,27 @@ export function theTu(c) {
     if (!xong) {
       if (q.loai == 'go') $('#thego')?.focus({ preventScroll: true });
       else $('.than')?.focus({ preventScroll: true });
-      if (q.loai == 'nghe' || (q.loai == 'nghia' && p.doc)) docTu(x);
+      if (q.loai == 'nghe') ngheKt(p,q);
+      else if (q.loai == 'nghia' && p.doc) docTu(x);
     } else {
       $('.chan [data-a=thetiep]')?.focus({ preventScroll: true });
     }
+  }
+
+  async function ngheKt(p,q) {
+    const m=q.maNghe=(q.maNghe||0)+1;
+    const ok=await Promise.race([docTu(w(q.b,q.i)),new Promise(r=>setTimeout(r,6000))]);// mạng quá chậm hay máy không phát được thì vẫn mở đáp án, không để kẹt
+    if(P()!==p||p.cau[p.n]!==q||p.kq!=null||q.maNghe!==m)return;
+    if(!ok&&!q.daNghe)bao('Chưa phát được tiếng. Bấm Nghe từ để nghe lại.');
+    q.daNghe=true;
+      document.querySelectorAll('[data-a=thetl]').forEach(n=>n.disabled=false);
   }
 
   function chonKt(idx) {
     const p = P();
     if (!p || p.pha != 'kt' || p.kq != null) return;
     const q = p.cau[p.n];
-    if (!q || !q.o[idx]) return;
+    if (!q || !q.o[idx] || q.loai == 'nghe' && !q.daNghe) return;
     const x = w(q.b, q.i);
     p.chon = idx;
     p.kq = chuan(q.o[idx].en) == chuan(x.en);
@@ -692,7 +702,16 @@ export function theTu(c) {
     if (P() && ev.target.closest('.bdau a[href="#the-tu"]')) { ev.preventDefault(); ve(); }
   });
   // khóa máy hay tắt trang giữa lượt thì vẫn giữ những từ đã trả lời
-  document.addEventListener('visibilitychange', () => { if (document.hidden) ghiOn(); });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) return;
+    const p=P();
+    ghiOn(p);
+    if (p?.pha == 'lat') {
+      p.chot=Math.max(p.chot||0,p.n+(p.tl[p.n]!=null?1:0));
+      const lui=$('.thelui');
+      if(lui)lui.disabled=p.n<=p.chot;
+    }
+  });
   document.addEventListener('change', ev => {
     if (ev.target.id == 'thecd' && c.TU()[+ev.target.value - 1]) {
       cd().cd = +ev.target.value;
@@ -718,7 +737,7 @@ export function theTu(c) {
       thenho: () => traLat(true),
       thelui: luiLat,
       thetl: n => chonKt(+n.dataset.i),
-      thenghe: () => { const p = P(), q = p?.cau?.[p.n]; if (q) docTu(w(q.b, q.i)); },
+      thenghe: () => { const p = P(), q = p?.cau?.[p.n]; if (q) ngheKt(p,q); },
       thetra: nopGo,
       thebo: boGo,
       thetiep: tiepKt,

@@ -9,8 +9,15 @@ const cau=(a,b,c,g)=>{const n=c.n>b.n||c.n==b.n&&c.k&&!b.k?{...c}:{...b};n.n=con
 const cap=(a,b,c,g)=>g?[0,1].map(i=>cong(a?.[i],b[i],c[i],1)):c[1]>b[1]?c:b;
 const ds=(b,c)=>[...b,...c.filter(y=>!b.some(z=>z.t==y.t))].sort((y,z)=>y.t-z.t);
 // giấy ghi chú: gộp theo dòng. a gốc chung, b bản đang giữ, c bản kia. Dòng bên nào xóa thì bỏ, dòng bên nào thêm thì giữ, cùng sửa một dòng thì để cả hai
-export function gopDong(a,b,c){if(b===c||c===a)return b;if(b===a)return c;const A=new Set(a.split('\n')),B=b.split('\n'),C=c.split('\n'),coB=new Set(B),coC=new Set(C);
-  const r=B.filter(x=>!x.trim()||!A.has(x)||coC.has(x)),them=C.filter(x=>x.trim()&&!A.has(x)&&!coB.has(x));if(them.length&&r.length&&!r[r.length-1].trim())r.pop();return[...r,...them].join('\n')}
+export function gopDong(a,b,c){if(b===c||c===a)return b;if(b===a)return c;
+  const dem=ds=>{const m=new Map();for(const x of ds)m.set(x,(m.get(x)||0)+1);return m};
+  const B=b.split('\n'),C=c.split('\n'),A=dem(a.split('\n')),nb=dem(B),nc=dem(C),da=new Map();
+  return [...B,...C].filter(x=>{
+    const g=A.get(x)||0,l=nb.get(x)||0,r=nc.get(x)||0;
+    const can=Math.min(g,l,r)+Math.max(0,l-g,r-g),n=da.get(x)||0;
+    if(n>=can)return false;
+    da.set(x,n+1);return true;
+  }).join('\n')}
 // nhiều trang nằm chung một chuỗi, cách nhau bằng \f. Trang không xóa được nên số thứ tự không đổi, gộp từng trang một
 export const gonGhi=t=>t.split('\f').slice(0,20).map(x=>x.slice(0,8000)).join('\f').replace(/\f+$/,'');
 export function gopTrang(a,b,c){const[A,B,C]=[a,b,c].map(x=>x.split('\f'));return gonGhi(Array.from({length:Math.max(B.length,C.length)},(_,i)=>gopDong(A[i]||'',B[i]||'',C[i]||'')).join('\f'))}
