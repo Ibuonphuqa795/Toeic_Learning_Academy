@@ -1,6 +1,6 @@
 // Bộ nhớ ngoại tuyến. Mọi tệp: có bản đã lưu thì dùng ngay, không hỏi mạng, nên mở ứng dụng là vào liền.
 // Bản mới được tải trọn gói vào kho LOI mới ở phía sau, lần mở kế tiếp mới dùng, nên không bao giờ lẫn tệp cũ với tệp mới. Ba mã dưới đây do tools/tep.mjs ghi mỗi khi tệp thay đổi.
-const LOI='loi-5d4c7a067f',KHO='kho-944ffcfbbf',BAN='1b22ac9efe773ce9';
+const LOI='loi-2f5869bd46',KHO='kho-944ffcfbbf',BAN='8bae69649128f626';
 const NHA=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);// chạy thử trên máy mình thì luôn lấy tệp vừa sửa
 const TIENG='tieng-1';// giọng thu sẵn: nghe tới đâu giữ tới đó, không mất khi có bản mới. Thu lại tệp cũ thì đổi số này
 const nang=p=>/\/(audio|am|img|font|vendor|icon)\//.test(p);
@@ -14,7 +14,7 @@ self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil((async()=>{aw
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(/^(loi|kho)-/.test(k)&&k!=LOI&&k!=KHO)await caches.delete(k);await clients.claim()})()));
 // trình phát của Safari hỏi từng đoạn tệp nên phải cắt đúng đoạn từ bản đã lưu
 const cat=async(r,h)=>{const m=/bytes=(\d*)-(\d*)/.exec(h);if(!m||r.status!=200)return r;const b=await r.arrayBuffer(),n=b.byteLength;let a=m[1]?+m[1]:n-+m[2],z=m[1]&&m[2]?+m[2]:n-1;z=Math.min(z,n-1);if(a>z||a<0)return new Response('',{status:416,headers:{'content-range':'bytes */'+n}});return new Response(b.slice(a,z+1),{status:206,headers:{'content-type':r.headers.get('content-type')||'application/octet-stream','content-length':String(z-a+1),'content-range':`bytes ${a}-${z}/${n}`,'accept-ranges':'bytes'}})};
-self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin||!u.href.startsWith(registration.scope)||u.pathname.endsWith('/vao.html'))return;const khoa=u.origin+u.pathname,h=q.headers.get('range');
+self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin||!u.href.startsWith(registration.scope)||/\/(vao|xem)\.html$/.test(u.pathname))return;const khoa=u.origin+u.pathname,h=q.headers.get('range');
   const giong=/\/tieng\//.test(u.pathname);
   if(giong||nang(u.pathname))e.respondWith((async()=>{const c=await caches.open(giong?TIENG:KHO);let r=await c.match(khoa);if(!r){r=await fetch(khoa);if(r.status==200)e.waitUntil(c.put(khoa,r.clone()).catch(()=>{}))}return h?cat(r,h):r})());
   else e.respondWith((async()=>{const c=await caches.open(LOI),k=q.mode=='navigate'?registration.scope+'index.html':khoa;if(!NHA&&!(q.mode=='navigate'&&u.search)){const r=await c.match(k);if(r)return r}
