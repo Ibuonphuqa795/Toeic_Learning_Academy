@@ -12,7 +12,7 @@ export function chonNhom(ds){const x=[...ds].filter(a=>a.bai).sort((a,b)=>diemYe
   them(x.find(a=>a.p<5));them(x.find(a=>a.p==5));for(const a of x)them(a);return r.sort((a,b)=>a.p-b.p)}
 export function luyenYeu(c){const{e,ic,K,bang,tron,PH,NP,kho7,mo,dungCau}=c;
   const ma=(p,d)=>p==1||p==2||p==5?[d.id]:d.q.map((_,j)=>d.id+'.'+j),ten=g=>g.l?`Part 5, ${g.l.toLowerCase()}`:PH[g.p].ten,bai=g=>kho7(g.p).filter(d=>mo(d)&&(!g.l||d.loai==g.l));
-  const doNhom=g=>{const ds=bai(g);let d=0,t=0;for(const x of ds)for(const k of ma(g.p,x)){const o=K.kho.d.cau[k];if(o){t++;d+=o.d?1:0}}return{...g,d,t,bai:ds.length}};
+  const doNhom=g=>{const ds=bai(g);let d=0,t=0;for(const x of ds)for(const k of ma(g.p,x)){const o=K.kho.d.cau[k];if(o){t++;d+=o.d&&!o.u?1:0}}return{...g,d,t,bai:ds.length}};
   const doHet=()=>NHOM.map(doNhom),daLam=ds=>ds.reduce((s,x)=>s+x.t,0);
   // bài sai đã tới hạn, rồi bài chưa làm, rồi bài sai chưa tới hạn, sau cùng là bài làm đúng lâu nhất
   const bac=(p,x)=>{const o=ma(p,x).map(k=>K.kho.d.cau[k]),n=K.homNay();return o.some(a=>a?.k&&a.h<=n)?0:o.some(a=>!a)?1:o.some(a=>a.k)?2:3},lan=(p,x)=>ma(p,x).reduce((s,k)=>s+(K.kho.d.cau[k]?.n||0),0);

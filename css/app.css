@@ -650,3 +650,42 @@ input.hop,select.hop{height:50px}.ch{scroll-margin-top:18px}
   .tvthe a,.tvloc button,.tvon{transition:none}
   .tvon:active{transform:none}
 }
+
+/* lý do sai và đánh dấu Em đoán */
+.ld-doan{display:inline-flex;align-items:center;gap:8px;min-height:44px;max-width:100%;padding:6px 14px;border-radius:10px;border:1.8px dashed var(--phu);background:var(--giay);color:var(--phu);font-size:15px;font-weight:500;line-height:1.3;transition:background .15s,color .15s,border-color .15s}
+@media(hover:hover){.ld-doan:hover{background:var(--giay2);color:var(--muc)}}
+.ld-doan[aria-pressed="true"]{border:1.8px solid var(--tim);box-shadow:inset 0 0 0 .6px var(--tim);background:var(--giay2);color:var(--tim);font-weight:700}
+.ld-o{display:grid;place-items:center;flex:none;width:18px;height:18px;border-radius:5px;border:1.8px solid currentColor;background:var(--giay)}
+.ld-doan[aria-pressed="true"] .ld-o{background:var(--tim);border-color:var(--tim)}
+.ld-doan[aria-pressed="true"] .ld-o::after{content:"";width:5px;height:9px;margin-top:-2px;border-right:2.2px solid var(--giay);border-bottom:2.2px solid var(--giay);transform:rotate(45deg)}
+.ld-hang{margin-top:10px;max-width:100%}
+.ld-hang:first-child{margin-top:0}
+.ld-hang .ld-hoi{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--muc);line-height:1.35}
+.ld-nhom{display:flex;flex-wrap:wrap;gap:8px}
+.ld-nut{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;max-width:100%;padding:8px 14px;border-radius:999px;background:var(--giay);color:var(--muc);box-shadow:inset 0 0 0 1.6px var(--ke);font-size:14px;font-weight:500;line-height:1.3;text-align:center;overflow-wrap:break-word;transition:background .15s,color .15s,box-shadow .15s}
+@media(hover:hover){.ld-nut:not([aria-pressed="true"]):hover{background:var(--giay2);box-shadow:inset 0 0 0 1.6px var(--tim)}}
+.ld-nut[aria-pressed="true"]{background:var(--tim);color:var(--giay);box-shadow:inset 0 0 0 2px var(--tim);font-weight:700}
+.ld-nut[aria-pressed="true"]::before{content:"";flex:none;width:5px;height:9px;margin-top:-2px;border-right:2.2px solid currentColor;border-bottom:2.2px solid currentColor;transform:rotate(45deg)}
+.ld-doan:focus-visible,.ld-nut:focus-visible,.ld-goi:focus-visible,.ld-link:focus-visible{outline:3px solid var(--sen);outline-offset:2px}
+.ld-tk .ld-tom{margin:4px 0 12px;font-size:15px;line-height:1.45;color:var(--muc)}
+.ld-tk .ld-tom b{color:var(--tim)}
+.ld-ds{display:grid;gap:10px;margin:0 0 14px}
+.ld-muc{display:grid;gap:5px}
+.ld-dong{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;line-height:1.35}
+.ld-ten{font-size:15px;font-weight:500;color:var(--muc)}
+.ld-nhat .ld-ten{font-weight:700;color:var(--tim)}
+.ld-so{font-size:14px;color:var(--phu);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ld-nhat .ld-so{color:var(--muc);font-weight:700}
+.ld-thanh{display:block;width:100%;height:10px;border-radius:999px;background:var(--giay2);box-shadow:inset 0 0 0 1px var(--ke);overflow:hidden}
+.ld-thanh i{display:block;height:100%;border-radius:999px;background:var(--tim)}
+.ld-nhat .ld-thanh i{background:var(--sen)}
+.ld-tk .ld-phu{margin:0 0 12px;font-size:14px;line-height:1.45;color:var(--phu)}
+.ld-tk .ld-phu b{color:var(--muc)}
+.ld-link{color:var(--tim);font-weight:700;text-underline-offset:3px}
+.ld-goi{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 14px;border-radius:12px;background:var(--giay2);color:var(--muc);box-shadow:inset 0 0 0 1.5px var(--ke);font-size:15px;line-height:1.4;text-decoration:none;transition:background .15s,box-shadow .15s}
+.ld-goi span:first-child{flex:1;min-width:0;overflow-wrap:break-word}
+.ld-goi b{color:var(--tim)}
+.ld-mui{flex:none;width:8px;height:8px;margin-right:2px;border-right:2.2px solid var(--tim);border-bottom:2.2px solid var(--tim);transform:rotate(-45deg)}
+@media(hover:hover){.ld-goi:hover{background:var(--giay);box-shadow:inset 0 0 0 1.6px var(--tim)}}
+@media(max-width:360px){.ld-nhom{gap:6px}.ld-nut{padding:8px 11px;font-size:14px}.ld-doan{padding:6px 12px;font-size:14px}.ld-goi{padding:10px 12px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.ld-doan,.ld-nut,.ld-goi{transition:none}}

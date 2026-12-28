@@ -46,7 +46,16 @@ export function mai(b,i){const k=b+'.'+i,o=D.tu[k]||{b:0};o.b=Math.max(1,o.b-1);
 // Câu sai vào sổ và được hỏi lại: hôm sau, rồi 3 ngày, rồi 7 ngày. Đúng đủ ba lần thì rời sổ, sai lại thì làm lại từ đầu.
 const LAI=[0,1,3,7];
 // c: đáp án đã chọn khi sai, để biết hay dính kiểu bẫy nào
-export function cau(id,dung,c){const o=D.cau[id]||{n:0};o.n++;o.d=dung?1:0;if(!dung){if(c!=null)o.c=c;else delete o.c;o.k=1;o.h=homNay()+1}else if(o.k&&o.h<=homNay()){if(++o.k>3){delete o.k;delete o.h;delete o.c}else o.h=homNay()+LAI[o.k]}D.cau[id]=o;nhip();luu()}
+const LY_DO=['tu','np','nghe','nham','gio'];
+export function cau(id,dung,c,doan){const o=D.cau[id]||{n:0};o.n++;o.d=dung?1:0;delete o.u;
+  if(!dung){if(c!=null)o.c=c;else delete o.c;o.k=1;o.h=homNay()+1}
+  else if(doan){o.u=1;delete o.c;o.k=1;o.h=homNay()+1}
+  else if(o.k&&o.h<=homNay()){if(++o.k>3){delete o.k;delete o.h;delete o.c}else o.h=homNay()+LAI[o.k]}
+  if(!o.k){delete o.l;delete o.lt}D.cau[id]=o;nhip();luu()}
+export function datLyDo(id,ma){xemLai();const o=D.cau[id];if(!o?.k||ma!=null&&!LY_DO.includes(ma))return;if(ma==null||o.l===ma){delete o.l;delete o.lt}else{o.l=ma;o.lt=homNay()}luu()}
+export const lyDoCua=id=>LY_DO.includes(D.cau[id]?.l)?D.cau[id].l:'';
+export function tongLyDo(songay=7){const n=homNay(),r={tu:0,np:0,nghe:0,nham:0,gio:0,doan:0,tong:0},trong=t=>Number.isInteger(t)&&t>n-songay&&t<=n;
+  for(const o of Object.values(D.cau)){if(o.k&&LY_DO.includes(o.l)&&trong(o.lt)){r[o.l]++;r.tong++}if(o.d===1&&o.u===1&&o.k===1&&trong(o.h-1))r.doan++}return r}
 export const saiHan=()=>{const n=homNay();return Object.entries(D.cau).filter(([,o])=>o.k).map(([id,o])=>({id,k:o.k,h:o.h,den:o.h<=n}))};
 // đếm việc đã làm trong ngày cho trang Hôm nay
 export function viec(k,n=1){const h=homNay();if(D.viec.n!=h)D.viec={n:h};D.viec[k]=(D.viec[k]||0)+n}
@@ -65,7 +74,7 @@ export async function moMa(m){m=m.replace(/\s+/g,'');const l=m.slice(0,4);if(l!=
 function sach(o){const vat=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{},N=v=>Number.isFinite(+v)?+v:0;const s=rong();// chỉ nhận đúng kiểu dữ liệu đã biết
   for(const[k,v]of Object.entries(vat(o.tu)))if(/^\d+\.\d+$/.test(k))s.tu[k]={b:Math.max(0,Math.min(6,N(v.b))),h:N(v.h),x:N(v.x),s:N(v.s),...(N(v.l)?{l:1}:{})};
   for(const[k,v]of Object.entries(vat(o.bai)))if(/^\d+$/.test(k))s.bai[k]={toa:N(v.toa)};
-  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht|dc)-[\d.-]+$/.test(k))s.cau[k]={n:N(v.n),d:N(v.d)?1:0,...([0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:N(v.d)?{}:{k:1,h:homNay()})};
+  for(const[k,v]of Object.entries(vat(o.cau)))if(/^(p\d|dn|ht|dc)-[\d.-]+$/.test(k)&&v&&typeof v=='object'&&!Array.isArray(v)){const d=N(v.d)?1:0,u=v.u===1&&d&&v.k===1&&Number.isSafeInteger(v.h)&&v.h>0,a={n:N(v.n),d,...(!u&&[0,1,2,3].includes(v.c)?{c:v.c}:{}),...(N(v.k)>0?{k:Math.min(3,N(v.k)),h:N(v.h)}:d?{}:{k:1,h:homNay()})};if(u)a.u=1;if(a.k&&LY_DO.includes(v.l)&&Number.isSafeInteger(v.lt)&&v.lt>=0&&v.lt<=homNay()+1){a.l=v.l;a.lt=v.lt}s.cau[k]=a}
   for(const k of Object.keys(vat(o.chep)))if(/^[pt]\d+[\d.-]*$/.test(k))s.chep[k]=1;
   for(const[k,v]of Object.entries(vat(o.ngay)))if(/^\d+$/.test(k))s.ngay[k]=N(v);
   if(Array.isArray(o.thi))s.thi=o.thi.slice(-40).map(x=>({t:N(x.t),lc:N(x.lc),rc:N(x.rc),dl:N(x.dl),tl:N(x.tl),dr:N(x.dr),tr:N(x.tr),ten:String(x.ten||'').slice(0,60)}));
