@@ -76,7 +76,7 @@ A bench by the river, please.|Cho tôi cái ghế dài cạnh sông.|Bẫy âm b
 Only over the phone.|Mới nói qua điện thoại thôi.|Đúng: chưa gặp trực tiếp.
 @2 B
 What did the client think of the design?|Khách nghĩ sao về bản thiết kế?
-He signed it at noon.|Anh ấy ký lúc trưa.|Bẫy âm design và signed.
+He resigned at noon.|Anh ấy xin nghỉ việc lúc trưa.|Bẫy âm design và resigned.
 She asked for brighter colors.|Chị ấy muốn màu tươi hơn.|Đúng: ý kiến của khách.
 I'd prefer a window seat.|Tôi thích ghế cạnh cửa sổ hơn.|Bẫy kiểu trả lời ý thích.
 @2 A

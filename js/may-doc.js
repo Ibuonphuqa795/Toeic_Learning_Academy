@@ -36,7 +36,7 @@ export class MayNghe extends EventTarget{
   // dừng tiếng đang đọc, không báo gì ra ngoài
   im(){if(this.dg)this.t=this.currentTime;this.dg=false;this.ma++;clearTimeout(this.h);clearInterval(this.n);const s=S();if(this.g&&s&&(s.speaking||s.pending))s.cancel()}
   pause(){if(!this.g){this.f.pause();return}if(!this.dg)return;this.im();this.keu('pause')}
-  play(){if(!this.g)return this.f.play();if(!S())return Promise.reject(Error('không có giọng đọc'));this.im();/* đang phát dở thì đọc lại câu hiện tại */if(this.het||this.t>=this.g.dai-.05)this.t=0;this.het=false;this.hong=null;this.dg=true;
+  play(k=null){if(!this.g)return this.f.play();if(!S())return Promise.reject(Error('không có giọng đọc'));if(k!=null&&!this.g.some(d=>d.k==k))return Promise.reject(Error('không có đoạn nghe'));this.k=k;this.im();/* đang phát dở thì đọc lại câu hiện tại */if(this.het||this.t>=this.g.dai-.05)this.t=0;this.het=false;this.hong=null;this.dg=true;
     return new Promise((x,y)=>{this.xong1={x,y};this.chay();this.keu('play')})}
   chay(){const m=++this.ma,g=this.g,moc=(t,tran)=>{this.t=t;this.w=performance.now();this.tran=tran},con=()=>m==this.ma&&this.dg;clearInterval(this.n);this.n=setInterval(()=>{if(con())this.keu('timeupdate')},200);
     const duoc=()=>{if(this.xong1){this.xong1.x();this.xong1=null;this.keu('playing')}},hu=e=>{const q=this.xong1;this.xong1=null;this.im();this.keu('pause');if(q)q.y(e);else{this.hong=e;this.keu('error')}};
@@ -44,10 +44,10 @@ export class MayNghe extends EventTarget{
       if(!d){moc(t,g.dai);this.h=setTimeout(()=>{if(!con())return;this.im();this.t=g.dai;this.het=true;this.keu('pause');this.keu('ended')},Math.max(0,g.dai-t)*1000/this.r);return}
       if(t<d.a-.02){moc(t,d.a);if(!this.xong1){this.h=setTimeout(()=>toi(i),(d.a-t)*1000/this.r);return}}
       // câu đầu tiên phải đọc ngay trong cú chạm, vì iPhone và iPad chỉ cho phát như vậy
-      moc(d.a,d.z-.02);const u=this.u=docLen(d.t,d.v,this.r),luc=performance.now();let het=false,bd=false;const ke=()=>{if(het||!con())return;het=true;clearTimeout(this.h);moc(d.z,d.z);toi(i+1)};
+      moc(d.a,d.z-.02);const u=this.u=docLen(d.t,d.v,this.r),luc=performance.now();let het=false,bd=false;const ke=()=>{if(het||!con())return;het=true;clearTimeout(this.h);moc(d.z,d.z);if(this.k!=null){this.im();this.het=true;this.keu('pause');this.keu('ended')}else toi(i+1)};
       u.onstart=()=>{bd=true;if(con()){duoc();moc(d.a,d.z-.02);if(!het){clearTimeout(this.h);hen()}}};u.onend=()=>{if(!con()||het)return;/* trang bị ẩn thì trình duyệt báo xong mà chưa đọc gì: dừng lại chứ không chạy vụt qua */if(!bd&&performance.now()-luc<250){het=true;clearTimeout(this.h);return hu(Error('giọng đọc bị ngắt'))}duoc();ke()};u.onerror=e=>{if(!con()||het)return;het=true;clearTimeout(this.h);if(/interrupted|canceled/.test(e.error)&&!this.xong1){this.im();this.t=d.a;this.keu('pause');return}hu(Error(e.error||'giọng đọc hỏng'))};
       // máy im quá lâu: chưa đọc được câu nào thì báo lỗi, đang đọc dở thì đi tiếp
       const hen=()=>{this.h=setTimeout(()=>{if(!con()||het)return;if(this.xong1){het=true;hu(Error('máy chưa có giọng đọc tiếng Anh'))}else{S().cancel();ke()}},this.xong1?5000:((d.z-d.a)*2.2+4)*1000/this.r)};hen();S().speak(u)};
-    let i=g.findIndex(d=>d.z>this.t+.05);if(i<0)i=g.length;toi(i)}}
+    let i=g.findIndex(d=>this.k!=null?d.k==this.k:d.z>this.t+.05);if(i<0)i=g.length;toi(i)}}
 // iPhone và iPad chỉ cho đọc sau khi đã đọc một lần ngay trong cú chạm: chạm lần đầu thì đọc một câu rỗng để mở khóa
 if(S()){const mo=ev=>{if(!ev.isTrusted)return;removeEventListener('click',mo,true);try{if(!S().speaking&&!S().pending){const u=new SpeechSynthesisUtterance(' ');u.volume=0;S().speak(u)}S().getVoices()}catch(e){}};addEventListener('click',mo,true)}

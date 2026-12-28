@@ -16,8 +16,9 @@ const dinhGio=iso=>{if(!iso)return'Chưa rõ';const d=new Date(iso);if(Number.is
 const q=new URLSearchParams(location.hash.slice(1));
 if(location.hash)history.replaceState(null,'',location.pathname+location.search);
 
-let S=doc(O)||{},idToken=null,het=0;
-const luuS=()=>ghi(O,S);
+ghi(O,null);// bỏ phiên xem cũ từng lưu lâu dài trên máy
+let S=doc(O,sessionStorage)||{},idToken=null,het=0,lanTai=0,dangLay=null;
+const luuS=()=>ghi(O,S,sessionStorage);
 const co=!!(DB.khoa&&DB.du);
 
 const un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
@@ -36,25 +37,31 @@ async function moMa(m){
 async function layThe(){
   if(idToken&&Date.now()<het)return idToken;
   if(!S.rt)throw Object.assign(Error('Chưa đăng nhập'),{ma:401});
-  let r;
-  try{
-    r=await goi(`${DB.goc.moi}token?key=${DB.khoa}`,{
-      method:'POST',
-      headers:{'content-type':'application/x-www-form-urlencoded'},
-      body:new URLSearchParams({grant_type:'refresh_token',refresh_token:S.rt})
-    });
-  }catch(x){
-    if(x.ma==400||x.ma==403){xoaPhien();throw Object.assign(Error('Phiên đăng nhập đã hết, bấm đăng nhập lại nhé.'),{ma:401})}
-    throw x;
-  }
-  idToken=r.id_token;
-  het=Date.now()+(+r.expires_in-120)*1e3;
-  if(r.refresh_token)S.rt=r.refresh_token;
-  luuS();
-  return idToken;
+  if(dangLay)return dangLay;
+  const phien=S,p=(async()=>{
+    let r;
+    try{
+      r=await goi(`${DB.goc.moi}token?key=${DB.khoa}`,{
+        method:'POST',
+        headers:{'content-type':'application/x-www-form-urlencoded'},
+        body:new URLSearchParams({grant_type:'refresh_token',refresh_token:phien.rt})
+      });
+    }catch(x){
+      if(S===phien&&(x.ma==400||x.ma==403)){xoaPhien();throw Object.assign(Error('Phiên đăng nhập đã hết, em đăng nhập lại nhé.'),{ma:401})}
+      throw x;
+    }
+    if(S!==phien)throw Object.assign(Error('Phiên đăng nhập đã đổi'),{ma:401});
+    idToken=r.id_token;
+    het=Date.now()+(+r.expires_in-120)*1e3;
+    if(r.refresh_token)S.rt=r.refresh_token;
+    luuS();
+    return idToken;
+  })();
+  dangLay=p;
+  try{return await p}finally{if(dangLay===p)dangLay=null}
 }
 
-const xoaPhien=()=>{const giuUid=S.uidXem||'';S=giuUid?{uidXem:giuUid}:{};idToken=null;het=0;luuS()};
+const xoaPhien=()=>{S={};idToken=null;het=0;dangLay=null;ghi(O,null,sessionStorage);ghi(MO,null,sessionStorage)};
 
 function dauTrang(nut=''){
   const tk=S.thu?`<span class="nho">Người xem: <b>${e(S.thu)}</b></span>`:'';
@@ -62,11 +69,12 @@ function dauTrang(nut=''){
 }
 
 function veDangNhap(loi=''){
+  lanTai++;
   o.innerHTML=`${dauTrang()}
     <p>Trang này chỉ <b>đọc</b> sổ học trên Firestore của tài khoản được cấp quyền trong <b>Firestore Rules</b>. Không bao giờ sửa hoặc ghi đè dữ liệu của người học.</p>
     ${loi?`<div class="loi">${e(loi)}</div>`:''}
     ${co?`<button class="ggnut" id="btnVao">${G}Đăng nhập bằng Google</button>`:'<div class="loi">Ứng dụng chưa cấu hình Firebase trong js/cau-hinh.js.</div>'}
-    <p class="chan">Nếu chưa cấp quyền, mở Firebase Console → Firestore → Rules và thêm dòng <code>allow read</code> cho tài khoản của bạn.</p>`;
+    <p class="chan">Nếu chưa có quyền, em hãy nhờ người quản lý cấp quyền đọc đúng sổ cần xem.</p>`;
   const b=document.getElementById('btnVao');
   if(b)b.onclick=()=>{
     const st='xem-'+chuoi(16),no=chuoi(16);
@@ -76,9 +84,10 @@ function veDangNhap(loi=''){
 }
 
 function veNhapUid(loi=''){
+  lanTai++;
   o.innerHTML=`${dauTrang('<button class="phu" id="btnRa">Đăng xuất</button>')}
     <h2>Nhập UID của người học cần xem</h2>
-    <p class="nho">Lấy UID tại Firebase Console → Authentication → Users → cột <b>User UID</b>. Mã này chỉ lưu trên trình duyệt hiện tại.</p>
+    <p class="nho">Lấy UID tại Firebase Console → Authentication → Users → cột <b>User UID</b>. UID được giữ trong tab này đến khi em đăng xuất hoặc đóng tab.</p>
     ${loi?`<div class="loi">${e(loi)}</div>`:''}
     <form id="fUid">
       <label for="inUid">UID người học
@@ -118,7 +127,7 @@ function veBaoCao(d,updateTime){
   let tvHoc=0,tvVung=0,tvDenHan=0,tvSao=0;
   for(const v of Object.values(d.tu||{})){
     const b=+(v?.b||0);
-    if(b>0){tvHoc++;if(b>=4)tvVung++;if(+(v.h||0)<=n)tvDenHan++}
+    if(b>0){tvHoc++;if(b>=4)tvVung++;if(v.h<=n)tvDenHan++}
     if(v?.s)tvSao++;
   }
 
@@ -128,10 +137,10 @@ function veBaoCao(d,updateTime){
   let cauSai=0,cauDenHan=0;
   const trong7=t=>Number.isInteger(t)&&t>n-7&&t<=n;
   for(const c of Object.values(d.cau||{})){
-    if(c?.k){
+    if(c?.k||c?.d===0){
       cauSai++;
-      if(+(c.h||0)<=n)cauDenHan++;
-      if(c.l&&c.l in lyDo&&trong7(c.lt))lyDo[c.l]++;
+      if(!c.k||c.h<=n)cauDenHan++;
+      if(c.k&&['tu','np','nghe','nham','gio'].includes(c.l)&&trong7(c.lt))lyDo[c.l]++;
     }
     if(c?.d===1&&c?.u===1&&c?.k===1&&trong7(c.h-1))lyDo.doan++;
   }
@@ -147,12 +156,12 @@ function veBaoCao(d,updateTime){
   for(const [k,v] of Object.entries(d.de||{})){
     if(v?.kq){
       const lc=+(v.kq.lc||0),rc=+(v.kq.rc||0);
-      dsThi.push({t:+(v.kq.t||0),ten:`Đề ${k}`,lc,rc,tong:lc+rc,kieu:v.kq.kieu||'ca'});
+      dsThi.push({t:+(v.kq.t||0),ten:`Đề ${k}`,lc,rc,tong:lc&&rc?lc+rc:0,kieu:v.kq.kieu||'ca'});
     }
   }
   for(const x of (Array.isArray(d.thi)?d.thi:[])){
     const lc=+(x.lc||0),rc=+(x.rc||0);
-    dsThi.push({t:+(x.t||0),ten:x.ten||'Đề thi thử',lc,rc,tong:lc+rc,kieu:'thi'});
+    dsThi.push({t:+(x.t||0),ten:x.ten||'Đề thi thử',lc,rc,tong:lc&&rc?lc+rc:0,kieu:'thi'});
   }
   dsThi.sort((a,b)=>b.t-a.t);
 
@@ -223,37 +232,44 @@ function veBaoCao(d,updateTime){
 
 async function taiTienDo(){
   if(!S.uidXem)return veNhapUid();
+  if(typeof S.uidXem!='string'||!/^[A-Za-z0-9_-]{6,128}$/.test(S.uidXem))return veNhapUid('UID không hợp lệ. Em kiểm tra lại nhé.');
+  const uid=S.uidXem,lan=++lanTai;
   o.innerHTML=`${dauTrang('<button class="phu" id="btnDoi">Đổi UID</button><button class="phu" id="btnRa">Đăng xuất</button>')}<p class="nho">Đang tải sổ học…</p>`;
   document.getElementById('btnDoi').onclick=()=>veNhapUid();
   document.getElementById('btnRa').onclick=()=>{xoaPhien();veDangNhap()};
   try{
     const token=await layThe();
-    const url=`${DB.goc.kho}projects/${DB.du}/databases/(default)/documents/so/${encodeURIComponent(S.uidXem)}`;
-    const r=await goi(url,{method:'GET',headers:{authorization:'Bearer '+token}});
+    if(lan!==lanTai)return;
+    const url=`${DB.goc.kho}projects/${DB.du}/databases/(default)/documents/so/${encodeURIComponent(uid)}`;
+    const r=await goi(url,{method:'GET',cache:'no-store',headers:{authorization:'Bearer '+token}});
+    if(lan!==lanTai)return;
     const raw=r?.fields?.d?.stringValue;
     if(!raw)throw Error('Tệp sổ trên Firestore chưa có dữ liệu trường d.');
     const data=await moMa(raw);
-    veBaoCao(data,r.updateTime);
+    if(lan===lanTai)veBaoCao(data,r.updateTime);
   }catch(x){
-    if(x.ma==401)return veDangNhap(x.message||'Phiên đăng nhập đã hết, bấm đăng nhập lại.');
-    if(x.ma==403)return veNhapUid('Không có quyền đọc sổ này (HTTP 403). Hãy kiểm tra lại dòng allow read trong Firebase Console → Firestore → Rules.');
-    if(x.ma==404)return veNhapUid('Không tìm thấy sổ học cho UID này (HTTP 404). Người học có thể chưa đăng nhập đồng bộ lần nào hoặc UID bị sai.');
-    veNhapUid('Chưa tải được dữ liệu: '+(x.message||'lỗi mạng'));
+    if(lan!==lanTai)return;
+    if(x.ma==401){xoaPhien();return veDangNhap('Phiên đăng nhập đã hết, em đăng nhập lại nhé.')}
+    if(x.ma==403)return veNhapUid('Em chưa có quyền đọc sổ này. Hãy nhờ người quản lý kiểm tra quyền.');
+    if(x.ma==404)return veNhapUid('Chưa tìm thấy sổ học. Em kiểm tra UID và việc đồng bộ của người học nhé.');
+    veNhapUid('Chưa tải được sổ học. Em kiểm tra mạng rồi thử lại nhé.');
   }
 }
 
 async function xuLyVe(){
   const g=doc(MO,sessionStorage);
+  if(!g||g.st!==q.get('state')||!Number.isFinite(g.t)||Date.now()<g.t||Date.now()-g.t>58e4){
+    if(S.rt)return S.uidXem?taiTienDo():veNhapUid();
+    return veDangNhap('Lần đăng nhập này đã hết hạn, em bấm lại nhé.');
+  }
   ghi(MO,null,sessionStorage);
-  if(q.get('error'))return veDangNhap(q.get('error')=='access_denied'?'Chưa đăng nhập.':'Google báo lỗi: '+q.get('error').slice(0,60));
-  if(!g||g.st!==q.get('state')||Date.now()-g.t>58e4)return veDangNhap('Lần đăng nhập này đã hết hạn, bấm lại nhé.');
+  if(q.get('error'))return veDangNhap(q.get('error')=='access_denied'?'Em chưa đăng nhập.':'Chưa đăng nhập được bằng Google. Em thử lại nhé.');
   o.innerHTML=`${dauTrang()}<p class="nho">Đang xác thực đăng nhập…</p>`;
   try{
     const payload=docThe(q.get('id_token'));
     if(payload.nonce!==g.no)return veDangNhap('Mã xác thực không khớp, bấm đăng nhập lại.');
     const r=await doiThe(DB,q.get('id_token'));
-    const giuUid=S.uidXem||'';
-    S={rt:r.refreshToken,uid:r.localId,thu:String(r.email||'').slice(0,90),ten:String(r.displayName||'').slice(0,60),...(giuUid?{uidXem:giuUid}:{})};
+    S={rt:r.refreshToken,uid:r.localId,thu:String(r.email||'').slice(0,90),ten:String(r.displayName||'').slice(0,60)};
     idToken=r.idToken;
     het=Date.now()+(+r.expiresIn-120)*1e3;
     luuS();

@@ -1,8 +1,9 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
-['1.72.4',['Sửa bộ nhớ ngoại tuyến (sw.js) để mở thẳng xem.html trên Safari không bị chuyển về trang chính.']],
-['1.72.3',['Thêm trang xem tiến độ chỉ-đọc (xem.html) cho tài khoản được cấp quyền trên Firebase.']],
+['1.74.0',['Thêm nút Nghe lại đoạn có đáp án trong lời giải bài Nghe.','Cải thiện giao diện Từ vựng, Sổ từ, Học từ, Sổ câu sai và Cài đặt trên điện thoại.','Sửa và thu lại giọng 4 câu Nghe (đề 3, 12, 15, 16) và tinh chỉnh trang xem tiến độ.']],
+['1.72.4',['Sửa lỗi khi em mở thẳng trang xem tiến độ bằng Safari để trang không tự chuyển về trang chính nữa.']],
+['1.72.3',['Có thêm trang xem tiến độ cho tài khoản được cấp quyền. Trang này chỉ để xem, không chỉnh sửa tiến độ.']],
 ['1.72.2',['Rà lại 20 đề thi thử: sửa 33 chỗ về đáp án, bài đọc và lời giải cho chính xác hơn.']],
 ['1.72.1',['Tra lại từ điển và sửa thêm cách đọc: download, telecommute, overhead, magazine, saucepan, transaction.']],
 ['1.72.0',['Sửa cách đọc 280 từ cho đúng từ điển, như excursion, scissors, archipelago.','Thẻ từ có loa và phiên âm riêng cho giọng Mỹ, giọng Anh.','Chấm bài xong thấy ngay câu hỏi, đáp án và ý chính. Trang Hôm nay chỉ rõ việc làm tiếp.']],
