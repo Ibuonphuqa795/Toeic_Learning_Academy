@@ -5,7 +5,7 @@ artist|n|ˈɑːrtɪst|ˈɑːtɪst|A-tixt|nghệ sĩ, họa sĩ|The artist will s
 painting|n|ˈpeɪntɪŋ|ˈpeɪntɪŋ|PÊIN-ting|bức tranh; việc sơn, vẽ|A painting is hanging above the fireplace.|Có bức tranh treo trên lò sưởi.|oil painting (tranh sơn dầu)
 craft|n, v|kræft|krɑːft|crepht|nghề thủ công; đồ thủ công|The market sells local crafts, and each craft has its own street.|Chợ bán hàng thủ công, mỗi nghề có một con phố riêng.|handcrafted (làm thủ công)
 pottery|n|ˈpɑːtəri|ˈpɒtəri|PO-tờ-ri|đồ gốm; nghề gốm|She takes a pottery class on Fridays.|Thứ Sáu cô học lớp làm gốm.|potter (thợ gốm)
-curator|n|ˈkjʊreɪtər|kjʊˈreɪtə|KIU-rêi-tờ|người phụ trách bảo tàng|The curator chose forty photographs for the show.|Người phụ trách chọn bốn mươi bức ảnh cho triển lãm.|làm ở museum, gallery
+curator|n|ˈkjʊreɪtər|kjʊˈreɪtə|kiu-RÊI-tờ|người phụ trách bảo tàng|The curator chose forty photographs for the show.|Người phụ trách chọn bốn mươi bức ảnh cho triển lãm.|làm ở museum, gallery
 masterpiece|n|ˈmæstərpiːs|ˈmɑːstəpiːs|MEX-tờ-pix|kiệt tác|This novel is considered a masterpiece.|Cuốn tiểu thuyết này được coi là kiệt tác.|master (bậc thầy)
 ancient|adj|ˈeɪnʃənt|ˈeɪnʃənt|ÊIN-shần(t)|cổ xưa|The tour visits an ancient temple.|Chuyến đi ghé một ngôi đền cổ.|trái nghĩa: modern
 contemporary|adj|kənˈtempəreri|kənˈtemprəri|cần-TEM-pờ-re-ri|đương đại|The gallery shows contemporary art.|Phòng tranh trưng bày nghệ thuật đương đại.|gần nghĩa: modern
@@ -125,7 +125,7 @@ annoyed|adj|əˈnɔɪd|əˈnɔɪd|ờ-NOID|bực mình|The guests were annoyed b
 worried|adj|ˈwɜːrid|ˈwʌrid|UƠ-rid|lo lắng|She is worried about missing her flight.|Cô lo bị lỡ chuyến bay.|worried about
 experienced|adj|ɪkˈspɪriənst|ɪkˈspɪəriənst|ik-XPIA-ri-ầnxt|có kinh nghiệm|We need an experienced driver.|Chúng tôi cần tài xế có kinh nghiệm.|experienced in
 limited|adj|ˈlɪmɪtɪd|ˈlɪmɪtɪd|LI-mi-tịd|có hạn|Seating is limited, so book early.|Chỗ có hạn, hãy đặt sớm.|for a limited time (trong thời gian có hạn)
-detailed|adj|ˈdiːteɪld|ˈdiːteɪld|ĐI-têild|chi tiết|He gave us detailed instructions.|Anh cho chúng tôi hướng dẫn chi tiết.|in detail (một cách chi tiết)
+detailed|adj|ˈdiːteɪld|ˈdiːteɪld|đi-TÊILD|chi tiết|He gave us detailed instructions.|Anh cho chúng tôi hướng dẫn chi tiết.|in detail (một cách chi tiết)
 # 107|Danh từ chỉ người dễ nhầm|People words
 employer|n|ɪmˈplɔɪər|ɪmˈplɔɪə|im-PLOI-ờ|chủ, người thuê lao động|Her employer pays for the training.|Chủ của cô trả tiền đào tạo.|employee là nhân viên
 trainer|n|ˈtreɪnər|ˈtreɪnə|TRÊI-nờ|người huấn luyện|The trainer showed us how to use the machine.|Người huấn luyện chỉ chúng tôi dùng máy.|-er là người làm

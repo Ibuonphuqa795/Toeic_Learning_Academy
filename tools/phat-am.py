@@ -51,3 +51,42 @@ def cau(c,ph):
             else:continue
             ph=ph[:p.start()]+x+ph[p.end():]
     return ph
+
+# Từ mà espeak đọc sai so với từ điển Cambridge: tools/phat-am-tu.txt, mỗi dòng từ|Mỹ|Anh|câu (câu=1: sửa cả khi từ nằm trong câu; 0: chỉ khi thu riêng từ đó, vì trong câu còn tùy danh từ hay động từ).
+import os
+TU={}
+_f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'phat-am-tu.txt')
+if os.path.exists(_f):
+    for _l in open(_f,encoding='utf8'):
+        if _l.strip() and _l[0]!='#':
+            _w,_u,_k,_c=_l.rstrip('\n').split('|');TU[_w]=(_u,_k,_c=='1')
+_tron=lambda x:re.sub('[ˈˌ]','',x)
+def _goc(x):
+    for d in ('','s','es','ed','ing','ly','er','ers'):
+        if d and not x.endswith(d):continue
+        g=x[:-len(d)] if d else x
+        for y in ((g,) if not d or d in('s','ly') else (g,g+'e')):
+            if y in TU:return y
+# từ một âm tiết trong từ điển không ghi dấu nhấn: lấy theo dấu espeak đã đặt
+_nhan=lambda d,cu:d if re.search('[ˈˌ]',d) or not re.search('[ˈˌ]',cu) else re.sub('(['+NA+'])',re.search('[ˈˌ]',cu)[0]+r'\1',d,count=1)
+# c: lời, ph: phiên âm espeak của cả lời, us: giọng Mỹ, doc: hàm đọc một từ ra phiên âm espeak
+def tu(c,ph,us,doc):
+    x=TU.get(c.strip().lower())
+    if x and x[0 if us else 1]:return _nhan(tu_ipa(x[0 if us else 1],us),'ˈ')
+    ds=list(re.finditer(r"[^\s.,;:!?¡¿—…\"«»“”()]+",ph));i=0
+    for m in re.finditer(r"[A-Za-z]+(?:['’-][A-Za-z]+)*",c):
+        w=m[0].lower();g=_goc(w)
+        if not g or not TU[g][2] or not TU[g][0 if us else 1]:continue
+        cu=doc(w);dich=tu_ipa(TU[g][0 if us else 1],us)
+        if w!=g:
+            b=doc(g)
+            if not _tron(cu).startswith(_tron(b)):continue
+            dich+=_tron(cu)[len(_tron(b)):]
+        for k in range(i,len(ds)):
+            z=ds[k][0]
+            if _tron(z) in(_tron(cu),_tron(cu)+'ɹ'):
+                ds[k]=[_nhan(dich,z)+('ɹ' if _tron(z)!=_tron(cu) and not dich.endswith('ɹ') else ''),ds[k].start(),ds[k].end()];i=k+1;break
+    ra='';v=0
+    for d in ds:
+        if isinstance(d,list):ra+=ph[v:d[1]]+d[0];v=d[2]
+    return ra+ph[v:]

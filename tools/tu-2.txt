@@ -11,7 +11,7 @@ aisle|n|ai-ồ|lối đi giữa các hàng ghế|Would you prefer a window or an
 connection|n|kờ-NÉK-shần|chuyến nối; kết nối|I missed my connection in Singapore.|Tôi lỡ chuyến nối ở Singapore.|connecting flight (chuyến bay nối)
 board|v, n|bo(d)|lên tàu, máy bay; hội đồng|Passengers may now board the train at platform two.|Hành khách bây giờ có thể lên tàu ở ke số hai.|board of directors (hội đồng quản trị); on board (trên tàu)
 claim|v, n|klâym|nhận lại; yêu cầu bồi thường|You can claim your bags on the lower level.|Bạn có thể nhận hành lý ở tầng dưới.|baggage claim (khu nhận hành lý); insurance claim (yêu cầu bồi thường bảo hiểm)
-overhead|adj|ÂU-vờ-hét|ở phía trên đầu|Put your bag in the overhead compartment.|Hãy để túi vào ngăn phía trên đầu.|overhead bin (ngăn hành lý trên cao); overhead costs (chi phí chung)
+overhead|adj|âu-vờ-HÉT|ở phía trên đầu|Put your bag in the overhead compartment.|Hãy để túi vào ngăn phía trên đầu.|overhead bin (ngăn hành lý trên cao); overhead costs (chi phí chung)
 valid|adj|VÉ-lịt|còn hiệu lực|This ticket is valid for one month.|Vé này có hiệu lực trong một tháng.|trái nghĩa: invalid, expired; valid ID (giấy tờ còn hạn)
 fare|n|phe-ờ|giá vé, tiền xe|The train fare is lower on weekdays.|Giá vé tàu thấp hơn vào ngày thường.|fare: tiền vé tàu xe; fee: phí dịch vụ; toll: phí cầu đường
 # 10|Khách sạn|Hotels

@@ -15,7 +15,7 @@ def trim(a):
     return a[max(0,i[0]-500):i[-1]+1400] if len(i) else a
 def doc(s):
     us=s['v'][0]=='a';l='en-us' if us else 'en-gb'
-    ph=s.get('ph') or (PA.tu_ipa(s['ipa'],us) if s.get('ipa') else PA.cau(s['t'],k.tokenizer.phonemize(PA.chu(s['t']),l)))
+    ph=s.get('ph') or (PA.tu_ipa(s['ipa'],us) if s.get('ipa') else PA.tu(s['t'],PA.cau(s['t'],k.tokenizer.phonemize(PA.chu(s['t']),l)),us,lambda w:k.tokenizer.phonemize(w,l)))
     a,_=k.create(ph,voice=s['v'],speed=s.get('s',1.0),lang=l,is_phonemes=True)
     a=trim(np.asarray(a,dtype=np.float32));a=np.pad(a,(0,-len(a)%240))# mốc luôn rơi đúng phần trăm giây
     return a/max(1e-4,np.abs(a).max())*.86

@@ -1,6 +1,7 @@
 // Bảng báo cập nhật: vừa vào bản mới thì nói có gì mới; bản mới tải xong lúc đang dùng thì mời đổi. Ứng dụng máy tính có vỏ mới thì bấm một nút là nó tự tải và tự thay (may-tinh/bo-cai.cjs); vỏ quá cũ chưa biết tự thay thì nhắc cài tay.
 // Mỗi lần ra bản: thêm một dòng ở đầu MOI, số bản phải trùng may-tinh/package.json (tools/tep.mjs kiểm tra).
 export const MOI=[
+['1.72.0',['Sửa cách đọc 280 từ cho đúng từ điển, như excursion, scissors, archipelago.','Thẻ từ có loa và phiên âm riêng cho giọng Mỹ, giọng Anh.','Chấm bài xong thấy ngay câu hỏi, đáp án và ý chính. Trang Hôm nay chỉ rõ việc làm tiếp.']],
 ['1.71.0',['Nút Em đoán khi luyện bài: câu đoán trúng vẫn tính đúng, nhưng hôm sau tàu hỏi lại.','Câu sai chọn được lý do bằng một chạm. Trang Hôm nay cho biết tuần này em mất điểm vì đâu.']],
 ['1.70.0',['Các trang Nghe, Đọc, Thi thử có chỉ dẫn nên bắt đầu từ đâu, tên nút rõ hơn.','Bài nghe chỉ mở đáp án khi đã đọc xong câu.','Giấy ghi chú báo khi máy hết chỗ lưu, và không mất dòng viết trùng khi gộp hai máy.']],
 ['1.69.0',['Sửa giọng đọc: Ms. được đọc là miz chứ không còn đọc rời từng chữ M-S, và không ngắt hơi sau Mr., Mrs., Dr. nữa.','Sổ từ gộp vào Từ vựng: một mục, hai thẻ Học và Sổ từ.','Lật thẻ nhẹ máy hơn để chạy trọn tốc độ màn hình.']],

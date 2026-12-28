@@ -171,13 +171,15 @@ export function theTu(c) {
   }
 
   function matAnh(x, an, truoc) {
-    const g = giong(), dai = x.en.length > 20 ? ' dai2' : x.en.length > 12 ? ' dai' : '';
+    const dai = x.en.length > 20 ? ' dai2' : x.en.length > 12 ? ' dai' : '';
     return `<div class="themat ${truoc ? 'truoc' : 'sau'}"${an ? ' aria-hidden="true" inert' : ''}>
-      <div class="theruot"><div class="thecuong"><span>Tiếng Anh</span><small>Chủ đề ${x.b}</small></div>
+      <div class="theruot"><div class="thecuong"><span>Tiếng Anh</span><div class="thecuong-p"><small>Chủ đề ${x.b}</small>${nutSao(x.b, x.i)}</div></div>
       <div class="thend">
         <p class="thetu${dai}" lang="en">${e(x.en)}</p>
-        <p class="ipa theipa">/${e(g ? x.uk : x.us)}/</p>
-        <div class="thenutmat">${loaT(x.b, x.i, g, 'Nghe ' + x.en)}${nutSao(x.b, x.i)}</div>
+        <div class="theam" role="group" aria-label="Phát âm">
+          <div class="theam-d"><span class="theam-g">Mỹ</span>${loaT(x.b, x.i, 0, 'Nghe giọng Mỹ ' + x.en)}<span class="ipa theipa">/${e(x.us)}/</span></div>
+          <div class="theam-d"><span class="theam-g">Anh</span>${loaT(x.b, x.i, 1, 'Nghe giọng Anh ' + x.en)}<span class="ipa theipa">/${e(x.uk)}/</span></div>
+        </div>
       </div>
       <p class="thegoi">${truoc ? 'Chạm thẻ để lật' : 'Chạm thẻ để lật lại'}</p>
       </div>
@@ -435,6 +437,8 @@ export function theTu(c) {
       if (keo.khoa) vuaKeo = Date.now();
       troVe();
     };
+    const bamLoa = ev => { if (ev.target.closest('.loa')) huyDoc(); };
+    khung.addEventListener('click', bamLoa, true);
     khung.addEventListener('pointerdown', xuong, { passive: true });
     khung.addEventListener('lostpointercapture', huy);
     window.addEventListener('pointermove', chay, { passive: true });
@@ -442,6 +446,7 @@ export function theTu(c) {
     window.addEventListener('pointercancel', huy);
     boCam = () => {
       datLai();
+      khung.removeEventListener('click', bamLoa, true);
       khung.removeEventListener('pointerdown', xuong);
       khung.removeEventListener('lostpointercapture', huy);
       window.removeEventListener('pointermove', chay);
