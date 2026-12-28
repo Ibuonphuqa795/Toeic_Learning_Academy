@@ -55,3 +55,22 @@ service cloud.firestore {
   }
 }
 ```
+
+## Xem tiến độ chỉ-đọc (`xem.html`)
+
+Dữ liệu trong Firestore được nén dạng `CT1.`, nên không đọc trực tiếp trên giao diện Firebase Console được. Mở trang `xem.html` (ví dụ `https://ibuonphuqa795.github.io/Toeic_Learning_Academy/xem.html`), đăng nhập Google bằng tài khoản người xem, rồi nhập `UID` của người học. Trang chỉ gửi lệnh `GET` và không bao giờ đụng tới `localStorage['chuyentau.v1']` hay ghi lên Firestore.
+
+Cách cấp quyền (chỉ làm trên Firebase Console, **không** ghi email hay UID thật vào repo công khai):
+
+1. Mở Firebase Console → **Authentication** → **Users**, chép **User UID** của người học (`UID_NGUOI_HOC`).
+2. Mở **Firestore Database** → **Rules**, sửa dòng `allow read, delete:` trong `match /so/{uid}` thành hai dòng sau rồi bấm **Publish**:
+
+```
+      allow delete: if duoc() && request.auth.uid == uid;
+      allow read: if duoc() && (
+        request.auth.uid == uid ||
+        (uid == 'UID_NGUOI_HOC' && request.auth.token.email == 'EMAIL_NGUOI_XEM')
+      );
+```
+
+Thay `UID_NGUOI_HOC` và `EMAIL_NGUOI_XEM` bằng giá trị thật ngay trên Firebase. Nếu dùng nhiều người xem, đổi `==` thành `in ['a@gmail.com', 'b@gmail.com']`.

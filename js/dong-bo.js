@@ -5,7 +5,7 @@ import {Loi,goi,chuoi,taoSo,docThe,doiThe,denGoogle,guiThe,boThe,layThe as nhanM
 const O='chuyentau.db',MO='chuyentau.dn',co=!!(DB.khoa&&DB.du);
 const doc=(k,s=localStorage)=>{try{return JSON.parse(s.getItem(k))}catch(x){return null}},ghi=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(x){}};
 // Google trả người học về đúng trang này kèm thẻ ở sau dấu #. Lấy ra và xóa khỏi thanh địa chỉ ngay, trước khi phần điều hướng đọc tới.
-let ve=null;if(co&&/(^#|&)(id_token|error)=/.test(location.hash)&&!/[#&]state=may-/.test(location.hash)){ve=Object.fromEntries(new URLSearchParams(location.hash.slice(1)));history.replaceState(null,'',location.pathname+location.search+'#cai-dat')}
+let ve=null;if(co&&/(^#|&)(id_token|error)=/.test(location.hash)&&!/[#&]state=(?:may|xem)-/.test(location.hash)){ve=Object.fromEntries(new URLSearchParams(location.hash.slice(1)));history.replaceState(null,'',location.pathname+location.search+'#cai-dat')}
 
 export function dongBo(c){const{$,e,ic,K,bao}=c,APP=c.APP||location.protocol=='file:';
 let S=doc(O)||{},the=null,het=0,tt='',dang=false,hen=0,ghep=null;
