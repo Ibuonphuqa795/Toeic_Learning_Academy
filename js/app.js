@@ -65,7 +65,7 @@ const LD=lyDo({e,ic,K});
 const NAV=[['ga','Ga tàu','ga'],['hom-nay','Hôm nay','lich'],['tu','Từ vựng','tu'],['nghe','Nghe','nghe'],['doc','Đọc','doc'],['thi','Thi thử','thi']];
 
 /* ---------- trạng thái ---------- */
-const MB=63;const MBT=333;const PB='1.72.0';// dung lượng tải hết, tools/tep.mjs tự ghi
+const MB=63;const MBT=333;const PB='1.72.1';// dung lượng tải hết, tools/tep.mjs tự ghi
 const SODE=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];// các đề 200 câu trong data/de-<số>.json
 let TU=[],NG={},DO={},DB={},PT=null,DD=null,LT=null,NT=null,HT=null,LO=null,THE=null,LY=null,P2=null,LC=null,TS=null,ND=null,TA=null,NY=null,GC=null,CUM=null,TR=null,TD=null,DC=null,GB=null,TC=null,DBO=null,sk=null,xem=0,V=null,hen=0;
 const w=(b,i)=>{const x=TU[b-1].w[i];return{b,i,en:x[0],pos:x[1],us:x[2],uk:x[3],doc:x[4],vi:x[5],cau:x[6],dich:x[7],ghi:x[8]}};

@@ -82,7 +82,7 @@ dissolve|dɪˈzɑːlv|dɪˈzɒlv|1
 distribute|dɪˈstrɪbjuːt|dɪˈstrɪbjuːt|1
 donate|ˈdoʊneɪt||0
 downhill|ˌdaʊnˈhɪl|ˌdaʊnˈhɪl|0
-download|ˌdaʊnˈloʊd|ˌdaʊnˈləʊd|0
+download|ˈdaʊnloʊd|ˌdaʊnˈləʊd|0
 downstairs|ˌdaʊnˈsterz|ˌdaʊnˈsteəz|0
 downtown|ˌdaʊnˈtaʊn|ˌdaʊnˈtaʊn|0
 draft||drɑːft|1
@@ -147,7 +147,7 @@ laugh||lɑːf|1
 live|lɪv|lɪv|0
 locate|ˈloʊkeɪt||0
 loudspeaker||ˌlaʊdˈspiːkə|1
-magazine|ˈmæɡəziːn||0
+magazine|ˌmæɡəˈziːn||0
 mall||mɔːl|0
 mannequin|ˈmænɪkɪn|ˈmænɪkɪn|1
 mask||mɑːsk|1
@@ -181,6 +181,7 @@ outsource|ˈaʊtsɔːrs|ˈaʊtsɔːs|1
 overalls|ˈoʊvərɑːlz|ˈəʊvərɔːlz|1
 overcast||ˌəʊvəˈkɑːst|1
 overdraft||ˈəʊvədrɑːft|1
+overhead|ˈoʊvərhed|ˈəʊvəhed|0
 overpass|ˈoʊvərpæs|ˈəʊvəpɑːs|1
 paragraph||ˈpærəɡrɑːf|1
 pass||pɑːs|1
@@ -214,6 +215,7 @@ ribbon-cutting ceremony|ˈrɪbən ˌkʌtɪŋ ˈserəmoʊni||1
 salesperson|ˈseɪlzˌpɜːrsən|ˈseɪlzˌpɜːsən|1
 sample||ˈsɑːmpəl|1
 sandcastle||ˈsændkɑːsəl|1
+saucepan|ˈsɑːspæn||0
 scaffolding|ˈskæfəldɪŋ|ˈskæfəldɪŋ|0
 scissors|ˈsɪzərz|ˈsɪzəz|1
 secretary|ˈsekrəteri||1
@@ -235,7 +237,7 @@ sunglasses||ˈsʌnɡlɑːsɪz|1
 surpass||səˈpɑːs|1
 task||tɑːsk|1
 tear|ter|teə|0
-telecommute|ˌtelɪkəˈmjuːt|ˌtelɪkəˈmjuːt|1
+telecommute|ˈtelɪkəmjuːt|ˈtelɪkəmjuːt|1
 testimony|ˈtestɪmoʊni||1
 thereafter||ˌðeərˈɑːftə|1
 thirteen|ˌθɜːrˈtiːn|ˌθɜːˈtiːn|0
@@ -243,7 +245,7 @@ thorough|ˈθɜːroʊ||0
 thoroughly|ˈθɜːroʊli||0
 threshold|ˈθreʃhoʊld|ˈθreʃhəʊld|1
 trainee|ˌtreɪˈniː|ˌtreɪˈniː|1
-transaction|trænˈzækʃən||1
+transaction|trænˈzækʃən|trænˈzækʃən|1
 transit|ˈtrænzɪt|ˈtrænzɪt|1
 transition|trænˈzɪʃən|trænˈzɪʃən|1
 translate|trænzˈleɪt|trænzˈleɪt|0

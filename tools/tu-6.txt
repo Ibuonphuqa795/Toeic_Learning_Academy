@@ -33,7 +33,7 @@ invitation|n|ˌɪnvɪˈteɪʃn|ˌɪnvɪˈteɪʃn|in-vi-TÊI-shần|lời mời, 
 # 38|Máy tính và Internet|Computers and the Internet
 password|n|ˈpæswɜːrd|ˈpɑːswɜːd|PEX-uợt|mật khẩu|Change your password every three months.|Hãy đổi mật khẩu ba tháng một lần.|reset a password (đặt lại mật khẩu)
 browse|v|braʊz|braʊz|brao-z|lướt xem|Customers can browse our products online.|Khách có thể xem sản phẩm trên mạng.|browser (trình duyệt). Part 1: browsing in a shop (xem hàng)
-download|v, n|ˌdaʊnˈloʊd|ˌdaʊnˈləʊd|đao-LÂUT|tải xuống|You can download the form from our website.|Bạn có thể tải mẫu đơn từ trang web.|Trái nghĩa: upload (tải lên)
+download|v, n|ˌdaʊnˈloʊd|ˌdaʊnˈləʊd|ĐAO-lâut|tải xuống|You can download the form from our website.|Bạn có thể tải mẫu đơn từ trang web.|Trái nghĩa: upload (tải lên)
 backup|n|ˈbækʌp|ˈbækʌp|BEK-ắp|bản sao lưu, dự phòng|Make a backup of the files every night.|Hãy sao lưu tệp mỗi đêm.|back up (động từ, viết rời); backup plan (kế hoạch dự phòng)
 retrieve|v|rɪˈtriːv|rɪˈtriːv|ri-TRIV|lấy lại, truy xuất|The technician was able to retrieve the lost files.|Kỹ thuật viên đã lấy lại được các tệp bị mất.|retrieve data; retrieval (việc lấy lại)
 screen|n, v|skriːn|skriːn|xkrin|màn hình, sàng lọc|The image on the screen is not clear.|Hình trên màn hình không rõ.|Động từ: screen applicants (sàng lọc ứng viên)

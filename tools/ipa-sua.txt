@@ -11,7 +11,6 @@ appetizer|ˈæpətaɪzər|ˈæpɪtaɪzə
 apologize|əˈpɑːlədʒaɪz|əˈpɒlədʒaɪz
 resolve|rɪˈzɑːlv|rɪˈzɒlv
 survey|ˈsɜːrveɪ|ˈsɜːveɪ
-overhead|ˌoʊvərˈhed|ˌəʊvəˈhed
 reserve|rɪˈzɜːrv|rɪˈzɜːv
 suite|swiːt|swiːt
 estimate|ˈestɪmət|ˈestɪmət
@@ -210,6 +209,11 @@ circulation|ˌsɜːrkjəˈleɪʃən|ˌsɜːkjəˈleɪʃn
 herbal|ˈɜːrbəl|ˈhɜːbl
 spinach|ˈspɪnɪtʃ|ˈspɪnɪtʃ
 colander|ˈkɑːləndər|ˈkɒləndə
-telecommute|ˌtelɪkəˈmjuːt|ˌtelikəˈmjuːt
 pristine|prɪˈstiːn|ˈprɪstiːn
 conversely|kənˈvɜːrsli|ˈkɒnvɜːsli
+overhead|ˈoʊvərhed|ˈəʊvəhed
+transaction|trænˈzækʃən|trænˈzækʃən
+download|ˈdaʊnloʊd|ˌdaʊnˈləʊd
+magazine|ˌmæɡəˈziːn|ˌmæɡəˈziːn
+saucepan|ˈsɑːspæn|ˈsɔːspən
+telecommute|ˈtelɪkəmjuːt|ˈtelɪkəmjuːt

@@ -256,7 +256,7 @@ quality assurance|n|ˈkwɑːləti əʃʊrəns|ˈkwɒləti əʃʊərəns|QUO-lờ
 disconnect|v|ˌdɪskəˈnekt|ˌdɪskəˈnekt|đít-xcờ-NÉC-t|ngắt kết nối, cắt|Do not disconnect the device during the update.|Đừng ngắt kết nối thiết bị khi đang cập nhật.|We got disconnected = đang nói thì bị rớt cuộc gọi
 # 372|Làm việc từ xa|Remote work
 work from home|v|ˌwɜːrk frəm ˈhoʊm|ˌwɜːk frəm ˈhəʊm|quớc phrừm HÂU-m|làm việc ở nhà|Employees may work from home on Fridays.|Thứ Sáu nhân viên được làm việc ở nhà.|cũng nói work remotely
-telecommute|v|ˈtelikəmjuːt|ˌtelikəˈmjuːt|té-li-cờ-MIU-t|làm việc từ xa qua mạng|Half of our designers telecommute twice a week.|Một nửa số người thiết kế làm từ xa hai ngày mỗi tuần.|tele = xa; commute = đi làm
+telecommute|v|ˈtelikəmjuːt|ˌtelikəˈmjuːt|TÉ-li-cờ-miu-t|làm việc từ xa qua mạng|Half of our designers telecommute twice a week.|Một nửa số người thiết kế làm từ xa hai ngày mỗi tuần.|tele = xa; commute = đi làm
 hybrid|adj|ˈhaɪbrɪd|ˈhaɪbrɪd|HAI-brịt|kết hợp hai kiểu; (xe) lai xăng điện|The company offers a hybrid work schedule.|Công ty cho làm xen kẽ ở nhà và ở văn phòng.|hybrid car = xe chạy cả xăng lẫn điện
 home office|n|ˌhoʊm ˈɔːfɪs|ˌhəʊm ˈɒfɪs|hâu-m Ó-phịt|phòng làm việc ở nhà|She turned the spare bedroom into a home office.|Chị biến phòng ngủ trống thành phòng làm việc ở nhà.|đôi khi còn là trụ sở chính của công ty
 flexible hours|n|ˌfleksəbl ˈaʊərz|ˌfleksəbl ˈaʊəz|phléc-xờ-bồ AO-ờz|giờ làm linh hoạt|The job offers flexible hours and good pay.|Công việc này có giờ làm linh hoạt và lương tốt.|tin tuyển dụng hay ghi; cũng nói flextime
